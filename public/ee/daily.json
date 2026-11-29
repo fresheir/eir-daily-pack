@@ -1,7 +1,7 @@
 {
   "market": "EE",
-  "generatedAt": "2026-11-28T03:44:17.915544Z",
-  "validForDate": "2026-11-28",
+  "generatedAt": "2026-11-29T02:49:50.370269Z",
+  "validForDate": "2026-11-29",
   "source": "Google News RSS",
   "topics": [
     {
@@ -9,10 +9,16 @@
       "label": "Local & National News",
       "items": [
         {
-          "title": "Kasitsevägi teatas õhuohust Lõuna-Eestis - МК-Эстония",
-          "publisher": "МК-Эстония",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9HeFJlU1JFMVpMZGtvRWhRUjlmc0lCbHYwZmViNHFnRDVwMDRRX1hsUWlTNVJyOHdEX1c5WGtWWlF0TWR3WU1wOVllVVVLRjJreEhTWTBPUVJsTW9PWjUxNHJESUtHWHFlcmlXNHVBWTduR0ppUjJZdkswVllfNE0?oc=5",
-          "published": "Fri, 27 Nov 2026 13:03:36 GMT"
+          "title": "Pärnu ja Pärnumaa üritused kolmapäeval, 2. detsembril - Pärnu Postimees",
+          "publisher": "Pärnu Postimees",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNajUwVnd5R1RiYlB1U2l0UFdlMTN4cWVWbGliX3M5MFRKR0kyMlN4SGVFcU03ZUljYjFjbGhQM05PWERHRUg4dUw3LVFHRnFBMUpPSEZHak9rcldmRFBoQmRMY3laZVZKdnBWckVUYkhzaUhPWWthUEQwWnU2OWdXaUJmRFAydjlEYnVRbmJGUQ?oc=5",
+          "published": "Sat, 28 Nov 2026 22:01:00 GMT"
+        },
+        {
+          "title": "Võru vallas leiti elumaja põlengus hukkunu - Delfi",
+          "publisher": "Delfi",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQSFp1QTdZWkNqcklWeVREeFlTellxdlJ6LVNqU1VtU0VaN3RxTTVGOG5JN2tnRkMtOVJhYjVoRHI4VUFWOFY3bWhHdXBUb2t0Yk9WaVljNjBtbk81S1hZQ3FSZnJJNlRKRi1Ka19fdl9laDBmX2pmMG5QSDFwZmFiYQ?oc=5",
+          "published": "Sat, 28 Nov 2026 10:55:00 GMT"
         },
         {
           "title": "Otse kell 12: kaitseväe luurekeskuse ülem olukorrast Ukraina sõja rinnetel - ERR",
@@ -21,22 +27,16 @@
           "published": "Fri, 27 Nov 2026 05:13:00 GMT"
         },
         {
-          "title": "Valimiskomisjoni esimees: on äärmiselt oluline, et arutelu mobiilhääletuse üle toimus enne valimisi - Delfi",
-          "publisher": "Delfi",
-          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNeFVvWGtSeXdvVzdQYUl3d0VQaU5mVGlmSVFvSHdndFBLREtoQ2luZXRLRVVDam5SRTFJNl9QbWNpbzExSEc2VWYxWXJKYXl6SlVFWVIyeFMxVzlzQzUyUTl3ZjZZR1lYYmJTSFc5RkRoeENFYmRGTkljbXFfWDZkZGdlU3F2ekdEbEhyb0luekJwWkJTbHkyWE00SmxFMHA5bWpPUXZiYXl2dXZ3N2hjdG1qZXZjaGphelVNaDJNZWZmNzhWSTdYZ1NEeHg5dVZnai1J?oc=5",
-          "published": "Fri, 27 Nov 2026 01:29:00 GMT"
-        },
-        {
-          "title": "REITINGUD ⟩ Riigikokku pürgiv vallavanem võis sattuda vihma käest räästa alla - Postimees",
+          "title": "IVO PILVING ⟩ Nutivalimiste otsus tühistati: miks peavad valimised jääma riigi kontrolli alla - Postimees",
           "publisher": "Postimees",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMWdqRVV2R2RxY2hob3E1TGJyUVl3ZmlXaXNMY282YXV2TzJsa01xS1ptNkh4LXdrS0lSWlFYM1RpenVnOWRuRmNhclNFUk5TQlJ2cTd0UlFLaVUwQS1ESmlPcmQ4cUVvdXQzWm9ZdGJNd3pWLU1zZnVwckdwYklQalJJM2o4bEpSaHdORHg2SHFLRlhXREV3cWtVcnlMU25Mb1JIcGs5UGpPSUxXRkJFQQ?oc=5",
-          "published": "Fri, 27 Nov 2026 11:21:52 GMT"
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNTU5wWTg1c083UE9QTDV3cExhaUo3b3lhdWxSdU1qV1ZFNjlrT1R1bGU2WUxpdnRaQVBoYVZNYzB5bzBMWUdpYW92Q1JQWUNQYWFwSkVybUhzcGFBRW5seGk3WmMxMVd5cW9YdEdEWm1RWElSX2lEdTZnajJPU2JYc3E3cGl0c1RZUjNsUUl2dnRFLXVPOG92Q1cxWi1GQ2QyN01ZVVVOYUFBSkx0UnIzVjdDZFpZNzIwTmNsaW9TcXcxOWZWc3Nna3QzMC1EQUdHMVRRRE90UTlySE44?oc=5",
+          "published": "Fri, 27 Nov 2026 17:36:07 GMT"
         },
         {
-          "title": "Järvamaa TOPis tegid puhta töö põllumehed - Põllumajandus.ee",
-          "publisher": "Põllumajandus.ee",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOWGFHSVNKM0dGdXozcTh1MHVDcWJVSTM5cDFKVzVmc01kMVhUTkRNcTQwSVNwYTNFbXY1MmEzRGFKQnRZM1VnMlRMNklOc1VRU0RJQVIyZ1lIM09lWk5jT2VLckZsTWtyclR4Ui14alQ1QUdhNkR4TjZJTGdtYk52b2hUTlUxNDY2d2cwOGJn?oc=5",
-          "published": "Thu, 26 Nov 2026 07:45:00 GMT"
+          "title": "Lihtsad uudised 27. novembril - ERR",
+          "publisher": "ERR",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9pVWlfU1BSc3pYeDNzTmJhSkJDX01LQUdfMU5kUG84X3NuRnVDSnk4LXAteGFKQXJnc1drckdlY1A2WlQ3WGg2VGJ5UkZ2YjBWcmc1V0Q1SVpUQm4zSGpQLWx1Yk0xYjVud0dz?oc=5",
+          "published": "Fri, 27 Nov 2026 04:28:00 GMT"
         }
       ]
     },
@@ -45,34 +45,34 @@
       "label": "World News",
       "items": [
         {
-          "title": "Zelenskõi kritiseeris Trumpi Putinit sõbraks nimetamise eest - Maailm - Postimees.ee",
+          "title": "POSTIMEES MADRIDIS Sánchezis pettunud valijad tahavad asemele head korteriühistu esimeest - Maailm - Postimees.ee",
           "publisher": "Maailm - Postimees.ee",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQMkpJeHoxREdkV0x4c1cyZ2tJWWJkbW5iZlNaaDlvSFBaQWpmSnlaMU04WVVtZVpoakc5X1h3TlpFY0REQVpwbFRrTE55S0xxV3Jzc0o4eHhmdHlfVjNsc2tLQml6RDlhYk05LUZxUmZkZVoyenI0YU9mRnU3UUpTemM4WmQ3T2hRdmxqQk1UM1ZKN0wyeFZRQ1dmVko?oc=5",
-          "published": "Fri, 27 Nov 2026 19:07:12 GMT"
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQX2ZpTVlVZnd4X1lwQ2xQcW80cE5JZXBpMll5d092VGgxcHEwb0s5VWVMaU1MV2J3aHI5Q0d0SW5WQTFLNWdPV2MwdDdPOXBHMWRMSkp1ZEpRRzZLS19LdGFQT2tFcjlYTVNvNFFJOFpXbVdNNTllbWhKTWw2cGoxRGFEOEhWWnYwTmdzMWdkdDI2NENWU3pOWTNrWkRWZXVfVUF1dDFncGMwNWgwYTc0LXdyQkRScDFQcFNFcV96WXlrYnc?oc=5",
+          "published": "Sat, 28 Nov 2026 22:01:41 GMT"
         },
         {
-          "title": "SELGITAJA | Hispaania läheb valima. Kas Pedro Sáncheze valitsemisaeg saab läbi? - Delfi",
+          "title": "Ukraina öine droonirünnak võttis sihikule Venemaa naftaobjektid ja Moskva piirkonna - Delfi",
           "publisher": "Delfi",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPRVNVcnhvaDh2NWZiMEp4M3VXWVlmN1hUVHIzZnpNZVJ6Q3hwaWJxdk9HMjk0aHNEcXhjWWhsdjhMRVJOeEVJM3NBUWNWYzJDSHd2clozcHJWQnFFVDFjQnlvQ2dhZmFHQlQzZzBjRjRXeWxfbnU3Q25Yb1Nhd19xSXEyMEs3YS05LVZBUFF0Yklmc3QzSkNobkM2S09HZFhwaUtoWlhkRnFYNkxQMzBvWk1QdTlfdw?oc=5",
-          "published": "Fri, 27 Nov 2026 00:31:00 GMT"
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbnRlRm5uZDBXdkFWZy15S1I2SjRoenhhdXROT3dWaW43S1ZYU3g3Y3c2Tk1xd1dyeElQUDJ4SlR6TmdxYWZiV2o2bnQxVEpKaENBb2ppTlNmdExrb253V1Yta1cwcjhGSmxkTE5XY2RpcGF2VkZBUEljVTVKdHZXY0tZemM5UmliMjFJN1VaLU1iZDB0Um9UQ25UMGtaVkhGdUVOMk5tdGlISV9ZX3RmRVA0dE5pUzAyZkVZZng5bVA?oc=5",
+          "published": "Sat, 28 Nov 2026 12:02:13 GMT"
         },
         {
-          "title": "EL-i riigijuhid ei jõudnud eelarves kokkuleppele, Macron seab tähtajaks aasta lõpu - Delfi",
+          "title": "Trumpi väimehe Putini-kiitus tõi Euroopalt terava vastulöögi - Delfi",
           "publisher": "Delfi",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQYnRQdzRLNmVhSGJVT01UUFpjLVFhTnZoR3hMYVVoZENod1lzWFVja3JiWWJ0MTVKSDlOZXVQZzgxS2V1ai0tX1E1eV9qcGZSVXZMNmZGNlhGLWY5YjZfSnhzR1M1YTh4VVlSdTBVd1NxWEpvV09pclZLQkpNejRRS183cHZ1TGZQNjczNHNHTEpiNjdPeUpOTHFLU0MzeGJvSjJUaGRxekM4ZTFPSlo1am9uZ1Q?oc=5",
-          "published": "Thu, 26 Nov 2026 20:57:00 GMT"
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQNkNSbDBlOUhIMlMzRGtvWmMxdlM5aGJIRHlQX0FYZjVMRlE3TXZuU29NSDZoSjBSUkpmaGNHZEJjVTN0WWR6TFVMNVA4Ykxyd25WaU9WUU91LTBIc042RXFRSmlJQUQwdDBlVzFRZVNobkFNdGdiVjNQOFI1YVNUZjctZmZUbGd5WFBVODUyZU1ZajlaZTQzRg?oc=5",
+          "published": "Sat, 28 Nov 2026 03:23:00 GMT"
         },
         {
-          "title": "Venemaal Tula oblastis ründasid droonid sünteetilise kautšuki tehast - Delfi",
-          "publisher": "Delfi",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRktfbFI5U2tfX09jaFJzQ2hHdGVfUDhBQV9TU0dsZ3l0Z1dXaTg2NW9OMWZuR2ZFNldxc3dPZ1l2S3duSmd2cGxEY0o0amdRSlhINWxuWk4wbGNpZzhFN3VqUTRsak1lc2pqUVlZWHpadHl0VzFPUTNjdS1IQjZ4c19HNFM1QVhNMnd0RDhYQzdZdU1RUlM3V1AzOHI3VGlqR3U0UkJUSnVvUDli?oc=5",
-          "published": "Thu, 26 Nov 2026 20:18:00 GMT"
-        },
-        {
-          "title": "Zelenskõi hoiatusel valmistab Venemaa ette uut ulatuslikku rünnakut - Maailm - Postimees.ee",
+          "title": "Orpo: EL-i eelarve ja Ukraina abi otsused lükkuvad detsembrisse - Maailm - Postimees.ee",
           "publisher": "Maailm - Postimees.ee",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZUhocjdBMnoyRU1qa19FTDVmNFlQWVpncEY4QTExWnJXZjctSlRhOVNlOGhxWGtVbWZETDltNWs2dHZPOGZpcTNvSzZSU0xsN0M4dFZ0SEVTTnAxeWZ1dkNIVUhEZ25iWFhGcVhVQVdBbEFCS3FET0tSV1l3SXZKU3J5cHppR1RSWmxEdzVhWjhYT19VdlExTmpTd2gycG04TnhhMnJB?oc=5",
-          "published": "Fri, 27 Nov 2026 01:15:49 GMT"
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdm5rdHhlOEV4V3ExVnoyWnN2WlFwNHN0LWg4Y2k5OGxXN2pvUUJFanJYUi10NlRUdkRDbnExOF9GdG1wUEE1WUVaTHg0Wm1idmp2UnFmWHEtbGFxcm11dFlEajZhdzEtckVlYlBzMUtSX0laMnllVG9GOEZrdlduN2VFTFVUZVdrWXU1dzg5TTFFWjlEaFJmc3M3RFI5enc?oc=5",
+          "published": "Fri, 27 Nov 2026 02:54:08 GMT"
+        },
+        {
+          "title": "Lekkinud andmed: iga 17. surm Venemaal on seotud sõjaga - Delfi",
+          "publisher": "Delfi",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNLTVWeklCMGpBSy1JYzRrdWRac0ZWeGRRd0JqbTlfaGRHc1hWTmFMaHBpa2dHWHdCdkpzb0w4YzZGNi13OFExTlFzMW5ZeG1NM01mNEdJQ3U5SFh0cU82TXBhaWY4TGtBVjFxUWhqYkdCbVhwWjlCR2FseHZjdG9fanR5RkxJcWNkWHBTdHE4STBhQ0pMWkdWYQ?oc=5",
+          "published": "Mon, 23 Nov 2026 23:12:00 GMT"
         }
       ]
     },
@@ -81,34 +81,34 @@
       "label": "Business & Economy",
       "items": [
         {
-          "title": "milline on eestlaste Musta Reede osturalli? - TV3",
+          "title": "GUUD, BÄÄD, NÄDALA SÕNA | GTA VI ei pannudki maailma seisma - Eesti Ekspress",
+          "publisher": "Eesti Ekspress",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPVU5IQjFxRUx1UTRzY2xyTW1sX0szTDYtQU9HdnlMZ2I1c2N5dTNDQ2pMZU0yUE5GN25Ib2ttRjF6Q2RCVkpKMkFpNHZvQmNtaVpQSlBmYUZyZHpKUEFGYWY2Qm04azJaTURWMHp6Um1WOEsxZzF2d25kM05OR0taTGVWb0Zxcnk0cEF5MzJCQVdYWXEzTUE1bg?oc=5",
+          "published": "Sat, 28 Nov 2026 15:20:25 GMT"
+        },
+        {
+          "title": "pealinna tühjade büroopindade hulk aina suureneb - TV3",
           "publisher": "TV3",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPYTRnczdZR2xWdjhvYmNHLTlQUUtfQ3pSVDE1eHB3ZVhVQ0FIZjZjSUxKM0RpZjFLckxfb2VnRy1TV3NkSllYQVBsQ0lPRHdmQU9KeGIwWDE3b0FEYzAyN1JNWEluX3gxVlllUEIwbHRUcGtNYnFHdmhZMFdCZS1aZVltSGxtWFEwekhzSFg2TjlKUU1YZlZIcFpjcVl4M0xt?oc=5",
-          "published": "Fri, 27 Nov 2026 17:20:02 GMT"
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSzNOREdYLTRzNXltVk1rT1hYVDU1QWRCdVVhYU9ONm8waUljSnRrS19XR19obXdibmF5R1R1OXFncXhqVVhfalJhTWFZa0RWNllkZzJGakRjdHpjYXByV085R3Y1QTU5Ym1seXJoMXNwTzlXVGdISjAwWFVPY2czamNkWDYybFZqVXU5ZXdOZER2M1FMRG1wUU9hRlZWeE95VE5DN2lUZ1o?oc=5",
+          "published": "Sat, 28 Nov 2026 16:43:12 GMT"
         },
         {
-          "title": "Omniva uueks omanikuks saab Leedu Post - Kaubandus.ee",
-          "publisher": "Kaubandus.ee",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQTldNRl9OdGpEcEdjMkRsTER6cFdSekxZN2J5VlZoMkZDaGI4SkMyc2dBSnB5YlozVWprcDVLN0JpNkRuQldCcVZiNWQxSzhRMnVGZnl2MHBuNVdiSFprTUpVMnNOY0hwS01QaHdrYTBDOE0zbE1rZUI1cXpyZC1MWE1ndm4xdEFqaGc?oc=5",
-          "published": "Fri, 27 Nov 2026 13:59:00 GMT"
+          "title": "Riik maksab kinni 300 kilovatt-tundi võrgutasu. Mida see tähendab sinu elektriarvele? - Ärileht",
+          "publisher": "Ärileht",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPVzloTnF3aUpMOXJkMTBTeTZiaE0zdV9vYVppeExpbi1WWG5wcm5wUy1ONWtFRTVCb1RJbjZ0dUQ0aEdZaEJPZUJPNW52bjJtdjA1dU1VWDJmSkZ1Ty02Nm9rY0Q0NXBjMmlLamJJLURUUTFjcmFaWFRQRFVvRFF0SnN0VFpra3dwU3N5YW9HX1NFNlBjWURWWXFJejU5THNOOHFmbWszYjhzZkJ3ZnFCN0plSmpuQUtNb2w0cEhiR2hyc0hJS1hn?oc=5",
+          "published": "Fri, 27 Nov 2026 21:37:00 GMT"
         },
         {
-          "title": "\"Majanduskasv\" on illusioon, kui arvestada inflatsiooni ja reaalset tarbimist - Uued Uudised - Uued uudised",
-          "publisher": "Uued uudised",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOYlYzRV9jMFFlTDk3SDFMcWlwLXNXeExPdkFSUEF2Q3hkRG9vSEVpemRjakFXcTNydGdPNkpfTmdEVnp4RUtlYjRfQ25UWDZWRnJxNkV2dnNnT0VKVEVSNEZrZG0wM3hFMnRCTmx0eU5ORVNza2hick8tZVZkMC1kQzhoQUJMRFJ6ajVIb0Q0QXZVNHkzSlkwTTVDQXVES03SAaQBQVVfeXFMUEJPYmxRSEhyU0RrYUJkR2NjeWJjdmsxb0N2NmJVd1F3V3VsWWM0YkhtUkZER0ZJa2J6QjllWTRQXzZYOVF6UXBmTi0xUE1WVkpKeFhibFJUaDAzY0xsR1ctQXRYdF9XMk40VEFDb3lnbXRqd3BiTzQxWm5MaFRNQU9qdnpuQUExTWtnbWVaS09FREM0VC03ejZxQWh4eV9mRDJaM3k?oc=5",
-          "published": "Fri, 27 Nov 2026 08:56:48 GMT"
-        },
-        {
-          "title": "USA börsid tegid parima tänupühanädala alates 2008. aastast, Anthropic ronis tagasi üle IPO-hinna - Äripäev",
+          "title": "Omniva eest 115 miljonit lauale pannud Leedu Posti juht: ettevõtte värvist on tähtsam see, mida teeme - Äripäev",
           "publisher": "Äripäev",
-          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQM2J2c0Q1VmNhOTJxSVo4SFktQjRiaDVDSzN4UXc2MGM5Z3FFLW9RSmFuTFhTTHZuV0tnWGU5NHJaX0pRSXlZV3dhQWlrcmZMOHhlUVNtNzVyRjkweXgyQXpnNmt3MnN5R2p0NXFlXzB5Zk8xV1RBb3ByV0d1TWltYXBZV0JjUHlEcHhPYktDd1Nub2lUYUdJbjJRdC1mYlJqRGF3Wk1saG1lMWxWdW1zLTdRVC1INkJrMnZJdjVsYW1hSGR5a2xqN0NmNVQ0WXBWdngzVDFORkg0UQ?oc=5",
-          "published": "Fri, 27 Nov 2026 18:27:00 GMT"
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOOTZPOHJBdzJGQWNyUmpNZUNJQ1RxTU9ESjU3Y1BrMExPNGt3aUlQRGljeHRDM1RrUWUyRl9OS1BkVVdmdWNjaGdCd3lKN295TDNmTnNycDVlT1Y5YVNrVnU4Y05iYnExOTBjYkZLcUdMX2FtcW1KWDh4d2FBWjdxZ05Ublh1VFNGUnIwbEZZWlgybVFySXhSR1BMNlhVcG1XQkQ1SGlIN3FDM01YWDNILXJmRWtDU213Q1RrR19pLWZjVWhJMXpNUG9Ec0VmYVFPbWdtRFNHRGY?oc=5",
+          "published": "Fri, 27 Nov 2026 13:18:00 GMT"
         },
         {
-          "title": "Ekspediitorfirmade TOPi II koht: Flameko Forwanding panustab tehnoloogiale ja tehismõistusele - Logistikauudised",
+          "title": "Ekspediitorfirmade TOP: logistikasektor otsib väljapääsu kahanevatest kaubavoogudest - Logistikauudised",
           "publisher": "Logistikauudised",
-          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOZE5JQk50aDVnanBjVFBPall6TkNJaE9JLUU0dVlXazdfNjBtelFRU19tYUJVR1ZKa0F0T0ZVLVptZnBhRjB2MmJKMnFIVHdvNUtGRzlXYUFzdVBmRWEzS256QmhZelI1dmZpdlBMOUdwNTdOY2JuZWM0ME9FTXc2bDhFX2s3aGJ0TWlwUUMwU1pUMVQwVFlpWC16cGVnTFRtbnhoU0d0a0hZQjhaNUsyTWxDNDNJMUtlajc0WDdVbVhmRVFJUlVtRXd0OWltcS0taDVOR0k4cjJudE0?oc=5",
-          "published": "Thu, 26 Nov 2026 18:04:00 GMT"
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOVWdMdGF3YU82YjJ4eEtqS2xTZjVYdWdDZGpDUWRnNnE1ODVKVm9UNmxueHBEcXVhdjJFUXBPSFY2Z2NCMm1vLWtwNVkyb2NuazFMOWZqWjMybm1SRk41RlNyUkM3UmpNVDVOUjhkMWNaZ1E0dm9PMkMzR2t2NEhQNEgyQTNKVWE3bm9aWmo4TndUQkI4Q3lvckpmMkV1MmdpWlNSQlFoTWtCWm5QY2w5bWxoX2NZeVVydkF2UnZ0YUhYSEU2dGt5YzN3?oc=5",
+          "published": "Fri, 27 Nov 2026 10:07:00 GMT"
         }
       ]
     },
@@ -117,34 +117,34 @@
       "label": "Sport",
       "items": [
         {
-          "title": "ANALÜÜS | Klaas on pooltühi või pooltäis? Enesekindel Drell, snaiper Konontšuk ja ajalooliselt ebakindel Kullamäe - Õhtuleht",
-          "publisher": "Õhtuleht",
-          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNS3g1T2xWTmVGOWh4TGZyVVp2NXlXU2E3VXcwSEt1VkpmeDl2QmlCYUQ1aXJ2UnRMTVJjS3ZEMTFZbENkZWdzMHlQZlN5YWxKLTMtMGJTd1B0b0Y3b3hZUk16V01hWldaV2Vvem9KNWQ1U0hRLWFPb201d2JmWXp4TjU5MzhkWHJscWxpek95bXZBOTFvOE04Q1FDVnlYSkx0MkVGYk1teGNnOVg5YmJrdnpfSl9ub1lmQnBRdUtYel9odXRPUWRjSE1sMUx3dlBMaHJId1RLbUg?oc=5",
-          "published": "Fri, 27 Nov 2026 22:50:07 GMT"
-        },
-        {
-          "title": "Võru oli kindlalt Audentes/Solarstone'ist üle - sport | ERR",
+          "title": "Pärnu jätkab täiseduga, Bigbank sai Robežsardzelt esimese kaotuse - sport | ERR",
           "publisher": "sport | ERR",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPUkF1VWlhLXZFLVBwcy1Od3B3aG5PNlhEbHpUdEpERVA2TFRnZFZXc0xTWVVIRFgyZFZQcnZUVnlSYVN6OWFZX1pyT3A4Tl9vNUppbVBYcFROYUxYaGZvbTVMYWdTS1NzRzRRR2ZUSmgweFh4WlEwMWNXTF84R3A2NXJUcw?oc=5",
-          "published": "Fri, 27 Nov 2026 19:45:00 GMT"
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPeXRNdUR2azgzVGdIemRQLU00MkF6NU0xUFZkYjIweEw1T2o1MHNfSHRJTy1tbmd2aHoyQzRGSUVSanI1VXVXbk1MTUlHNzlPWVM1cTJDVDZrSjZhcTk0NGNTYTJOSTVkazNISEd5V253NEw3SG5IcmJWWVNmNGNTLVR3Z1F5cGU5N1FQUVkyTnBYR2xBZ1ZTVkRZejk?oc=5",
+          "published": "Sat, 28 Nov 2026 21:45:00 GMT"
         },
         {
-          "title": "Eestlannad jäid hooaja avavõistlusel punktidest kaugele. Ermits: tõusudel tulid metsikud vahed sisse - Delfi Sport",
-          "publisher": "Delfi Sport",
-          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOT3VVTnRLTkQ1RndRMU1oMm5jX21ENERvQzNzczBxVDVCTVc1S3pGYlZQbDc3NFNQTlFUeGs0Um1CVHlCd3FUeTl0ZjBQTVJpVE5RazFtSkFEOEtkcm9jUU4xQkNHVW1YV3ZfNk5Tb0JIRUhUS1VoTGlRSW9oZ2lNRXF5ZXB0SHZNQjJsb3J2NHZ3eFlZb3JzcXh3Q25CaWZ3dy1xdU1ZaUg5NlRFVUhQbEtJRlAxalVsRU04cVA3amZpVmtMVjVBbmV0dmJVTkk5eHp6VVN0QQ?oc=5",
-          "published": "Fri, 27 Nov 2026 09:19:00 GMT"
+          "title": "Andres Oper: mänguliselt ei jäänud me Kuressaarele mingil moel alla - Soccernet.ee",
+          "publisher": "Soccernet.ee",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOQ2hkclhIbHg0VXM0UDZnZGcxWTRUYnJ1WWtfUnB6U05UZDBRZ3hLRmNXM3FtOUFEX2JHTzdZT3RncDRKZVk1ZGl2LVUta1BIX3BMdXNyeWF5THBEeVlEeDNRZEZWUUkwdWJlY1d2Wi0wVkhjQkpwR3B1RVo0Rl9FeWZLd3hOYVdfcWl2VmEtQ1VtSWJybm5QdnlfeXk?oc=5",
+          "published": "Sat, 28 Nov 2026 19:28:51 GMT"
         },
         {
-          "title": "Soome spordiminister keeldus venelanna tulemuse tõttu murdmaasuusatamise MK-etapi autasustamisel osalemisest - Õhtuleht",
-          "publisher": "Õhtuleht",
-          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQb0w2dWl2VWpPRFNkdjJOWmtrNjBCbG52ZkZOVGJPZjhoa2NLSlRpSVBVVllRX3BFZ3FTanJfdW84U3ktUTFwTkVpSUtzRDRpU1JCTi0wVHZqNWpuVEtPLWVxRXdsNnVXSUxpdGJrMFRpRzBEVzJCbUIwTG1NUU5oTnRBVHRfRUdNRjUwdmMyZ0hYY3k2by05UVdPa2V3am1BYnZVNDIyWW9ORDdYN0owNy11NTh1dXJzdHdtbnJZSlZxY0UzWlBzWnRaRE5CM1lBaWlYaE5VTVp0QXJqR01ZV053?oc=5",
-          "published": "Fri, 27 Nov 2026 16:59:30 GMT"
-        },
-        {
-          "title": "Kristjan Ilves langes suusarajal kuuendaks - sport | ERR",
+          "title": "Mihkels liitub uue tiimiga: Giro päästis mu lepingu - sport | ERR",
           "publisher": "sport | ERR",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0zOTlFVVhldjN5VWNETHZhZEdFQklwbzl3UkJfajlJcGVKT0dmdzlZTGY4eFBhdEFRVlZhbXd2aXJBY3lKX2pKVGtjVjE0LVBZazdscHltNm1hQzl0YXJFV0tLV2RTM2NfM0lxZXdGV3JXX0NMM3ZUdkppMmpFdU0?oc=5",
-          "published": "Fri, 27 Nov 2026 12:13:00 GMT"
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPczZDMzhhbmFUNlAyMTVRVDY5RW13T3FpYVhSWGxMcy1sWmtRR2NpSTVBRTFrcERzNlluZFNqNXBnRTVCTDA1SktBbnZkUVFZMm1vaVNfVlo5MWtuQjVYeU9jTUphMXJzbmxwd21hQmVBRXBvdTV3MFo4bkhXN0NsZ2JSaW5sb2l1eWc?oc=5",
+          "published": "Sat, 28 Nov 2026 21:03:00 GMT"
+        },
+        {
+          "title": "Mets läheb operatsioonile, Paalberg sai halval hetkel vigastada - Õhtuleht",
+          "publisher": "Õhtuleht",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNWlhsTHhsY0N1RTFqMGhNcEM0emlvRlM2NWxjZE15RTJHYVJNVzNsZWpjSm9WU2l3RndRRFZTZTlaX1hqTDE5dlg0MS0ydEF3NUdhT240V1dpLW5XRWk2bzhyR1pTNHEzbkhCU3ItWTFaMFhndmROVi1xUkxwZ2xLZG93VlZZdXdRT2ROUVlIVm9oVXFsdXdUa0k4UXJINU9TNjJmSTJXLUx6amI4?oc=5",
+          "published": "Sat, 28 Nov 2026 20:54:39 GMT"
+        },
+        {
+          "title": "Manchester United lasi omale koduväljakul neli väravat lüüa - sport | ERR",
+          "publisher": "sport | ERR",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNV0g4TzVUOFI3VTBDcnMwcGdGOGktZVJHcGx2a1dxcmM0MzFxTFc5TDVEQXhKZU5oWmxHYWluNGtyREhHRF9CQkplQ3UxNTN6X2RiYkpCSWVub0NkanB6UHl0aFhLMjIyMlF6cTVObjVvRnlMVEowanJscUpoYmJsb2VCV2FsNnBPdEV1MzV5SW12dm9wdHc?oc=5",
+          "published": "Sat, 28 Nov 2026 18:28:00 GMT"
         }
       ]
     },
@@ -158,34 +158,34 @@
       "label": "Football (Global)",
       "items": [
         {
-          "title": "Fan violence at Europa League matches prompts investigations and condemnation - Reuters",
-          "publisher": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQU3JwR0xYZzBxM1MycGdSMHQ2RUNHdU9EeVBPTkNXRDBkQzhMX0JJblhSM1BFdWwxdzlxenFZLWRtTVc5YkZTQS0tMU9iRTBFS3RRdnZTYmZfMXdYLU9zall1RkJjWDBPVkVaaWFjOEpyOHJjenhyRVM2dFYzUHpVcEp3Yl80T2hQQndLUnZXcHg4bG9qcjh0bWFXWE5kcUZDa0NCUVBPVFpVT1dBakVPeEVmMA?oc=5",
-          "published": "Fri, 27 Nov 2026 17:51:48 GMT"
+          "title": "Iran Defeats Japan 3-1 To Win AFC Beach Soccer Asian Cup Thailand 2026: 5 outlets compared - NewsCord",
+          "publisher": "NewsCord",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPdVNTZkE1cE93UldFeXdOcnVRaEVWdmJqNUJuRU5EeWFHX3ZfYnhlZ09vUjlqU2tPakl4aEFTUU1VUkxSVE9OQV9rN3Vud2xDWk1KWm8yMVhrSDJCZE9iT1d4OUY3VWlRZUlpeG5VLU9Xa01feEVtdEhtVGFiMEJCZmlpSC1BT0dCTmhJd1dJbGtxWmw0VkFGeGtDaTBUUGVFTGVjY3hwUkltQWNzUzRLRTNPVjdQS1MxWWkyLVZrSXFjUDhESW5KdERjUFhLUUx2ZEJBcnJwMWFyMjE4?oc=5",
+          "published": "Sat, 28 Nov 2026 17:25:39 GMT"
         },
         {
-          "title": "Football: FIFA World Cup U17 - How to watch Australia's next generation in the knockout stage - Olympics",
-          "publisher": "Olympics",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcXRoTzJaMWl1WEV1cy1XWlBub09vX2thUXlnNFlrQmpQVEIxa1ZuZHc1TUJFMFl4dy1vcmtFbzM4NjZnZkozdmZHdW5FMFYxZzVILTFpTU9OeVdvbTk3LVVObXNGRThIWUJOdm42dXVPbTg3VUd3S2VJb3lnRkRZSmpLMVZ0NnRFTzFna1hpUHBfYkFScm1XbFV2ek1IS3h6c090cGZn?oc=5",
-          "published": "Fri, 27 Nov 2026 22:36:00 GMT"
+          "title": "Soccer-Ovalle double sends Mexico to World Cup and Los Angeles Olympics - SRN News",
+          "publisher": "SRN News",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNc2RhSEhDYzZ5VktzS1hIZ1hzQUxBdjRqVWNtVmdvQWNOWmtDdTlYeFIwVVZmaUhyb1dPRnFsNTdEbXREUThzYzF1LV83NDlHV19NcmZxRHlPRWl2QXhLRU5kWmROZ0U1XzRHM0ZpU0U1OGk4cUp0NmZCdmwxTy1nOF9hc0I2SHVEX2xFMzVhc01MSnNVbmxJ?oc=5",
+          "published": "Sun, 29 Nov 2026 00:33:29 GMT"
         },
         {
-          "title": "Premier League predictions: Arsenal vs Man City, Everton vs Liverpool and rest of GW12 - The Athletic - The New York Times",
+          "title": "Ready for takeoff! U.S. scores 8 to clinch Women's World Cup spot - ESPN",
+          "publisher": "ESPN",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNeXFkNTMwWDNiTEFrR29sWjRtV0xRNlBaRElfRzFKSGNBc0ZlSnhVY2M2NXdDSXNHQ3hrTnozR1FWNG1lT0cwaXJjQlJjaEhzaXVZWFdNUkJFdTBHSkJHck1QRVZGc1cwbUNOUmZJNVhSZG1yUS1BQmY5bUJzVnd4cmkwMDlocE0tUlhDYndzNGRaYVk?oc=5",
+          "published": "Sat, 28 Nov 2026 03:37:00 GMT"
+        },
+        {
+          "title": "FIFA's block on KFA's election plans puts Korea's Olympic body on a collision course with world football - Korea JoongAng Daily",
+          "publisher": "Korea JoongAng Daily",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQMGhHX3kyZHNVeENodWxQa2gzN3hiR0xjVDJ3aklMNmp6TTJCN0FGd1ItMkdoWEY3Y2x5V3J4SHNPbzA2a3pGUGoybkpQTFpBRElUZDE5N0RPejFhbnNIUXZvNDhsb2hSS0ZnWU96RGpMcGhqdGNUM2xoejk0bnFyYnVFMXRNOEsta21QbVZRaFJEWmF1dW5qVUIxRFQ0anJ6cGk4VUliUjlwMlZqcmVMbnpKS2kzZDRtRkhnRy10ZlVWUkV3MFE3czREdEhDYTFadXlOUmF6MGw3dnlnb1lfT21RdGRYVGM?oc=5",
+          "published": "Sat, 28 Nov 2026 22:04:42 GMT"
+        },
+        {
+          "title": "USWNT dismantles El Salvador 8-0, claiming 2027 Women’s World Cup spot - The Athletic - The New York Times",
           "publisher": "The New York Times",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVm53SEFDb1BMcVB1QzFzejBiOU5WcWw0d28zQlYtak81RWhIRi10b19xMHQ5c05uXzE2aFBURHcxV1RXN1ZUb1RjTUtSQUNqbUx6NXREaVk3bVZPV3dZQlItOVljdzdqMzRjQ2pscDJOV0xfWHFvZWtDWWQxeFRDRFRxNWxkNDl1aWlLRQ?oc=5",
-          "published": "Fri, 27 Nov 2026 10:48:00 GMT"
-        },
-        {
-          "title": "Expert: British Government to intervene in Man City vs Premier League 114 charges battle - Yahoo Sports",
-          "publisher": "Yahoo Sports",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOdzA2MWI2UTBEM1k2WWxvM3dFTE41SGFndXI0YTRwX09xczQzRnJXeExyS1BNMnJaWEdJTnVuXzRhcjlEUVliSVlUUzlaS2daX192UWJrYkpPMEpJUjlobkVtaUctZ25WRFBEbVFGSGNOOG9jSWF4SkY3OWZiQURKOXozcUpRLWVUemNHeEx6TEhndw?oc=5",
-          "published": "Fri, 27 Nov 2026 06:40:00 GMT"
-        },
-        {
-          "title": "‘Could you send me some nude photos?’: Soccer players accuse coach of abuse, urge FIFA to act in lightning rod case - CNN",
-          "publisher": "CNN",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPOTFZOG5GTEhURUVnYU9lMEdOb0kzd0dEWHk3bnZVaUc2NUgxdTd0WWlwWnhzMzdfSkF1akxVWW9qNXhJa2dOLWRZREY0OGM3Vjk5dmh5N1BHbXE3c2N3UnZjZ0ZOcTVudFN3MWVDaFItajcyU05fR2JaeWRfNGNySGtMM2lOREctUlFWSnZWZEJOa1gtaHkzcE8xSW4?oc=5",
-          "published": "Fri, 27 Nov 2026 05:01:15 GMT"
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNThrN3dpXzdKNkZDUGd0Nko3d203eUFFYWswQm9zSmtrdzJ4bTFoNTBHUXNpZ3BGYlJZYVByVDJySUlpVS1vZ2tPR193dGR4YWh0VVUyZHA4SVlpbU1oTDBhQ2J4eUhpdjVIdF9jd3l0QzFjaFBkV3REbDNVamFKTFFMVk80Ykl1V25JN3lCdWpzZDUxUWhMWWRxVWNvV244ckpB?oc=5",
+          "published": "Sat, 28 Nov 2026 05:12:17 GMT"
         }
       ]
     },
@@ -194,34 +194,34 @@
       "label": "Entertainment (Global)",
       "items": [
         {
-          "title": "WWE's Bronson Reed Dies at Age 38 'Due to Medical Complications' Following Crown Jewel - Bleacher Report",
-          "publisher": "Bleacher Report",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQQ2Z1ZzhDM2ZtSEtfbkZ6T3pmQ2xXckw4OGNpLTJuYThhQl9iOFd1ZmYxSHlqZ3NNRFpBVnYzY0tfdDVHY0Y2NHkxYmlLR0E0OWREY3NwdHBKNVRmVkx6TjdiSDZtMnRwTm5Tb0F5VGJrVkVLMERaY2FIWGFfak8zblV4Q1QyZEdhV1JFNjRnUzdSX0sxNUt6WWdja0dWOGtEMmpYMXMxT0NjWkszR2NHaXBxNjI2NjJ3STdBZ3U3aw?oc=5",
-          "published": "Sat, 28 Nov 2026 01:00:41 GMT"
-        },
-        {
-          "title": "Box Office: Hunger Games: Sunrise on Reaping Rules Thanksgiving - Variety",
+          "title": "Box Office: 'Hunger Games: Sunrise on the Reaping' Continues Its Rule - Variety",
           "publisher": "Variety",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPb3dBZWtoWVkwSktSa0piaUVCN1BKMXhubk9Rck9vSlM0aVVUUWxGYmFfTTlTSERUdkRIRWZCcm93dG9Vc3RWaHRrLWVfUURCbDljS2VoQ1Y1aFN5YVkwMXY2RVgxRmlKOXBCQlk1QlFEdTByYzY2VXVGSzlGa0RwU19ibXRxcnp2UDI1S2pYNFZuMHU4Y05HZDljLTJFUW01SkFqS21FUVQ?oc=5",
-          "published": "Fri, 27 Nov 2026 16:35:00 GMT"
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOQV9xTlNUbXh3UjkyMEFDV0FOQjJnRFBkY25NNDNJLVJuLS1JclJmV2VSdnlyc2tWSjgxQTFTSkk0TGg5VkRtdTlNdkxETmFoZzRfa0xfNHlTNFZCRHoxZWhQRVJHRFZwNzZYcGhjTU8xWWp3VXNzdEtSWkVTdy1qNnhLQnF5REVnRVlaVndORjJFUDNJRGdsV3ptRDVjWjVfc0lUY2VRRjU3RldMY1ZTMlNWaw?oc=5",
+          "published": "Sat, 28 Nov 2026 17:35:00 GMT"
         },
         {
-          "title": "Bills Mafia co-founder disappointed fans missed Goo Goo Dolls halftime show - WGRZ",
-          "publisher": "WGRZ",
-          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQRXpQbzEwMVZKYkJQTmNzaFh4NTBkdklOal82WFdkdGoxeEVYRlBndlFMaFRISkZ6U0FRbVNnZmNpZVNHWjVzX2hlVEgwRjNGd0FpRzJja3VOODhncGxxVmN2bkprMC1vOUx4OWtYX0MzUWZvejNkWFdYREpRaDQ0c0tXUXBydTlBc3ZoT3JuTDBrQnl0N080aWFRLTJtSFE3VVMyUS1CYmo3NjZhX0NMTjY3YWVBV1ZvYWM1V00ycV9CWUo5OTNYcWlaQ1R4dWthTzYxRUxjVXZNQUpMQS1rcm5mUU8yS3N1R0pwakdQNURqdlU?oc=5",
-          "published": "Fri, 27 Nov 2026 19:45:00 GMT"
+          "title": "Alexa Bliss Suffers Legit Injury, Latest on WWE Star After Survivor Series - Bleacher Report",
+          "publisher": "Bleacher Report",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOdHBzOG5DUzZFc3BjRUxvWlNrSFp0X29oVlpQdGVRaEtvc1hVbVNvNElqaUNCS1FlNTdyMGxqZng3dVFIZlU5LXlFVmpjYkRfVXV5Mm9aalZZcVlPazR1N3ZzREtaZzM0X2dSTHhUMEE5bEJDSzJvRV93bTdjVHN3ZV9JV1dyT2hORzZGdjcwRm1tbTlpRE8zNDBmeTlwVVZSS1o4N1dtVlRrWnZSc0xlMVAzTEVJUQ?oc=5",
+          "published": "Sun, 29 Nov 2026 01:18:45 GMT"
         },
         {
-          "title": "For One Stormy Moment, D.C. Reveled in a Blank Wall Where Trump’s Name Once Hung - The New York Times",
-          "publisher": "The New York Times",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQMmhGYXh1X2dZaVNfYXZ4bFkwWE5rS04zdXB3c3ZzOHJRaDNRYUs1a3VsSDlacVAzX1dnYjU1M3hjb2ZYaXlVVlVuUjdRT0JaMDFKdk9tMnlxNzJleHVnTVBPMXN6WmVnRko5SGx0RHhzWnhZTUp6a21saG84bmttYUo1cXFHTDVsNXc?oc=5",
-          "published": "Sat, 28 Nov 2026 01:26:03 GMT"
+          "title": "Martha Stewart suffers NSFW Thanksgiving typo weeks after Halloween backlash - USA Today",
+          "publisher": "USA Today",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObWN4cndPeFlfS3M4UGc3QU8zSmIwYkkwcHV2aEhGblZ3My16eE5mOWVDQ3FielNDb1dmRGJvUmtLVXNtQ3MyZ21lam5rZmlCWGV3bFVTZDdzblVzS1h0ai1mWEQyRnVJa3h3R20zRXA1Wi14blBEZG9WOHJkNW1oVDNibHdPclFoOWlEa1UxYVB5T1AxeFJKQm03RFpHTVV5dkZ5YnJVQzBERWFKS2hyVEwxdDVwczlNNExsMWNIa1ZvQQ?oc=5",
+          "published": "Sun, 29 Nov 2026 02:10:00 GMT"
         },
         {
-          "title": "Netflix's (Very) R-Rated Thriller Hit Officially Confirms Season 3 With a Major Reset - MovieWeb",
-          "publisher": "MovieWeb",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE55UWIwOFFiVVk4ZnRvMEtvMVl3Q1RJVFhIYzlhLVVvUTRVYjhaajJseDZIUUFmQ3dzZFQxVl94Q0xPaGhtZ3V1TWJHX0k2R1RCLW9qc3pGYU5nbXgyNHJPOHZ0eFRSUQ?oc=5",
-          "published": "Fri, 27 Nov 2026 20:46:29 GMT"
+          "title": "Chrisean Rock Says She's Expecting Baby No. 2 After Ending Blueface Engagement - Complex",
+          "publisher": "Complex",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNY0JfR3V3MUJxZFI4V2hZTHdDcG9KSDlSS1JDd0RSRWtYMVh1ZjVIdXpnc3JDMlEtbVFQNWlfcDRRaDRyRVRoQTF1cDhJSTJBQnVGbWJLcGZfS3QwWlhRaDV5eEM4cG9lTGUxRF9KWUd6OVJNU3V4V1FpQm4xOW1oT1QzbjJfM1NLX3p1U21jZks4R19pTm91VFIxeFJuaE1IYVZ4ZzdmMWNnemtk?oc=5",
+          "published": "Sat, 28 Nov 2026 18:56:53 GMT"
+        },
+        {
+          "title": "Broadway Gets Speed-Dating-Style Tribute At Macy’s Thanksgiving Day Parade - Deadline",
+          "publisher": "Deadline",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPODJXQ2RFMVh5bTFLRzJMTWl1bDJZOEFsZEtsSzNNc0xlLVdnWDdrclFhN1JWNXZPdGdfUXUzaEdEb0RXVmtpaVp0bl9Cd3NxdVJvY1ZURXlDcWNTQ3VGRThRMnhRRUk3UU41Q3VPSlpEQ2FTTlA1UHMtYlhrakhWTG5Mejl5eFpOclE?oc=5",
+          "published": "Sat, 28 Nov 2026 15:07:00 GMT"
         }
       ]
     }
