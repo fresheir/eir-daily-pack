@@ -1,7 +1,7 @@
 {
   "market": "PL",
-  "generatedAt": "2026-11-29T02:49:32.722962Z",
-  "validForDate": "2026-11-29",
+  "generatedAt": "2026-11-30T03:08:09.790853Z",
+  "validForDate": "2026-11-30",
   "source": "Google News RSS",
   "topics": [
     {
@@ -9,34 +9,34 @@
       "label": "Local & National News",
       "items": [
         {
-          "title": "Sąd Apelacyjny w Warszawie oddalił zażalenie prezydenta Warszawy. Protest przed TK może trwać - Wyborcza.pl",
+          "title": "Kaczyński przed TK zapowiada zmianę konstytucji. \"Nie będą nam narzucać rządów\" - Gazeta",
+          "publisher": "Gazeta",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaTdZQUx6REdkR0lGWU0weHhLMDJkTzllc3hOb0FVbzR0R1ktOUowd0V3MEJlTjM5alQ2MGZSbzUwZG94bGw5eTMxT0F5N3Rka0UzemRONm5BT01qMUgxd1hHcWNZS21nTmZRRmJ1QUt3bTB4RU1nSWZLR180OWpVY0lQdHUzMmU4QmdpcnRxa0tLaWxFZjJSTW9PS29YVU9jTldkSzJ3Z1hEaVN4SlN5dHdOaDJ2aFBLS1VyVk9Zbw?oc=5",
+          "published": "Sun, 29 Nov 2026 17:23:59 GMT"
+        },
+        {
+          "title": "Przydacz: \"Prezydent Trump potwierdził zobowiązania wynikające z art. 5 NATO\" - Wyborcza.pl",
           "publisher": "Wyborcza.pl",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUHdDeDFmZDJIQWZEMzQ2bVdjYkpUSHEzWXB6STJmaFllbUlvZHZjTmZGWFhaV010aS1BbzlObDJOaGRMV0V6RzhGNV8tUG5hS1E2U2xyMWowRkJaNjd1dmFudGdlWEprMFBnX0FPaFJBSXBLMEY2ZUVFdEJiSVFUbjFOOG01Zk1iam9YTjk3U0dOX1R4RWk1alJyY1FHUWltV01vX204RXQwdw?oc=5",
-          "published": "Sat, 28 Nov 2026 14:26:07 GMT"
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOekVTWXd0c3Jad2dxOHF0WjBKZ1VCZkpOVmlUMFJ4REZUejhsc1RNVWFDVUc2bGVyWlB2eWl5UzNtU25RclEtYnA4c0lvSkN5NGZOOThibmZ5Y0NKUTk5ckJsTmQwWFo2OVMyWGcxZ0xSU2V6VHhLMF9rTXpVZzN2QnZwa2ZOX1BBeFU4VU1MQ0JmX19fcVBIUFJ1cEZOckZaYy1idQ?oc=5",
+          "published": "Sun, 29 Nov 2026 21:19:14 GMT"
         },
         {
-          "title": "Rosja atakuje w Ukrainie. RCB wysłało alert do mieszkańców Lubelszczyzny - Wiadomości Onet",
+          "title": "\"Potrzebujemy płonących serc\". Nawrocki w rocznicę wybuchu powstania - Wiadomości Onet",
           "publisher": "Wiadomości Onet",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZ3RQSGI1Rm9SNTh6NkkzaHVJV0hiRVNaR3hnbUFhSE9GTHFBVThOMUtkQmtKMEVDYjBsbEhPa3ZQeDJweTdIbThnWDZzbVgtSDR4UmNpQmNvWjctYVpseWs3R3hDYVE5X0RLWUtxYlNhbWlSTG9EeVNhTDE2eU5iUkx3LUwwTE03XzU1VFlDY25tYXB3MEt5aVFTSV9Fb2RsNlg3UW04QnF5Y1I4OHc?oc=5",
-          "published": "Sat, 28 Nov 2026 21:25:28 GMT"
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMmpPa0NUb2Z2YldwWXowMHhoTlZRYzRKdnFUSHlXY1lCeHpWVi1LbzJNQWUyOTB2R1dhd0N1RDJ4VXRwb21NZmxNY0NmRnpmMDkxSDE3U2FsZUQtVk9OakQyamxETXd6TWdMc0JQM3o1dWZ1a1M3WnJBOXFCVE9hUWpiZVY5T1B5bVFvYVRQanF3TEJOSlMxZWt3OGJXY2h1a3NUc25sUEczcC1KRjFBZDRvOXZBNlZydkM5aA?oc=5",
+          "published": "Sun, 29 Nov 2026 17:43:59 GMT"
         },
         {
-          "title": "Groza w galerii handlowej w Siedlcach. \"Mężczyzna z bronią\". Akcja policji - Fakt",
-          "publisher": "Fakt",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNeWxaVUQzbFBqVWFyVVV4N2lpRnRQRlJPR1EtMWg0YUVGOUZlU19QekpCUUxGcnhXSnZiRWFKcjdwRzdvTzZrN2w2TkFmcFJOa01aUGN1eVFGZ19Id09qcmVab1pDYjgxZlE2Y3lkdzNCMkhReUhLZmMtakFhcThvdFkzM1pUM1R4V0V3dENoV0dZeC1TZGNQbEVlVDVGblF1RUtzMzR3?oc=5",
-          "published": "Sat, 28 Nov 2026 19:12:00 GMT"
+          "title": "Atak na Ukrainę. Alert RCB w woj. lubelskim i podkarpackim odwołany - WP Wiadomości",
+          "publisher": "WP Wiadomości",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNRFlfQjRBbkxzWnVfTU1mVGR2dWZ5QjlPTEVidVhhQWhISlpMYmpubzJ6MzN6VUlUQk9Sc2F4dHFaYkhHY2lhZmNMQkRDbGJ1MWc3VVBYeUp0MmQxNFNsM3RFeXJSVXB0SjdLQ1oyWVV4XzJUclM4RGwxQTBrc3RYMzRFYlBEcHlNSnVZNU1BbVpxOG8?oc=5",
+          "published": "Sun, 29 Nov 2026 17:57:17 GMT"
         },
         {
-          "title": "Weto Nawrockiego ocenione przez Polaków. Nowy sondaż pokazuje podział - Rzeczpospolita",
-          "publisher": "Rzeczpospolita",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPcC1KSVNFLTk5N3R4OU9TZEh0b2trTDZTZ2RqRUowT2h5S2gxN2YzclB4QWtaRWItcnAyMzBvbUtZYmY3WDVJaTdtQ05BaWFuRG1KTlo4VlJwbV85TUlWNXhYVkJXUEY1aEtTeVNGNlhtYmhpemVkeElXaTlrbEh2TVVGb1VTc01lVzBPWV94N3JUa1YxbTJTZG1lc1lsWk14bXpWUktmY09EUEVWUFlWMnkwVF92eWJVYU00dkVHclhPLVRGMVE?oc=5",
-          "published": "Sat, 28 Nov 2026 21:42:20 GMT"
-        },
-        {
-          "title": "Burza po ustaleniach ws. Smoleńska. Prezes Kaczyński wskazuje na Węgrów - Do Rzeczy",
-          "publisher": "Do Rzeczy",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZTVUSmI4NlY1LVdka0ZqZzhjYW9sR001VWRCMmdZRm1kRUhPbUNuS3N3dmFmUzJJbi03WXJ4M2FVcWVMZ3U5MS1vNENxN1huOEppLTQ2ZjRreEJYdkFIWDRsRXRPTzJsZTREeXNxcnVqaC1ZSm9mUHVDSl9hSkU3dW1ENjJ6M3pDNEpCMVE0bnFQdF9QOXlLd0NFS0lrY1NkWnpGRjAzbjdjQTZQ?oc=5",
-          "published": "Sat, 28 Nov 2026 17:25:00 GMT"
+          "title": "Zostały godziny do ataku zimy. Temperatura nawet do -20 stopni - PolsatNews.pl",
+          "publisher": "PolsatNews.pl",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZ1RWSnVmU19BLUdYUmEyLW5ON29HTGFQaU1nNXhWZTdRU0piOTNLRHdPLWNhMjJKVC1kRFR5UU5rUWlqRjF1WnRoVHN3bTRHeXl1bzVZaWdtcDc5TDlXaUgyeHNlX0VYaVlycFg2dC1nN2Z4eER6WTN2NjQ1VGh1WTI2c3VhM0FQUktqZUtwcUFtMVlrZ1UtLTNQR3pvM0VTWUptdGJBSUVqZU05?oc=5",
+          "published": "Sun, 29 Nov 2026 14:04:00 GMT"
         }
       ]
     },
@@ -45,34 +45,34 @@
       "label": "World News",
       "items": [
         {
-          "title": "Rosyjski statek w strefie zdemilitaryzowanej. Przewozi tajemniczy ładunek - Wiadomości Onet",
+          "title": "Prawica wygrywa wybory w Hiszpanii. Są wyniki exit poll - Wiadomości Onet",
           "publisher": "Wiadomości Onet",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOejZjakJGVmoxWHVBUWRTdHZKU0l2aDgxZTVzUzY1QXp5NkFvTzBUazFqTmJvWTZFYS03SmlfNXdEYjJXakRMZTNXU2FrWm1haXV4bkllalQ5X0tZd0VrWTJYRFlWekQxd2ZoMkw0S29rMWdfNnoxQktrckNRY0xXSnZiM1pMUkJCTDUyeTVqUUV4cXpZV0lWN1pjOGh4YVZ5d1MySHF5bWp1UEtMRVRWYjNn?oc=5",
-          "published": "Sat, 28 Nov 2026 23:08:27 GMT"
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQUnhrXy0zTkppTllUelNhZF9mX1M3YWw5N1hzcTdacy1PLXJaMG1jdWdac1hOZDdRLU9Gb2FKa3BFazk1TE14UHUxVXplZ21GckhUZkYxc2ZEM2RhRVFzMXV6eWVNaE9sYWRFQW1jYjhiSnZNemRFS201U2tNVi01ejR2ZGhEZw?oc=5",
+          "published": "Sun, 29 Nov 2026 19:13:05 GMT"
         },
         {
-          "title": "\"Teraz albo nigdy\". Skrajna prawica może wejść do rządu w Hiszpanii. Taki plan ma Santiago Abascal - Wiadomości Onet",
+          "title": "Puste stacje i limity tankowania. Rosja zmaga się z kolejnym paraliżem paliwowym - WP Wiadomości",
+          "publisher": "WP Wiadomości",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZldkQnVqWFV0dURVODhJcVJITGRDVDlmYURfaGluM3VGX19iS2dXSnhFdUE1WUZDMlh3RllOMW54MjdVUlE5VTFPV21IWFZVS1lON0Z4bFYwU1J4UnlYZlpSMl9TakR5UlVkYmxSLVV4djlDbFAwYThDeWI1dG11a2xwc1haNWFUc0NiNm1PUy00WjBIQkhicm1zc2Jqd3pVc0Q0WUppeXJXSnVOTDRRNjBaN1J2bkZ0cE9hOV9ONA?oc=5",
+          "published": "Sun, 29 Nov 2026 16:38:37 GMT"
+        },
+        {
+          "title": "Zełenski z propozycją dla Putina. Oferuje \"bardzo duży kompromis\" - PolsatNews.pl",
+          "publisher": "PolsatNews.pl",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQeElmTEt5SXo2cjJaWklpQS1sMGJBcHhSWlN3WWwyeXFEUzVGem9zZnc4T2YwNGFGV0owTzNESVljeU5yWjZEbHkyY0lGVGN3RUpodkZPejhvSm12ZkIwWUZ5WEtZNjdsZ2R1SVVoOE1YNmhUOWhpRGVpbDBBQWhEYmt2b1N4WjFSTkc0LWFhWHdYd0VJTm8xY0RCdUtKd2xRYUlHbElTQm1HT19iZjdn?oc=5",
+          "published": "Sun, 29 Nov 2026 16:20:00 GMT"
+        },
+        {
+          "title": "Donald Trump: Rosja ma problem z Europą - Wiadomości Onet",
           "publisher": "Wiadomości Onet",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOMHpQbjl3TEFxR0VCZ2hMMnQwTWtYQXpqLVNLV19PdkJ3V3RWa3o1dzVfWE44UzlBbVAxQ2p3M2tTQl90WlhidHBOaFMwME93NUVkeGJnQmRnT2dUSkJRVDlEWnc4NEJHeXMtTWtmcVZkN0JIR1B0ZWM4ZXFzMUliOUk1cnMyeEtZWTAtX2Zna1U0REE2eFFMX2xSM1ZjQVE4V3JFdg?oc=5",
-          "published": "Sat, 28 Nov 2026 19:31:58 GMT"
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQSnRhSEhhMC1LTENsNlFMRVQtMkRMLUhYeWVsNUFtYnN2Y3FyVVlyaXdXWk40MkhscE9nYVNqa285UGVJMjZDTUg0bWtReGV3c09BdkNUdi1EQVYwMUNjRGFMbEQ5QkhuNEhKM1NFekZOZTdtc2wtWUFmeFBLdWNjR2NNcmtjUQ?oc=5",
+          "published": "Mon, 30 Nov 2026 01:31:13 GMT"
         },
         {
-          "title": "Ukraina zaatakowała kolejny raz tę samą rafinerię w Rosji - TVN24",
-          "publisher": "TVN24",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdmNZd3RKblJ3RzBnYW0xMlF3T0lZQXktd2hiYnFra2tTRThzSFJnZjhqMl9FZGRlU09KczdrVllQOHVSaGRHZnkzRUFlUWxaei1GaWptZ01nQ212bzZiSVRCQ1hmb1ZMclk4VTJOZ0pETVlXdTZyeGhrYzY1RWZqNVRuQ3I0cU9xcndTSWFQQXl4dDl6?oc=5",
-          "published": "Sat, 28 Nov 2026 17:58:28 GMT"
-        },
-        {
-          "title": "\"Premier do więzienia\". Antyrządowe protesty na Bałkanach, starcia z policją - Interia Wydarzenia",
+          "title": "Żądali wyjaśnień po ataku Ukrainy, Zełenski odpowiada. \"Zemścimy się\" - Interia Wydarzenia",
           "publisher": "Interia Wydarzenia",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRlVTVVctb2FIN2o5UGptXy1TYXRVWU8yWDg3dHlqWVpyalZ0MEVPZ29uaDRTLVVVZUFrYlM5U0IwU1UxM1haOWg1bTZGR1kxOExUTUlGRDZkTm1IWXJaLWtNZUtkdENxd0wxOUZoY2R4UE02QXdlMWNGWnpTM3NkM3NjRjV3S1dUSmpBTWhzZEZaQ1hxX1JuckNpa2tSU1lLVkhRbW5NbVE3VTFFcjF4b0JNZHZnNV8w?oc=5",
-          "published": "Sat, 28 Nov 2026 16:11:35 GMT"
-        },
-        {
-          "title": "Skażony alkohol zbiera śmiertelne żniwo w Iranie. Ponad 500 poszkodowanych - RMF24",
-          "publisher": "RMF24",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPdlpidU05ZE1jMVZNbVk3OFY4U2g5MGF6U2RjYkw4a1F6QU03R1lsVTh6c19paFJRTzUwVHZDMnpqdDg0dkF4cEpsZFVpbXJ4OWUxal9PTzBTdWR0dFcyZjFhT09oNV9WU2kyX2Ywb1hzZ1MwUEtBWHBLUW9XallQTjBfNTFyUUpFVlBSWlJMeU5ESENCZjFuYWdGTk1FZFBZVlFVN3I2UTJDWXpqd3o2Yw?oc=5",
-          "published": "Sat, 28 Nov 2026 20:52:00 GMT"
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPM0swQWZ5bklzblVKVmFvazg3NXcxclJiS1h4QTVqOU1uRTJZQnZaR195Tk9ab3MwbHhfY0pOVld5VjR0RVZpcVZWM3NBZ3hyaWJtazBmdVhvQzRyUjczRGFDelg4cmJOSmV1TFM5SW1lZExtNnAxd3BoQi1TOHIxRlNPTW9PRnZDVE9sdFVOYVU2Nm81d2F6ZEx5M3czRGw3N2RCaWNnN3Bod0htQTczYzB3eVo1VUE?oc=5",
+          "published": "Sun, 29 Nov 2026 17:19:45 GMT"
         }
       ]
     },
@@ -81,34 +81,34 @@
       "label": "Business & Economy",
       "items": [
         {
-          "title": "\"Nie mamy już nic do stracenia\". Franczyzobiorcy jednoczą siły przeciwko Żabce - Bankier.pl",
-          "publisher": "Bankier.pl",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPY0tiNm9IeVMySkt1WGRiTm1SeHNjWEdxbmdnbDR3N1pTOG1FaVd1WHk0LVJENVpQSjl3Mmp4TlZremZ2b2ptc3cyY2dfVU1xWnhobnZiemJmUXNNVmh4R3Bob292VzZtOU1Xd000NEE3VWljeHpMdnJBLVdhU2VObGxZQ3FPMkVLb0VLS3E4NmY5VDQ5eEVMMkI5RzhNeC0yeXBWTlFTU01TZ3VQT3VGUVBnVzRQYlUyU0lUOG93?oc=5",
-          "published": "Fri, 27 Nov 2026 13:00:00 GMT"
+          "title": "Jensen wraca. Czy to już koniec korekty w AI? - DNA Rynków",
+          "publisher": "DNA Rynków",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE12dkNtMFM2c3lpYnlCQlFEUnBUY0t3cHlpNmZPYmF0VXZMaE5PVmctaWFYZnpfa215T0pDd3pkLV9YN2FZeFFkdHVPS3FDakJBVDRyYnlLNXlhM1hSS0pSZlBWNU52OTk4MmFWN1NQRXp5d28?oc=5",
+          "published": "Sun, 29 Nov 2026 16:17:00 GMT"
         },
         {
-          "title": "\"Ceny na stacjach powinny stopniowo spadać\". Prognozy na początek grudzień - TVN24",
-          "publisher": "TVN24",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPSE5oM0draGRSemJMR0JPNjFUR3p1Q3d3NU5UdWVBYWZ4UDFHckVVZ1FEaUN0M2xNZWVNanJaQjJWY01SZUp2MTh5eEc0eUNwSmkxcjRYazE4OTh2Zm5QaWpfeFdISjdWZWF3Z3laR2VfLTFCa3pyX1BmREloR2Q2eG55YW5lMGRTV2tGQjdWUmV5MFdNUDF1QXRueWF6Y1dQNFpjVmdBYWdIdENjM2s3dkV1ZG5sZw?oc=5",
-          "published": "Sat, 28 Nov 2026 08:00:08 GMT"
+          "title": "Dziś litr diesla za 6,99 zł na niektórych stacjach. Co będzie w pierwszych dniach grudnia? - Auto Świat",
+          "publisher": "Auto Świat",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOQU5Rd1p5aF93R3Bid0U2cVhXdk1sTU1kbDR0dUd5bUVaazFDQkJWS0hRS2swY2JBZ1hRblRmSjdRYkdBcjJqVW1MRklvamJ1aDhUQlJ4aURPUjBiUEQ1TDdpRTZ4VHJ6RUE4QUNZa1NYM2lZWnpoQ2Mzc1dMcUlvblhKRXRkNlh2UzVxN2RrSlhmU3lzbkFzZlYzc3V4aFRtbzBOWnF5ZmU3d0pnZWgwcVdHRkZQWnFkQzJrdWc4M1VlWU5COHBiVjVEckExLUNBTmVBdFVtcw?oc=5",
+          "published": "Sun, 29 Nov 2026 10:41:27 GMT"
         },
         {
-          "title": "Niedziela handlowa 29.11.2026: sklepy otwarte 29 listopada czy obowiązuje zakaz handlu. Czy dzisiaj jest niedziela handlowa? - Forsal.pl",
-          "publisher": "Forsal.pl",
-          "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQWmpyZmY4QVNRUUFkXzNodnB6UEg5NzNlY0ZzTEt4c3FyREtkLTBrOUJHQ0JzVFNObWpMazh3cmpnTW5BUW50MEVvRmVxTmdBOXlNekJOUVZrUlo1U0VremZXRy1BZFNSU2ZQZmtHZ0hGYk9oM1NBTzlfUzN6VmIwc1RHMlg1WGYwQVkxaW5neWZTTER4Rk81N2M3N2RjQk14aVBiSjdhWVI0eUVaWG5NOGZKcUkyVlh3T0hOYWs1WWx6Rm9iRUI3Yk9QZmVBdVY3VGdqODd2MzdYZldCSVd1b2VWSHJ2N295cTlLZHlvZ1VDMmVDbW5RWG1YcEw4U21NbUVvaUhvVzZfUWk4Vkt1cA?oc=5",
-          "published": "Sat, 28 Nov 2026 23:02:04 GMT"
+          "title": "Nowe 13. i 14. emerytury. Seniorze, oto kwoty i terminy wypłaty świadczeń 2027 - Gazeta Prawna",
+          "publisher": "Gazeta Prawna",
+          "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxPUFZuN19teV9PQVdXYXliak11REtjeGJQNnc2ajlyUmFwMUd5VXdCVkVtTzR0aHJaSndKdE51ZGZ4V3dlSGo1T1hQNU9hWHdESThzSlVjdnFWYXEzV3ROSmlLZHZzaDV2eXU4YzduWWlXdGttRzg0eFBwclBhTi1oVXZIQ0I2cGZ0ckZsVllyV1h0T21TQkN6cGJpNEVxZVJJQXVZa0luOXpwYmdtSzZLQWZyQ1JTdmxfYnhEMUVpcHVlR3ZReWs2YnVzWHpkWkg5SW52Tm82emRES3pDNVNiQ2NsSHIyNDdFUUxQeDBfakp4THhIUGNlbzhLZU9jYm00QU9CbEdoVXNQRE9Bc1I0Rk45YTdEclAwZF9lSE51T2FfMU1EdEdMWjFuU1B6UC1EZmJBNks0Mlc?oc=5",
+          "published": "Sun, 29 Nov 2026 10:01:21 GMT"
         },
         {
-          "title": "Czy Black Friday ma dziś sens, czy stał się \"marketingową papką\"? - PPE",
-          "publisher": "PPE",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRTF4enYtdkFMekxMZm9idnNIWElDX2lZRGViaVhBSEkwVWZ0eXU5aUtneUpsM0x5NXlLNzVBMVFnZVNTcDBXT3NueWVfSzlKUTV2T3dSSU9yaWFSN1Z4RFFseHNPN042SUxYeXRVc2VUajdQbkJ6WVJWM2xyaGVTOE1Dam80Y0U5aEllUTlxUm1rbU1aLVVCc1RLVnZBX0l5VTh4LXdJQmg?oc=5",
-          "published": "Fri, 27 Nov 2026 20:33:54 GMT"
+          "title": "Euro 7 zmienia rynek samochodowy. Wchodzi cyfrowy paszport środowiskowy - Fakt",
+          "publisher": "Fakt",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOcWExRXdwMDRVMXdLYmd3SW5BSGhXelotM3h5VERwQ2ZPM0VOaGhKUVlyZThBT1FIdTFWVXZWQ3ZsQ3NYSE9qcTlBSjFhTDdiWWEwOHB1UUhDWHFhcVhQcU5MYTNXNjlCNEtWdVhXc0xtVWtzZlFQcE5LYXJDdDFOZXIxcndlRUpVZ19RSTBYU0FEUW5lRVlpZnU3VFV5YjlUZ1Q3TmU1Q1gxNUJtdTczeTY4OXppUQ?oc=5",
+          "published": "Sun, 29 Nov 2026 13:12:00 GMT"
         },
         {
-          "title": "Płaca minimalna 2027. Sprawdź, ile wyniesie stawka na rękę - Interia Biznes",
-          "publisher": "Interia Biznes",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUDhnaWtXUEotS0lwSDRJNTZfUXl4UEVWZk16SDhVZGZfU1VpNFdDMXJtdUlJMVVSZjl3d0dPN01vUWtYcUk1dGRzdXZta3JxRE12ZldVTHJXbVNqS3R6aVk3TFpmWklLWnB2MDM2SzJKZ1V5akVQWkFkTWpwTEUzM204UFN0anlhM21VVVYyR0JRa0J6OHdmUzJuRkMzdzlvUlY5NkJxenc1Y21iNkpKd3R3?oc=5",
-          "published": "Sat, 28 Nov 2026 07:30:01 GMT"
+          "title": "Black Friday. Jak wmówić milionom ludzi, że wydawanie pieniędzy to oszczędzanie? - Wykop",
+          "publisher": "Wykop",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNX1dNaHBjTDhDODNaZW5sREdpd3lmQUFXc0dxVHBvNEVyX0dNa0R0eXpJOHljTzJDNWI1czF6Nml6NXhzeXhnOUdrbEo3dG12ODVxU0N4NkYwbXByaDhwN241cEwzU3V4a3VmSU5lb3dyZkJjOUZMZXo2X19GS3VIdWpucjJPUlYwSzRSWEstZXdYajBsMnVQZ2R2OE5IWW5DUFVpNFZHSElUU00?oc=5",
+          "published": "Sat, 28 Nov 2026 23:12:35 GMT"
         }
       ]
     },
@@ -117,34 +117,34 @@
       "label": "Sport",
       "items": [
         {
-          "title": "Dwa cofnięte gole w Krakowie. Dwa kolejne przesądziły o wyniku meczu Wisły z Motorem - Interia Sport",
-          "publisher": "Interia Sport",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPLTRqcEpZbFVCTUxvX2c4N0lfaUdLWmlrQ011UFRfc2ExTHRyYUVuTUNlUUtwWk8zMmdzVDlHdnNxVzVfSGFGbHh6R0huZGYtNW1SYS1FSE5yZElPQUx1V1JhcnR4eWxZS05SOThIdTh2TGp2Vy1WZkFIemZYSGJpM0xFelFjX2VNUTNkQzd3MEtYS3lkZWtYbmlsQnlrU2Q1c0Z4VTBUZzBaVjZmazR1WEZnbU1ib0k4WWxHZGZOb2ozTEFvWVE?oc=5",
-          "published": "Sat, 28 Nov 2026 21:11:43 GMT"
-        },
-        {
-          "title": "Tomasiak najlepszy z Polaków w Ruce! Sensacja na podium - www.polsatsport.pl",
-          "publisher": "www.polsatsport.pl",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUWF4amltMmdqQ2MzQlNlQ0tJa196NE1pVWk4OE1NRVlCc1lPWUNDQVdrelZIMWRhc0pkU0hhU0lfZVp3cE1Za09ENWRTZXZfajcybEN4a3YwUUkyMXh6b1dJS3V1RGpGQk4zMFVjZnF2MmU2NzBOR2VwM2xPSzlIR0xhTl9UcmJmMEVPTVlCczZNdUFBeUhNSUt5V09sVUg4czBHYm5B?oc=5",
-          "published": "Sat, 28 Nov 2026 17:13:00 GMT"
-        },
-        {
-          "title": "Dramat Lewandowskiego w Ameryce. Marzenia legły w gruzach - Sport.pl",
-          "publisher": "Sport.pl",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNN2VFTW05VUJDNGs4M2JJYjVKQ1JCdGl4azRBcUllLXlwcWVDV3NjeDNlZkpTT0w3aDJEOVVxbWpBZWZCdmUtaGdZUXNJb1h5eE1TczE4ZmNpYldlZDQ4a0NwYURZV0ZXSk5RR0FmZTJ6aEphWml3a1lEaVdEV3QyXzZwMmZMRmhrcjMtZEVHSWoxdm1uZ2NSTjhKNHE5UmROU2hCdkZ2Z0E?oc=5",
-          "published": "Sat, 28 Nov 2026 19:41:32 GMT"
-        },
-        {
-          "title": "Mistrz świata dyktuje tempo w F1. Mercedes faworytem GP Kataru - SportoweFakty",
+          "title": "Porto wygrało hit. Pietuszewski wylądował za bandami - SportoweFakty",
           "publisher": "SportoweFakty",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYXZRY2VCZl9Ua1BaQVJ4dWRMWmFLSk5BcWVxN19tVzY5ZFViU2hmQWNkclFTeTl0VTZsQ2psbW54eHBPN204UmtqYzBudU43SlZhSW9BX1ctUFJ3Nk4yYU9iUTZRbUlNSDFObC1VOUtwZGtaOVU4aGtmeHctRGdJUEdRd2p0Z2hsQTFpbmJEUXFmZXQwYXpYWnVGS3NDNUtRaVljRXVWWnEyZU0?oc=5",
-          "published": "Sat, 28 Nov 2026 15:44:24 GMT"
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWGJFNmNUMmkzTGVkbnJyRVNoUDhHMWVuZFdwOFMyT1h3VkZ4NGVHR3h5d0ViTy03bHo4dENUR01CdUZwWFZfZktqZUxuaG9VMzJ3T1ZReFhVUmZTRHRCbi1TYVAwSmR0eXRUSlczM0RENkszWlVSQlJibzVYUXNONW1kRGFXanVxdUZFZUc5SjNrQjRoOGlvRjRYcWREazI3?oc=5",
+          "published": "Sun, 29 Nov 2026 22:41:24 GMT"
         },
         {
-          "title": "Widzew Łódź opuszcza strefę spadkową PKO BP Ekstraklasy po zwycięstwie nad Zagłębiem Lubin - sport.tvp.pl",
+          "title": "Rozbił Lecha Poznań 3:0, a teraz takie słowa. Trener Pogoni Szczecin wprost - Przegląd Sportowy",
+          "publisher": "Przegląd Sportowy",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPRk9kMVA3TFk5WWRHMktmYkVjTmJLdVQ2MzZMSnhES1NXbkR5MS1uMHF6dXV6QTJmZFp0aXJGd2NwaHpBSGJsY1JZVnNMUEVCcF9NVkQ3QmFmSFltdDdPcHB2aEc4cjYyaE52Nm5BNkc3Z2J6SDFUMU4wSkZOZkpSOWI1NGVCSmJQem9WZ0hzM3htY194c0ZWWUVhdWlBS1IzZUIzWUdicm1GZ2tJeVM0V3FzWnF1VEwyQjVDOTJPTXc4V3BzOF9Rc3oxSHM4aV9FTFd3?oc=5",
+          "published": "Sun, 29 Nov 2026 19:54:29 GMT"
+        },
+        {
+          "title": "Ogromne kontrowersje w hicie Arsenal - Manchester City! O tym będzie głośno - Sport.pl",
+          "publisher": "Sport.pl",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNU3oyd01ybWpBaUR6ZlRGMVBYRWxfakNwcjFaQTVscGVYaW1fNUE0ZE9NSWF2aUU4c2VYZmZVMXg0TmxlYzJJQk1QQy1kUUJkY04zcW9xT00ySWdXMmljaUVGNnhlZjFFNWxrajgzZTluTXEwVG1PWVl4ZXVGb2F2RkRjc3A3UlZCSW1lNzNkNERRVmloWlZWVmVVYWtUTE5xcUgwSFlyOGRPaXM?oc=5",
+          "published": "Sun, 29 Nov 2026 18:31:41 GMT"
+        },
+        {
+          "title": "Niezwykła \"święta wojna\"! Najwyższa wygrana Orlen Wisły Płock w Kielcach w historii - sport.tvp.pl",
           "publisher": "sport.tvp.pl",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQeURZeXZVRDlvQ2YwdWdESmJvdTNGdXZ2U1VxenVCbUdwN1loX25UcGwyU3lQUXRpbkRTbmRlYl8xRUpoOGRhX2lJTEEtX1ZZUG8tU3dFSDBvc0RBSVZmQzlKa2lId3dhdEloS2tiS3U5cHJSZVpqVEtnSzd2T2FULXlRZkdlZTlvamtCS3hjSFdVeF90QlB5SUJCOS01T2dYbVVCeThmZ0JTVWZybzdrUC1NTEFJTlA0NmF3UtIBwgFBVV95cUxQbDdLUUg4cnBTTms3b0wwZ25HOVpRRFNkcGIyUU5ibG1oeXJxaklFTWh0S1BjVjNkaXdQR1V0dTJrcTFYcW90cnNkQnRlMV9aQ2ZKNHc1M0ZEbGxKN25BV3B4cjdNQTJjLTJKQnVTZk5PZklJcWppRUlWanNtOGxZUHZzaU5xTTRPUncxR0NrS1FINU5obFU4VWFnOVl3bERXWHFqdXllaXlHbF9KRm9DSWdNd20zMTNnNGFLN3d4SGg1dw?oc=5",
-          "published": "Sat, 28 Nov 2026 15:39:00 GMT"
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOY0xxRjZJRUxzWGFIaVB6S1RoRVVBcGZVb0h6VjYxOUVoX3RjaUtGbzd1VHUzLXpyMjViU29UTk5xUTR3MGVyYnlFclFzQW5hZS0xalBDTHRwb3oyTlFhR1pjbnR1djdDSmZPazB2MllFdGw1amhlMTlIZ21paTJnalJHZE5hOTdMZllnbWp1RTB4UGJaekg3SXZwVkR6VWRIOEtOV3ZYbENWUmh3Skhz0gG0AUFVX3lxTE5GbU82YzQ1WFVKa3cyVElPRkNOb3M3MGhFbk8tRDBFUDNaMGdaRE14aGVXcjlyRHg3U3RtN2prS214dzZVM3g1SUFhcUpYeC04TkdHV2VnT0wwSzFFdUVtbXJMZmZnTTVPelY4c242STVFMEQwcjRCOTV2RTBFYTdOM3FrSTFEdGxya1dyYU5fM3RYdGg2Yk4wSnRsU2hkSklJWngwOHM0RVNuZVk5aGpnMTBxXw?oc=5",
+          "published": "Sun, 29 Nov 2026 15:56:00 GMT"
+        },
+        {
+          "title": "Manita Barcelony! Kuriozalny gol Yamala, hat-trick Raphinhi [WIDEO] - Meczyki.pl",
+          "publisher": "Meczyki.pl",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPYjM4NEdZYkV1VzFBV3pkXzhnN2hYdGloN0hiMXhKMmdOUm95SXEwMlEyeGlaYklkMEpSNEZrQk5lYVV3emdtSkVIQmx1NjR5ZjFsTnhsSkloa2U4ZnFuVllpVTdiZTY5ZGJDX0ZNaTVySmRteHlXMmkyZExoZGt5bGlTVmJ2M0c3RXo0SDBmVjNCMFVoeEVxWVNUZUV1V1JqU0lfNWNUSDlxNlRJSDM1TA?oc=5",
+          "published": "Sun, 29 Nov 2026 17:11:51 GMT"
         }
       ]
     },
@@ -153,34 +153,34 @@
       "label": "Science & Technology",
       "items": [
         {
-          "title": "Białoruś ma plan na zaporę graniczną z Polską. \"Chytre posunięcie, musimy być czujni\" - Onet",
+          "title": "Polak potrafi. Stworzyli rower, jakiego świat nie widział - SportoweFakty",
+          "publisher": "SportoweFakty",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPS2dEbVV6cTBldzlkNmxhVjVvVzhpTEFScjlnWjA0U29wbEQzUXloRmRzRml1TmZYTFRGcDdYdnNDU1FIeFc2M2ZWME9FRms4SzAwb1Q1QXQ2UmQtUjVRX1VmUEhUaTYzRkUxZ3dPM1J3aUxXSWNiZzljZ2dTQXdiMW9TdWRVTkNCX29WTTI5ZnY5VV95NmlERWh1Y0JjNzlTZ3piSm5TY2F0czVCREVmSmVB?oc=5",
+          "published": "Sun, 29 Nov 2026 13:01:03 GMT"
+        },
+        {
+          "title": "Nerwowo na granicy, Rosjanom kończy się czas. \"To po prostu koszmar\" - Interia Wydarzenia",
+          "publisher": "Interia Wydarzenia",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPTktJM0htTmJOUGlDRVJLRHJqRG00TXJjZ09UQ2hDX084NGpBeFlZUWlzMlNVUHBEQ1FQOVRqZlpDZ0dnbkZFY2dPaURHMDl6YXQ2WjlBYXNSSko4ZUVuZWRzamFDcW5kMHlES3Nob0JDdEtWMlF2T1pxa0tEb2stX0JGMkJsVjg0aEowUVdkdUZZbVllNFBTN1diN0ZQMk4xOWk3TjlocHRhSHBVTWNwdEoyVDdnLWV0Q2c?oc=5",
+          "published": "Sun, 29 Nov 2026 14:03:55 GMT"
+        },
+        {
+          "title": "\"Strategiczny obiekt\": fabryka dronów w Ałabudze, centrum nerwowe rosyjskiej machiny wojennej - Onet",
           "publisher": "Onet",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQdUs4djh0enYtTXB3TGJUTzRlZzliTU5DT2Q5U2dpS1Y3YjA3bVE0X3VZUjNQT19ISWNublI3NFJUalBNeU5yZFdkc253NmNNVmxZVHZUT0tZcmxBVjhrYzBoSUZOT1hkQXVvRlRUNGVrdkxLYU1nczVwc1VUd3J3N3NGaUVRTkRKSm5ESUpWZWZkRXY1a1F4Y2FudXZrN2hucXpacDV3RHZqMHNoY1hUYzBUOElMalRHLTk1cTE1QWFDVlNtanc?oc=5",
-          "published": "Sat, 28 Nov 2026 12:56:01 GMT"
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQV0NJWXFDQktfX245OEtjMlp1U3dFN0RMUnItTUUwMVcydXZtZ0pXUG5uLXltRFdmS3FBTjJjTlNKM0pZZEVTUDJjV0dRTlU0NFAxU09qdXh3SERCR25KRVdiYlZnMkgxZ1g4QXZidWQ1aFBUdXJZdEU0VWs0SGhYbnFrRElLNjJKRWNIbUZOSVNRQTRnVkpUdlg2TlFIVUVySXo5RnkyeGJjNWdYS0dSV1R1Y2NvTWRIcmc?oc=5",
+          "published": "Sun, 29 Nov 2026 08:21:43 GMT"
         },
         {
-          "title": "\"Prowokowanie otwartego konfliktu\". Zacharowa grozi \"działaniami odwetowymi\" - PolsatNews.pl",
-          "publisher": "PolsatNews.pl",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQTngwSUxQenNielEtNDF4VHdqVHRnYlJTQ0dCdW4ySjlyWHZ5MmdYOWhXWWRLd0JfMGo2d2w0WmgwM1ZfZlZaQ3FsU3FDUXp1R0gwY2tvamw2RE1Pc3BCWGMtRE5rT2ZHWHZaUVZfNlBxeEN1azZCN3QtQXcyTjBpTUhJU1VPX1ZTdUxhejJlZUVkLWxPZDdiZTM2OGVsdW96S29veG9LSFlfSHg2czk1VHN3?oc=5",
-          "published": "Fri, 27 Nov 2026 21:10:00 GMT"
+          "title": "Mapy Google z dużą zmianą w Polsce. Teraz można z nimi rozmawiać - Elektromobilni.pl",
+          "publisher": "Elektromobilni.pl",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9ZTjdSS2ptYUh6ZGdET0VfdGd1cEJiUi1ycGZlcllSVndmZXBDUlJDMjBPNHhtc2xjdXFKcEM2TkZVSlFRYk9BT2Jfazk0bVpWQktTVnMxUnpWZW5HYWVlY3Q4elVnTlJ5a2pMYUh3?oc=5",
+          "published": "Sat, 28 Nov 2026 18:00:00 GMT"
         },
         {
-          "title": "Dlaczego 60 tys. osób mieszka w miejscu, gdzie nic nie ma? - o2",
-          "publisher": "o2",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSWxSNnM0dFJCN1pZUXdWM18tbkJSRWxvakNNZi1Gb1lzZnV2bGRYY2pFamhoX0pkeU4zVm1rQ3hrRDBwSDAweDhBOVcyVjQzdEd3c2sxWXNwSFc4WTFLV2piaUNaSy1uNHp5UWlfalhXa2VlV3ZBNEowVkMwX1BvaU5ERmdJXzdzcU1JdDVsdFAzQ3pNLXl0Q2VjX0puQ1ZnTS1Zcw?oc=5",
-          "published": "Fri, 27 Nov 2026 08:18:39 GMT"
-        },
-        {
-          "title": "Zagrożenie na granicy nie minęło. Zakaz zostaje - WP Wiadomości",
-          "publisher": "WP Wiadomości",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNeDJBeC1ZTFJGVDlWTDZKWmpYQXRpQ3ZTc3JwcERKRTUxc2dZN2JVckREVVpFR3dlcXlqMmk0UnJPRXI5cG5ObWFLX2docVhtRFM2SGplc3dvZDhVZWJ5T3RNNHdMYjVuY2Jqb0g1c3JwUU1UM1ViRENpR2pJM05wMWlEOE5zd0I1NmhfVkdvVXlZZ3M?oc=5",
-          "published": "Sat, 28 Nov 2026 05:56:43 GMT"
-        },
-        {
-          "title": "Rój dronów nad strategiczną brytyjską bazą RAF Lakenheath. Amerykańskie systemy odparły atak - Niezależna",
-          "publisher": "Niezależna",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNWVB1VW9XV181RGd6UDc1Sno0YWg1QkZVUkpJNG5lc0J3Ynpzbmh5QkVRazVHNTVGSmJxVWhTclNWbWFVVzBQeFViVWtsMldDdFVGVmFFbFdmVEs3VlB1UlRmLUROeHhCQnpuTzllTjM3eFFQMU1VcURpeEw5dll0RFBtUUQ3UkFEc1RJTV9qQVJyRlpndXpZXzBQRUdkWk1GZ2dYUXR5WDdrdzhwaXMyMlVHMkNJX0lYVFJUVVlYeGtPOHI1?oc=5",
-          "published": "Sat, 28 Nov 2026 07:04:00 GMT"
+          "title": "Jak Bundeswehra wykorzystuje potężne oprogramowanie wymyślone przez Ukraińców - Onet",
+          "publisher": "Onet",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNcHA1N1JTZGJLSzJFUV94VjN3cm5nS1hKYkp4WmhwNm8xUTNYM09oSXJlYTZsY2s4ckNUWmR3emhGZkYycHNqZngxSUp1UFVoc256ZFJZRjRhTlE2SWhyUkt4RUh0NjFCdk1JeDMwVjQ3NS1oX1FxWXNaQWs5QTFucUxpLXRvZGpTeHo0OFQ1cUtGbDVZVVgxd0U2eW05UFlFN1VYODlLV3FEQjVwVXMzN0p3ZHF2eHlhY1MxLTIyQ0pCN2xLYVZWY2p2eW1yVXZPNEE?oc=5",
+          "published": "Sun, 29 Nov 2026 19:20:23 GMT"
         }
       ]
     },
@@ -189,34 +189,34 @@
       "label": "Football (Global)",
       "items": [
         {
-          "title": "Iran Defeats Japan 3-1 To Win AFC Beach Soccer Asian Cup Thailand 2026: 5 outlets compared - NewsCord",
-          "publisher": "NewsCord",
-          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPdVNTZkE1cE93UldFeXdOcnVRaEVWdmJqNUJuRU5EeWFHX3ZfYnhlZ09vUjlqU2tPakl4aEFTUU1VUkxSVE9OQV9rN3Vud2xDWk1KWm8yMVhrSDJCZE9iT1d4OUY3VWlRZUlpeG5VLU9Xa01feEVtdEhtVGFiMEJCZmlpSC1BT0dCTmhJd1dJbGtxWmw0VkFGeGtDaTBUUGVFTGVjY3hwUkltQWNzUzRLRTNPVjdQS1MxWWkyLVZrSXFjUDhESW5KdERjUFhLUUx2ZEJBcnJwMWFyMjE4?oc=5",
-          "published": "Sat, 28 Nov 2026 17:25:39 GMT"
-        },
-        {
-          "title": "Soccer-Ovalle double sends Mexico to World Cup and Los Angeles Olympics - SRN News",
-          "publisher": "SRN News",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNc2RhSEhDYzZ5VktzS1hIZ1hzQUxBdjRqVWNtVmdvQWNOWmtDdTlYeFIwVVZmaUhyb1dPRnFsNTdEbXREUThzYzF1LV83NDlHV19NcmZxRHlPRWl2QXhLRU5kWmROZ0U1XzRHM0ZpU0U1OGk4cUp0NmZCdmwxTy1nOF9hc0I2SHVEX2xFMzVhc01MSnNVbmxJ?oc=5",
-          "published": "Sun, 29 Nov 2026 00:33:29 GMT"
-        },
-        {
-          "title": "Ready for takeoff! U.S. scores 8 to clinch Women's World Cup spot - ESPN",
+          "title": "VAR review: No Man City penalty vs. Arsenal was a big error - ESPN",
           "publisher": "ESPN",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNeXFkNTMwWDNiTEFrR29sWjRtV0xRNlBaRElfRzFKSGNBc0ZlSnhVY2M2NXdDSXNHQ3hrTnozR1FWNG1lT0cwaXJjQlJjaEhzaXVZWFdNUkJFdTBHSkJHck1QRVZGc1cwbUNOUmZJNVhSZG1yUS1BQmY5bUJzVnd4cmkwMDlocE0tUlhDYndzNGRaYVk?oc=5",
-          "published": "Sat, 28 Nov 2026 03:37:00 GMT"
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNb2VzZEZ1SXFLS1ZVY0pvdHZjMGxpLXNPcG5nZDc5WGFjbXMxN0hfcncyb3JVUUhlYTdjWVp5OWZEUHpSUmdtbmN1RHNSZ051cVkzbEtoOUV2MDg5S0FFZE94RDYzY2N5MF91NjQtcENhVFpNVllTdFlON1p0dFFUVkJrdl9fMDRFWVBnWXlrcThrbFIxeENDazJJdFZvcXhNS3IxVXJHV190ekZzUDF3ZERLZFBHbEFjLWRDbw?oc=5",
+          "published": "Mon, 30 Nov 2026 01:18:25 GMT"
         },
         {
-          "title": "FIFA's block on KFA's election plans puts Korea's Olympic body on a collision course with world football - Korea JoongAng Daily",
-          "publisher": "Korea JoongAng Daily",
-          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQMGhHX3kyZHNVeENodWxQa2gzN3hiR0xjVDJ3aklMNmp6TTJCN0FGd1ItMkdoWEY3Y2x5V3J4SHNPbzA2a3pGUGoybkpQTFpBRElUZDE5N0RPejFhbnNIUXZvNDhsb2hSS0ZnWU96RGpMcGhqdGNUM2xoejk0bnFyYnVFMXRNOEsta21QbVZRaFJEWmF1dW5qVUIxRFQ0anJ6cGk4VUliUjlwMlZqcmVMbnpKS2kzZDRtRkhnRy10ZlVWUkV3MFE3czREdEhDYTFadXlOUmF6MGw3dnlnb1lfT21RdGRYVGM?oc=5",
-          "published": "Sat, 28 Nov 2026 22:04:42 GMT"
+          "title": "Premier League GW12 Predictions, Including Everton vs Liverpool - Yahoo Sports",
+          "publisher": "Yahoo Sports",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQOUxMdlVNUk5OcktwTWFMM3ZiYVZ0eGgxamQxLUY1WnV3WnVoR3d1SWp6N2d2VnFwbnczekVlTUR3WTBtWEZDQzhKbXVFZlMwbEdFV095a2d0NV9CTGFtbWVjQTVXZ2htT3Y3NjN1Vi0yLW01MWNaejNZY2t2UlAtTWxnU3pzWHNBZm9GeEZmTUhwenM3TFA3REc4UmZTUQ?oc=5",
+          "published": "Sun, 29 Nov 2026 08:00:40 GMT"
         },
         {
-          "title": "USWNT dismantles El Salvador 8-0, claiming 2027 Women’s World Cup spot - The Athletic - The New York Times",
-          "publisher": "The New York Times",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNThrN3dpXzdKNkZDUGd0Nko3d203eUFFYWswQm9zSmtrdzJ4bTFoNTBHUXNpZ3BGYlJZYVByVDJySUlpVS1vZ2tPR193dGR4YWh0VVUyZHA4SVlpbU1oTDBhQ2J4eUhpdjVIdF9jd3l0QzFjaFBkV3REbDNVamFKTFFMVk80Ykl1V25JN3lCdWpzZDUxUWhMWWRxVWNvV244ckpB?oc=5",
-          "published": "Sat, 28 Nov 2026 05:12:17 GMT"
+          "title": "Mexico and Canada women’s football teams qualify for World Cup, LA Olympics - Al Jazeera",
+          "publisher": "Al Jazeera",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQREp5bDRfZ0JfMFl0TUE5ZWpfVDdtWlpwVklESGJPOW1BOE4wOEh0LXFnMy1GZ0RaOEJzTVVvQklXNk5FNko2RlcwaGU5Mnl4SDBiYjlKVVJEdlJoYVYyWTh0T1RwV0tnUThxeDNyU1Zoc1d2R1RJN01BS1BZNm1ER3lsemV3dHJPRVRpbDg1NGx3QXpuYWJ5aHRwVm0tcDNzdGdfWjA2czlNNUY3TFRGcFF5M2dDNE9q0gG-AUFVX3lxTE5raXBVQWZxNkJTc2dmTU1lbHBka0RQdld1S3JDQzRKbFY3T3d0TW1sVnZWWXFXczBPR0hoS3hHeFZsbGh2ZWpnYWFNZVpQb0xCT0NrWU5pbEFuM0FPOEdqdjdnN2M0ZEZRcm9kZjdyX0k3MjgzdWV1NFdCdVkxWnJSSW5HUWoyQ1hYMVpwM1JDMkVVNkRYbVpmWjRwdlIwSjdmbHJOWXQ0a3lkQXc2OGttY1RHUjBHWnp4Zzk5SGc?oc=5",
+          "published": "Sun, 29 Nov 2026 08:51:48 GMT"
+        },
+        {
+          "title": "‘Could you send me some nude photos?’: Soccer players accuse coach of abuse, urge FIFA to act in lightning rod case - CNN",
+          "publisher": "CNN",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPOTFZOG5GTEhURUVnYU9lMEdOb0kzd0dEWHk3bnZVaUc2NUgxdTd0WWlwWnhzMzdfSkF1akxVWW9qNXhJa2dOLWRZREY0OGM3Vjk5dmh5N1BHbXE3c2N3UnZjZ0ZOcTVudFN3MWVDaFItajcyU05fR2JaeWRfNGNySGtMM2lOREctUlFWSnZWZEJOa1gtaHkzcE8xSW4?oc=5",
+          "published": "Fri, 27 Nov 2026 05:01:15 GMT"
+        },
+        {
+          "title": "Road to 2031: Major Women’s Soccer Events Ahead of the 2031 FIFA Women’s World Cup in the United States, Mexico, Costa Rica and Jamaica - U.S. Soccer",
+          "publisher": "U.S. Soccer",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWmQ0dU9uNmVia1RTc1FWNkZNSjFBRGZnT0swUkMwYTEyNXBIMlROZVFfWXowZjllVlQ5blFhdmtKT3I0QXpxY1NpVXNBUVJhUVU2R2huaHZOOTJCazRkNDJEM1BLWERTQzFNalVadFpwRXI3akRyd2xVNXh5Z2xpT05rNEpfUHFva3c5MVNMaHlJbXh5b1ZMb3lhM1JYZGc?oc=5",
+          "published": "Mon, 23 Nov 2026 20:24:49 GMT"
         }
       ]
     },
@@ -225,34 +225,34 @@
       "label": "Entertainment (Global)",
       "items": [
         {
-          "title": "Box Office: 'Hunger Games: Sunrise on the Reaping' Continues Its Rule - Variety",
-          "publisher": "Variety",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOQV9xTlNUbXh3UjkyMEFDV0FOQjJnRFBkY25NNDNJLVJuLS1JclJmV2VSdnlyc2tWSjgxQTFTSkk0TGg5VkRtdTlNdkxETmFoZzRfa0xfNHlTNFZCRHoxZWhQRVJHRFZwNzZYcGhjTU8xWWp3VXNzdEtSWkVTdy1qNnhLQnF5REVnRVlaVndORjJFUDNJRGdsV3ptRDVjWjVfc0lUY2VRRjU3RldMY1ZTMlNWaw?oc=5",
-          "published": "Sat, 28 Nov 2026 17:35:00 GMT"
+          "title": "Fans remember the Beach Boys’ record-setting Rhode Island concert after Mike Love’s death - WJAR",
+          "publisher": "WJAR",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSEJiQjF0MjFZQnI0RWUtNmRsM0VKTzRsZ25ublRhZmRYMXBERW9teEc3UmFhaGlHb0tqaHE5VWNtV041N1J2NEY0eGZJOGZlY3NtamRnM3dwR1JxTkdhTm1qdWR1QkFVRHB4ZWpmWlppaDRVVnU3RUZrVThyR3BWYVRqTnZCQzFZZFJtZmJOeVRvTTllSEhIWnRrT1d6WVI2Z0I0ZXBaQkZZQ1haeHRQckViV0JlUHM5TjJz?oc=5",
+          "published": "Mon, 30 Nov 2026 00:09:32 GMT"
         },
         {
-          "title": "Alexa Bliss Suffers Legit Injury, Latest on WWE Star After Survivor Series - Bleacher Report",
-          "publisher": "Bleacher Report",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOdHBzOG5DUzZFc3BjRUxvWlNrSFp0X29oVlpQdGVRaEtvc1hVbVNvNElqaUNCS1FlNTdyMGxqZng3dVFIZlU5LXlFVmpjYkRfVXV5Mm9aalZZcVlPazR1N3ZzREtaZzM0X2dSTHhUMEE5bEJDSzJvRV93bTdjVHN3ZV9JV1dyT2hORzZGdjcwRm1tbTlpRE8zNDBmeTlwVVZSS1o4N1dtVlRrWnZSc0xlMVAzTEVJUQ?oc=5",
-          "published": "Sun, 29 Nov 2026 01:18:45 GMT"
+          "title": "Kylie Jenner Says She Was Teased Over Jaw Line Before Getting Lip Filler - Yahoo",
+          "publisher": "Yahoo",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOckE3c3IwZGVrUWdGMjU5Qlo2QkU0XzFKSHBQQUl1UmwzaFRESExwY3EwU2g1X01OcGhKREI1WmJfSG9kTzhRS0FWeUpYU21YQ0c2U2F1TngzNW5na1dvNHdHMFhFeE5PSlRuM0ZBRVh3dlZQTE90R2dsVkl3dldaTUNlT1l3bUd6YXQ3X25YNA?oc=5",
+          "published": "Sun, 29 Nov 2026 22:20:08 GMT"
         },
         {
-          "title": "Martha Stewart suffers NSFW Thanksgiving typo weeks after Halloween backlash - USA Today",
-          "publisher": "USA Today",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObWN4cndPeFlfS3M4UGc3QU8zSmIwYkkwcHV2aEhGblZ3My16eE5mOWVDQ3FielNDb1dmRGJvUmtLVXNtQ3MyZ21lam5rZmlCWGV3bFVTZDdzblVzS1h0ai1mWEQyRnVJa3h3R20zRXA1Wi14blBEZG9WOHJkNW1oVDNibHdPclFoOWlEa1UxYVB5T1AxeFJKQm03RFpHTVV5dkZ5YnJVQzBERWFKS2hyVEwxdDVwczlNNExsMWNIa1ZvQQ?oc=5",
-          "published": "Sun, 29 Nov 2026 02:10:00 GMT"
+          "title": "Dakota Johnson Takes Major Step in MGK Romance as They Enjoy Night Out With His Daughter Casie - E! News",
+          "publisher": "E! News",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQR3M5MVhnbU5hOVhsT2tMTFlMS1JwejFzeVhLUE5ISUlDZUJSWDdfVXRPZzJ2ZndtSU5md19UOVRwWW13b1l2YVhDekIwOG8xUXljUnBSY20tMl9RbUtTRHA1bURUZjBzLWMtM3BUbzZOZVBwSDZxTVV4NHZ4NXQyOGZibkx4U3RtdTB6YmR2aFZySUZ2VFJyVTRhZzFIRmdm?oc=5",
+          "published": "Sun, 29 Nov 2026 18:46:00 GMT"
         },
         {
-          "title": "Chrisean Rock Says She's Expecting Baby No. 2 After Ending Blueface Engagement - Complex",
-          "publisher": "Complex",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNY0JfR3V3MUJxZFI4V2hZTHdDcG9KSDlSS1JDd0RSRWtYMVh1ZjVIdXpnc3JDMlEtbVFQNWlfcDRRaDRyRVRoQTF1cDhJSTJBQnVGbWJLcGZfS3QwWlhRaDV5eEM4cG9lTGUxRF9KWUd6OVJNU3V4V1FpQm4xOW1oT1QzbjJfM1NLX3p1U21jZks4R19pTm91VFIxeFJuaE1IYVZ4ZzdmMWNnemtk?oc=5",
-          "published": "Sat, 28 Nov 2026 18:56:53 GMT"
+          "title": "Harry Styles fan injured after falling from balcony at concert - BBC",
+          "publisher": "BBC",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBHTk95eklwUi1KeGpjQmpYNFdXVDBFVFdVUV80Q3lrd182a3lXTnZydmlvUXktSEFsV2t0amRTVi1DbUNJUTBoSnB6RnlYeHhZcjFodjRzYlFuaTA?oc=5",
+          "published": "Sun, 29 Nov 2026 21:00:57 GMT"
         },
         {
-          "title": "Broadway Gets Speed-Dating-Style Tribute At Macy’s Thanksgiving Day Parade - Deadline",
-          "publisher": "Deadline",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPODJXQ2RFMVh5bTFLRzJMTWl1bDJZOEFsZEtsSzNNc0xlLVdnWDdrclFhN1JWNXZPdGdfUXUzaEdEb0RXVmtpaVp0bl9Cd3NxdVJvY1ZURXlDcWNTQ3VGRThRMnhRRUk3UU41Q3VPSlpEQ2FTTlA1UHMtYlhrakhWTG5Mejl5eFpOclE?oc=5",
-          "published": "Sat, 28 Nov 2026 15:07:00 GMT"
+          "title": "‘The Hunger Games’ dominates Thanksgiving box office while Disney’s ‘Hexed’ starts slow - AP News",
+          "publisher": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQRnVtVEZnUHhMWGp0bG14dlhOVTR1Q0JtSEJDcVhramJqc3EwTTc1YkFtVlhSSlNsc2ZkREtaNEU3SEptdktGZ1l1U0k2cElhLVRPUDVoOFZOanV3V21QQjBaUU1nd3V1dy1oVEZleFllWjFpQ0ZTNG5DMGIzYTItRk1KdGZIMmJQc04yMG55NDFadU03X2VtWklRYzNvVVdIWW9EVA?oc=5",
+          "published": "Sun, 29 Nov 2026 18:01:00 GMT"
         }
       ]
     }
