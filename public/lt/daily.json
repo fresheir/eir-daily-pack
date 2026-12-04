@@ -1,7 +1,7 @@
 {
   "market": "LT",
-  "generatedAt": "2026-12-03T21:20:43.579368Z",
-  "validForDate": "2026-12-03",
+  "generatedAt": "2026-12-04T10:56:11.744504Z",
+  "validForDate": "2026-12-04",
   "source": "Google News RSS",
   "topics": [
     {
@@ -9,34 +9,34 @@
       "label": "Local & National News",
       "items": [
         {
+          "title": "Tadas Blinda su startuolio logotipu - Verslo žinios",
+          "publisher": "Verslo žinios",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQaTBGcWVBY1RtTXVjTkdlSDlRbklrLWxsNEQ4NUQyUGRHLVdabUEzek5BRWM1T3ZmWnpQRjI4Nk1zMVVrOUZIRk1ibk04VEpJOWdkcEFiRmxUdXl5VVh0Y0tIMmVudFRlcEx2amhKVUVqa20wM0ladjJqRUdBUDlPTU4yQlVZRktobUE?oc=5",
+          "published": "Fri, 04 Dec 2026 03:50:00 GMT"
+        },
+        {
+          "title": "Po mokytojų streiko – griežtas Malinausko pareiškimas dėl jų reikalavimų - Delfi",
+          "publisher": "Delfi",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVGxiRVlMWXFpYkxkMWFMd1N3aFJ4N1pUNWVIV0tvU2hvNGxLNmY2ZXplRUpzOUg0c2kzSGF1cXg2aGxqU3hSOVp2SnVCNlVRLUttSWhhSm1HeDNQU3ZTaS1mMjhpUjZBTENNbmM2WDJoOElaZjlQUXVIVThvSlJMNHJlVnBLcE5WcUZnSlY0YkNsVzVtRXI3b2gtcmhQTFBhd2VDclVDSFF4WnFSSDJBRkxYQ2dRWDRCWmhtc2tR?oc=5",
+          "published": "Fri, 04 Dec 2026 08:02:23 GMT"
+        },
+        {
+          "title": "FNTT pristatė stambų tyrimą: kas vyko su naftos produktais? - Delfi",
+          "publisher": "Delfi",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQbzRRRTFWalViaWNzQ0trNlF1RXNYN1c5WWF5R0hVOG5DbGw1Sm5vTUFEdUc3WGlWN0gxNzFRWGxnQVJ4RjNvMXprbGlVU3lRb3BpbHJ5OFF3M0UzU2t6WUZiVk1ESGFJbXNETVVNQ3NJSzdTdGFKOVNzMjBjZTBEVEtLYWxDN1ppOTlVTkZvNG9TV3FwVVBUd1A3c1BwWmdlU2l2c1JScm9DQm56TW1vZ1BkdlUwbE9Lb1I5amJERk9nWXNqamZBTzFmeFVMMUZGdmwtMg?oc=5",
+          "published": "Fri, 04 Dec 2026 10:12:00 GMT"
+        },
+        {
           "title": "Meteorologai apie situaciją Lietuvos gatvėse: plikledis pamažu traukiasi - LRT",
           "publisher": "LRT",
           "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZjBJOHBwR00wdjJLd2F6TmZCVEd5X25qYmJfYzhEcmhPWUxZaldNMmdNZk1iVHZVeGowRVFneXJvbG1rU0loWEVMTVlDdzg1ajRFMFNiUmhJc3hfd0Z5Z2tqSHVaWUJVb1dKV1RhekJ4VzNGNW8xYUp1Q3FKbjh6dDJ1RDluNVlwLUZOYm5ySC1KendKbFFvWmdWTjNwRi1RYlFjZ25LVXd2VlhCVEJjWm9wTnAwMFVa?oc=5",
           "published": "Thu, 03 Dec 2026 13:33:00 GMT"
         },
         {
-          "title": "Malinauskas apie Burgailos skandalą: jo reputacija mano akyse sudeginta - Delfi",
-          "publisher": "Delfi",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxONkE3ZzlrYXc1WGZLSGE3d3lCUi02dXFEUWJTZThreEJIRWl6YlRrdmhnelVGQUp1SWhuVG9OaFl5VG9KWEFTYTNVRVU2bXhzQWZnUFBBX0E3UDVXajYwb1NZSTF2OUJSX1RXUVA5WXQzcExOWnRPQ3ZQVEtlckk0R3VNd3RKeDduTXBkVllDa2FhWUxOdTRISmJDWWF2UUxnbWdnQ2xRa1l3MmYtQVBsZm1Na2JRYnhuUm1SZg?oc=5",
-          "published": "Thu, 03 Dec 2026 11:49:57 GMT"
-        },
-        {
-          "title": "Popovienė: dėkoju visiems mokytojams - Delfi",
-          "publisher": "Delfi",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVDNockhjSC1mRU5Rd2R3Ym9SaHRZVVphUzlFN0luaUp5d3BlU0E0TkF1MjJoeWxxNG5zb0dITUsxVzdhSHdUMnU1S0JMeElRMDMtWld2WExtbVRrSzdZVURLeHI0b2JBMGpYVUI0VDRKc3d6RzlveUM1LTl5ZDVuUllxYkNiZEc2UlFEZ1ktYlF5aGlHeW5ZR2hQVFR4aWlKVkNZQTAtODA2Vld0SE0zOVNzaTNxUQ?oc=5",
-          "published": "Thu, 03 Dec 2026 08:37:37 GMT"
-        },
-        {
-          "title": "Iš lenkų – signalai dėl naujo mokesčio: Sysas neslepia, kad sprendimą dar reikia gerai pasverti - Delfi",
-          "publisher": "Delfi",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdTJCZ1MtUmtyZk5UQlhHajBRMThqVEJIb05NMkVpSXFzZUc2b2QxS3E3bmQ3ZjBaaFZMTlhHekFMUHR2aUFwcEhORmV5NEdDb2RnUXJfOE84VHVvU0VrU0F3N205eXN3QzNtNEhELTVYVU5uc2NQRTdlNjdZRmRheW9NLV9ib0J0bkh2RVB5dzB3X180SENpSjJFOU5lWFlvWk5oNThUOGMtVThjTjVPS0RGeEJOeE1kdWRnSnYtSjE?oc=5",
-          "published": "Thu, 03 Dec 2026 08:10:04 GMT"
-        },
-        {
-          "title": "Nausėda sureagavo į Vilniaus ir Minsko diplomatų susitikimą - Delfi",
-          "publisher": "Delfi",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTFdrQlJ0VHBldEI3d3NfVWNtandTTVh6V1ZzZ2toQjZfMVQzMjhSX25PdGV5MW9qMjBGS0oxN2JLQllrS1czOEN3MU1tVEFOZ1JPbExkUWh3TEVGandJXzAtQXNpTUJBcTdBUExrVGc5RFI0UDFzUE1yOTUwckszQmFTT00tb2Q3S0N3elM0MUZHVEdTY3hPQ1RrbXRCVE1zRDY5YlhyMjNYcGhaRWc?oc=5",
-          "published": "Thu, 03 Dec 2026 15:22:47 GMT"
+          "title": "Gynybai skirta 2 mln. Eur investicija į „Pulsetto“: ILTE aiškinasi jos pagrįstumą - Verslo žinios",
+          "publisher": "Verslo žinios",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPY09yNFV5MGd1Zi1ud2c2bXlMNXpVZ3VNLUpONC0zb1lDT3Fmc1pqNXZ0bEtQV0dYbEZmcWIwZzFDWFZzT3Y5V3pwcXh2dkUtNGlTSWdmRWYtV2R2RjNUeGw1YzE5TzFWZ3VNV3VIX3FRZkZLTVdVc1g5bmhoTmtOLVFnclpCNlBkWWUtbmE3bG5jTmtleF9YSWY2NWM0bFhRVktyekxCZTFJYm4taWg2VjlZMFRqS1p0S3BSYlRaQ0h1UQ?oc=5",
+          "published": "Fri, 04 Dec 2026 08:18:47 GMT"
         }
       ]
     },
@@ -45,34 +45,34 @@
       "label": "World News",
       "items": [
         {
-          "title": "Jensenas Huangas: „Nvidia“ lustai gabenami kontrabanda į užsienį - LRT",
+          "title": "Karas Ukrainoje. Kremlius: Europos dalyvavimas derybose tapo problematiškas - LRT",
           "publisher": "LRT",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNjRHWHFackl1RE0xSnM2Tm5xLUJiUGphY1NVYWcwVmZ2UzFhUU9wVUxoVkdNOS1waFZzbzdQUUdmUHZoa0xQaFlJN2NSekNMLXUxT2tuckxiNGwyd184SkZGZ21nWXRTc01oa3c0ZGMtaEJRVTNQZVl4QnVNZUl4TFhGbFBjNFNUeUp1U0kzQ1BLRm5lNDVMT3h4OGtPVjFBV292ZlNzeXVpNFZi?oc=5",
-          "published": "Thu, 03 Dec 2026 15:51:00 GMT"
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNRXh4d0h1UTJtcDB1bDBfM0laeFZHWWNBS1FRVVVmeE84VlRRN01fT3Q1Ty1JR0JtQjFhTXJrTmY2aXpRX0lPM1VqNDRjX09PaXJHa3MzclZiSWcwQnBZMkhkZjRjQXJsWTRUUHp0MGZuU1FvN21YYVlpVWg5aERiYUdGVGNjc0Nsc2hHcGRNLV8zYUJ2NUs3cDVYOFhKSmhUX0l0OC1ZX2N0T0lFb2MzQlJPeXlURGJLbnJyQ2QyVQ?oc=5",
+          "published": "Fri, 04 Dec 2026 04:30:00 GMT"
         },
         {
-          "title": "Estija ragina stabdyti Rusijos raketas - 15min.lt",
-          "publisher": "15min.lt",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOMGpjeUVUSVp4NC1HOFBQT25XcDV2SDdjUVhSd1VFWXY4R1hyWUpNWkNCMjNSMlBqRllSZDJoeFFEbjZiQVBZeDFUVDNIeWpBNW1WZk9URzJEdnhOT0NDemJTOTMyc0E4ZUppNDBSazlXY3hYOXFra0tzLWV4NW1PTkprQl9iNnEwZEpHMFJOUVZEZndSMVpXeF80bW5EbmRGVVhta0x3?oc=5",
-          "published": "Thu, 03 Dec 2026 15:05:03 GMT"
+          "title": "Rusijos branduolinių ginklų kūrimo centre įvyko avarija, žuvo penki darbuotojai - LRT",
+          "publisher": "LRT",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNVUY3N2dmeWJyUEMxLW1TLXZkb0JpeDMxRWJtNDcwai1kSGJwT1dGYlAxcjB0LVhyRFlVVzZvamRpanJZMnR1UW5odTVlcVU2NHNRQ3FSdWdoVkNXWHRqeEw2bHJPd3JFVnFYTEdtczZpODE4SUFoNU9nNmI3Uk16R3FDZzNjVmx6WmZFaHlERXNnYWlPY1luVDVUbUpKSHlqSHkwOVJZWTJWcG1GaUtJUGUzeEl4OG9nMUxkZjVTNFpVR0UtRlE?oc=5",
+          "published": "Fri, 04 Dec 2026 08:23:00 GMT"
         },
         {
-          "title": "Per Rusijos ataką žuvo nusipelnęs Ukrainos artistas - Delfi",
+          "title": "Rusijos ambasadorius Berlyne kritikuoja jo iškvietimą į Vokietijos URM - Delfi",
           "publisher": "Delfi",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPYW5ncjlIY2VNTFZWSWdvSkVhZ3B4TDNHeU9WMHlDakFkNW83dWhfdFI4RVFSSFExZU9nMjQ2eTVqQ3c3RG10WGwxUGZ3bzBMem1YTHlCSlNHQnJnbzlkVldMMjhKMEZPdTlscGluZGkyTGZyeFNkMjhjTGtLRFBhYUVFTWdZWmF0UVJ0T0R3dHBrbThFek9mUDhmNW44UktiSTh4dmY3RnFQTmktTTRnZjFGaXM0aXg4SWc?oc=5",
-          "published": "Thu, 03 Dec 2026 05:34:37 GMT"
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZE9UaEk4OXFtSDJwYVctWmRHeDE5RzJlT09ZWkVLREtSWDVoRUtyLTFoWnpzMnJJSl9PN1hKYmdSQzZWS2wyc0JSSHZqTHh6bWNKTk1nZThYQ0EySnVXNC1ucEt6S0dxZnVnS01adnJKbzFqYmtKTFIycFY0d3k1dmhFTkRyMEdObm5pNkFSelREajNVa1U1cGRhMk4yNFJ3bUhtSzl6X1JycnI3aVRoV0R5WEc2MkVsUFBkZE9n?oc=5",
+          "published": "Thu, 03 Dec 2026 18:47:12 GMT"
         },
         {
-          "title": "Karas Ukrainoje. Kremlius grasina Lenkijai nenumušinėti raketų virš Ukrainos - LRT",
-          "publisher": "LRT",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPTkJPTllnczBOTW1OU19hTHFCck9ucm0wczdZWmpoOGFvMjAxeDlSLWZCTEFGUVVQMzZhOEZJMm1iM05BRW5QODQtNVRpcGhsZ1VRemRiR1NBbEFoUktkWEJxbWphXzBKak1GaXpFMm94MW45b0cyQnJHRTlRdW1UaGZYVXllWDREcnpGSmlyR09fNWhtRDFUbG90bmZDYjFRNVBoT2Q3RnUzQlZhV1pLMi1MejdnUWlkUU9JaVc5WndtUQ?oc=5",
-          "published": "Thu, 03 Dec 2026 04:15:00 GMT"
+          "title": "„Nvidios“ skandalas: Kinijos pėdsakai gilėja, Volstritas tebetiki - Verslo žinios",
+          "publisher": "Verslo žinios",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOd2hTMnFDbEg3SktCRURRY2ExS0FvUUZjZm5jRnV2SDE3MEpZLXZ4cGVSUEdOck5CdmtZbkhTLWVVak9jQ0NrYkF5dUl5UTE0TS1RVXpweU95VU81NUxQeEo0RlRfVVlZX21OMU9JS0tLbHQwbUNJc3gxMkRnRjY1S1VGVFFaU180VzRlNXh2MklFbVZ1T2cwT3g0LUVNT3QwM1gzbGdDTWZpenFKVmJZ?oc=5",
+          "published": "Thu, 03 Dec 2026 08:38:52 GMT"
         },
         {
-          "title": "JAV pasiuntė žinią Ukrainai: gali sulaukti svarbios pagalbos - Lrytas",
-          "publisher": "Lrytas",
-          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQOWctX2hFX0hHMDNWS3lUYWhfN2o5NkFnVmpBd3puZVZfTDNGdzUtNHJyS2pfSUpDTzFEMDhhRTBEUTlqY0NGYmJRbjV3dExIUmx5RGpWUGd5OUVnMmd4WFNFdGcxQ3VDZHBhVWF0cjRuRDBZc3piZk5BeUZNUDRReFFTOHp1M1FwQ2lienMzLUNVdU9iUENwUmNUamk0ai0xWGdhVVlTM21Cd1ZneHpnRmJCMExjUWVuLWFvR3hsRkJHSzhmcWdveW02UnppSEc3ODlDcQ?oc=5",
-          "published": "Thu, 03 Dec 2026 06:53:00 GMT"
+          "title": "Iš JAV Senato – žiaurūs žodžiai Ukrainai dėl derybų - 15min.lt",
+          "publisher": "15min.lt",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZFYwSUVBbGNIQTlsV09BRnQtbUdOemd3V29PSi04Tmw1X3pZSGd5c0JrcnRWcHN2clRMNVhLVVFrcjhmaHVJbFJaOVJIZG8yMThCWjM1TmU4aUF4WUdXajlXdUZ3S0Nfd0lPcTU2Sm9jWTNJU2xQQlYyYWxraVBCbmxNOXRNQ0RMbG1QeXJ3VnpScVlURlZPUTFEcVdFN1QyNDFrMHI4Z0JQeWM?oc=5",
+          "published": "Fri, 04 Dec 2026 09:32:55 GMT"
         }
       ]
     },
@@ -81,34 +81,34 @@
       "label": "Business & Economy",
       "items": [
         {
-          "title": "Elektros kainų rekordai nesibaigia: rytoj biržoje paros vidurkis sieks 49 ct/kWh - BNS Spaudos centras",
-          "publisher": "BNS Spaudos centras",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOYWtjLXA0cV8yUnY5TEZwaUt6aDNQWHMtSExTdDJSZnN2S2poVWkzTGo2Q0IyeTI5aEVpX0RlSElqMHFZSmVQUXZlMklieEJ5aktXXzZJNEFLLXJKTE1rNkhJZ3dEeGZTNEkwUmRDSEc5eFdjU0laY2JQdmI3TzR1SkpNeFBHeHRDbVhJcktGYjFQN3huT25henlsUkVWRWhuNFhKTlFJUGdSN1FxRDM1LUVidkk?oc=5",
-          "published": "Thu, 03 Dec 2026 15:21:04 GMT"
-        },
-        {
-          "title": "Kongresmenas: Jensenas Huangas pripažino, kad dalis lustų pateko į Kiniją - LRT",
-          "publisher": "LRT",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNbTVyZzBWOVNBZ1JzV29GcUhlOWdzZEZfT29mM214ZGlnLS1LYXJKTm54UEtMWXlhTHE5TkxWRWFGRFdqZjNRS0Y1QmRBQmtxMXRTd3JZSGVxbzRsdVVmN256WS04aHptLXBVdlJnTU1EcDBnZEUycUNtTkZYU2hrWDhkSm5Ub2ltM0M2dG9TVzBwOG1lOGNtT3o4T0dybGY0ZlFYakVRclNUM1AzWmttQ3hWSWx5WW1YYU05SA?oc=5",
-          "published": "Wed, 02 Dec 2026 08:32:00 GMT"
-        },
-        {
-          "title": "Po JAV perspėjimo dėl šifravimo bitkoinas smuko daugiau nei 11,5% - Verslo žinios",
+          "title": "M. Rubio: Maskva nenusiteikusi deryboms dėl taikos; rimtas incidentas rusų branduoliniame objekte - Verslo žinios",
           "publisher": "Verslo žinios",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQ29penIxdndBN0pwXzVSMXBIdVB5RldiOENRTHpranFVQWlOazVmc0ZvdjAycVRXTE8zcUVZajFibG90cmRSUDdscFBfaTIwMGFyT0M2LTlQVnRWNHdxZHJQVHFkSFJkYkJWSGxsRmhkb1NpR1J2RVJXV3V0bldtS3ozVXNXRzBfN194aGVfSVZKa1JtRG1XM1gzbWJZdVlmanp6aWtsTldFTC0zMVhNOXVR?oc=5",
-          "published": "Thu, 03 Dec 2026 11:46:41 GMT"
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQYm9KRnJYb210R1l3WXpfcVlFaUlqTDc4NWVNemJEVnBWaFpXVTF3YWM2bTZyYnp5N2F1VW9aZlRGZndPNlktX1RYTGI4RjNsaV9hcnZGOW9nMmNPNnh2elFHekVDeVZsenIyWVRUbnEySldTVDF5XzU0bWZKUHRRQTRHcXVwV1NXc0lnVUdNNEtjZTFURUJfYWRVNmp5WkZHLVYtUVhOZkgyU2hOTVU1T1M4bGRWUQ?oc=5",
+          "published": "Fri, 04 Dec 2026 07:27:08 GMT"
         },
         {
-          "title": "Bitkoino vertė nukrito daugiau kaip 10 proc. - Delfi",
+          "title": "Paaiškino, kodėl Trumpas užstojo Huangą: žinau, kad tai skamba baugiai - Delfi",
           "publisher": "Delfi",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQcmJ4SXpSX2ZPZ3JiRXdiNVZXTkx5U2QtLVJ2NXotblQxUUtVV0lyUE1zWWx1OFZkcExnTl9UNUtpallTMnJvUWVpM1VPQ3V5X0EyX0FyY2poYnRJbnVLN1pfUV9RbmpkX2NlNzhkV3gyUEI4X2JrNkpCRGt6VkpKX19mWjdfdFV1OF91Wi12NlpVLWQ4QjhJUGR0dEQ3YmZSV2oyR3RCTHZkdnZGOWx4V2hlODVKeWc?oc=5",
-          "published": "Thu, 03 Dec 2026 11:09:13 GMT"
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOS3hJWGZNc0pFQXFkbzJ0Y1BCM0poTkY1Nm43MG9CcElsYlZJYXVlemFTbjI4a2llc2p1enVvUDQzbzdoUGcwMjloamVUb3UyVUZpMjktODBCR0VnOVJPMEtXYzZzVzZYWl9vekpEM0VJRUgzT1VLTHZhOTlMeDZ4UFduZG1IcjlRNF9ENGd0dG9JTFE1VmJubEVXNG5panVUSWRrRnN1cVZTdzBhV2U2VVMyM0p2T0lkSGc?oc=5",
+          "published": "Fri, 27 Nov 2026 14:26:17 GMT"
         },
         {
-          "title": "JAV vienaragis „Signify“ perka Lietuvos e. pinigų įstaigą „DiPocket“ - Tie2",
-          "publisher": "Tie2",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNQ1VtQWdwMDlyNVVJR0VaVUdvSHhiZ1lXdmZ6TXBqc0tfLWdBSjBranhxQmo3blFrRmpwX1FTR0ZiamdqbDJTcTRRYjVMb09Rb2FjZ2ZsQzdCV3oxVXhQbGxwbHA1TTFpLVN1M09QblBBUGJNUGo2bC1HbHhtX1JsOG9FZ1dGc0k?oc=5",
-          "published": "Thu, 03 Dec 2026 17:31:15 GMT"
+          "title": "Daugumos Azijos biržų indeksai kyla, bitkoinas toliau pinga - Verslo žinios",
+          "publisher": "Verslo žinios",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNanpzYTFDT2pEVlVVaFdCLVljazNMYUhqdWtxVGdKYWRRSlJVQnY1TUdNQzhrWF9rSlRONmRxMVpnelRQNmJ0dEw4Vlg0V2FfTTlJQVk3M2VlczEwS3BScDBXanNDbkZERjZvYjZ3cWljUHhvczFQaFExUWVYVk1MeDJUaGFkcXVLN1pnaV9HSjRfYk52dnB5bGtRR0d2ZUJFb2YxQ3djNGh0UG8?oc=5",
+          "published": "Fri, 04 Dec 2026 07:02:40 GMT"
+        },
+        {
+          "title": "„Revolut“ baigė 9 mln. Prancūzijos klientų perkėlimą į licenciją gavusį vietos banką - Delfi",
+          "publisher": "Delfi",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQMTFZZlBUMF92RVZlQklBWVFELVBJN21pb0o3ZGdvaXI3ZDFqQl9vRV94d2RUdFZsekZxTHRjQ1poVEVETy1HemdFbGdNQ0dOcUlDd2NVVTBrbXZwUmtlZlVPMUd6bWZULXRpX3hHZ3RCcThId18wcTc4TnBKUUI0NG5XN2FwMEhIUnBGdktqM3ZFMGVVOWJKWkd5SEZGOVN5ZzYtdlM3VTRMbnI1amZ1VWFsdVRfeUU0RG0ya25hWVd6cW1xcEQ5UWxGWjBGdWM?oc=5",
+          "published": "Fri, 04 Dec 2026 10:22:39 GMT"
+        },
+        {
+          "title": "Širinskienės silkės receptas taps jūsų Kūčių stalo pažiba - LNK.LT",
+          "publisher": "LNK.LT",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQ2xrT1ZveTd4eDVSYmhfRnhfak43bkZoX3djUjZZTXJtbFNESXlSbmFDV1lXckZwU1lEMVM5cWxrMEJLSUNFTGJIc2pKY1dkbFB4eDR3NnhRM2ItUWFwS09zZlhYcXdoSHFZYXhrN19OeDRyV1VoZHBOZlp5TmFueUZsRkZIXzV0bzlRdlZwQmhNYjJ0RkhFeG9BZjdkMTcyTnRv?oc=5",
+          "published": "Fri, 04 Dec 2026 06:09:35 GMT"
         }
       ]
     },
@@ -117,34 +117,34 @@
       "label": "Sport",
       "items": [
         {
-          "title": "Kauno „Žalgirio“ žaidėjus narstęs Linas Kleiza įvardijo ir ryškiausią trūkumą - 15min.lt",
-          "publisher": "15min.lt",
-          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOQ1BhQVlYTWp0RjRBWHJNV0l2d0xOaktkaUFIS0tDaUxRSmVwS1FlYjZOYmlWVl9HcEVwTkJKcjFwbUtLTF9YUGZ4VFYzRGl3MThXS2JMUHhhS3V5Nkc4c1VfQ3ROTE1SaXVtblVZUG1ieGtHNWxoWjJneUdwc1otODhueXEtSVJPMTlNaWhjcUo3OHNmSHpFN1JmeGV4dS1zLTVDZU1jYm9aekQ5R05rLWV2ekFHMjEwbXJuS0hGTDNoMUJkV2dTWnhpVld1eTJRM18wT1hTTQ?oc=5",
-          "published": "Thu, 03 Dec 2026 17:01:16 GMT"
+          "title": "Chiefs 17-10 Rams (Dec 3, 2026) Game Recap - ESPN",
+          "publisher": "ESPN",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9QQWQ3Z3NZeUpCaEFUYkZjOHFicVFlUkViLUlsa3Vmd0VvUlBWb0FnMDUtYUtuNWJabjl1SmVpNW9YbzlXeVB4WWpUWC1ROXZhY3laS05xNXhveWs?oc=5",
+          "published": "Fri, 04 Dec 2026 06:50:04 GMT"
         },
         {
-          "title": "Pasaulio plaukimo čempionate Teterevkova užėmė 10-ą vietą, į finalą pateko Kaušpėdas - LRT",
-          "publisher": "LRT",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPMVlMMTJzOVRvb1ZxUFNsSk1DUjgwMWNkX1Y5MTRXUVJZZDZJUER3VUE5QmJyOGtYTnBRYTlnWFdLX1VzV3lxUVRQdzNpR3ItMWlQdU5ER1ZHWUVabjVQUFRBQi1vam44SGo5NXk1VnkxNl9QejhwQ1NINk9ZU09aSjl3azJQZWtsUmJMUXl1ZGEteW5nRk1zVUktSTNWNXNQLVRHTW42azBLUTdxbkpRN1dveWJpZVpJQ0VkZ251QnYwOWFEWGtwcjNYNA?oc=5",
-          "published": "Thu, 03 Dec 2026 10:50:00 GMT"
+          "title": "Winners and Losers of MLB’s Pre-Lockout Free Agency Period - Sports Illustrated",
+          "publisher": "Sports Illustrated",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBiRGtGRTZNR2UyX1Z4aHBpRXRPNnRtRTVodEVzZk1DOGFOejJxdEs5My1JVTRSY2JTejNzUjNCNGI3Q0pzNFhSdi1odVJFcmFUcml2ZVhnb2ZOQ0ItYjZmN3hLSUVZb09MVEdhX1Jud2xKVUctYVJ5LXNrNWdJZw?oc=5",
+          "published": "Thu, 03 Dec 2026 17:00:00 GMT"
         },
         {
-          "title": "Krivui prognozuojamas rekordinis NBA naujokų biržos šaukimas - Delfi",
-          "publisher": "Delfi",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTlh3dzd4TGlodWVZZGplMFJQUHd3OGM1U1RKNFVRV2Z3dlJZaWdvb19HRW0wT2RzaFZrNTZYaEJPWHdQOU1IcUZ5aGhpalZkclBDOVlXNzY2WTVPdWZseG1XSUJYQk5pYVZ6NTJVX3h2YjJfelZfWjBpTlhLSm1WNDZFdVBDbUZhZHE0QjFFMGQyZXYzTVRjOXVPMEVKaEpUY2FYa1lnNi03aVhSYU1Zeg?oc=5",
-          "published": "Thu, 03 Dec 2026 14:35:24 GMT"
+          "title": "Illinois Senate, House approve Chicago Bears stadium authority bill to send to Governor JB Pritzker - ABC7 Chicago",
+          "publisher": "ABC7 Chicago",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQTlZIUEdjNWJUbFgtdXVBek0xcEdra292WkxWZkN4dUJyWXZuaXhZOFpSakFBWV9GTFM2N0VkMERPZVdabFBOUkxrNk15aC0zeWlDT0lDZzRuQk0taTZCa083YmFZS1UxdGRVcVV0YlR3eHpuNzlwYndQbEtFQWVhellOYWRGVWZtZUtSR1RoNG5IOVY3MGhEMlJlTzBDdWhZcGVETUhlakJTV2JLaHdaQ0RGZi1Cc3gtS3c4OWYwTnRXblNiSEHSAcsBQVVfeXFMTlZ0UllfcUI1Vkp2clYtYWpval8zSXlhRmdSSlY4R3J2b21TdE11dnBLZ2xZRXItcUhEQ0hLb1NvVDJQVG4tck5ZNDBSSHZaRlpIWFY1QUkyUy1UR3pJdGV1WnVVZkdNdmxOYTUxNUhUSXlIREdlYzFNQVB0U2NvcXJyREI1Mzh6SUI4bnh2OUlNS0gySUs0SExucHZQNkdrVXg5T0s4S2hHcFZ4bEZIZ2tTcDB0c0paZnJmUkIzc1hKUjNuZUllT1VuaWM?oc=5",
+          "published": "Fri, 04 Dec 2026 05:05:20 GMT"
         },
         {
-          "title": "Užduokite klausimą BN+ Q&A tinklalaidei ir laimėkite prizą - BasketNews.lt",
-          "publisher": "BasketNews.lt",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVDZDaEU0ZlUya1o1WTk0ZkVFdlZvWUhjX0tadldRaE1Zd0dWQkpLNkI3MGlTdElqODZmQVNhNUhJTmFNRk5GQkpjbm05aF9HNWhfX0s1VEhvaHFRRFFSNkUza05YUU9NVnhTZ0tUWGpaMlpFRFBSVlpZQTV4dDJXd1hXTFJlVk5zTk5mZHBRY3JqVE4zOE1aQnc5TjluLXRY?oc=5",
-          "published": "Wed, 02 Dec 2026 09:35:00 GMT"
+          "title": "Will Wade expected to serve suspension as part of LSU’s truce with SEC: Source - The Athletic - The New York Times",
+          "publisher": "The New York Times",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOQmZrUUJmSlFsb1BFZDFZYkJHVlhHMHFlV08wbHQxVWRUOEZ0VXp3QXRqV0I3c1F2SU9YbWVPMnlZRHVYY1hFbFo1NGtmeF9pT18wel84d0tYVkpCS2N2R3JRb3dEcktVaEdibWlNTmNjQS1FU0xmYV93V0tTaFlqVFdrRFl5NU1zVVNHQQ?oc=5",
+          "published": "Fri, 04 Dec 2026 03:20:57 GMT"
         },
         {
-          "title": "„Kibirkštis“ metė rimtą iššūkį Ispanijos klubui - Krepsinis.net",
-          "publisher": "Krepsinis.net",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUGFFQ0o3MGlUQ3pPV2xDUVh6UWNlcmZGOTRyV0NDbUJzSUhCN1Nyam00cDFSZUh1ekM2eUUzcVJ6UVJ6X3pvZlB2elFXbndzN2RWb1VuMS1WSENManlhWmk2aXM3VERxck5Qc1J3ZXR6YXdCWjlQcjhscHozZnpGTl9nWlZTWHhZbTluX1NMNEE?oc=5",
-          "published": "Wed, 02 Dec 2026 19:04:00 GMT"
+          "title": "Troy Aikman to Exit ESPN at Season’s End, Breaking Up With Joe Buck - Variety",
+          "publisher": "Variety",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQckx6NjR1c0ZGWlVYT1pMeHowanF3ek5LMWRxN3lMU1I1Y3JsV1NaNjlqamZPWmZJeDRUNmUybDUtVGVxdkhQc2VSVGRJRU0wVnl6M3lJVTJHWmUyeE1HR296NzNfeDZ4anoyQW1RRmRhdFZORDJ2UmFDRWoxbS1meVpUM3dXVkFTdm84YWVtTHU?oc=5",
+          "published": "Thu, 03 Dec 2026 22:23:00 GMT"
         }
       ]
     },
@@ -153,34 +153,34 @@
       "label": "Science & Technology",
       "items": [
         {
-          "title": "Kviečiame pasukti galvą – atspėkite paslėptą žodį - LNK.LT",
-          "publisher": "LNK.LT",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOMi0tZWNsa0ZBbmVGcDViOGJuVFhOTGthQzRZN2tGQ1VwRVQtV0V2WnRONjY3NDFTSEN4M1FoczBJQldhcjdib1M2NlViNURHTnhwdnlIbktpbjVOeFV2Z0NWY1VlUnZ2YmNnODc1UzFpUlBUN3ZtbndKQS1pR01jS01jNUtpUmNFdG1QQXA4SHl2R2dzWUJZ?oc=5",
-          "published": "Thu, 03 Dec 2026 08:08:21 GMT"
+          "title": "Naujos „Garmin“ funkcijos: nuo aktyvumo su augintiniais stebėjimo iki išmanesnės navigacijos - Elektronika.lt",
+          "publisher": "Elektronika.lt",
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPY3ctLXNNREJJTFRyck44d3d3eHJCcjBnVHkyTUhaOFJTMW8tSVNjSXZqRkJjVmMzbzRnM1dkRVFzdkZTa3RDNi0wRC1qMWNyNmRlWFJ6T21GWENpS2otUzg3MEYzTXhkTC1zcjZ1aXd6SGxkMVlPV0tvaV9EQ0ptSlZTNkJCNVhXQnkzbjFZSEpNcGYtV3VwaHBhOHBnY01jYzBVSlVKWlBxVWlyQ0pOQjVDWWVyemNTbC1jWVhxMHdnSmYwa0g0OFpFcWlrb3pscWxuUlNLalVENEhzR1RBUmthZXlSYW42Qmxn?oc=5",
+          "published": "Fri, 04 Dec 2026 05:06:00 GMT"
         },
         {
-          "title": "OLED ekranai, skirti iPad Air jis jau gaminamas. Apple jų dar nepatvirtino - Letem světem Applem",
-          "publisher": "Letem světem Applem",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOaFd6eTY5OXNCN21kZ0paVVV4a0Z5SzNBZElvUmZNUHhDRlFmYTA3VkFQR2ZTS1Y0Q3lpYkVMUWJkSUZEU2tkNnNtQWJEU0xyd3A1c3RKcGVTeXl2VjB2UU81TmE4UTZYZ0dVNWJnTmxUNEhPSnNYR0Jjc0dZak9zbXRWd1pGZzM4Zk5qQWpGQWt4bVl3V1p0d3BaR3Y3X3IzVGtKRG1fUzY5ckw1NjRTdXRrNjNVZjVLb0tRZ2xXQ04?oc=5",
-          "published": "Thu, 03 Dec 2026 12:05:56 GMT"
+          "title": "Vienas prieš 20. Nauja Ukrainos taktika sudrebino frontą (Foto) - Technologijos",
+          "publisher": "Technologijos",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTjU4cl9iZGNLYUxWSWs3ZHQwcGRPUVRCUXFXdGw2RUc0aDBodHdQRnZXajVRdlljcEFPNm0tbXpNZDNhNk0yXzBDY294cThvX0hBZ1dNYUFJNFdaZExMd0pWRmZoOFIzd1FaTUd1TEYwd0dJSnoxNHVCZXVFVFNmVUR4SmQyTzFyYzc0ZWRjdHlKOFRfcTduR3lyVTBJYTRkRlNFNHQ0X2R1bU15SU5KSkhrTjBsQnZl?oc=5",
+          "published": "Fri, 04 Dec 2026 08:16:50 GMT"
         },
         {
-          "title": "Ukrainos puolimas atsipirko: po „valymo“ – 12 tūkst. negyvų rusų - 15min.lt",
-          "publisher": "15min.lt",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTlU5QkNsRU5DakhBN09xS2twMExyR1lQdE9NbUtJMVRjUHVqYWJDUENrSURTdEJvZHpuM3NKTmFtVnZLNU41R0k0LWZ3OC1KTnQ1R0dkWWpLdGtnY3hHM0RZd2ZyM1FyNmFxcGNsMTNsMTJzZWVsTFRfd2l0Y29aZEFyS1JrX05HRjlMZFMxUmRlNzRMZ2NjeThUMWQta3BPRjExc0FqczN4d1pGWUhXSnNXM3ZUYjA?oc=5",
-          "published": "Wed, 02 Dec 2026 14:40:13 GMT"
+          "title": "Įvardyti dešimt Android telefonų, kuriais savininkai patenkinti labiausiai - Vakarų ekspresas",
+          "publisher": "Vakarų ekspresas",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxObjJvX2VrTlRyMVVOYVIyNy1ZaVE1MXdkOXZpU1Q5b08ydFAtVWNFVzVheVJMUkpRd3F4NDBYQWxPNzZGWXIwT3JqeTdib1MzeG5DR3duX0MyQVJNeVlSWUxoMWJZYWZLcC1jVUxxODZvODE3bzBwa3lCSkJFU0lqN2tMUVcxSVdCY05HNGsxM2JKUzNOeHdHaG96OVJrRkRWLVphZVZPTUN4YTNaQ3c?oc=5",
+          "published": "Fri, 04 Dec 2026 05:54:39 GMT"
         },
         {
-          "title": "Karas Ukrainoje. Ukrainos balistinė raketa „Sapsan“ jau išbandoma prieš realius taikinius - 15min.lt",
-          "publisher": "15min.lt",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE42VmV5VFNWbFRrWEJxYUgzYmx2RXBzRFd3dzBBX1g3NTlfUi03aVVZR2ZCa1dNRXZxeUZkN2FOa3Z1dDVNbFl3bms1OUdWbkViSFNsR2NTS08ycHRfN3VoSWZPTUhXM1pXcFNlYkZBdjdXU0ZQV3Qzam56YlN6UQ?oc=5",
-          "published": "Wed, 02 Dec 2026 04:58:37 GMT"
+          "title": "„Z-patriotas“ atima iš rusų viltis: „Krymo tilto sunaikinimas – tik pradžia“ - Technologijos",
+          "publisher": "Technologijos",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQamtqZFdpMWNKVFhXMkhBblVWQkgyelVINkpKS0xGS2twM1NuenNNYk1oTVRQVlQ2Wk56UWlYRVVyQVEzWDJpYWJaV3B3OEItbkhiQkdmdk1qeHF1ejdqeHNvdlJpTGIyWVI5LW9LMm5fQVduUTloOWQ2eGU2QV9WTU9XeWhLSGgzeEtqalpSakwyQUFWWjlvclgzeV92SkgzQUstQU1iV1RldkRlNTZMZUtRTThwYUduWmVPUDZfRDllUEtGcGc?oc=5",
+          "published": "Thu, 03 Dec 2026 19:19:27 GMT"
         },
         {
-          "title": "Automobilių restauravimo entuziastams – netikėta pramoga: senų automobilių medžioklė persikėlė į GTA 6 - tv3.lt",
-          "publisher": "tv3.lt",
-          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPSzlOZFptT2JkU2tWNTdrejhfMkcxOEx2Nkp6c0RnSUljb0ppUzVIaEp0bVY2V3d1WW5mVWxKWlQ1V2J1VWplNzhGbnFTb2RaQTk3a3pQMDBlQjllOEYzTWpMc1JadWRySzMxYzFZa0w5NThwNE56NmtqY29tZk1LUTk0U0Q2RTJlNXFyYTNkZ3E3Ulp3NmpON3VFSUd1eVMwWFNKQ2hSOUFWeXJIUWF0TVFGVjZ2c1hVUFZobXEyWkFoQVpGYlc3SHR5cTdCdVkyWUlzZ25tNHM0SEFGczNN?oc=5",
-          "published": "Thu, 03 Dec 2026 19:31:00 GMT"
+          "title": "DI technologija ir privatumas – sunkiai suderinami: ekspertai paaiškino, kodėl - Alfa.lt",
+          "publisher": "Alfa.lt",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQTnNyY2lILTZBTXFZSDRTY2Z4V1FxbmtGNHd4NDZQTmpCM01VY2kxQzNCZXFOUjAyY2xiWVJXQUgwRG9DTDlITG9ac250blNzeExwbE1hRXlwMnAxREtlWE9yTngxU1o4blhSZ09scmd0clNLU09MOVRiODBsT2VtWGZGUmpsWkltZW16ZndEem5TR0hWV21tQlpudFdacW5OQ1pFeVNoN1lLcWJaNTM5VXVQd0o3d0Nyc2oybUl3?oc=5",
+          "published": "Fri, 04 Dec 2026 06:46:00 GMT"
         }
       ]
     },
@@ -189,34 +189,34 @@
       "label": "Football (Global)",
       "items": [
         {
+          "title": "Premier League predictions: Tottenham vs Arsenal, Chelsea vs Liverpool and the rest of GW14 - The New York Times",
+          "publisher": "The New York Times",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQNDF0RU5sd1EwX1BkUkZhdF9YRU1zRC1kdzlRV1VoOE5wOVowOFRELTVmWUQ3NTlhaS1fUng2WDRIbDBGN3E0LWVuQmpMTDdHYmZZNUhUOHRUaTFjZHpGNHF2NDI1Y0Y4YUlCTk5ua0lkVGJ6YmNrcnA5RmFLZ3VzQ0ZmakZFeFluRks2YQ?oc=5",
+          "published": "Fri, 04 Dec 2026 09:09:38 GMT"
+        },
+        {
+          "title": "What Do 42 Football Stars Want From FIFA? Major Demand Puts Governing Body Under Pressure - Yahoo Sports",
+          "publisher": "Yahoo Sports",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVE5qWUdvYThVRW1nSHJTeDRJSGY1ZlI1U1lYcHlycFQ5TFlrWFp3OWR2bXZUXzAwdGZpSHY4VHp2ZDRYSU5KeVU1ZHRfMVViVW9EUHVEcVJ4QUpIXzg5SlJIeXZfUWRYRS1wOXJKZGJGaWNuUk9zdWlxNkVzQmxUMWhqaHJmU29fX3c4?oc=5",
+          "published": "Thu, 03 Dec 2026 19:03:05 GMT"
+        },
+        {
           "title": "Storied soccer players create new group seeking seats and votes at FIFA's top table - Newsday",
           "publisher": "Newsday",
           "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPU2ZMcEVBRzgxZnRMbmZYWnhRUGRXVHNOZzlpc3R0Mk5SSDJqeHJzZVk0bFNiVmo4Z3p3aVBrdDRCamJ4YnpGSEVwVjY5Wkh5blB2ZnhscUdqa2ZybXNxYTZPck1GMWtLYS1ObDBkVjRYd1RXejRDMmtMSFMtT0wzNXJKMDZVWWt5cklYTDM1ZkY2UQ?oc=5",
           "published": "Thu, 03 Dec 2026 15:51:37 GMT"
         },
         {
-          "title": "What Do 42 Football Stars Want From FIFA? Major Demand Puts Governing Body Under Pressure - Yahoo Sports",
-          "publisher": "Yahoo Sports",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVE5qWUdvYThVRW1nSHJTeDRJSGY1ZlI1U1lYcHlycFQ5TFlrWFp3OWR2bXZUXzAwdGZpSHY4VHp2ZDRYSU5KeVU1ZHRfMVViVW9EUHVEcVJ4QUpIXzg5SlJIeXZfUWRYRS1wOXJKZGJGaWNuUk9zdWlxNkVzQmxUMWhqaHJmU29fX3c4?oc=5",
-          "published": "Thu, 03 Dec 2026 15:59:48 GMT"
-        },
-        {
-          "title": "U.S. Soccer to Bring Fans Together at FIFA Women’s World Cup 2027™ Final Draw Viewing Party as USWNT’s Road to Brazil Begins - US Soccer",
-          "publisher": "US Soccer",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaDhoaEZ4VW92TlA4UGtwbGYzczhfZll2dDFLLWUya051c2YtSWJpSmpqejJiLUhaNTZTUXFyaDFBWnlfNF9FWVRXb3J6UjhiUS1OT3hBYXdUMEZLT3JkdHhWU2JHNnN6UWF6LVROanhrR3d5SGFoSm5RTkdPN0RGTUpKaEx0NWNXTXdXSTV4d2JxbUlvRDRndDg0c0xiZmo0TUc3bnJLb1kyOTEwdWc?oc=5",
-          "published": "Tue, 01 Dec 2026 17:02:48 GMT"
+          "title": "FIFA, AFC delegation arrives in Korea amid dispute over football reforms - Korea JoongAng Daily",
+          "publisher": "Korea JoongAng Daily",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPNnBFd1F3cTZuZm1PMTgtdWQ1SXhIQzFfRGpUXzViVXdMeVpSaVJxQTFXcVR0aTBPV0FHSnM5UWFaU3RYcmdCeEw4TUZOOTdObmI1Y29KaktwUzVPQnhZS2dpbktxMWZCUl9Eb2ZlUWx5cFdlVlU0RmRvbUEwMXVEd3dNbTBiMkM0djdRWVR1MWZ6SGxBMW9IWVhQRFR5TGxTTmFUUV93UWp6U2ZQUFRFMzQ4Wl94dzd0SHdvT2ZyNA?oc=5",
+          "published": "Fri, 04 Dec 2026 02:20:36 GMT"
         },
         {
           "title": "San Sebastian rejects FIFA’s demands, quits race for 2030 World Cup matches - Arab News",
           "publisher": "Arab News",
           "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOLUdsQmNIZUtBRlE3MFRBcDBPN0s3YnhHV1RIMExFMDBSeGxkRnhJbWtnV1lFYkV6VVVUd0gzOXNvVFpfTmtWNE55MjdjcXFhaTl0aGl6NnAzRHNlMmE4bnZ0Z0Rja0doY25BNlVXUXJGbmFaUmZEek1KckZ2SnFEYnN1cHdZdVpsWEhtTkdNQlZVNzRkZFNtQVBQMjdyZmhpWk9wbVBlNWIwUWc2Vnl1aWItLVd4dw?oc=5",
           "published": "Thu, 03 Dec 2026 16:42:36 GMT"
-        },
-        {
-          "title": "MLS rides World Cup wave as US and Canadian football betting surges - iGaming Business",
-          "publisher": "iGaming Business",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOVW5Mbk1LS0RlejNjQ1BrblRJcGdwUzZpSTYtWDB3d0NEd2ljbFg5RzJWT2h4d2MzdXBhWk9xcUpKeDBTQnpVNTRhU0E5cXkxOEhiMkdWTDRYRVVHMkhoZXlTME9UcWpFbXhDUlBVWDJaekduNVBheWZvNjBHV3BIU3R1TFVrVTE1R2JDU3VfMkREUzItX1ktT1VzOUJTc3lPcmwyOFdhVS1sb1R5NmZTZA?oc=5",
-          "published": "Thu, 03 Dec 2026 11:49:07 GMT"
         }
       ]
     },
@@ -225,34 +225,34 @@
       "label": "Entertainment (Global)",
       "items": [
         {
-          "title": "‘Dune 3’ First Reactions: Denis Villeneuve Delivers ‘Show-Stopping Spectacle’; Timothée Chalamet and Zendaya are ‘Oscar-Worthy’ While Robert Pattinson ‘Steals the Show’ - Variety",
-          "publisher": "Variety",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcElsZW1wbE9QU1JYX2wzNGZGamNFMTNjVzAycFJCbk4xOVJOZ3ZpWGhFdG5JRE1xTG9FZlFrRGNqb1ZIa1huYUJtZ1laYjBpUnhVdXJwWGxLa3lnb1ZSbUpleDVjWmRUejNpbzhyRGw1SmFJNmJ1LUJhbm83UXczRXB5b2szLUpRZFFCdDBhcVQ5N28zZU8ta09nZUpiUQ?oc=5",
-          "published": "Thu, 03 Dec 2026 06:03:00 GMT"
-        },
-        {
-          "title": "Cursed islands, Green Lanterns and a hockey romance: 12 TV shows from 2026 to watch - AP News",
-          "publisher": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNc1V4WTNqbldNU3FpZUo1Q2tEN1RBTll6d1lmU1VjSnlsR3A5TUwweDl5ZV9zODNnZWlNZ3BZUWR2aEJTZ2hfWFNmSHhDbEt6YjVNTHAxdGdEeDc4M3F6WTJmSUcxRlI0WC01cldhem5SbjllZVRJcWd6M0FDMFJDOUxqUnFUUkFY?oc=5",
-          "published": "Thu, 03 Dec 2026 15:35:00 GMT"
-        },
-        {
-          "title": "The 100 Best Songs of 2026 - Rolling Stone",
-          "publisher": "Rolling Stone",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNX3kxV1B6TFhGOUlYaUh3WXoycGF5YmhUamlrRm9LVXBCTzZRZ2dtVTM3eWhZUlFkam5HaU45SDdwckhIVUE0YmdkRkF1alZmN245RW16MWtaYzBCU1F5dm9YZHBYZnd0cjNSYVljM2RnWDJJVjg3TmFJei1PQnRGaFBtNA?oc=5",
-          "published": "Thu, 03 Dec 2026 14:00:04 GMT"
-        },
-        {
-          "title": "Taylor Swift Puts Her Diamonds on Display After Calling Out ‘Weird’ Travis Kelce Wedding Photos - Yahoo",
-          "publisher": "Yahoo",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNS3NQUHlOTWZtYy00a2hsSXkzckY4VnE5MTE1all6ZlVuY1lxTlAzM2kwQjhxT3VpdlE1MGlwaHZkbWlXZHdnUTl5QWc3WG1SUzdJXzdMQWhydGZnb0ltWFBwTnE0d0t3TG5sSTVzOFNhaERxNGxpUmNmTUt0bi0wM0g1VEVROVVYajFIUGh3QzdwWDhvd3NGZnBQeDh2TEdNSmc?oc=5",
-          "published": "Thu, 03 Dec 2026 17:14:18 GMT"
-        },
-        {
           "title": "TCM to Honor Michael Caine With Eight-Film Tribute (Exclusive) - The Hollywood Reporter",
           "publisher": "The Hollywood Reporter",
           "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNeVVZNkVsX2Nidk9aaHhGdms4eUhRaGhaOTE4eHlLVDBhekRjaFJZa0dzbzJxcURTeVBBZWIwbUdMaWRNX3lPcDcxekM2QnBCdnZoYngtWmdJSGpPUzlTYjBXSmZ3NmJuV0RGWF9RX0VNMjNSNE5fQ19TcXhwbF9zSEc1WmFmUWNSLWx2N29YOXVYcXc?oc=5",
           "published": "Thu, 03 Dec 2026 18:01:18 GMT"
+        },
+        {
+          "title": "Taylor Swift Scores Front Row Seat to Dakota Johnson, MGK’s Chiefs Date Night - E! News",
+          "publisher": "E! News",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcTNuRTEwWVdwWlp3YV9nNnVSTkhiaGZXV3RkNGdkNlBudEluam53R3lRMnp0UjlfN21fZmhsb2FNNUFQeXM4UmN2Nm1aRjNQYkJmWlEySE93RTA4LVh1UWN6UUNzUkpBNHJnRTZmWDRkVzJ1R1Q4Z0RJVGlvRXNVVjY3TEx5NjU5bWlrZXlpbXJnNURkRm1fNExuSTVqTHJaWVdTWDhBekZObUNL?oc=5",
+          "published": "Fri, 04 Dec 2026 02:33:00 GMT"
+        },
+        {
+          "title": "Horoscope for Friday, December 04, 2026 - Chicago Sun-Times",
+          "publisher": "Chicago Sun-Times",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQMVJQRFhBeDdvSWlOYzdIZTVMU1VJNkI5d3F4dTg1bVdZUGNaNVloRlZMMGhRenBlcEY1UWdfRUVyb0JTYURabjdYT1pVbTFnWFNoNmZaNUdFbFRjOUIxZEEyTk9BZEZCNkM0aUhaRnNEMjh1NjJwc0NZWG5xN2dRVE1YY2NwcGExbGZ0VHRBT1FYamlwbUE?oc=5",
+          "published": "Fri, 04 Dec 2026 06:01:00 GMT"
+        },
+        {
+          "title": "Nick Reiner plans to sue psychiatrist, alleging medical care led to parents' killing - NBC Los Angeles",
+          "publisher": "NBC Los Angeles",
+          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPcjJ6clY0ZzRDN0RFbFpYYlIwbE8yc1lNM0g0S2pxNXhQOG52VVN3ZTJQYmw4YlpXckJQWlhnWlJwMGw2bTRMMzZPSlBrSmk0bDFVTjhRSG9rWXpHOVFHSk1mTkVDa0NOdWg2LVVkRnVyenVRaEp5Y1VSeHhIZUtNcFN0b3N2QVh3ZVNVaTJiMDlPMFk4Z0J5X1Fzb2RLVGZ5N19WX0VpVTdXMk9sb1pwWGVpeGZXcUxQX29nUjF5aGV4N0RrMkFOOTM3S0JKNnZzdHE5a0djc3hTUnNvQUxuV3Y3dlo2WWU1TmfSAfIBQVVfeXFMTm4tamo1VXZWT25lWjdfdFNpX1ctdUJfQjM1N2V2UTRYZk9oTjZSQU5TSjZfYlRYejF0UUtZeTE1My1sX1dPRmdCd1N3Q1g1ZVBFNDZDYl9saEtCYU9mcENaeWlKZVhmRV9xOEZPUlNhRDVoZnhmREVDZTJhU2VxVHlocENWcUp6RkgxUnRFbzFSLXgxN0VPdmMyQllFbVl3b1JVNHhWb2ZxMG56dlZLYkF6NkZIV2RYR09JZHZCa1QzRHJGYWM3eVdiUlRIVTFpWlo0elk5dWhtU3RMNndGQl9DSWJBdWoyV1I3T0oxRW5DSnc?oc=5",
+          "published": "Thu, 03 Dec 2026 11:52:13 GMT"
+        },
+        {
+          "title": "Slayyyter: Worst Man in America review – 2026’s big breakout star transcends her trademark trash-pop - The Guardian",
+          "publisher": "The Guardian",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQ2VQSk9XMi1xM0dJaTRqdHh2ZkpGSE43b2hGWTNrcUJMUlduNFFEbkxVZlJLb0llR1lsYkphWTAxTjZPWFdMX3NqVWlRV3NIdEpGTzhqSzU2bnRPbTNlMnM4TFVEV0NDbHQ1UEtLcUR5QXlsSlBjTTQyMkhQbnhJSkpyOG1HNlN3Z3pr?oc=5",
+          "published": "Fri, 04 Dec 2026 00:18:00 GMT"
         }
       ]
     }
