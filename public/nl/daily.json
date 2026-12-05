@@ -1,47 +1,78 @@
 {
   "market": "NL",
-  "generatedAt": "2026-12-04T10:55:31.695567Z",
-  "validForDate": "2026-12-04",
+  "generatedAt": "2026-12-05T03:20:14.345968Z",
+  "validForDate": "2026-12-05",
   "source": "Google News RSS",
   "topics": [
     {
       "id": "local_national",
       "label": "Local & National News",
-      "items": []
+      "items": [
+        {
+          "title": "Opinie: Geschiedenisonderwijs is geen morele meetlat voor het verleden - de Volkskrant",
+          "publisher": "de Volkskrant",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNQnE2cWxJVTVpdi1uY3dfZEo1LTVWc1dYUWNNeG1sbW1lcDlLS2M3TEt5Ymx6a3BMYTdpR1I1RlV3T25YdHRKSzRJV3VmMDU0Zm1iTm0ycXgyQmlyOVNCWTNsd2daUE1NN1pIbmhtU003LWFJTHcwb1pRdFNJQ0N2V0pBUlc4Ym1ZVXp5U1ZfazRySWtzQUZySEhWbFZLbS1ubTllWkN5ZGxWZlNyaXUwZHVQVVpjdVRQLTdfOA?oc=5",
+          "published": "Fri, 04 Dec 2026 13:00:10 GMT"
+        },
+        {
+          "title": "'Mattie van mij is dood': politie zoekt nog zeker twee verdachten Overasselt - NOS",
+          "publisher": "NOS",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMGhMa1Y1RjdVQWp0eUFUV01ZYUlZYVNPTWszTEpfOGF4Sk9qcm9KUkFzbEgwSUdSQVF3dFdtaTlDd1VpQVlnRHlYS0tOWExKUzI2WjJrUDZYdnRNM0JKMGhHMzBXSWNxRGtITlJuOUpXdm9UczFsTjBGLVNqT2IyZU9VSko1NDYxU2k3NXZmN3paX1BmZkx4ZjJzaV9aVGNhLXkxWHloSQ?oc=5",
+          "published": "Fri, 04 Dec 2026 15:16:13 GMT"
+        },
+        {
+          "title": "Verdachten spoorsabotage Prinsjesdag zouden soevereinen zijn: beweging groeit, ook in Noord-Nederland - RTV Drenthe",
+          "publisher": "RTV Drenthe",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNUjdFa1FPMTk1bVY0d2RiaEUwRmowN2VLbm8wdDc1VlNDMTZGVXQ0d01iWUI0WXRfQ0tSMGFtQmVreVhNMzlhUTA1MWdSVGY3aDJDeTk0d194N2JRMXVESkdWeWxRcnJVNFltWjRCX1RycEx6WW11N28yeDdjUF96blRtSUtIaV94WVlvOWk5Ym5kTFdQd21NclRvbENYU1N1Y0FUMG15RkczY1B3XzljWWNuZVQ4VU5vdXN4eFlvM0Q5VEhJeW1LYWpoSWNEY0IzRDdGZVBqeFY?oc=5",
+          "published": "Fri, 04 Dec 2026 19:01:43 GMT"
+        },
+        {
+          "title": "‘Heel wat landen van het Strafhof hebben moeite met de vervolging van Netanyahu’ - NRC - Nieuws, achtergronden en onderzoeksjournalistiek",
+          "publisher": "NRC - Nieuws, achtergronden en onderzoeksjournalistiek",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNzd6QVBydi1qLUhuejEtUEtQOE50Z0JsTExsNXFoT3k1cDU4WlZZcURidk1oUlpmbmJoa0JyelhwX05mMEotdXJrOGl6QWlTSThFcEk3eXRHWUpfU3VpWTBOVXdDWUdsUG84LUFmd3BTb2p5YUEtWm1Td1FYUmhaUE5sS1FNbXJjRlJQWUZycmxsT24zWVo1ajBWWHIwNkVMclNXMnlYYloxc19YekZCUmx1S3U0dHp3azlkVHp3Q25Kdw?oc=5",
+          "published": "Fri, 04 Dec 2026 18:10:00 GMT"
+        },
+        {
+          "title": "Familie Jan G. wil terug naar huis waar schietpartij plaatsvond en spant zaak aan - NU",
+          "publisher": "NU",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTEVBUF9pQ2dfa0JRbG9JMV9JTWpvNXJXWm1zd1U4NlhpOTJXSGpnY3J6UlhFOXRGXzVGNlgtQnF1VGxiUU9CSVBzWEFFdHBaUGtpR0RKUTQxS1NHN28yWXdaaDVfbVY5TUdNOElKQlJnQnV0c19BamJCbW0tODJTYUNmQlhJTFc1cDh0UmJZZXhKRVdYaXRrNGtMVHA4M1ZPcWtvWlB2S0FocTBScmZLLUtxbW91ODNlUnhz?oc=5",
+          "published": "Fri, 04 Dec 2026 19:58:00 GMT"
+        }
+      ]
     },
     {
       "id": "world",
       "label": "World News",
       "items": [
         {
-          "title": "Vijf doden bij incident in Russisch nucleair onderzoekscentrum - NOS",
+          "title": "Piloot gered na crash F-16 bij Straat van Hormuz, toestel mogelijk neergehaald - NOS",
           "publisher": "NOS",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQOVN0S0lraF9HckUycF85M2NkV3J5YjlheXRxYUpXclk1a2tzTjVJWEw5MmtjZlFsV0FwWXBkQkRoU084MEZWbDc4MV9DVzhJUVJPbTRVWjVRUkFTNHFaVERtdmJvQTltZTNkWTZkRzJiSnA2VzJJck5ib0R2aTFZWVlOM3JNX2x3b2Y2aU5vbXctaE1hdmRuWg?oc=5",
-          "published": "Fri, 04 Dec 2026 09:41:39 GMT"
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOdEJpSzBCNk9nRGxqcEt6OXlZazRnSW9tRUI4ZVE4RktwS2RpM2dJcVpoU3d2c0lnS1F6b1BhY1lJM2t4LTZXTFlmRC1GNnIxZmxseFgzYUJTdmhiM0c4OG1RTmE2dGE3bWZTalNDZHNVUFNvdWNKa0JTYTFjdlU4a2dHM2s4Y2x4aS14cmpkazZ4bmhES21Vc1VDZVJ6a2lOUFo5VzYxeHNLVnFZ?oc=5",
+          "published": "Sat, 05 Dec 2026 01:02:22 GMT"
         },
         {
-          "title": "LIVE | Gadi Eisenkot hard op weg om Israëlische regering te vormen ten koste van Netanyahu - De Telegraaf",
-          "publisher": "De Telegraaf",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNeVVNakZKbThfZXpfZ3M1V3ltUFNHbFNVN2xnaXdZUi1UYUxZZ0w5TjRmSkk0QTAweXlobFdlQkwwWXl5N0xMc1pJcGtrS0ZRYUFXc1RkN09rSkZOZlMwYk8wcXJjVHRTOE5ZRzdwX3JuQ2MzR0pwRS05WGxzNHpuY3JJY3RwaW9LLTctQjFuS3ZvWjNXVjhuQ0RicW05SDV3amo5NllDRVB1SEdJc0NpUXU2cVdIZGxHZFd6ai15Qkt2REc2QXU2aEtxaVRxSTdKRW15XzJB?oc=5",
-          "published": "Fri, 04 Dec 2026 10:49:07 GMT"
-        },
-        {
-          "title": "Recordinvestering Trump bij midterms, maar Democraten boeken historische zege - NU",
-          "publisher": "NU",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSEFNZV9tbmFwOFBJZ291dVJsa0VleTVLakFnYzlfUGhRaGQ4aHZnSkVROUNoQlp3QWgyVlNkZG1icXF0dnM0WVE0MDlsalExSWVVZVFwMkhSNmNtWkstMmhhbV9jZnhzY1B6cFpZd2JqYjRtSkxVVm82Sld1SG52LWd2SmpMTWk4TFV4OEtMaUJFU0xwaDNGbFdPRHNBWHpmajl5OVZJQWRMN1lMdmNxY2htbUtlNWtKUm1XclVNVEY?oc=5",
-          "published": "Fri, 04 Dec 2026 09:43:40 GMT"
-        },
-        {
-          "title": "Naar Spanje uitgeweken oud-presidentskandidaat Edmundo González terug in Venezuela - AD.nl",
+          "title": "Executie van massamoordenaar Nidal Hasan gaat toch door, ondanks laatste verzoek om deze tegen te houden - AD.nl",
           "publisher": "AD.nl",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVUc0YTEtTU44VDhIX0FUS21PVzFNc2JqWllVZktNWXdzTlNEWG16UVBBMW9LZVVSN3k3S0NHb2VBaUFqUS1Kc2VlM2tBMWlKNXljNGg0OXo5N1ZGcnN1X1hWSjdZUXEzRC1mM2h6amxKMDJCY0xXeXQ1V0NreUJySnE1U01YYWUzb1RkZWU2cXNTNlZEVEs2d3RPMWhZODlNajdoR3JoUUV1aFU2Nzk3RVBXS3dhOVMtTkI1VE9R?oc=5",
-          "published": "Fri, 04 Dec 2026 03:49:00 GMT"
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQWmIyVEZXdVM1V212ZlBmVWp0VzFwZ1o4WGZnX3JxLU9UeWNkOE45eGJZWmhrWHFZX2VfdjhLR0dyb045ZFlzMUtCeHRaTW54OEVDMFh3X3dfb2Vjb1h5aVhjanhraXF1OTBBZzZSMXI0YlFacFVtb2tWWEhwMzNKLW5fS0dMNXhzc1BKZ194b1VDV3A0S0Z2c2w5NFJLRVNwc25mR3BoQm9aYVVSUEplb0pfRGFlWnNMVV9jdUNzOE9veEFZQ3lMUGNtNWJnZjN0cGNEalIwVXBCdw?oc=5",
+          "published": "Fri, 04 Dec 2026 20:10:00 GMT"
         },
         {
-          "title": "Rusland raakt opnieuw ambassade in Kyiv: experts zien patroon en waarschuwen voor verdere escalatie - de Volkskrant",
-          "publisher": "de Volkskrant",
-          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQd0JxMFFHa0FwZGRMbVRvdFdveUlUUEFfckYzSmd3ZGpjMU4xdHl6UVQtMFJTNG05Z05fd2hIWmZmN2kzeUdqOVpqSXJMTldKSGRxMjVrNDZZeU1ZQzlNWFR2QW1JdFd1ajdrNHBQeEppTEJHVWZ4dVZZMzBKaGhBcGJ6R3lqYS1tdkJkTi1lRl80eHhFZXRrY2czc1kyNkRBR0Z6Yy1DZEtvTXhEc0NiYXE5b3ktZlF5eFQ2bEhCME1tSEd5OGNLeWpNTk5SRXh5RGp0eXNPTzJfdk9QOUE?oc=5",
-          "published": "Thu, 03 Dec 2026 19:01:00 GMT"
+          "title": "Gigantische ruwe diamant uit Botswana gaat voor veiling op wereldtournee - NU",
+          "publisher": "NU",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVVVhemdBSXk5WmhIc0JzdjFfZ1NtMFZUeEhLVkMtRFR2N3pQR1l5OEJYZmR1TXJPU2ZTdVlfRTBRQnRwaFVWRlRyQVJJRzc2ZkxzUVl0OExrWG9BdWh3WGtXTHNpMUNuSTVjUVVLTjlsdVNwYUttZ0tIbWlGUjVDNDMtOFlXMzZJdS14QWNaTFRMcElDWTZ1cnNPeWxNdF8wYzMwc0xRUWdDZWFsaVF6dzhiUEE?oc=5",
+          "published": "Fri, 04 Dec 2026 19:23:39 GMT"
+        },
+        {
+          "title": "Rusland woedend om nooit gevoerd gesprek tussen Macron en Burnham - NRC - Nieuws, achtergronden en onderzoeksjournalistiek",
+          "publisher": "NRC - Nieuws, achtergronden en onderzoeksjournalistiek",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNRzBOS2NSeUJNb09yWDNTZlV2cUljWmR1R0NHNlU0V3V3Rld5X3pPTGZjdFc5c291U25tOTdKMk5DYWVZcGkyWVdyVjVpS3dHOUhMbENEdEEweDFHUFl4cEIyS0lJNTNfcm96Ny1Tdy1Sd1NXTTNlTlVKbEdSc2JOMzl3dWdkc3NtOGtnbEJkRmZEMDltVS1NRlJaN0x6dkNkaHBVRkhyd1pKSm5lS0dIeQ?oc=5",
+          "published": "Fri, 04 Dec 2026 11:18:59 GMT"
+        },
+        {
+          "title": "Poetin houdt Kyiv in een wurggreep: met aanvallen overdag probeert Rusland de stad murw te beuken - AD.nl",
+          "publisher": "AD.nl",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOLTlhcnhSaDBLM1FkNkhJQzYxbS1QSGQwbFBmMUV3cUFnRVZ4ZnF3OFd5SG1LUzVWYzNGY1JBSmZiWTU0dk9ybzVZcXV0UFF3WEpyTHRYWFRZWTB5b21leUFNbXQzOXhYbGJNenoyT1UwanhxcXRJNEUwajFMcFE5bjFvWDM4UnhYVXhnZzh3eTlNbl8tTV95bXVLNFdBS1VwZDYtVWpoQ2VqZEJPYnJNOTkwemlPVEY0ekIzMnlTQmxQVERJdlVLeFUyUkVrZDFo?oc=5",
+          "published": "Fri, 04 Dec 2026 18:00:00 GMT"
         }
       ]
     },
@@ -50,34 +81,34 @@
       "label": "Business & Economy",
       "items": [
         {
-          "title": "Huishoudens op warmtenet zijn volgend jaar honderden euro's meer kwijt - NU",
-          "publisher": "NU",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZTNyUFBDUFQ0NnIwa0NfcFJmUHc5OTJqbEhDeWJvMzRwNlltemxSNFdONXhKcF9oeW1mc3BybG1iX2taeUR1Z3QyMWtLVTNLRXd5eXIxVE5SWFh3b081bTlGd2lsNEhhNjNVYVVpMEdTT1FKMVpXOHBfS0VBNmRlVXpqaUJFWnh3SFZFMW50MHI3MzJzY2ZIemR4Slpyc3dxQ1pROVlIeG42ZXRPWlE?oc=5",
-          "published": "Fri, 04 Dec 2026 08:13:03 GMT"
+          "title": "Bruna in zwaar weer: rechter grijpt in bij Audax-aandeelhouders - De Telegraaf",
+          "publisher": "De Telegraaf",
+          "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPbEQyYkttdTV1ZVRkcFVMSmZpWm1vdEhsQld2Z0thUW5fZUNfdzR3eHJiNV9EODFYeWFvSGkyYjF2VFozbnYxRkF3TVFnc0w4RTZVVXBYcS1USndOb2tsSktTb0FqYkpNRDljdTJlR2dyR2dNUWJFTDhWMlFVT0tnVUxPY0cyQU5DcW9yRzVXUnJEUnVVaFVVeEphTXdnSzNnNUtURmd6RmJvTUtqbF9FVnVtRnh4R0UzeDhHZ0JsTm5VTDJ2aTdqaEppcGhtWTdWa09YUkZHY1Q2ZUswLTVJQjB2RVoxUlJab2laaHFNQnNwTWhxV3pSS1hUUVk?oc=5",
+          "published": "Sat, 05 Dec 2026 02:51:00 GMT"
+        },
+        {
+          "title": "Nvidia-topman Jensen Huang gefileerd door senatoren, onderzoek breidt zich uit naar regering-Trump - ed.nl",
+          "publisher": "ed.nl",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNeF92VUhpbHhIUTI1WWYxSHRLd21DMWxtUTdpR1l5VTBXUGhtY3FUcmJUT1FUYk40Z2hNTHE2Q2FQMGQxZ2h6WXN0ZEdIcjlmeDRqQjJiR0EwNEpINzBWNFR0T3ZnTXdFa3plRy1MRnRISWVVNkNpY1p5RUxuVjJnaHNHTHJ4bXlPSHVlVERnNFB4ZzZSZE1XTzFzOVAxek9UX2NDOTYteDEzQ192RWt6a1hSeDRFUnRNOHBWdU9YYkQwcTFhYUNLcEhuVDNBRHpNWGc?oc=5",
+          "published": "Fri, 04 Dec 2026 17:00:00 GMT"
+        },
+        {
+          "title": "Klanten opgeroepen om Apple EarPods terug te brengen naar MediaMarkt vanwege ‘zorgen over authenticiteit’ - De Gelderlander",
+          "publisher": "De Gelderlander",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPWWpqN2ZBOERnUTUtNDNBLVJHV3dsbHpUd1IyVmpLMlVBd1FFVjZGMHRFSmJFX0dvbC1fTnNaZEV6NGdfQVFEcWF4NzlWUjNHYjI2T0cyYmQ4Qm8wU2VfX3g3OXNuRDBMRnRZRGlKV1J1NzIwUHhzbk1uMVNteHI1UldCbEtRV1lfdFFkSkMtRkcwNkdYTVJ5NkJWZ1RmUUlHOGRBZEpvN1czX3p4Y3hmWUgyVDJDa3RQSkZMbUluX2FLVkVOeUwydlFqU045RFUyb3g0WFZmaFkwYkEzRUtpbkxOZlpndjQ?oc=5",
+          "published": "Fri, 04 Dec 2026 15:04:00 GMT"
+        },
+        {
+          "title": "Aansluiting warmtenet pakt duur uit, ook voor sociale huurder Jan Christiaan: 'Voel me voorgelogen' - EenVandaag",
+          "publisher": "EenVandaag",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOU1dfSnRiT05IOTJzOE1xSkZzY3RqX0FBYmdaVmlMdXFCUk5odmM3b2pMbXBPaHI1RC1SaExib2RiM3VnMDVoMUQ2VnlLckpraU5BSkJzNktucFVJVkRVNnpPS190YW5KUDFNVXZlU3pMVG8tR3dZTUdtSDlOaHFUbFBTT0FHZXJUOGFvS2Q5Q1VfZmsyVjJRaHZnc1lhbVA4QU43bzJheXN3WDFqb3hsem9sWWpQVEJudHgwNndPdXMybkNDNHNHdG9URzIxanFzbnZJTVJETEtycm8?oc=5",
+          "published": "Fri, 04 Dec 2026 18:09:54 GMT"
         },
         {
           "title": "Bitcoin dendert verder omlaag tot net boven 50.000 dollar: grote zorgen over beveiliging van digitale munt - De Telegraaf",
           "publisher": "De Telegraaf",
           "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxORXY2M1Y2ZGFZa3JFVGo0d1lRX0NTWE1Yak9GUGpySHFVT2gyREVQX0dDQmV4a29aR2lVcTVjVGpoR3AyT01tYTAxMmI1dWN4elB0S0dnRl9KQUh4R0s3YmdvdlduOTNtaFJINDhXZmZ5VDZaS3U2QW52V2V1aUNmVXdkTXRINFhPcGE0SEpQUURlR2h3TVR2Xy0tZ0VDVm84ZHlyTGhkZ3BtM3JVYnE1S0V1OGhhY0NCM1lLUGdGeUVfMlVMVVdRcTlIODJOTVpudVBnNktmOXQ5M3N2Zl84ZC1zZkI0RngtUTE4UQ?oc=5",
-          "published": "Fri, 04 Dec 2026 09:02:14 GMT"
-        },
-        {
-          "title": "Zzp’ers krijgen minder en kortere opdrachten door naleving wet DBA - AD.nl",
-          "publisher": "AD.nl",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWmhkc04xOTI1bFNrVnkySFBtdGZ4NWdzTURWMlJncEFHUzk4YVFicno2NkpPRFdOQ0tiUEQ3NThnYVBVay11QmpZU3lTWndBVzU2SHJDTFljQ1o1MFN5OFRwZ0ZNbVJmNnJ6eDVzN1BXS0N0UHV1WlRNelYzaU9IOVRnTGkxc3h0d1QwS1Nib3JDLU9FOGpXaEJzU2VTclR1aDQ5VA?oc=5",
-          "published": "Fri, 04 Dec 2026 06:54:00 GMT"
-        },
-        {
-          "title": "Zelfs Trump kan Jensen Huang in de Senaat niet behoeden voor een bloedbad: ‘Ik geloof geen woord van wat u zegt’ - de Volkskrant",
-          "publisher": "de Volkskrant",
-          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOTVd1aVpSajlLc2kxblZVb1hJWldRT3BKRDFMOC1QeGNLbHhKYjkydzR4dUNCWWRHTHF3RW1kUHFya29xRHhWWjZyWW5aZktnTXBRTzEtZTI2U0ZCcWxCdW9rV2piWGpoZ3BaOWFWZnVjLS1vRTA1UWpsVXNQbG1oQnp6aG16TmxiRDdQRUV2OFZVZ2hsWEk0MWxwRkdlbnVHVnExYm5UbXFPZ1JQRTV1cjA3UUU2bXBBbUd6YkhWTWx3S3ZlOUpwVWJsTjNRejBrSU85eFBITjZQd1hJU184YXpnRkM0d2x2ZU5QMQ?oc=5",
-          "published": "Fri, 04 Dec 2026 04:19:00 GMT"
-        },
-        {
-          "title": "Mona Keijzer richt eigen partij op, ‘dit is haar route terug naar de Tweede Kamer’ - bnr.nl",
-          "publisher": "bnr.nl",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOZGQzQ2pZaHBJSGxha2NUMmZEdTM4NVRMLVFVTUtPTnczNTZLT1RxaGgtQnl3aU1ZdlBUMkcyb1VVVm94RUN5MUxWRC1KdWc4QTh6S2twVFJJS0NYUlRlSHhlUC1qQkxHUmpCdUlfWjRlcFppVC1FWnBpUjBZRXZ4ZWVacmhRTTFpN0pjUXJVUlo3Q0NZU0hRVnI5eWduenNzbjVzOGs1NjNiYXdKX1dtdXJHVmgtV1I4V2hWN0pzMkFmRWlUbnlwVlp3?oc=5",
-          "published": "Thu, 03 Dec 2026 19:01:41 GMT"
+          "published": "Sat, 05 Dec 2026 01:50:00 GMT"
         }
       ]
     },
@@ -86,34 +117,34 @@
       "label": "Sport",
       "items": [
         {
-          "title": "RKAV Volendam schakelt Roda via penalty's uit beker door provocerende keeper - NU",
-          "publisher": "NU",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNczc5TGFtQzFrZ3FINlNYYXFDbzB6aVZuUG95ZWhQODdWb0FmbUc4d0RDTmNnRW84UllSN3N0eUZZV3RwNnhJXy1kUlNKdV9OeVpwV0VfTmdsUHpnRkJ1MXJuSjhLRVppY2lneFVWdVAxU3FxR2liU2VyTktycnNzdkM4bXNDaENOd2FsQkhqOTdpSENJMkxTUnpVbWgwdW1VNi04OWhpZk41cmlLVjBpc2ctRlI?oc=5",
-          "published": "Fri, 04 Dec 2026 05:36:07 GMT"
-        },
-        {
-          "title": "LIVE Formule 1 | Max Verstappen begint uitstekend aan eerste vrije training in Abu Dhabi ondanks problemen met zijn stuur - AD.nl",
-          "publisher": "AD.nl",
-          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPajZVNmMxQU5ST0FvLV9ycHY2YmFwOF9pQncwM2tpYnFkdFpLX0h3bVhlblI4akx6U0cyLUtOaDZxdzBmY0QwVU9vUWZyVk1mMUVkTG5pd2NnWVlKTkNJdW5PdzZ5Y25rWEl2cTgwQnZCcERlb2lSTXJ5Q19DWVM0WUJtY3l5LW84VGRMN2JiYzUtazNCQzdaRklzZVF0cDZhNFNZVEQyLTRtY25hSy1SN2tsVHFqU1JwOFdnTUNDZ1Y3eUljaW1GQjdCZVZxaW1WTTNVanoxVU41Yy1wdVFsNTF6cDJHOTBzTmJGNkRn?oc=5",
-          "published": "Fri, 04 Dec 2026 09:30:00 GMT"
-        },
-        {
-          "title": "Ajax ’in shock’ door zware blessure Owen Wijndal: ’Dit doet veel met ons’ - De Telegraaf",
+          "title": "LIVE Eredivisie: FC Groningen weet ook bij Telstar niet te winnen, kraker op Sinterklaasavond - De Telegraaf",
           "publisher": "De Telegraaf",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPVXhZcFk2dEN4ckxNcTVmYktwbVM0d3BwZ1FXMG04WG0xeFZDdkg3c3lIUm9zTktvY0Z2cXliYzRyd2lkVnlQNUNwblR4djgzdUd0cmx3cklMWHktSXk1SVh6WDhiLXZwUUkyZGJ1MHphVEdlRU9hbnREdzg5RnpzUDNXVE04cEhhUnBGMUlPbTZWV3hsemVZaDRGMGliZFduLXREc0Y1VUcwYTJCMXo1RGhxOEdqLXdGZzRiSk9Ucw?oc=5",
-          "published": "Fri, 04 Dec 2026 10:32:49 GMT"
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNYzRDa0dUU3lubHVYc21zRWJjcUFreWh1X1RQNXRPejVtakxpdEVrRy1vaTkxLU51aTFTekdTYlJOR0JCV2tnYWRBdHNRVUdlT25BblFnYW1idWdGWW5QTi1IMzk0Y0tHZUZFdnBwdlJzSWMxSlJfbXE0VDdOQTN0QU1jalRzSkpIaFJlZW1FNXBwMmU4RmxDb25BUHQtbFdNTXBEYW5weGdNUUJ2bmNUNVFhNUN1TGlZbFdSUGVVTGZocHBzSnJpaWJydEhGckVUVVJISno0VTVoWFpIcVE?oc=5",
+          "published": "Sat, 05 Dec 2026 01:49:54 GMT"
         },
         {
-          "title": "Dit is het programma voor de World Cup schaatsen in Heerenveen - De Telegraaf",
+          "title": "PSV kan opnieuw miljoenen verdienen aan aanvaller: topclubs azen - PSVFans",
+          "publisher": "PSVFans",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVWFQWjNORlBfS2pPaEV2NmE2RnliMHRtbTk0ZERFcXVVbHFMTWQtck1BY1ppUkhQY1RsYjRZNm1VNFZ1OUZWblZUT2d5RGxFTWk5Ry00TUw2Tm9HcFFBWjdZYmp3V1J5bXpTQWZCNGNTLW1aUmttVHd1X1cyaVQxbjJDaDVqeDk1Z2NKTWZSZFg?oc=5",
+          "published": "Fri, 04 Dec 2026 09:46:00 GMT"
+        },
+        {
+          "title": "LIVE schaatsen | Isabel Grevelt verrast bij wereldbeker in Heerenveen op de 1000 meter, Angel Daleman grijpt naast goud - De Telegraaf",
           "publisher": "De Telegraaf",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOdUNrcVEyUFNEand2akxaTDlOaHRqbDdqTGRMUjkxX05HVmJVanJCbi1VUWt0NFNzTEEwX1VZVzNILW03Skd3a3lubWlPLVlTNmpBSnJvQ3R5VU9ESXBuaEdwdWt1VzB1eG5SYzBpNmh1akN0alpYYS1DaWdRYTdRSnJ4alFZaTBBYkZRNERQRjl4Y2NHMEF2M3dBbUJtbGppMHNtMG5KdWFLa1ZNUVowS3BaQjlCOFRZUmc?oc=5",
-          "published": "Fri, 04 Dec 2026 10:24:00 GMT"
+          "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQLXQwbUpxNkZrYW44NVVJMDAzajRfNWZXNnpPWXQ0eS1fbVhESjN5YzJINmkzMXQzREFOeXFYZmg0UWtzMjA3dkxGLTA4TjMxQU9zN25GODJtT2RZV0Z6aHBLTndVQ0JHRW8xb1ZGblhpeGJYY0k0TmhoYzRoMEZ0ZWVVVmw5VjVlRmd5bzNzNVFNa2ZaR2ZjQUZsWmotWEc1RVVNaW5JYmFUNU1DRVpoVFlyRlEwdi1fR1F6YU9OS2lTUHhhRzBtTmx3Z1VzcXA4NDhBSTNNYW5DSHNGODhJNmp6SFdUa3Vxc2lnWVpOenAxNno0UUYyQWx2dFhQTDVfOVE?oc=5",
+          "published": "Sat, 05 Dec 2026 02:44:06 GMT"
         },
         {
-          "title": "FC Den Bosch geeft met 1100 uitfans alles tegen Ajax, maar kan niet stunten - Omroep Brabant",
-          "publisher": "Omroep Brabant",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNRjdKWmZMMU9fZFpTYk1fVTFnNllpSV9VN3FDYmgwMTVxMzZYc1VTVmlzalJqaUtzT1FSVXczUWdrOTIzVkktbFhLTlZ1RlFENXhTUFYtMkc3WEVDWEhfbFgxVjlvQ3ZDeVBNRjcyOXFwTW80V0J0OGY5Vlk2Q2ItNFNZbk8tMHVBWnlCMUNweFNWeUJraFhia2RpbWV4VFBJLW15bmFyTUdvYnU5UkExcFEwbHYyc3dialE?oc=5",
-          "published": "Fri, 04 Dec 2026 08:07:29 GMT"
+          "title": "Mika Godts laat zich gelden bij nieuwe kans in basis Paris Saint-Germain - Voetbalzone",
+          "publisher": "Voetbalzone",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQRHFfN0xhQ1k2R2pBLUlOSlJLRVhUb3h5dW96X1hPQXN0Ykc3MG90RTZES1J0U1prNlpFMlYyaldXSzNZczRmVFUwQzJvWkVhTUhXX05ZY3Y3NzliV0ZpdEZHOERDOEkwbzVjY2VpU0pEZEFrelBPMnljWUtOSFNTUUFmOWRHWEVyQ0tzSDg2eTM0akdEZjVySG9ITzhDbnZTZUZHbF9IRmNLSnBFZGQ1VmdaYl9pcWNXMHMxblpRLWxPSmxS?oc=5",
+          "published": "Fri, 04 Dec 2026 21:40:46 GMT"
+        },
+        {
+          "title": "Olise zet Paderborn terug op aarde: Bayern voorlopig nieuwe koploper - NOS",
+          "publisher": "NOS",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPa25ScEwySlJoT05BOEQ2QXRrNXlIQ1haS3U1Y2VZQnlfSUtsS0prQXBNcW1VXzY4RzBGN0dFUXVvSGlTVXdESjBQTW01eHJQWWh1ank2M2oxcEFCLVVBQnFUNE9qTTdrVFA5RW5SWkZzdUE0Wm5Fc2Jjd2ZyWjhVM2FON1E2eFlES3RjeEdCOUxxdDFGUnFUSmZ6MkIwV1k?oc=5",
+          "published": "Fri, 04 Dec 2026 21:51:40 GMT"
         }
       ]
     },
@@ -122,34 +153,34 @@
       "label": "Science & Technology",
       "items": [
         {
-          "title": "Bitcoin bezig met duikvlucht na waarschuwing voor AI - NU",
+          "title": "MediaMarkt roept Apple-oordopjes terug omdat ze mogelijk nep zijn - NU",
           "publisher": "NU",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVzFLZWFlZzJsdWc1Vk5uS3lxY1ZrZkZjclE5X2ktTkZGaHdzQkJFYU84Z0pGcS1teE9hU21PbVctWW0tSG1lTW84WHFteDJONTZxLUV6Tk9EZjNBYWFQT19BOTdFaTQwUTVnMnJ6YmxaQWlFdTVLa1dMYUlBTXRvWmxobWdYdVBmaFR0Ym0zTTdVZDV5V3BJ?oc=5",
-          "published": "Thu, 03 Dec 2026 12:47:21 GMT"
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOcUZ5cjUxU09ieXI0bC1JV3NSWW1kWHRZeERvOHNYekJ4cjIxTEx5WDZDQnhjS0gxT09yQWdHXzBFaEhVcEtvUWM1VFNzbUFZbkN6OTZOZ3hEc1VfRjZMbVFVaGFTWWRrVDBPeFRKZ0o0TTdXSWJ6TUc0T3FrUnBsX1VNWU91UHJmNnZkRVJOeWhOUlN5SE55Sl9SS0xrdFdRTTh2UzNwQ2o?oc=5",
+          "published": "Fri, 04 Dec 2026 15:43:52 GMT"
         },
         {
-          "title": "Senaat fileert 'naïeve' NVIDIA-topman in hoorzitting: 'Denkt u dat Elvis nog leeft?' - NU",
-          "publisher": "NU",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQdWkxemZjTmhPZXlrYkJPcmFjUGhMTGFzak5aVUw4RXZxUXBEUlAteEt6OGZ2aEwxNmNpN0JfVnlrUGQtM0ItWDk4RGQ4UXRTMlMtY3J2NFloS19pWF9TQ1J2M2U3YW1CTTMyaWVhY05kRk9ESDJCQlJaWlh6QUNKZDdWdEQ3TnUtTXRFR1ZPb0pqVV9EdE5ibk1JODNkUFdOT1FsMEY4WjVGbjBBX08xdVlndkh0Q0ZDREE?oc=5",
-          "published": "Thu, 03 Dec 2026 17:57:00 GMT"
-        },
-        {
-          "title": "Dringende oproep om computersystemen beter te beveiligen: 'Negeer dit niet' - NU",
-          "publisher": "NU",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObVBmOGFiNVBLMGFjLVlWaWpQNVM0ZVVsLUZHelBMS0QwVFhxaTRhQTd0cTNZeXlVR1h0WGZ0NUtyOXR0VnhaUVRobGpYOUptakZfd2RfX2M2TWI0UmFreFZwU3ppRlB4WGNTdndxX2VLeEtjc1M2N0Z5M3hLSVNITGxtdUcxUjUxa3BsVVBQalF4UzBOeERGNXpLOGxmWkxFeHc0VlFsQV8zamls?oc=5",
-          "published": "Thu, 03 Dec 2026 15:29:25 GMT"
+          "title": "Hoe lui mag je zijn met Sinterklaas? AI-gedichten en kant-en-klare surprises volgens de meeste mensen 'not done' - EenVandaag",
+          "publisher": "EenVandaag",
+          "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQc2NvQ3VIMjYzWWcwX2tJMy10dE9iM0pmYVEtLWprMFUwZXdIUUpEa3dXbDBTWUZ4TV9pVEhtR0hqN2laQ0E3Z05NNmwyQ1lwTkVHOFloVmJRV0Q2dGxlNkIwcW1pSTgyS1RrQ1VmaXc2X0dkRU4yczUzeGJWQmNDTDlfMDdkanRxaHRIbjZsakNCQUZTYXQ2OGZWSm9BQ05OVjIzWEIyajhES0d2TWU3X2d5RVV6SkJvMnNUM0hHVTFhRW51SHFuLWZQWmdTc25Bb3lLc0kxM1owR3ZPcmlfM1Qxamh6ZE1CWnBRUlFCaF9mYWFnYXFHbXNLY0hlQQ?oc=5",
+          "published": "Fri, 04 Dec 2026 05:07:09 GMT"
         },
         {
           "title": "De beste uit de test is duur, maar deze koptelefoon scoort ook goed en kost nog geen 40 euro - AD.nl",
           "publisher": "AD.nl",
           "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPWm1RTk0xZWhGQ2RoUHNldEQ5eDB5MFhDWTd4VHNIUVBjMk1QazJHejNrWFhwN0taSkxiZ2RkVFVlNkhXQmg5WTVySnZVelM4QzdwNzg4c0FqSGlSQUNqZ1lkN2RDMjlEQ1BZdFJzNkRvZlUzeDN4V1k0V0cwNjlkTmdQbVZxZ3pha3FxcWpGZ3VTa2VQbm5TekdWLWRjTFJWVFJKLW9VMGpRSVl2M1JmeThvZzlzU05WMFZHYVN1aDJBUQ?oc=5",
-          "published": "Fri, 04 Dec 2026 09:15:29 GMT"
+          "published": "Fri, 04 Dec 2026 09:15:00 GMT"
         },
         {
-          "title": "Claimclub opent aanval op de Staat om financiële schade door schrappen salderingsregeling: ’Dit voelt zó onrechtvaardig’ - De Telegraaf",
+          "title": "Wall Street in mineur het weekend in, Amsterdam sluit licht hoger - De Telegraaf",
           "publisher": "De Telegraaf",
-          "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOZDBDdElkc25FN2NydTE3cGNoY1RfbS1zSHV3cHRRdHZvOVkyRVhJc0JTVXhiSHRnQUs0Tk9hZm5uRG5KU2R3OVhsMHhtVWRPZ3l5LWZNRG52WDQxWFcydmp3YUVxMDFmYTdZblUzQzA1OVQzSWdXbkp2Qm82TUQwX3JTRzU2OXJRNHloTUh4NEV5WXBKUTNMcERUd1hFLWJ5YXp4X0d0M1llbjd2ZTVHNF81NC1QbjRELWdVZ3pSRjFDa0ZuMXBNSmRRN1ZsZVc5NU9ReUxlb2w3azVDdXJRbU5CdVRUemYwVncyd0pueWt5dGhOVnZtWlIyQ01lek1IZURj?oc=5",
-          "published": "Thu, 03 Dec 2026 19:06:00 GMT"
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQOGpJWmN2YVRNOXhsOWc5TGNWLXptR1ZmTWRiaDMxSTNwSlZqWWxIWTZSdWpRMWZLMTVYY1I5cThtNXZaNVZOWVdiaE5CZnp4YjRrQW5NdEVoMXBEdVdIbkFjRnRSdFd2YnJUeVpjazJhX0lvcUhRMDM4d3RnNEs0d3ZmbGtQSmxCMHZ5UjJDazBua1hycXFUQk9BblRrT21QWmxsVWRqYXFQdFV1NWFpbmxGM3ZSdw?oc=5",
+          "published": "Sat, 05 Dec 2026 03:09:15 GMT"
+        },
+        {
+          "title": "Regionale rampenzenders wijken bij nood uit naar Starlink van Elon Musk, maar expert waarschuwt: we moeten er snel vanaf - AD.nl",
+          "publisher": "AD.nl",
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPblhQYnRRWHUyN0I0all0NGUyS3B4ZW5PNlZ2MGZZTGM1U18yNE5JVngweG1XbTY0R3NPLUdWaTJfd2pVUWVFc1ZaLUJhYVVvVzBKbndLLWQtUFp3TFcwZkdOMUNINXU5Y0NrWlQzdVZGXzAwYlROQTE2UHdQLTV1ZnBvVFVLSUp4MVhEMVYya1MtUHp6amdLNVYwd2ZJWFZpd25JcnJRUjBEN09nTi01QjJUSkJiTUtFWWMwcE9KeGNVZE9GM1lDRkphMXVfLWFPeTVKQ3JOVW44S0FQMWNoN1BFT0dIUQ?oc=5",
+          "published": "Fri, 04 Dec 2026 06:00:00 GMT"
         }
       ]
     },
@@ -158,34 +189,34 @@
       "label": "Football (Global)",
       "items": [
         {
-          "title": "Premier League predictions: Tottenham vs Arsenal, Chelsea vs Liverpool and the rest of GW14 - The New York Times",
+          "title": "Soccer-Platini Sues FIFA, Seeking Damages Over Derailed Presidential Bid - U.S. News & World Report",
+          "publisher": "U.S. News & World Report",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVWVNZHZNRTNpaEZzZkxnUEl3Z0M4RThMMzkydV81YUZUaXN0Zko3a3loV1Q2QXNaOVdCRnY1SGhTemlSTFlXQTUyazNXZXVkc2V2aExSWDVwNGFuTnViNUpPTXJZU3pHaWZOcVRRcmlZX2xRMnJoV1cxWnI0TEJEemVMZFhjamEwU0VwVW1BMmt1OFpKdzlQVTVOclpRUTNqT21zQ3JhVVN6Y3cwckZDeGVtQjg3MGozcTh2VDhkSnlGRFE?oc=5",
+          "published": "Fri, 04 Dec 2026 20:20:00 GMT"
+        },
+        {
+          "title": "Premier League predictions: Tottenham vs Arsenal, Chelsea vs Liverpool and the rest of GW14 - The Athletic - The New York Times",
           "publisher": "The New York Times",
           "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQNDF0RU5sd1EwX1BkUkZhdF9YRU1zRC1kdzlRV1VoOE5wOVowOFRELTVmWUQ3NTlhaS1fUng2WDRIbDBGN3E0LWVuQmpMTDdHYmZZNUhUOHRUaTFjZHpGNHF2NDI1Y0Y4YUlCTk5ua0lkVGJ6YmNrcnA5RmFLZ3VzQ0ZmakZFeFluRks2YQ?oc=5",
-          "published": "Fri, 04 Dec 2026 09:09:38 GMT"
+          "published": "Fri, 04 Dec 2026 14:23:43 GMT"
         },
         {
-          "title": "What Do 42 Football Stars Want From FIFA? Major Demand Puts Governing Body Under Pressure - Yahoo Sports",
-          "publisher": "Yahoo Sports",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVE5qWUdvYThVRW1nSHJTeDRJSGY1ZlI1U1lYcHlycFQ5TFlrWFp3OWR2bXZUXzAwdGZpSHY4VHp2ZDRYSU5KeVU1ZHRfMVViVW9EUHVEcVJ4QUpIXzg5SlJIeXZfUWRYRS1wOXJKZGJGaWNuUk9zdWlxNkVzQmxUMWhqaHJmU29fX3c4?oc=5",
-          "published": "Thu, 03 Dec 2026 19:03:05 GMT"
+          "title": "Soccer-Hayes defends US after shock defeat to Jamaica sparks World Cup concerns - SRN News",
+          "publisher": "SRN News",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOWHpYeS1MT0Y0UjYtaDU4S08tSkhJSHNvM2tuTmxsbDJMZGplTDMtekIwM1I3c3dMc1BFeDN0Y2R6cDNZXzBCSTVGYjJ2dFpJVVg0YzlvQmd2T1hGQlhPNGpZdnZsWDNncXVtQnY4eWZhbUFleklhWFJRcE9VZy1wUmx3OG5DTTVEQU02UHQ2OU12QnRhcWNVRXZsT3E1TXZQR2c?oc=5",
+          "published": "Sat, 05 Dec 2026 01:09:16 GMT"
         },
         {
-          "title": "Storied soccer players create new group seeking seats and votes at FIFA's top table - Newsday",
-          "publisher": "Newsday",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPU2ZMcEVBRzgxZnRMbmZYWnhRUGRXVHNOZzlpc3R0Mk5SSDJqeHJzZVk0bFNiVmo4Z3p3aVBrdDRCamJ4YnpGSEVwVjY5Wkh5blB2ZnhscUdqa2ZybXNxYTZPck1GMWtLYS1ObDBkVjRYd1RXejRDMmtMSFMtT0wzNXJKMDZVWWt5cklYTDM1ZkY2UQ?oc=5",
-          "published": "Thu, 03 Dec 2026 15:51:37 GMT"
+          "title": "U.S. Soccer to Bring Fans Together at FIFA Women’s World Cup 2027™ Final Draw Viewing Party as USWNT’s Road to Brazil Begins - US Soccer",
+          "publisher": "US Soccer",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaDhoaEZ4VW92TlA4UGtwbGYzczhfZll2dDFLLWUya051c2YtSWJpSmpqejJiLUhaNTZTUXFyaDFBWnlfNF9FWVRXb3J6UjhiUS1OT3hBYXdUMEZLT3JkdHhWU2JHNnN6UWF6LVROanhrR3d5SGFoSm5RTkdPN0RGTUpKaEx0NWNXTXdXSTV4d2JxbUlvRDRndDg0c0xiZmo0TUc3bnJLb1kyOTEwdWc?oc=5",
+          "published": "Tue, 01 Dec 2026 17:02:48 GMT"
         },
         {
-          "title": "FIFA, AFC delegation arrives in Korea amid dispute over football reforms - Korea JoongAng Daily",
-          "publisher": "Korea JoongAng Daily",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPNnBFd1F3cTZuZm1PMTgtdWQ1SXhIQzFfRGpUXzViVXdMeVpSaVJxQTFXcVR0aTBPV0FHSnM5UWFaU3RYcmdCeEw4TUZOOTdObmI1Y29KaktwUzVPQnhZS2dpbktxMWZCUl9Eb2ZlUWx5cFdlVlU0RmRvbUEwMXVEd3dNbTBiMkM0djdRWVR1MWZ6SGxBMW9IWVhQRFR5TGxTTmFUUV93UWp6U2ZQUFRFMzQ4Wl94dzd0SHdvT2ZyNA?oc=5",
-          "published": "Fri, 04 Dec 2026 02:20:36 GMT"
-        },
-        {
-          "title": "San Sebastian rejects FIFA’s demands, quits race for 2030 World Cup matches - Arab News",
-          "publisher": "Arab News",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOLUdsQmNIZUtBRlE3MFRBcDBPN0s3YnhHV1RIMExFMDBSeGxkRnhJbWtnV1lFYkV6VVVUd0gzOXNvVFpfTmtWNE55MjdjcXFhaTl0aGl6NnAzRHNlMmE4bnZ0Z0Rja0doY25BNlVXUXJGbmFaUmZEek1KckZ2SnFEYnN1cHdZdVpsWEhtTkdNQlZVNzRkZFNtQVBQMjdyZmhpWk9wbVBlNWIwUWc2Vnl1aWItLVd4dw?oc=5",
-          "published": "Thu, 03 Dec 2026 16:42:36 GMT"
+          "title": "Beach Soccer AFCON: Morocco Qualify for Final, Secure 2027 World Cup Berth - The North Africa Post",
+          "publisher": "The North Africa Post",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPbmZRZkMxM2RNeXB3WXJkZUdONGtUaE1HblVqbnBJUGdMaF90TThBLWxENTctMlIzSWtWNUtlbGYwWGNjY28yZ1RfSldaeHR5YVFNTmJDenMzbGRrWXFUVWl4VjVGX3BZTU5uRGtDUzZPZkhjVWpFTVZ4aXpKcExROUJROVQxSnhpQ0NyZFgtZWFMd2c3VDE2eEtWd0tZSF93SGs1Q0NISm1JbVYzRWtaNEpB?oc=5",
+          "published": "Fri, 04 Dec 2026 20:05:06 GMT"
         }
       ]
     },
@@ -194,34 +225,34 @@
       "label": "Entertainment (Global)",
       "items": [
         {
-          "title": "TCM to Honor Michael Caine With Eight-Film Tribute (Exclusive) - The Hollywood Reporter",
-          "publisher": "The Hollywood Reporter",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNeVVZNkVsX2Nidk9aaHhGdms4eUhRaGhaOTE4eHlLVDBhekRjaFJZa0dzbzJxcURTeVBBZWIwbUdMaWRNX3lPcDcxekM2QnBCdnZoYngtWmdJSGpPUzlTYjBXSmZ3NmJuV0RGWF9RX0VNMjNSNE5fQ19TcXhwbF9zSEc1WmFmUWNSLWx2N29YOXVYcXc?oc=5",
-          "published": "Thu, 03 Dec 2026 18:01:18 GMT"
+          "title": "Forrest Frank bringing 'Jesus Generation' tour to Jack Trice Stadium - KCCI",
+          "publisher": "KCCI",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbHA1dW8yRWdXMTZDNTNBQTVRQnhCMEhVejdJN2RFR2pXeng2aXRwTlFibGNkT053azEzTUd3UU9PcHJFM2hMTkgyYTREaTFIX0VPZVljeHNmY3l6aWhwbUZfVmhiOG1GQzl6Z29jeEhzel9vUV8yV21UN1BxMkJjTFIwMlJPaXp3Y2FkcnV5eEdfM2VJT0ExekNMdTNENDJKTndMQXJidFNtTlAwcl93?oc=5",
+          "published": "Fri, 04 Dec 2026 19:04:00 GMT"
         },
         {
-          "title": "Taylor Swift Scores Front Row Seat to Dakota Johnson, MGK’s Chiefs Date Night - E! News",
-          "publisher": "E! News",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcTNuRTEwWVdwWlp3YV9nNnVSTkhiaGZXV3RkNGdkNlBudEluam53R3lRMnp0UjlfN21fZmhsb2FNNUFQeXM4UmN2Nm1aRjNQYkJmWlEySE93RTA4LVh1UWN6UUNzUkpBNHJnRTZmWDRkVzJ1R1Q4Z0RJVGlvRXNVVjY3TEx5NjU5bWlrZXlpbXJnNURkRm1fNExuSTVqTHJaWVdTWDhBekZObUNL?oc=5",
-          "published": "Fri, 04 Dec 2026 02:33:00 GMT"
+          "title": "‘You Can See Everything,’ ‘The Odyssey’ top AP film critics’ top 10 movies of 2026 - AP News",
+          "publisher": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZnlXZTg0eG9sUHZLVml6bjZXZHhPUjZaOGROaDRLUnRVOW05NFh1ZWF4bmNGWE10TjYwMnl4SmczMEJycVhudFp3OVpUTGRRVmVORjZZSEYxNlUxaFd5RHN5UWx4WllSYlVibmIzZGdXMEE4ZXNxdDIyZkJDc3czSw?oc=5",
+          "published": "Fri, 04 Dec 2026 16:08:00 GMT"
         },
         {
-          "title": "Horoscope for Friday, December 04, 2026 - Chicago Sun-Times",
-          "publisher": "Chicago Sun-Times",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQMVJQRFhBeDdvSWlOYzdIZTVMU1VJNkI5d3F4dTg1bVdZUGNaNVloRlZMMGhRenBlcEY1UWdfRUVyb0JTYURabjdYT1pVbTFnWFNoNmZaNUdFbFRjOUIxZEEyTk9BZEZCNkM0aUhaRnNEMjh1NjJwc0NZWG5xN2dRVE1YY2NwcGExbGZ0VHRBT1FYamlwbUE?oc=5",
-          "published": "Fri, 04 Dec 2026 06:01:00 GMT"
+          "title": "Critics Choice Awards 2027 Nominations List: 'The Odyssey' Leads With Record 19 - Deadline",
+          "publisher": "Deadline",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSWd4LXd4eW82U3dEa250VUdoRUN4OVlwZkdwUzd5S09HSW9INE1MM0E5X0hFejdibGZ6UHFzOTZRazlmMjJPVndUa0JhVWxtUE1idTFEcC1zMGxyRExFZ3pDQzhraFJpaVY3dlJJTmV4TWtVd1Vfdnp4dnpWNjB2R3hlb2F3NnBCbDFv?oc=5",
+          "published": "Fri, 04 Dec 2026 17:28:00 GMT"
         },
         {
-          "title": "Nick Reiner plans to sue psychiatrist, alleging medical care led to parents' killing - NBC Los Angeles",
+          "title": "Amanda Seyfried Heard Her Chapped Lips Are ‘Slightly Iconic’ - The Cut",
+          "publisher": "The Cut",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZkswLU44MHFHa1V0d0E5SnczZXNhZ1VXQUIwaXhGaGVXV2U0dzNKbmlETThJcGI0ZHpXTDJUeFpiSm13Nkx1c1NTbzMtSTdkRVJKbEVRQ243WTlqS0kxTmM0UmlhVlM2MW9nWWI2MExqR2xYVHZrcHdxeEY4RHhKMEhjVEswdXZoVzdTVmNza1kzMjRHSnc?oc=5",
+          "published": "Fri, 04 Dec 2026 21:44:58 GMT"
+        },
+        {
+          "title": "Actress Jaime Pressly arrested for alleged DUI in Studio City - NBC Los Angeles",
           "publisher": "NBC Los Angeles",
-          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPcjJ6clY0ZzRDN0RFbFpYYlIwbE8yc1lNM0g0S2pxNXhQOG52VVN3ZTJQYmw4YlpXckJQWlhnWlJwMGw2bTRMMzZPSlBrSmk0bDFVTjhRSG9rWXpHOVFHSk1mTkVDa0NOdWg2LVVkRnVyenVRaEp5Y1VSeHhIZUtNcFN0b3N2QVh3ZVNVaTJiMDlPMFk4Z0J5X1Fzb2RLVGZ5N19WX0VpVTdXMk9sb1pwWGVpeGZXcUxQX29nUjF5aGV4N0RrMkFOOTM3S0JKNnZzdHE5a0djc3hTUnNvQUxuV3Y3dlo2WWU1TmfSAfIBQVVfeXFMTm4tamo1VXZWT25lWjdfdFNpX1ctdUJfQjM1N2V2UTRYZk9oTjZSQU5TSjZfYlRYejF0UUtZeTE1My1sX1dPRmdCd1N3Q1g1ZVBFNDZDYl9saEtCYU9mcENaeWlKZVhmRV9xOEZPUlNhRDVoZnhmREVDZTJhU2VxVHlocENWcUp6RkgxUnRFbzFSLXgxN0VPdmMyQllFbVl3b1JVNHhWb2ZxMG56dlZLYkF6NkZIV2RYR09JZHZCa1QzRHJGYWM3eVdiUlRIVTFpWlo0elk5dWhtU3RMNndGQl9DSWJBdWoyV1I3T0oxRW5DSnc?oc=5",
-          "published": "Thu, 03 Dec 2026 11:52:13 GMT"
-        },
-        {
-          "title": "Slayyyter: Worst Man in America review – 2026’s big breakout star transcends her trademark trash-pop - The Guardian",
-          "publisher": "The Guardian",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQ2VQSk9XMi1xM0dJaTRqdHh2ZkpGSE43b2hGWTNrcUJMUlduNFFEbkxVZlJLb0llR1lsYkphWTAxTjZPWFdMX3NqVWlRV3NIdEpGTzhqSzU2bnRPbTNlMnM4TFVEV0NDbHQ1UEtLcUR5QXlsSlBjTTQyMkhQbnhJSkpyOG1HNlN3Z3pr?oc=5",
-          "published": "Fri, 04 Dec 2026 00:18:00 GMT"
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbnZpZVJpTktIc1R0dkpldmZzT09zal92a0hMZHFhMzVLUzhpeFRKXzZZb1I2UnF1ZGJ0NXppTlozSmxCRjdtWUNMWENlRVVnV2JidTZySG1vSThLb0dRal8wNXFOTUxISGNZenZuWEJVa1hVaW41THhRYlA0MV9aaElRYVlZRFBhengxNkRfLVJyTGpoMzg3ZjhVckJCUzZCS1BZS3QxMHFQZXloVkl5ZtIBuAFBVV95cUxPTkVNemJJUnFmcjFnZE4wTDZ4Rkw1a0VsU2pZMkZUUXBOQ3kzZGVBcTlQZjJtcXRKWTB6MWd1elFRQkRteWJqckhwVWxfV1hvNHg0RjFZTXM5elo3bDFkVlo0bVFkVHQwUmlSWkdpeEJLLVBITE95QVh0MUhwTUZpUk5rRENSbHNuX1VwMG9YcVBPQUVxSnZBcmNTUVNEaTl1VDJDckxHWG9hSGdJREZMT05ydDcwN0w3?oc=5",
+          "published": "Fri, 04 Dec 2026 14:58:22 GMT"
         }
       ]
     }

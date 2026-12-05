@@ -1,7 +1,7 @@
 {
   "market": "AT",
-  "generatedAt": "2026-12-04T10:55:39.101497Z",
-  "validForDate": "2026-12-04",
+  "generatedAt": "2026-12-05T03:20:22.384105Z",
+  "validForDate": "2026-12-05",
   "source": "Google News RSS",
   "topics": [
     {
@@ -9,34 +9,34 @@
       "label": "Local & National News",
       "items": [
         {
-          "title": "Handel: Warnstreiks in Wels - ooe.ORF.at",
-          "publisher": "ooe.ORF.at",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9xNEpUZmN0WjJUZWV5MVBZQmtGMkZaMEp6cVdSQmtTZ2tmVFpMQVdlYm9Cbk51SFVWSU5LMWtGLWNMajk3amRicFphZw?oc=5",
-          "published": "Fri, 04 Dec 2026 07:29:01 GMT"
+          "title": "Grüne stimmen mit Dreierkoalition für Zivildienstverlängerung - ORF",
+          "publisher": "ORF",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1Jbnl3UUFjckI3eWV5N1R2SU9GcVd5dVJMay1uYVpKR2FWUTZDV2VTeVNoUUZhSGtEOExhREhVVy05WEFkUDJTQVB0NDRpQmRHNzEzTmMzNFJqTms?oc=5",
+          "published": "Fri, 04 Dec 2026 21:30:16 GMT"
         },
         {
-          "title": "Kälte in Wien: Caritas baut Hilfe für Obdachlose massiv aus - Vienna.at",
-          "publisher": "Vienna.at",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPM0Q5UUZEanNhRFlPZkZtb0VNRzlRNnRXWFJLcjRhalpvWlhGY0F1anpGU25EejA2eHIyZl9wMFdCRVhtWThXN0VIZHlwV25jNTkyUzF5elZaTWtROWZqUEhPMm1kYXc3b1lNNEVaaUVQSks4V2E4dTJvc3hvYjh2am1FRVhyeHFXZ0dIU0hXQ1VBTkFSQ3c?oc=5",
-          "published": "Fri, 04 Dec 2026 05:03:30 GMT"
+          "title": "Parlament: TOP im Nationalrat am 11. Dezember 2026 (PK1202/04.12.2026) - Parlament Österreich",
+          "publisher": "Parlament Österreich",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE16UXpsdjFkQ1hqLTR5Um5TQXAyaW1PVmN5RWZCZEtJZnY2aXBDY2QzVTRvdFYweF9RMTdidzhDWlBXaDMzaGx1VXYzb0ZGNkxmX1BjN0VNLWtjVXpsaGxFbE5MVE5SRW12?oc=5",
+          "published": "Fri, 04 Dec 2026 12:51:06 GMT"
+        },
+        {
+          "title": "Handels-KV - GPA mit erster Welle der Warnstreiks zufrieden - Salzburger Nachrichten",
+          "publisher": "Salzburger Nachrichten",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbTdpOGI3cmliUlRyZUhpWHZhYU5uSjJ3N3BsaWphYTMyZDR6dC1ONXhkRVZWQVVFX1ByRmNUbHpaSnNYRUJRUFFybUx0dDl0ZkZmbWYwa3psOWg2V0x1SF8xNkt6RE01T1ROZzY3aVEyVktfeWJWSU1GTlhoRmVVVjJ2VW16Q0Q1a0VNX0cwYVppNkJkekpJVUZTSUtLTWpqSVlLMlh5MThTMkl5Qmc?oc=5",
+          "published": "Fri, 04 Dec 2026 13:42:00 GMT"
+        },
+        {
+          "title": "Restauriertes Rupertuskreuz kehrt nach zwei Jahren Pause in Salzburger Domquartier zurück - salzburg24",
+          "publisher": "salzburg24",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPZHRZVmRJcldFS3M0TUM5OEd4VVVwdENZMWxyXzk1NkxHaFFaRDJ0TnpPUTNQWnhua3VmVk9OaU9iOU5QQ3pvTGw5QzN1R1JmZVBoXzJmZ0FwNG9kVHdKbnBHU1ktWlFGYWRVa1lmdHV2a1R1Mzc3X3lhaFpfYzMtZU5rYWFzWUFCdW5XRWMwdFQ1YjlaczdET2NTNWJhTlVYNFV4WFRFQXowcXJ5ZV9hU1VFc1U2YkNuUVB4aURlb3hXRVhvTWJIcE1lYlYySHVwUFR0VWFVRU5YLXRKVC1reA?oc=5",
+          "published": "Fri, 04 Dec 2026 13:52:06 GMT"
         },
         {
           "title": "Pensionen in Österreich: Schumann gegen höheres Antrittsalter - VOL.AT",
           "publisher": "VOL.AT",
           "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOYVJ2SFpmOVdCbFh2eG43VU85VkNjNGd2cFZObDJYanE1dzU3OUdKVFZ5ekRQQ2Q4YkVHX2M3OHpxbnluMXNKLXNzcl9CTnlrUVhGSElfYmhtaFhBakZzVnpVMExNdkRjOWY2UEtxbmdqVU9wOTFrRUFDT1d2T2xHLVpfeWRiZlVNeEhIbTduWDRqa2R5c3ZYRlVR?oc=5",
           "published": "Fri, 04 Dec 2026 06:33:51 GMT"
-        },
-        {
-          "title": "Mayr ist neuer Landwirtschaftskammer-Präsident - noe.ORF.at",
-          "publisher": "noe.ORF.at",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5mT0doa2xRaVZxcXJkMDU5aGpHQ1A2aUd2MGdfdVFTc3B3Uy1zdkJWTzZjOGtSQTNpbDc0SXA2YWN5RXRPTFF0UkI1MA?oc=5",
-          "published": "Fri, 04 Dec 2026 08:59:37 GMT"
-        },
-        {
-          "title": "Inklusion am Arbeitsmarkt: Menschen mit Behinderungen als wertvolle Fachkräfte - MeinBezirk.at",
-          "publisher": "MeinBezirk.at",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOaHpMUXNYbVRpU2Z0aHBkRk1UTnU3WTBLeS01bERYSVJ2T0tLNTJPTUptWW9PT3JlU0Fwb3c3NTFDeXNiNnpmcmxtTWFFOXdWRUJMaWZMMS04SnludXRLbExPeVlzNl9CNENoNjZxMGZqYnZKUjZ0VHdNVVYwZk0yTnB5bFVfSWVnVHRwVXBUajY2Q3MwNVUyZmhid2ZBZVpzRnhYdDRKUGlPUHlY?oc=5",
-          "published": "Thu, 03 Dec 2026 08:07:07 GMT"
         }
       ]
     },
@@ -45,34 +45,34 @@
       "label": "World News",
       "items": [
         {
-          "title": "Schwerer Zwischenfall in russischem Atomforschungszentrum - ORF",
+          "title": "Neue russische Angriffe auf Kiew - ORF",
+          "publisher": "ORF",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE01MW9WMVE2eEhCM2YtaW1xN19Zck9BYWEya1V6TjJtV2hKUnhYdU1rbi1xakplQ1dpQTdteGtTd2xVbmhESUE?oc=5",
+          "published": "Sat, 05 Dec 2026 00:51:29 GMT"
+        },
+        {
+          "title": "Oberstes US-Gericht ermöglicht Hinrichtung von Fort-Hood-Attentäter - Der Standard",
+          "publisher": "Der Standard",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSVdDYnp3ODBZc3d1aVZCaFdON1Q0NHRodHZLc1FtemEwRVViR0U4cVNuZ2pyV0JaZktqNzgxLWwxR3B4WWtHZ0hHS09HaUs2SzRKLVJiakdPSFg0UVZTTTNVWVFKWkxZeWVYcjBaTHVVZktOR1l2b19hZnQza1V2SDB0MnJid3ppRWVMNzhJbGg5OXNJNldCTEJBbkh5TTNsWUQ4ZDVMQnA5WHVDd2lyMDd0Z2p5ZDg?oc=5",
+          "published": "Fri, 04 Dec 2026 19:55:00 GMT"
+        },
+        {
+          "title": "Wittert Atomkriegsplan - Kreml glaubt Telefon-Fake: Botschafter einbestellt - Kronen Zeitung",
+          "publisher": "Kronen Zeitung",
+          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE8zZTNYYnVHOWRRZXV2bVdKblo0Mk5jSkpwbGNLSVozcjdLVTdoUnM1aXRCNnNNMmVJRjQtQzNJWENqUQ?oc=5",
+          "published": "Fri, 04 Dec 2026 07:29:00 GMT"
+        },
+        {
+          "title": "Stärkster „El Nino“ noch bis mindestens März - ORF",
+          "publisher": "ORF",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0xZzJTal9aYzV3ZjhBVzA1eGF6Zl9zY0cyMjdlZnlSYkxfTVlETWwyUmVpUWdPUFV2dG5WdlF4cW9seFkwY3Q3VjJmeWpBMnlhbkZqQlk0X0Vnd00?oc=5",
+          "published": "Fri, 04 Dec 2026 12:36:33 GMT"
+        },
+        {
+          "title": "Fünf Tote durch Feuer in russischem Atomforschungszentrum - ORF",
           "publisher": "ORF",
           "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5LblZuaUw3bFoxcERsak5XNFdITS1QTkRNMFlvV1ZDZC1KUG1FSk1xdEJhTmItUmRiemhrbVp4d3pvTDlDU0E?oc=5",
-          "published": "Fri, 04 Dec 2026 07:53:14 GMT"
-        },
-        {
-          "title": "Trauer um bei Drohnenangriff in Kiew getöteten Kontrabassisten - DiePresse.com",
-          "publisher": "DiePresse.com",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxORHBtRlF5YWdMaExSVTBrTUQ4SVAzMy1ZSFVMSEM2eDV0ckljeWx2ZEtVb2p1YzhZNWRtMENqcXozU01kaW9iTDlHSVJZWTBoVTR5SVh3THY2UkF5NWRBZGF5NmlYZGhjUXBIYlM5Y3h3amNZYUxveXBRNlBMR3NBMmplV0lucFdIa0tzcTB0MGxzZ1dxZFQtNVRDUW5qb2s?oc=5",
-          "published": "Thu, 03 Dec 2026 14:45:31 GMT"
-        },
-        {
-          "title": "Wasser nur gegen Bares - Nobelhütte auf 2100 Metern kassiert saftige Strafe - Kronen Zeitung",
-          "publisher": "Kronen Zeitung",
-          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1Jd0I1ZnRSV0RXaWkxT1h4aHpVaUVjT1NORGtTTVdqaFdSN0JjSWxob2FzUVY0TDFEZGhxWlJqOXFnZw?oc=5",
-          "published": "Fri, 04 Dec 2026 08:19:00 GMT"
-        },
-        {
-          "title": "Lage in Gaza verschlimmert: Guterres erhöht Druck auf Israel - Der Standard",
-          "publisher": "Der Standard",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOa2dEeURtTjF4OG5YWmxxSk5Qa2pVdFZxSnVLS25NNzRyRC1hdVRRTVQtaEJkemZtNm9XNE10VUZoU0ljQ2FDMFY2ZWNfdDRFN3p4RFVKQUJLQVBrS1pvYVpQZnRuc01Eai0wMnBwckxnNkdQRGx3Ym0yTVFTVmdQelIxYTVuUUdtdm40djBobkM5QWZObGEtbHV1RHZXZFJmQzVZUEF3TUZsRG5iV1ZRVEdYc0FCdw?oc=5",
-          "published": "Thu, 03 Dec 2026 20:11:00 GMT"
-        },
-        {
-          "title": "WMO: Stärkster El Niño seit Messbeginn dürfte noch andauern - Salzburger Nachrichten",
-          "publisher": "Salzburger Nachrichten",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQYzRyUzRXaGxacTY4WWJZR3JEOUZXM29mRHBrNUo0THZ0WU9HMFB0MW5VZXN3X2FnMjQ2SDczN1BSQnFEWVAtd2FkSWc5ZFNhRmN3dlE5akNHZEYtRDkzVHY4YkpqTmtueHVjYnhMUUhEeERKRDdZNWswcjRXLVFDV2tNM0Z1elhWLU9HdzVMSDJLVmVwV2ZhUWcyaXJiblVUUTBXSmN3UU16cldkeDZPUHJ3?oc=5",
-          "published": "Thu, 03 Dec 2026 09:30:00 GMT"
+          "published": "Fri, 04 Dec 2026 10:41:20 GMT"
         }
       ]
     },
@@ -81,34 +81,34 @@
       "label": "Business & Economy",
       "items": [
         {
-          "title": "Wiener Börse (Eröffnung) - ATX verliert 1,2 Prozent - finanzen.at",
-          "publisher": "finanzen.at",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxORV9rU21PQzNqa2ZaOXljdlc1ZXVLWmJsbC1XRmt1NVAyQjhDcmRWdWRnN2l3N2Rqd0cxVm9jTklIdXRZRkxGanNIUE9TQXIwNVhXTW9QZjhfMXFzWmFULV9qVFYwR1YxWjhOOHhhVVh3dDBhVTlEc3pFc0VFdnFYU2U4QkFENjdiNVFFOXRPdDRwdnNEeEl5bWdRbU1Jb3RURFJtbFF3?oc=5",
-          "published": "Fri, 04 Dec 2026 08:44:00 GMT"
+          "title": "Schwache Performance in Wien: ATX Prime zum Handelsende schwächer - Finanzen.net",
+          "publisher": "Finanzen.net",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWjhIVHg3QVd6RUlrVEpMZHZRaGlJNk1fb3NxYUk4UnVQM1hrNzVjakpHM0FRdEJSZlh2OUFSd2FGX0VwM2R3RkQ2ejhmSjZOZUN0QnJ4Z1hLaUl6XzZNcHlxZkRNc1Y0Y1BCQkQ2NnVHMm9weGFJN0hwZFZrYURTV2lmS1JDSUNKNG05dWF1dVF3SjhURUROV0JqLXdMOUV2c0pxWEFUdFg2MmktdXVHUGQxSS0zLUE?oc=5",
+          "published": "Fri, 04 Dec 2026 16:57:42 GMT"
         },
         {
-          "title": "Nach Anhörung: Trump rückt von Nvidia-Chef Huang ab - ORF",
+          "title": "Jensen Huang vor dem US-Senat: Nvidia-Chef ohne Glaubwürdigkeit - FAZ",
+          "publisher": "FAZ",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQLU16Y2VBM2JzMC1JdmI3V3ViOFVrQXZKRHgzVWxVUmI2NkZFY0pHdXFrWTB6QUp6VmxWaU1SUHhsZU05TTdfUG50MDRIajVmWWkyblZHRzRuV2lIUDlieFNjU2JOaU5FNkE4SGx6UlNwMWdWQ05ueUZZdUZrQVVrN2ctVGNMVGpNdDFwbHJiUDNaSnhZVmxteHREUi1KYkxueU5tWDNvbldrLUdHb3dIQTNuVWtuZklNX2xSelZ6WmVPS3F4Q2xlTQ?oc=5",
+          "published": "Fri, 04 Dec 2026 16:32:45 GMT"
+        },
+        {
+          "title": "Wie Reploid Group AG, BKS Bank Stamm, Wiener Privatbank, RHI Magnesita, SBO und Polytec Group für Gesprächsstoff in Österreich sorgten - Börse Social",
+          "publisher": "Börse Social",
+          "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNdTF5Slh3NmZOTXNTb25zVURFbUxaZktJOGNnTWJDYVdQV3ZKMnpkQnNFZEdPaHJITnBPQ2RtOHV3U2tFNW5Za3ljV1IxQnk1UWNqQjgzSUUxcXpXTXJjN05VUVNJOFNpX1A5Mkl1T3Z1b3ZtQkgyYS1DeVowX1Jqc3Zkei1JOWxBc3RQLWx2bkwtaTNuN09wbHlKVnhyMWxZajdNV2g2Y0hjU0t2a0k5ZExMSlE2VDg4V3EyWWFBeWxuN2pDYXF1Qm15cWU2UzRUUHc0eVI2bUl0UVVtRHo5RkFmYndhN0hVUmk1NTV3Rmx2S3M5akNxS0xsbw?oc=5",
+          "published": "Fri, 04 Dec 2026 16:05:00 GMT"
+        },
+        {
+          "title": "Sorge um Verschlüsselung: Bitcoin fällt auf Zweijahrestief - ORF",
           "publisher": "ORF",
-          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5uQWpGZVFBMmllT1k2ak5wUmx4ZGtvYTRNd25rcmh3NG1maTI3U3hpUGIyRUJMRTFkMUhjdUt3Rm9sbU4weVE?oc=5",
-          "published": "Fri, 04 Dec 2026 08:45:17 GMT"
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5DLUo2UzVCcVRjdk5KUVdZRHJNbkxtS1FWMHFaRnloYWxTQ1ZiZGZRVzhUZm9zQVJ4VmdSSHV5Wm9JWVR5SUE?oc=5",
+          "published": "Fri, 04 Dec 2026 20:41:25 GMT"
         },
         {
-          "title": "Fotos: Vienna Calling 2026 - Wiener Börse",
+          "title": "Studie: KI spart Betrieben pro Kopf zwei Arbeitsstunden pro Woche - Wiener Börse",
           "publisher": "Wiener Börse",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE50YS1oT2xOUEppYUo4bExkQW16U1FZVXNxU2RmV0lnNzg4bWlQNzBLNWY4NGlCeTMtWTZmaHJtTWJ6T1VmRFNSb3IyU1dLeDhUQzRMMVpFUzdUcXRfb0h3Sk42TV80SF9pd29nUGJOVGxwZlhC?oc=5",
-          "published": "Fri, 04 Dec 2026 06:52:37 GMT"
-        },
-        {
-          "title": "20 Cent mehr für die Halbe: Steigende Bierpreise stoßen Salzburger Wirten sauer auf - Salzburger Nachrichten",
-          "publisher": "Salzburger Nachrichten",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQLTE1SnlMMDNOWEYtc21qSkh3ZWVaYWFhZUFhbjdlRFRLTmw1TjdZZV9uc2FreHQxRlhQV3hkd1Y4ODJGS2w5UWpnX1dUSVlvLXpYSjhNWDZNZHZDMEgtX1I3SFlBSFRmT293LWczajA1X1JVWjY0VE1IQ0tXNnlhWHQwbERVVWNRT1AyMUhVMUlFcFZ1M0lmSmZScE9OTld3LTNkRl9wWUU3cFJUYmJjaTUzMUVHT1R3ZFk2bXhNTWtrNTA?oc=5",
-          "published": "Thu, 03 Dec 2026 11:00:00 GMT"
-        },
-        {
-          "title": "KI wird im Job zum Standard, doch Arbeitszeit spart sie kaum - Der Standard",
-          "publisher": "Der Standard",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPQmF1NlhKT1JyQk5rN1hGSGVyUHZYeGNGa0Q3dHpnM2FLYUdsX3N4YWNweGZiZTRFQVlmeWk5b19sYUc0YkNLSUdNNnBsQkxtQmpoSTVqaXVoYjA4cFZUMUdVR2FXeFl0cUw2YjRNc1hDS3doazhlU0NWWkJUQzBXR1k4dmRQdUx2Zks2OFVCaEJXWlVCUEptZ3R2c0hwYThLRUQxQ1V5M25ZUQ?oc=5",
-          "published": "Wed, 02 Dec 2026 19:30:00 GMT"
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOd0dyOFZhQS1JOHlqckFiTVIyaUVMS1htYm8yOHlhV2Y5ZmZjWnR1V0hlVnNiVzNIbTNIQUxvbmZ5OWFwdlE3Z0lZc2VMTW9HNU83NVVMT0NzYVc0SnVkR21kc0RTdjNPQ05mU0ZYSlhFMHpTNjJRUl9pNTNwek9TakM3dURxOGhKczV2djh1WGdWNjk3X2g1SXZ5YmpFdU1OTkV6WQ?oc=5",
+          "published": "Fri, 04 Dec 2026 08:20:00 GMT"
         }
       ]
     },
@@ -117,34 +117,34 @@
       "label": "Sport",
       "items": [
         {
-          "title": "Skiweltcup in Übersee: Erste Herren-Abfahrt in Beaver Creek - ORF TV-Programm",
-          "publisher": "ORF TV-Programm",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1sS0FRWS0xV3FWa01Xa3Fzdmt2RTJfNFdheWsyVUpnSVlwWll6dzNRUkhNYzVGOHo3eHY2MEhzVEd6UlVnZklHTndOc3l0UVRWVFJoWGtydG1BVGNoX1lDZ3B0WHhkc1NoT1Bz?oc=5",
-          "published": "Thu, 03 Dec 2026 22:59:43 GMT"
+          "title": "Highlights | SCR Altach 1 - FC Red Bull Salzburg",
+          "publisher": "FC Red Bull Salzburg",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZ3BSUmo0enRoZkw0ZnRkdFpCVjVxb3NXZGd4U25KR2wyNmFON2ZsV2ljYkVTUlAyTVZ3RktjcGNRRmlxemVtZTdMZFZlNGpHN3BXTzlIWjZpeUFQT3RIMmFQcXc0aS1JSEc5M0ZxYkZrY2h5M0tOTlpIbkdmc3J5VFpRbkZmdXZkdFVlNlFFYw?oc=5",
+          "published": "Sat, 05 Dec 2026 00:02:43 GMT"
         },
         {
-          "title": "Anastasia Potapova fühlt sich missverstanden und wusste nicht, „was sich gerade in Österreich abspielt“ - DiePresse.com",
-          "publisher": "DiePresse.com",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPb2JIdWp4ekJFaFh1cTBzb3BzeGdpWkJncXRucUhLYUllR0g5SFRKY1BYTGZXYVJwNG12VW9zQ1dpR1AyU1pCcnZ4bDRkUnhKRjBTWi1iOVJlV09WTHlIclVaSmY4OHJiV0JCUWYxd0ZrTGdHSDk0SEE4ZUI4U2p6X3JOUm9aWHBVM3RqVUVybHBmNmlOM1N6a3gxRnF6Mk45ekl2RDNZSXFRQQ?oc=5",
-          "published": "Fri, 04 Dec 2026 04:51:53 GMT"
+          "title": "Ski alpin: Odermatt gewinnt erste Abfahrt des Winters – Sarrazin gibt Comeback - FAZ",
+          "publisher": "FAZ",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPdUlfZE5TckY4WDlrVlNuUkh6MUYwejRSQTg4V09NdmxZVVZLWVNsSkNwRFZWWm1vVXgybUV4TjByTm8yQVNycFF3aW9MNVVJZDlNZFU4b2lyWURMTnZnMEhHak1KWnhzOElkbnQyZC1HV3VJS0lOMkpwaDFFM2xSMnpadm83a3dCUWtCb3QyVlg0aTE0SXRwRFVtaEtlUGNTSWJodlJ4T05nX3h1WGJ2UzBjSUkzNlVZbUxHQ01FV2pfOFZ3dWZDOFNSYzh6b2xXQ3c?oc=5",
+          "published": "Fri, 04 Dec 2026 20:21:26 GMT"
         },
         {
-          "title": "Handball-Europameisterschaft: Österreichs Frauen starten gegen Kroatien ins Turnier - MeinBezirk.at",
-          "publisher": "MeinBezirk.at",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWVFoTlM1dFEtWU5TazRUNTB0VHJ2dVNzZ1dBeDNONVppalB6cmRsNm1yOXBtWnpwZDhFMFNUUnI0SDFvTXltUEhjandNWEd3ZVdDNGpYcTRDZTkxQ3pIOGJ4MWVuVjBkcVBIcDlhZnBGVjByNG5PekQyeEdGNzVJLXdsRDRQUS1PMVo0ekxxZFN6b1JjeEplN1N5bEZDdw?oc=5",
-          "published": "Fri, 04 Dec 2026 05:00:08 GMT"
+          "title": "Bitterer Auftakt: Österreichs Handball-Frauen in letzter Sekunde besiegt - Kurier",
+          "publisher": "Kurier",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZmVLSWQ0Ujh0dEx4dFFXMUxyV2JCanI1SEdpdWtIeWpTcXJJWkpoUHNIX0lRbnZscDR6R29rQ1JSWFlaaE9oV1NyVVlidHVuSDhPTlF0bll3TEJhckR4MWppSG5GeGlKQy1pM2N4MXB2WGJaTEFzWm1oYVBXNzQ0dVhwek9BNlU?oc=5",
+          "published": "Fri, 04 Dec 2026 18:59:00 GMT"
         },
         {
-          "title": "Vor Steirer-Duell - Nachwuchstrainer sieht gegen den GAK rot! - Kronen Zeitung",
+          "title": "Lueger trifft gegen Schottland: ÖFB-Girls holen Gruppensieg - NÖN.at - Niederösterreichische Nachrichten",
+          "publisher": "NÖN.at - Niederösterreichische Nachrichten",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPdEF1SGFkalpkemdTUVF5VWpuVkZHZlZUWF9xcG1pcnJueVgydERMTVpoVUJWN2JaTnQzUzNDeVIxemQzeUpLUGVYT3B2U1lMX0VGTURsRnpMVGpjU0ZQRnp4UkdscTZHV2tJUkROZ3VtOFkwOXNsZ3Z4Ym50cTdyZUlWRndWR0JrNWJ0OVYzeC0xX3NaZGhDN2NzSHdjc3F6SkxZZE9CWkxqSnJTcGs1V2tFbTV4R3hiSjRjTDI0R2VrZ1VIZWc?oc=5",
+          "published": "Fri, 04 Dec 2026 22:18:00 GMT"
+        },
+        {
+          "title": "In Peking: - Edl bei Kurzbahn-WM über 100 m Delfin auf Rang 19 - Kronen Zeitung",
           "publisher": "Kronen Zeitung",
-          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5OVnFIaDlydFREZUNwTEhzaDhDMGR2YmhBaEp0SXZ1Nmx6QnlxUHY1QktCMkkzWVMyaVE0NVdRc2hYUQ?oc=5",
-          "published": "Fri, 04 Dec 2026 06:30:00 GMT"
-        },
-        {
-          "title": "Nach der Weihnachtspause geht es nach Belek: Red Bull Salzburg läutet Saisonfinale ein - Salzburger Nachrichten",
-          "publisher": "Salzburger Nachrichten",
-          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPV1cwYVNaMFlFdVVUb1Q4Uml2QXhrQjdRQ24zRUhzU3RFRmVsZmpHWU5Mc0FYVTd6U3l1NXdjYURVb25hWEYxMmpsOHB6N2tsbE5zSGpsaG42ZWt0b24ycXR2Rm1KalhQRWRxUXFCVkZwOTVXdmd1M2k3SklBdHRPSmhqZ1ZXMXpWN3NWVllmMkY2MENKVUVyNUV3WjhKcVZSUTJTRVNKeXZRRmJqRzBWWnZfc0l5dGdWZHk1cnJKT2NkQ0htMGJqblBYLWkyRmJTNkRkNFlBQ1dtNjBSckVIczlB?oc=5",
-          "published": "Fri, 04 Dec 2026 05:00:00 GMT"
+          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE83MER3REU0UnBoMW1oWDdWRzJCZGRwV3E3RWVsZE9KVEpjMV9yeUw3dFJKOW1fM1FySlpGdEdoTWJoQQ?oc=5",
+          "published": "Fri, 04 Dec 2026 13:44:00 GMT"
         }
       ]
     },
@@ -153,28 +153,28 @@
       "label": "Science & Technology",
       "items": [
         {
-          "title": "CEO im Kreuzverhör - Huang: Habe Nvidia „Sex mit Alice“ verheimlicht - Kronen Zeitung",
-          "publisher": "Kronen Zeitung",
-          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9yaFV6MkRGdlh1WkxyRS1nZ08ta1U2ZTN2MmFKTldVUVBPUHQza0wya193SU9aX2RBbGlUOGxxTW9ldw?oc=5",
-          "published": "Thu, 03 Dec 2026 18:40:00 GMT"
-        },
-        {
-          "title": "KI-Nacktbilder - Schilling: „Die verdienen sich doof und deppert“ - Kronen Zeitung",
-          "publisher": "Kronen Zeitung",
-          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBuaE9CTW5fNWNuOEQza3BkdERkd2M2RmJObjBVa1ZPTmZsbkR6SjNMU0dDRTZzR21KSmx3aG03RTRDQQ?oc=5",
-          "published": "Thu, 03 Dec 2026 22:34:48 GMT"
-        },
-        {
-          "title": "KI-Apokalypse: Jetzt warnt Geheimdienst - oe24",
-          "publisher": "oe24",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA3bDgyQ3l4LUpzWThaR1RFYy1HNlFGT2N2NjMzSlpMbGtHN0ZBSGlCR3JmR0t2MnNJN3J2TWZmRHBNRDBuR2ktclpPOExoSkhlQ2hUTi0xTDZkNzBaQnVMakJVSjNpNmJZRnJsMUo0cFYyaGRYVHBFRHlQbGhlY1XSAYQBQVVfeXFMUHdva09pNHVvQzJOdllYY051OWdhc0xEZVQ4MnN0YVhOelNBdlRPc3lqUXJaNjVuMEtCYm1PNG5nbk95UkhvenUweEs3TlRHRVV4ajNNWTlxRUpuR01yb0luSDFMNDhOZW9MWGp4YlJqV01ueWY3a2NxVS1JdVZJamFTRUU2?oc=5",
-          "published": "Thu, 03 Dec 2026 11:18:02 GMT"
-        },
-        {
-          "title": "Verteidigungstechnologie: Von Villacher gegründetes Start-up um 375 Millionen Dollar verkauft - Der Standard",
+          "title": "Eine \"existenzielle Bedrohung\"? Bitcoin-Welt in Aufruhr über Verschlüsselungs-Spekulationen - Der Standard",
           "publisher": "Der Standard",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOelp2alFBWkxuTHF2M2k5QmhReThPMGtRNmI0UXBYYUxIVjFKZmhiSkFiV1JmSkNsNVhFenJtR044UmVsb3h1WE9vbkZCU1VJS3p1T2dFZ3JRcFRINm8xMnoxSFM5dkdUMWxxVGdVLVlTdURIMVpZaDZuZ1B0dHZxZXhHODFnZUJJTGdabTFKU2F1OXNzdU1zNmpqeDFQaEhUNW9GbFp3RkM2eklGYkE?oc=5",
-          "published": "Thu, 03 Dec 2026 07:24:00 GMT"
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQMURQdF9qNlZsOUhBdmRsWWRHS2Z1dGFFX19NbURERXZ3UDg5UGV5bTlhMzNEOVRNT1M1cjNJdzNJZWMzVHNjZDR0REp2ZGlqRTBUMWh3Y1dSb1A1MXg0T08xNm9pekRwaFdLZXMwOHZGbkI3VHFGZ1UtLW5HX2hYb0FPVkdiQmlad3hyU1ZpN1JYcmVXYUNySDJhVU5qVTlhbmFnZjFKcEtXMTZwUzJRVzV1MGE5d0VtT0xpYTR4OU9qaVdCLVEyTjFFdmUwMTkzUDAw?oc=5",
+          "published": "Fri, 04 Dec 2026 15:00:00 GMT"
+        },
+        {
+          "title": "Ein Umstieg auf Erneuerbare würde im jetzigen Stromnetz die Gefahr für Blackouts erhöhen - Der Standard",
+          "publisher": "Der Standard",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOTkxqOWJpQVpUU1VIbm9CMmdLa2sya3BaNDF3Sm1YSGJEXy1BN2NCblNkRHJ0TjNoRUxuemg0dHpTREc1eUlWcERNMno0NF9xbTVSTG9xMTZ5N2FuMzJYVTh3NHZ1UFFlSlVkS3luY0ltVDZZRTdKNnQzS3FSUk93NnBaTV9DZXltZWtaOFF6aHN2Z1VhaW82LXdGWC0xZmVia3o3dlVIN0NPVlpuTjZieW5PSEhVMzJkMHc0ZVRBS0YwTTA5ZnJSSkYxRGJQQWdieWxLcg?oc=5",
+          "published": "Fri, 04 Dec 2026 16:00:00 GMT"
+        },
+        {
+          "title": "Gasspeicher kaum gefüllt, schon wieder angezapft – trotzdem soll das Speicherziel für Gas fallen - Der Standard",
+          "publisher": "Der Standard",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQaFo2SXQwY3laNDhERi1CN3V0N1dkUXpQdGhRdjRxUWhMWk1kUlBHZU1WNU9KX0drUXEySnB2bXNBUE45Zy1oaUtEdVBBMDV6NWRZZEd5VldZQ3BiLS1qUFpnNWRRU0RwOEhQRTdjX1NUZkdhUmJNaXh1RnBYUDBqMHpxYVFWSnRwVFFoOHMyeF9JWHg0a2dWZnUwUk13VXF0NWQzekNsQlZkTG52RFVTOERHS09sTW13ODNFZkZRcDk1NFUyNjVoTUlVRVlwRzRzeEdBSWRSMFYzUQ?oc=5",
+          "published": "Fri, 04 Dec 2026 06:55:00 GMT"
+        },
+        {
+          "title": "DIESE Handy-Tricks stoppen lästige Spam-Anrufe sofort - oe24",
+          "publisher": "oe24",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQd3E4SjBTWE1Ja2t5QXZSZnZXVmc0eVdYVDVGVmhIVzAwR0plNjF4YTA5TlBpR2JLcTZGR21NVWRqaEppaTlSUEh3ZHE4SWRuT28yaklQOEd5Z0hLUVRnSTRSNVdJUXZvVlJwWlpqVGg5Sy01Q0RvclMwNmtEdDI0N0hHY25sX0tiZjdURUFiSdIBlAFBVV95cUxNaFJmYV9oelJSdmh1ZUQwZU1ERDFObnVyMnhnaUs2MXpnZVNqZFJUYjJ2MWFWOGdqT05VcElmNDdaREVWSlVncW1YMGFSYTRHdHVsZkhUUFcyc2ZzM1ZfRmpOX3EzeDBqQ3l0NVBwSnNEY3hiTmRsQlVxSHU0cVB1b01BTUN1VG5LRHJmRHdUTWo3UHYz?oc=5",
+          "published": "Fri, 04 Dec 2026 16:39:59 GMT"
         },
         {
           "title": "Terroristen mit ChatGPT-Abo: Wie die Boko Haram KI nutzt - Der Standard",
@@ -189,34 +189,34 @@
       "label": "Football (Global)",
       "items": [
         {
-          "title": "Premier League predictions: Tottenham vs Arsenal, Chelsea vs Liverpool and the rest of GW14 - The New York Times",
+          "title": "Soccer-Platini Sues FIFA, Seeking Damages Over Derailed Presidential Bid - U.S. News & World Report",
+          "publisher": "U.S. News & World Report",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVWVNZHZNRTNpaEZzZkxnUEl3Z0M4RThMMzkydV81YUZUaXN0Zko3a3loV1Q2QXNaOVdCRnY1SGhTemlSTFlXQTUyazNXZXVkc2V2aExSWDVwNGFuTnViNUpPTXJZU3pHaWZOcVRRcmlZX2xRMnJoV1cxWnI0TEJEemVMZFhjamEwU0VwVW1BMmt1OFpKdzlQVTVOclpRUTNqT21zQ3JhVVN6Y3cwckZDeGVtQjg3MGozcTh2VDhkSnlGRFE?oc=5",
+          "published": "Fri, 04 Dec 2026 20:20:00 GMT"
+        },
+        {
+          "title": "Premier League predictions: Tottenham vs Arsenal, Chelsea vs Liverpool and the rest of GW14 - The Athletic - The New York Times",
           "publisher": "The New York Times",
           "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQNDF0RU5sd1EwX1BkUkZhdF9YRU1zRC1kdzlRV1VoOE5wOVowOFRELTVmWUQ3NTlhaS1fUng2WDRIbDBGN3E0LWVuQmpMTDdHYmZZNUhUOHRUaTFjZHpGNHF2NDI1Y0Y4YUlCTk5ua0lkVGJ6YmNrcnA5RmFLZ3VzQ0ZmakZFeFluRks2YQ?oc=5",
-          "published": "Fri, 04 Dec 2026 09:09:38 GMT"
+          "published": "Fri, 04 Dec 2026 14:23:43 GMT"
         },
         {
-          "title": "What Do 42 Football Stars Want From FIFA? Major Demand Puts Governing Body Under Pressure - Yahoo Sports",
-          "publisher": "Yahoo Sports",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVE5qWUdvYThVRW1nSHJTeDRJSGY1ZlI1U1lYcHlycFQ5TFlrWFp3OWR2bXZUXzAwdGZpSHY4VHp2ZDRYSU5KeVU1ZHRfMVViVW9EUHVEcVJ4QUpIXzg5SlJIeXZfUWRYRS1wOXJKZGJGaWNuUk9zdWlxNkVzQmxUMWhqaHJmU29fX3c4?oc=5",
-          "published": "Thu, 03 Dec 2026 19:03:05 GMT"
+          "title": "Soccer-Hayes defends US after shock defeat to Jamaica sparks World Cup concerns - SRN News",
+          "publisher": "SRN News",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOWHpYeS1MT0Y0UjYtaDU4S08tSkhJSHNvM2tuTmxsbDJMZGplTDMtekIwM1I3c3dMc1BFeDN0Y2R6cDNZXzBCSTVGYjJ2dFpJVVg0YzlvQmd2T1hGQlhPNGpZdnZsWDNncXVtQnY4eWZhbUFleklhWFJRcE9VZy1wUmx3OG5DTTVEQU02UHQ2OU12QnRhcWNVRXZsT3E1TXZQR2c?oc=5",
+          "published": "Sat, 05 Dec 2026 01:09:16 GMT"
         },
         {
-          "title": "Storied soccer players create new group seeking seats and votes at FIFA's top table - Newsday",
-          "publisher": "Newsday",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPU2ZMcEVBRzgxZnRMbmZYWnhRUGRXVHNOZzlpc3R0Mk5SSDJqeHJzZVk0bFNiVmo4Z3p3aVBrdDRCamJ4YnpGSEVwVjY5Wkh5blB2ZnhscUdqa2ZybXNxYTZPck1GMWtLYS1ObDBkVjRYd1RXejRDMmtMSFMtT0wzNXJKMDZVWWt5cklYTDM1ZkY2UQ?oc=5",
-          "published": "Thu, 03 Dec 2026 15:51:37 GMT"
+          "title": "U.S. Soccer to Bring Fans Together at FIFA Women’s World Cup 2027™ Final Draw Viewing Party as USWNT’s Road to Brazil Begins - US Soccer",
+          "publisher": "US Soccer",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaDhoaEZ4VW92TlA4UGtwbGYzczhfZll2dDFLLWUya051c2YtSWJpSmpqejJiLUhaNTZTUXFyaDFBWnlfNF9FWVRXb3J6UjhiUS1OT3hBYXdUMEZLT3JkdHhWU2JHNnN6UWF6LVROanhrR3d5SGFoSm5RTkdPN0RGTUpKaEx0NWNXTXdXSTV4d2JxbUlvRDRndDg0c0xiZmo0TUc3bnJLb1kyOTEwdWc?oc=5",
+          "published": "Tue, 01 Dec 2026 17:02:48 GMT"
         },
         {
-          "title": "FIFA, AFC delegation arrives in Korea amid dispute over football reforms - Korea JoongAng Daily",
-          "publisher": "Korea JoongAng Daily",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPNnBFd1F3cTZuZm1PMTgtdWQ1SXhIQzFfRGpUXzViVXdMeVpSaVJxQTFXcVR0aTBPV0FHSnM5UWFaU3RYcmdCeEw4TUZOOTdObmI1Y29KaktwUzVPQnhZS2dpbktxMWZCUl9Eb2ZlUWx5cFdlVlU0RmRvbUEwMXVEd3dNbTBiMkM0djdRWVR1MWZ6SGxBMW9IWVhQRFR5TGxTTmFUUV93UWp6U2ZQUFRFMzQ4Wl94dzd0SHdvT2ZyNA?oc=5",
-          "published": "Fri, 04 Dec 2026 02:20:36 GMT"
-        },
-        {
-          "title": "San Sebastian rejects FIFA’s demands, quits race for 2030 World Cup matches - Arab News",
-          "publisher": "Arab News",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOLUdsQmNIZUtBRlE3MFRBcDBPN0s3YnhHV1RIMExFMDBSeGxkRnhJbWtnV1lFYkV6VVVUd0gzOXNvVFpfTmtWNE55MjdjcXFhaTl0aGl6NnAzRHNlMmE4bnZ0Z0Rja0doY25BNlVXUXJGbmFaUmZEek1KckZ2SnFEYnN1cHdZdVpsWEhtTkdNQlZVNzRkZFNtQVBQMjdyZmhpWk9wbVBlNWIwUWc2Vnl1aWItLVd4dw?oc=5",
-          "published": "Thu, 03 Dec 2026 16:42:36 GMT"
+          "title": "Beach Soccer AFCON: Morocco Qualify for Final, Secure 2027 World Cup Berth - The North Africa Post",
+          "publisher": "The North Africa Post",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPbmZRZkMxM2RNeXB3WXJkZUdONGtUaE1HblVqbnBJUGdMaF90TThBLWxENTctMlIzSWtWNUtlbGYwWGNjY28yZ1RfSldaeHR5YVFNTmJDenMzbGRrWXFUVWl4VjVGX3BZTU5uRGtDUzZPZkhjVWpFTVZ4aXpKcExROUJROVQxSnhpQ0NyZFgtZWFMd2c3VDE2eEtWd0tZSF93SGs1Q0NISm1JbVYzRWtaNEpB?oc=5",
+          "published": "Fri, 04 Dec 2026 20:05:06 GMT"
         }
       ]
     },
@@ -225,34 +225,34 @@
       "label": "Entertainment (Global)",
       "items": [
         {
-          "title": "TCM to Honor Michael Caine With Eight-Film Tribute (Exclusive) - The Hollywood Reporter",
-          "publisher": "The Hollywood Reporter",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNeVVZNkVsX2Nidk9aaHhGdms4eUhRaGhaOTE4eHlLVDBhekRjaFJZa0dzbzJxcURTeVBBZWIwbUdMaWRNX3lPcDcxekM2QnBCdnZoYngtWmdJSGpPUzlTYjBXSmZ3NmJuV0RGWF9RX0VNMjNSNE5fQ19TcXhwbF9zSEc1WmFmUWNSLWx2N29YOXVYcXc?oc=5",
-          "published": "Thu, 03 Dec 2026 18:01:18 GMT"
+          "title": "Forrest Frank bringing 'Jesus Generation' tour to Jack Trice Stadium - KCCI",
+          "publisher": "KCCI",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbHA1dW8yRWdXMTZDNTNBQTVRQnhCMEhVejdJN2RFR2pXeng2aXRwTlFibGNkT053azEzTUd3UU9PcHJFM2hMTkgyYTREaTFIX0VPZVljeHNmY3l6aWhwbUZfVmhiOG1GQzl6Z29jeEhzel9vUV8yV21UN1BxMkJjTFIwMlJPaXp3Y2FkcnV5eEdfM2VJT0ExekNMdTNENDJKTndMQXJidFNtTlAwcl93?oc=5",
+          "published": "Fri, 04 Dec 2026 19:04:00 GMT"
         },
         {
-          "title": "Taylor Swift Scores Front Row Seat to Dakota Johnson, MGK’s Chiefs Date Night - E! News",
-          "publisher": "E! News",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcTNuRTEwWVdwWlp3YV9nNnVSTkhiaGZXV3RkNGdkNlBudEluam53R3lRMnp0UjlfN21fZmhsb2FNNUFQeXM4UmN2Nm1aRjNQYkJmWlEySE93RTA4LVh1UWN6UUNzUkpBNHJnRTZmWDRkVzJ1R1Q4Z0RJVGlvRXNVVjY3TEx5NjU5bWlrZXlpbXJnNURkRm1fNExuSTVqTHJaWVdTWDhBekZObUNL?oc=5",
-          "published": "Fri, 04 Dec 2026 02:33:00 GMT"
+          "title": "‘You Can See Everything,’ ‘The Odyssey’ top AP film critics’ top 10 movies of 2026 - AP News",
+          "publisher": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZnlXZTg0eG9sUHZLVml6bjZXZHhPUjZaOGROaDRLUnRVOW05NFh1ZWF4bmNGWE10TjYwMnl4SmczMEJycVhudFp3OVpUTGRRVmVORjZZSEYxNlUxaFd5RHN5UWx4WllSYlVibmIzZGdXMEE4ZXNxdDIyZkJDc3czSw?oc=5",
+          "published": "Fri, 04 Dec 2026 16:08:00 GMT"
         },
         {
-          "title": "Horoscope for Friday, December 04, 2026 - Chicago Sun-Times",
-          "publisher": "Chicago Sun-Times",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQMVJQRFhBeDdvSWlOYzdIZTVMU1VJNkI5d3F4dTg1bVdZUGNaNVloRlZMMGhRenBlcEY1UWdfRUVyb0JTYURabjdYT1pVbTFnWFNoNmZaNUdFbFRjOUIxZEEyTk9BZEZCNkM0aUhaRnNEMjh1NjJwc0NZWG5xN2dRVE1YY2NwcGExbGZ0VHRBT1FYamlwbUE?oc=5",
-          "published": "Fri, 04 Dec 2026 06:01:00 GMT"
+          "title": "Critics Choice Awards 2027 Nominations List: 'The Odyssey' Leads With Record 19 - Deadline",
+          "publisher": "Deadline",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSWd4LXd4eW82U3dEa250VUdoRUN4OVlwZkdwUzd5S09HSW9INE1MM0E5X0hFejdibGZ6UHFzOTZRazlmMjJPVndUa0JhVWxtUE1idTFEcC1zMGxyRExFZ3pDQzhraFJpaVY3dlJJTmV4TWtVd1Vfdnp4dnpWNjB2R3hlb2F3NnBCbDFv?oc=5",
+          "published": "Fri, 04 Dec 2026 17:28:00 GMT"
         },
         {
-          "title": "Nick Reiner plans to sue psychiatrist, alleging medical care led to parents' killing - NBC Los Angeles",
+          "title": "Amanda Seyfried Heard Her Chapped Lips Are ‘Slightly Iconic’ - The Cut",
+          "publisher": "The Cut",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZkswLU44MHFHa1V0d0E5SnczZXNhZ1VXQUIwaXhGaGVXV2U0dzNKbmlETThJcGI0ZHpXTDJUeFpiSm13Nkx1c1NTbzMtSTdkRVJKbEVRQ243WTlqS0kxTmM0UmlhVlM2MW9nWWI2MExqR2xYVHZrcHdxeEY4RHhKMEhjVEswdXZoVzdTVmNza1kzMjRHSnc?oc=5",
+          "published": "Fri, 04 Dec 2026 21:44:58 GMT"
+        },
+        {
+          "title": "Actress Jaime Pressly arrested for alleged DUI in Studio City - NBC Los Angeles",
           "publisher": "NBC Los Angeles",
-          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPcjJ6clY0ZzRDN0RFbFpYYlIwbE8yc1lNM0g0S2pxNXhQOG52VVN3ZTJQYmw4YlpXckJQWlhnWlJwMGw2bTRMMzZPSlBrSmk0bDFVTjhRSG9rWXpHOVFHSk1mTkVDa0NOdWg2LVVkRnVyenVRaEp5Y1VSeHhIZUtNcFN0b3N2QVh3ZVNVaTJiMDlPMFk4Z0J5X1Fzb2RLVGZ5N19WX0VpVTdXMk9sb1pwWGVpeGZXcUxQX29nUjF5aGV4N0RrMkFOOTM3S0JKNnZzdHE5a0djc3hTUnNvQUxuV3Y3dlo2WWU1TmfSAfIBQVVfeXFMTm4tamo1VXZWT25lWjdfdFNpX1ctdUJfQjM1N2V2UTRYZk9oTjZSQU5TSjZfYlRYejF0UUtZeTE1My1sX1dPRmdCd1N3Q1g1ZVBFNDZDYl9saEtCYU9mcENaeWlKZVhmRV9xOEZPUlNhRDVoZnhmREVDZTJhU2VxVHlocENWcUp6RkgxUnRFbzFSLXgxN0VPdmMyQllFbVl3b1JVNHhWb2ZxMG56dlZLYkF6NkZIV2RYR09JZHZCa1QzRHJGYWM3eVdiUlRIVTFpWlo0elk5dWhtU3RMNndGQl9DSWJBdWoyV1I3T0oxRW5DSnc?oc=5",
-          "published": "Thu, 03 Dec 2026 11:52:13 GMT"
-        },
-        {
-          "title": "Slayyyter: Worst Man in America review – 2026’s big breakout star transcends her trademark trash-pop - The Guardian",
-          "publisher": "The Guardian",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQ2VQSk9XMi1xM0dJaTRqdHh2ZkpGSE43b2hGWTNrcUJMUlduNFFEbkxVZlJLb0llR1lsYkphWTAxTjZPWFdMX3NqVWlRV3NIdEpGTzhqSzU2bnRPbTNlMnM4TFVEV0NDbHQ1UEtLcUR5QXlsSlBjTTQyMkhQbnhJSkpyOG1HNlN3Z3pr?oc=5",
-          "published": "Fri, 04 Dec 2026 00:18:00 GMT"
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbnZpZVJpTktIc1R0dkpldmZzT09zal92a0hMZHFhMzVLUzhpeFRKXzZZb1I2UnF1ZGJ0NXppTlozSmxCRjdtWUNMWENlRVVnV2JidTZySG1vSThLb0dRal8wNXFOTUxISGNZenZuWEJVa1hVaW41THhRYlA0MV9aaElRYVlZRFBhengxNkRfLVJyTGpoMzg3ZjhVckJCUzZCS1BZS3QxMHFQZXloVkl5ZtIBuAFBVV95cUxPTkVNemJJUnFmcjFnZE4wTDZ4Rkw1a0VsU2pZMkZUUXBOQ3kzZGVBcTlQZjJtcXRKWTB6MWd1elFRQkRteWJqckhwVWxfV1hvNHg0RjFZTXM5elo3bDFkVlo0bVFkVHQwUmlSWkdpeEJLLVBITE95QVh0MUhwTUZpUk5rRENSbHNuX1VwMG9YcVBPQUVxSnZBcmNTUVNEaTl1VDJDckxHWG9hSGdJREZMT05ydDcwN0w3?oc=5",
+          "published": "Fri, 04 Dec 2026 14:58:22 GMT"
         }
       ]
     }
