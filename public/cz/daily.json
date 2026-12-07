@@ -1,78 +1,47 @@
 {
   "market": "CZ",
-  "generatedAt": "2026-12-06T02:58:30.799581Z",
-  "validForDate": "2026-12-06",
+  "generatedAt": "2026-12-07T03:00:15.287031Z",
+  "validForDate": "2026-12-07",
   "source": "Google News RSS",
   "topics": [
     {
       "id": "local_national",
       "label": "Local & National News",
-      "items": [
-        {
-          "title": "Na místě Zůny bych řekl sbohem, říká exministr obrany Stropnický - Novinky",
-          "publisher": "Novinky",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNU01kVXlsT2FlTTUxM2VfeWVVVUdEbEE1dXdMdXpzYXo5Z0NQLU1sc0N3TnhQS2NmZ0VQOUF5OUluYnBLUmxZU2trcE5Jb1hBb3lFM19GRE9xbHR6d3dsSjR6QXdJNllscXdqM0hkOTlVZXBWMGphbFhCMDNvVGY2MmFLcTRsVGhBZ2lDbzRWckdRa0d5UDFLbl9UcjZlcTY2YWY2anVGNWVBcEVyR0huOA?oc=5",
-          "published": "Sat, 05 Dec 2026 12:18:12 GMT"
-        },
-        {
-          "title": "Zastavení příjmu žádostí je pro filmaře problém. Hrozí odchod zahraničních projektů, míní Šlajer - iROZHLAS",
-          "publisher": "iROZHLAS",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNSk1iMFhFVWhHYTlFYnpXMW93dmpDaGtxakp1YVUzd2lyZEYwdkhIdVItVWpDSmUxbjg2YUEtNlp3U3c1c3ZqanN0QXFVVlFLb0lZSzJXM1o2M05zRVBnMUpOc3A2ZWRyR3BReUZoREh2X2p4alFZUXdBVHNkSFg1ZVlWY1AtazdmdjZ6ajJWRHB0V0E4WVFxTjdMcmoxdmRkWjZzUjdQbGRqdlBlRGhCcnFUVm1uVTAwOUdxRGtrdVMtdDQ?oc=5",
-          "published": "Sat, 05 Dec 2026 13:45:00 GMT"
-        },
-        {
-          "title": "V Rýmařově pokračuje vyšetřování požáru domu pro seniory, policie má více verzí - ČT24",
-          "publisher": "ČT24",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPLUQ5akNoOHNQaFhuUkI4ZXhFRWhXajJrdVRoaDdzZ0tHN0VyNXZEU3BDTkgyd3pyWXFkeno3SHkxYklBLWFLbmlvTjJVcURPM0NSWlh5UTk3c3g5M1FtdXlCZHBoazVmeVduRUJyVEd6QlJSeG03elM5VjNSVzlZUG5ic2hkZEZhMGdxWHhlalFsOHpfTXFMQlpHVGtkMG5halhvV3JGRWh4Qzd1aXVqRC15NW1iT2hyM1ZtQkFMYlR4cGdrdTRJTQ?oc=5",
-          "published": "Sat, 05 Dec 2026 12:54:54 GMT"
-        },
-        {
-          "title": "Počasí výrazně rozdělí Česko. Část mapy se zbarvila dočerna - TN.cz",
-          "publisher": "TN.cz",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZlZhcnJza1c1ZDdwck1iYmczYnJ3bUdOTnBxZ3RTVThtYzlyV25mWGFRRlF6REhrQTd6Y3cwbWd4OU94SkY0SzlPTFVfeGlZelRaQVNvN3RkR1Z6MXVQZmZJQk92ZU84bkt6Q3IzbnRXS1JCbUJXczA3dGxuZlI0NFVtRmVtM1R4ZjVfTDJ5LUtPcEprcDBnemZDS2J1eEt2aGVOdXF2LVY?oc=5",
-          "published": "Sat, 05 Dec 2026 11:32:00 GMT"
-        },
-        {
-          "title": "Faltová: Zkrácení zvýšené podpory na 90 dnů někomu stačí. Pro ty, kteří zde nikoho nemají, je to málo - iROZHLAS",
-          "publisher": "iROZHLAS",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRk44TkRLNWJ2OEtjUEt2bENaQ1RMSzQ3ZDZSM0RFTzN5N3lOVm90cVdpN1RqdGY0d0NHSWZKM1dJN1FWTEJ3NThaOGNNcVVQaGJNdzI4T0pvLVFFUWgwaGlOY0JSM3B1dTYyUl9sN1lHaTZzTDNmcnMxRjM3dHRsS2lva2h6X28zbDhnYnZpdXhacnhtYlFGTjBqZVlFOEFnU29rSkt5b2RObHl5YmZvRHR6SVdIeklWaFppeXFEV0Ffc09QX2RYZXRNWQ?oc=5",
-          "published": "Fri, 04 Dec 2026 20:39:00 GMT"
-        }
-      ]
+      "items": []
     },
     {
       "id": "world",
       "label": "World News",
       "items": [
         {
-          "title": "Agenti ICE v San Antoniu postřelili muže. Vyšetřovací verze se značně rozcházejí - Novinky",
+          "title": "Americkou F-16 nad Hormuzem sestřelil jiný americký letoun - Novinky",
           "publisher": "Novinky",
-          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxObnQybERzTW82MVpRWUI3S0QxcUwxTkpybkZzbGdfU0k3RVhxWjlKY19aN3NFejVVTzk2eE9BRUZxZGNYVEo4ai0zdVhQbmNOQlp2akF5LU1XUzZSTWpQYXU1MGtnMVNDa01ka0JfRW5nTzRFNlRrX01ROFdIbWxyODN3dGZTaUJsWmRRMTUzWjVvbURyUTRMNzN0QzdsX3o3RHhzTmJXenpMTGxJSVlMU3k4eW1acklqdDJRTkx3QlFVRUY4MmlyRE9zTGl6M2VVNGVB?oc=5",
-          "published": "Sat, 05 Dec 2026 09:31:57 GMT"
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQeDg1TG5iSVBHUG1kZGxFNUxZLWZpRXNwd1pZMWNqamtDSHozYkZXUldWS3ZEMlJORzhzZXZyUHdlbVRZZ0FjYzBIOEtWeU53aWowNFhuXzRtRVpaaEc0ZjdPcDJySmtSZnN4b0F0N0pWQWJTYURUSk5EcDBvQS1nZkJwa3VMZmNVU05JajlaQk5ENHdLdTRqM0VLSmJOUThUUXRCTFA0NGlIdHlWMGtKel9OUlJzNmotd19ibkVOSVVPMkhYdVlNbnNXU1Q?oc=5",
+          "published": "Sun, 06 Dec 2026 20:59:16 GMT"
         },
         {
-          "title": "Ruský dron dopadl mezi lidi u stromku v Záporoží - Seznam Zprávy",
+          "title": "Americký vládní boeing byl na otočku v Moskvě. Důvod návštěvy neznámý - Seznam Zprávy",
           "publisher": "Seznam Zprávy",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOejJnZHRCazk2cHRiZGpuODc2SnlQRTE0VHNGampicXoyVHZQRG04N09BQXVYX05hb1dOSHFmWjZBLS0xX1JJVnZWekV6NlhhVmFFUTNfWEpqQnljaHVYbTJmXzVxZ2lZQlNZSU1uRjFlWmFuVV85azhNeU9ELW9Td3dZMXNDMnA1RXpubjlpQnppVXhjSTJwTGh1alpsUVRJN2JZ?oc=5",
-          "published": "Sat, 05 Dec 2026 17:35:00 GMT"
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVXB1cXZCYzlZclJXVGdOX3BfSlUtR0NHZU1BaVZHejdmeDg1S3VNU1ZuSjJ1LUdHUmZlX0hDOTZMejR3cDgwVTY2eUVfajhyLU9TZDUzazFPWHVPclJGV1NZNFR5Y1p1NUtZUy1nb0RWa25PT2pYUEZWSDNwZ3JWOWo2bm5SNGx0eDAxSzRxTWFnT183NWhDVGYyOVJoQnVqeUFiU0tYNFJrblhqUlBtNUFPaHFqZkVfNkMtbDJB?oc=5",
+          "published": "Sun, 06 Dec 2026 20:39:26 GMT"
         },
         {
-          "title": "Rusko spustilo na vodu nový atomový ledoborec. Přihlížel i Putin - iDNES.cz",
+          "title": "Izraelský opoziční lídr Eisenkot řekl prezidentovi, že je schopen sestavit vládu - iDNES.cz",
           "publisher": "iDNES.cz",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPaU0tSWlvWHItNjg1NmxpWnU5cGJwOXcxYmRoWDhiZU42blA2SXhMcmdxbkx2VHl1ZWhXdTd6Ulp5U0wybUs5ZVZGV01rYzhWbldKM25GOFZINm94aEZFcVloMWpRYWZ3VnpBc2c1ZmJiRVQ5bjBqLWJpSlpNckRQdDlVSkw3dlBvaGhuNjVOVFR2RkMxME1jZ2VPUmpHYldlUW5OT09FNGczenJxUXEwY2Fpc3lFY2p5VDBTREVMbVp3d2tKNTd1RXVaMA?oc=5",
-          "published": "Sat, 05 Dec 2026 16:35:00 GMT"
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcFlvSUVibHVPaXBWREhGLUNfS196SEQ0N0JPWUF4cF96SGRRY241NElQOXg1aHRNT2xHYzFqcDluTXE5RjI3STc0V2ZnOHhmQ2JvakxYaGZJTXVFQmdsTmE2SVhONTAwbFBHMG1ESkxxYlZrcEhlWU5TSXNoS3BMLVpCbWF5aV9FOFRLVi10QkRMVHV5dmthbHBLVXFvYloya1NoN1VvMmJva28?oc=5",
+          "published": "Sun, 06 Dec 2026 19:29:00 GMT"
         },
         {
-          "title": "Kalhousová: Netanjahu neuměl odejít. I pro Česko bude lepší, když v Izraeli nepovládnou extremisté - iROZHLAS",
-          "publisher": "iROZHLAS",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOTUhPcUx4MWNpODBpOTFweGV4YWJvOWMzOWMyZTU1TGZNX1FiNWtKNTJrWWxZTGZ5QTFjZ0ZvVWtLMGxmWTdxX0Z1MkUyQTZWRGVZWEdaNUhld0Y5SlJXYVdJclI2cUZRMFd5NTRDVTJJTTU4Zk5wOTFPcDJtb1J2WVJKbU5YUW5wZW9YZ0JZMUpUNXp5Zm9WMXdIVjl1Rkw3RG50czVnZGFQYVUxOTNpQ3gzUUphc0pYTEpkNlItNmM?oc=5",
-          "published": "Fri, 04 Dec 2026 22:45:00 GMT"
+          "title": "Rusko chystá nové útoky, varuje Zelenskyj. Přicestoval do Británie - iDNES.cz",
+          "publisher": "iDNES.cz",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPbzRHbFl4RHljVTUySUtvdHBTbF9lQjk2SDRZYnhJLTRucE1lR3MwRnZvYTAwaDRpOThfZkdJUFI1cUl4UUtlWFN3YWltWExMQXMzUmFiNGVsMmh1RzM4Mkxya2RSejBULWVBUHZ1TjJBQVlCOXI0dVdxbjlUYVZTb2VCZF96bE95eGx1cW00TklGX3J0MEkxZXFsb3RkRnRVVXZPbU4xSDV0UmIyalRQWWJtVkJGM2hYdC1hd3lfZnRxTDNYbzhwejlzc21ubjQ5RGMteFBTZDFzVlhJ?oc=5",
+          "published": "Sun, 06 Dec 2026 15:53:00 GMT"
         },
         {
-          "title": "Ozbrojenci, kteří v Pákistánu zajali dvacet lidí a osm zabili, jsou dle vlády mrtví - ČT24",
-          "publisher": "ČT24",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxObERoRDh3SnZEdkdoeDVpOHRDMzNWaEZIUHozNFBpNEhTQ2dpU3E1YUZoeW9DNF9ldVRsYnhQRFlxTi1EejhPUXd2dXVtRlI5bWFsaEswOENUNHJDVWhNdFhIVm9EemNuREk3Wm1YNnJSOElFZ3lzbzV3aGxEYmVaUU8tN2tURVdkWm5lbWMyZV9vY3dTRzU2a0FuSG9hWjVTc09FNXBqc2JXTFJTaGZUOWlDdlpXTnlVbHV4U19vS0MyOUVaRXln?oc=5",
-          "published": "Sat, 05 Dec 2026 08:50:06 GMT"
+          "title": "Novinář byl svědkem popravy Nidala Hasana: Nic mě nemohlo připravit na to, co jsem viděl - TN.cz",
+          "publisher": "TN.cz",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPM2tYaWJTcmo5UFRtNGM4RDdHLTRob1Z2MWhIR0VfNl9QbFRsQ0YxdVdPSHRrZHQydm1NOVdzOHNTaDhhZERhVzZ4V3NFNFB5dGloZkViTEgxVWpvZlNZalQwSW4ycTBSZnNHWmxsZ2R3V0lGcnBtTUVkNlZFV2JnSXZoQUJzOG9yY053Rlg2a3h1YWljOXlCYTg4RFdndTVtZVVYZm5xa25hQjNqZl9YeHNOdi1NSVY4M3lnU2hoazdkTWVCQk5uVFg3TVdTUQ?oc=5",
+          "published": "Sun, 06 Dec 2026 17:32:00 GMT"
         }
       ]
     },
@@ -81,34 +50,34 @@
       "label": "Business & Economy",
       "items": [
         {
-          "title": "Zámek, který chrání internet, má slabinu. Anthropic i OpenAI na ni narazily nezávisle na sobě - Živě.cz",
-          "publisher": "Živě.cz",
-          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQbV9kTUdaNzhBOFZyQ0dWSGp5MENLWG1BMFl4c1dhTTNXaXRsYndDVTdoaWZZblYxbDdPVWJBREdSZ2dsZm00dVQxVTR0cjNPRnZVdWVJMVJkU09rcTRoOFlTM0dCU0JsRTR2SGFuS2FsT0lNNGZTQ2JrdTQ1b0x0ZjEtSzBEYWRHVW51Q3RENXA2TnFzRVFnMldfLXo1Y3haVnFwcHNpX2x0bW5udV9IRnFNdUZRVUFxTVNHMGFBX01mTlhnQ05zcXFUdW16U294eWQxQmNYWVhZYnJH?oc=5",
-          "published": "Sat, 05 Dec 2026 19:48:00 GMT"
+          "title": "Republikáni jdou po Trumpově ministrovi. Namočil se do „nové Watergate“ - Seznam Zprávy",
+          "publisher": "Seznam Zprávy",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOS1dJTHlncTZYaW05RmRYNmRfOVZWclNHUjZGWThBV0tUaklXS3pxSkJTbHFtZkZBWFExLV8tdndPWmpTUmtYZk9DeTZNUUltWXZ5X3R4bUdhYmdPTTI3cG5pV1YxTzIzYW9mUE5CYjc4UmxMZUltdWlwZmxoMVRRVUV5OGMzX0QyVzN3dm5IX1J4ZUxyRXpYbTVTb2ZtNnRHaG51Qk1zVWlGa3NSOUFKczMyVE1VLVAyZm9SU2VB?oc=5",
+          "published": "Fri, 04 Dec 2026 14:00:00 GMT"
         },
         {
-          "title": "Trump začal rychle couvat, Nvidia mu může zlomit vaz. Je to závažnější, než se myslelo - TN.cz",
-          "publisher": "TN.cz",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNSXF4VlNhVFhyV2NDaVN3RmJYQklUY3pRLWVWbGJwcElMRi1XbTZnS0pnYjhKSy1YcG5yWUxNV0pFenY2N2xVN2JaTDBXcVZ2a1ctQlFOT3JMRlNocUhTS0R4amtTSWNFLTlJYlVZM2xaY3NJUE1iTE9yNURySlJqNmJodm9WbS1iZ21zQ0pta2xROFZkNmhpdHpuSEExRmRwSVlGNF9XTi1pZlVCLW5Gcy1iWFNBZk5iVDBkeWw2Y3Mwb2FtVkNMOENR?oc=5",
-          "published": "Fri, 04 Dec 2026 11:53:00 GMT"
+          "title": "Průměrná mzda v Česku přesáhla 50 tisíc korun. Kdo si letos polepšil nejvíce? - Kryptomagazin",
+          "publisher": "Kryptomagazin",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVWdBUGZnTm42a1BkYWVHZExPajk4MFZpU1BCZHNCcUk4MFJnb3hvMEdTc2o5bWxrOTdSREROdHQ2b05XbjdkZXFGajZ4bUlHbDNiekg0c19tUG91TWt3dzVBcUswQkYtNFpZVWtRLW5iaGhBeVRXRkdCTVptTWVvZ1NJZzlKUFJWWi1YamhpeFdYMUFxSGRfcDVXa25jWEd3VV9N?oc=5",
+          "published": "Sun, 06 Dec 2026 14:00:00 GMT"
         },
         {
-          "title": "Půměrná mzda překročila 50 400 Kč. Přesto jen polovině lidí chodí na účet aspoň 35 600 - iDNES.cz",
-          "publisher": "iDNES.cz",
-          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPYzBoM2pCYmlXY2E1RDFZT1dOSmVZRmdrY1hzN0RJTk1BTjhVaG5MWk8zcFlSR3R0ODVqbUhMSVJ2cUVaN0lrd3JPTkhUQV9hZ3pkQjh4UFNLbnlYaW1tYUc4cjl5bkw5U2syLWFsRzVoOWpjc2dXcG1obzRGTF9IX1V2cHRCaHNfUDNrMzlWeXpnTnhhN0tWb0cxV0JOS3Ixeko1aV9NSFVLdWlkR2kxQWQ0S2pkMVZrUE1hTjdXQVRJN2pTYlV5MWY2RkNDa0FQSVhRTXpjdmlBWVR4Rmc?oc=5",
-          "published": "Fri, 04 Dec 2026 15:54:00 GMT"
+          "title": "Našli jsme slabiny v šifrování, které chrání internet. Anthropic a OpenAI vyzývají k rychlému přechodu na postkvantovou kryptografii - Lupa.cz",
+          "publisher": "Lupa.cz",
+          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQYzYtY1pNV0tlVDZNdDlLZi1CU05CX1VvbmxDQkF6c0Y3SkxtRUVxaVFIeWQ1Q3JRVkdvTEk0cU4wX0NZNUpTTmw3S2R5UVdpMjNNTGxhODlwUmltTDFId1pnTDhVTkNRUVk5bEd0ZlV2SG1YUm1Wa3c5bUNUYW5sTWQ4NUNRcFdvaVZEWGpvcXJmVWJ2cE9tNEoxUG5NNkFHcVJGQ2toUldIbUhyM1loVEREV2lqZU5UNklTTDBUbnlYNzEtLUxqVjNSSFZpSEEwUm9MWUVEak1Ia29ZdXlzMnV1RTZhWC1zS21BTkM3YzA0cVU?oc=5",
+          "published": "Sat, 05 Dec 2026 19:29:43 GMT"
         },
         {
-          "title": "Cena bitcoinu klesla nejníže od února 2024 - Novinky",
+          "title": "Bitcoin se řítí dolů. Po černém pátku přišla další vlna masivních výprodejů - Echo24",
+          "publisher": "Echo24",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOemZBNV9Zd25YUmtVa0lnLVBhb2ppS0dDVTM3R3VvMW05emF0MTBTNTBUVjZKdmg1ajZWdDVvaEg4WV9fZF9aVzZ6TnJJX1pzOHF6NUgwWWZwcjVrUElyaTVwVkItWTFsdHNYVTlIY2ZEdXNrakFvN01pM3BjTVRHMDJCdW5zR29vU2xxZmpB?oc=5",
+          "published": "Sat, 05 Dec 2026 15:43:00 GMT"
+        },
+        {
+          "title": "První jízda s hybridní Octavií: Jezdí hladce, za očekáváním zaostala spotřeba - Novinky",
           "publisher": "Novinky",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONGJUYk0zcGZ3endBUDhHMGoyOFVXNjV5S1JMZkVYUDRXLW54SExtaEdMTlZYb3NvS2ZxRkNsUE1HRHpXRkVBbHo4VEFoMWRLb1NIN3RCRklKdEkyVWVPRXhsZ1BRb0VPb3Y5Rk9rbkxRU0tINkxkZ2NkbzViZ0FEUDdDdUhvdHBBM084TXR5MEdZbWxCanc?oc=5",
-          "published": "Fri, 04 Dec 2026 20:08:43 GMT"
-        },
-        {
-          "title": "Zprávy o zlatě - ZLATO: Buffettova krychle žlutého kovu - Kurzy.cz",
-          "publisher": "Kurzy.cz",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQdGRUX2xYekttNTNJbGdNSUpHMm5mTDViMk1VQUpabVNpOFA1bnFQSXR0QmVFWVdKQXltTUZxdWMzT1RWb0ZaVGlPYmV6dFpua1ZUcjJHZjRzRkFUQVJ4UUFkanIybkJFS3FOU0VzTm9TYkMwUE5fdGVydlhYVGFtbg?oc=5",
-          "published": "Sat, 05 Dec 2026 11:56:00 GMT"
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNaEFQZVZhM01Ea1Z4bUJIVkpDU2tjSzZHU3gySVRVeWpWWUVoMkFZSm5ZX2dud1diV0hvbkJPQUdmSmNPY0RLZlROd2tDWjNtNzZlRTJZeGdhRGhkYW1xUU9LRVdBci05aENaQnJrS01ub0FpQ1IxVnFiQU5yUDY5ZnlmNlZCblVYQzZDUmhTQ2tQNllWOTJKYmZOejFJZFNUTEhya1RIUEVROF81eGgydUNPLUtrbVFqNWhQSVN0dHRtblZJTjd5RmVlY0N1QXM?oc=5",
+          "published": "Sun, 06 Dec 2026 22:59:00 GMT"
         }
       ]
     },
@@ -117,34 +86,34 @@
       "label": "Sport",
       "items": [
         {
-          "title": "Sparta - Boleslav 2:2, dva góly Brunese, v zábavném zápase měli blíž k výhře hosté - iDNES.cz",
+          "title": "Los kvalifikace na EURO: Češi narazí na superfavorita, čeká je i Polsko a Faerské ostrovy - CNN Prima NEWS",
+          "publisher": "CNN Prima NEWS",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1BdzlNSFpzd0o3c1hMRXd5d3d4cUFzRkJvZFNaRUtWQWdWeTZQTXZyTkpFRUd5dFBCUDV6OWRBaVNBODlVZzgtWm5rZ1RQX0JqTEIzR2ZCS1F0OWVBazN5S2ppbXAxUWdMNWc?oc=5",
+          "published": "Sun, 06 Dec 2026 17:56:20 GMT"
+        },
+        {
+          "title": "Házenkářky na ME nestačily ani na Chorvatky a postup je v nedohlednu - ČT sport",
+          "publisher": "ČT sport",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQYkFsc1pKNXlUNkNDRUk3V2paekF4S3VRN3lQS0tFSnFTT2Vxa3d2ZmFfXzlaMDZFTjdQRzNQZ0MwTGNLOWV4cHNjalV1M0dvdV9wQ25scGhQMExWa2RUU2JsejNVRjkxZ0ozQ0REMUF1bmt5UmRCSWJ3LWxDVEF1YWFfekdLUnR3VjNjell6RWwwQzNnZ3JObmlVZWJIUV9ULW5OU3d2QmFkT01QS3p3VTJRLTA4V2hrSVRV?oc=5",
+          "published": "Sun, 06 Dec 2026 19:35:46 GMT"
+        },
+        {
+          "title": "Biatlon Hochfilzen 2026: Vítězové a výsledky českých závodníků - iDNES.cz",
           "publisher": "iDNES.cz",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQbC1nb3RvdkRMN25XbnBsWnhORi1QLXYwcy1ITmI3ZWN1dktIcXZBT1FwTW5aNWtFVDN4R0xCQ0gweWNuUU5IUVZERXlIWnZ5MGd3eDRGVlM1cmpYRnc0OHRlRlNrajdRclEzMkZvSmdEek9YdS1XQzl6ZjdnMURud1pLTlVVYlM0d2tTMk8zNnZfMktYdWFMQXdGdzJOS21xWUFtdDFNbXlIN2lUR1lxdVctRFlPc0JMSlZ5NEM2ZF9VSERPUDRUaXNkSQ?oc=5",
-          "published": "Sat, 05 Dec 2026 16:16:09 GMT"
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQbHRpX2RLOV9GR0dzWUdUS1E2c0ozMTNHMWNKM1l4SFlhY3VDNUg2S3lycUlhRkJINnRXTVduSklDOFJTbEhFdkZhVjI4ODJJUmtkLVJ0ZTB5aXZiRW54VEk1VlJXM3hDcDMtMUVnX1pmUWNqZ1Vla0I0eTMzcVBKOWF2LWZfUHVJeWJxM05pZlNzLTdQaklZdFpiRzdDVHc?oc=5",
+          "published": "Mon, 07 Dec 2026 02:17:22 GMT"
         },
         {
-          "title": "Světový rekord a triumf. Rychlobruslař Jílek v Heerenveenu zazářil v závodě na 10 000 metrů - iROZHLAS",
-          "publisher": "iROZHLAS",
-          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPYnlITDBvaTlWbHRVc0Iwa2ZqUFJ1M2h0ZUd2Ym4tR0NSWE43dDFsNFZVWm9mdVZjLUNraWNSbGpvSVo4bDZUdDN4azR6RHhoR0tyd0REXzlhS3BKYWJaR3hwX3FhT19jNzhhVWxONFJ1WmRfRUZ6T19tdVY0OFA1Qkw3dWpWWnI3ek5XT3RxdjhWT21BR1h6c2pibjFuWlIyXzFjQXM4TjB1cGJMY0dsb2M4WTFRbklsTENzejgyVE8tbDl1MkRNZXptbXhYUVNLZU5fWjJnZw?oc=5",
-          "published": "Sat, 05 Dec 2026 15:02:00 GMT"
-        },
-        {
-          "title": "Svědík chyběl z vážných důvodů. Jeho situace není jednoduchá, řekl Baránek po remíze v Liberci - Sport.cz",
+          "title": "SESTŘIH: Plzeň se strachovala o náskok. Výhru jí málem sebral dvougólový debutant - Sport.cz",
           "publisher": "Sport.cz",
-          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOYzhsVXZ2dDROeC1mMmJNOFgxUW5sNDNlMDJLdmhmbEhhTUVzRUVLZGRhdXJQMnNDX2xqZ0FwZm1kUE9FdHVIXzJ3MUxXS2hWdEhYdkZfbzNRTjc3RU8tRmNLNEtSVnhrNFJVemNRNTBiRVBDbDlJV1plUi1ScmxRc1lXa2VxOUYwTDhvMjJJRkYxUFhQUWNyWFoteFlGdGVmNVYxQlo2ZXpCUGFlTHlFdlVRZUVwSm50aVh0MmRadm5OLWgwM1MzcXF5d2twWE9VV1ZZVWNhWHZZVEJycHdtZktR?oc=5",
-          "published": "Sat, 05 Dec 2026 17:52:54 GMT"
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNZUxXMnhjVEd5blF4d2Y1VmQ1NkwyYzlYWEVmTTdvMTlyZDlfR3BJcmpneFN6dTVxelAyTEhYdkFCblkyZnpHUVNEZzM5aHR5alRFODFFQkpYdGNzN0pDdXV4ZnNzMkY5YkJIRGxseENBdXl3X3VTMTE2ZGpjWk9pcE5JTGxZMFdQUHA4bFBSN2VCQjM2NnUwS0F5SXRJTHVnNmc5RGRwdHZ0VkJsUGxfa0NZazhvaHRBWG9Dck16OFVuWEVqb081d3pCMDdrejJGSXpWaGdR?oc=5",
+          "published": "Sun, 06 Dec 2026 16:01:24 GMT"
         },
         {
-          "title": "Tereza Voborníková předvedla ve stíhačce skvělý běh i velký posun - Český biatlon",
-          "publisher": "Český biatlon",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOeGlXaVFJTGxqSVR3OVZwSHYtS0dCMG1DbFpsYlpYNm1hTUUwbldNSDZZb0k4a1lmT0hfYmZYZXA0OWMtTGJMYnFPRjZFTzZGMTNHb3dPRzU4N2pBTFFyZm5nN1Q1eW1UTURScGIwUDFkajM3SXFkXzR6RGE2TnZtVlc4QVB5SS0xeEs5R2I3YWgzMlBCM1kwS0VueUJfSE1RdUE?oc=5",
-          "published": "Sat, 05 Dec 2026 13:05:17 GMT"
-        },
-        {
-          "title": "Zabystřan se v úvodním superobřím slalomu vešel do druhé desítky - Sport.cz",
-          "publisher": "Sport.cz",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNWmpZREk1QU9DekN5bmZqajk2WWNWOXlMamJpQ2JZM2prRlJBdFlVaXViTzdLMkVST2FSdEJWM25JalRYZEd2UUFPNnlyUzkwb2hYdnowSkwtdzhKbHUwbDl2MG5waFRzVDA3cmVodm5rVk9PMThlbHA5TzNFRFUweGZ5cmJTbzZqUHJ3UHRUTUtPdDNJYTRIcndnZU4tQXFEMHNveUc2S2RhUGFlaTM5NG1EMzJjY2hJaDdnSXp5RQ?oc=5",
-          "published": "Sat, 05 Dec 2026 19:26:42 GMT"
+          "title": "Stříbrná senzace: Čejka vybojoval pro Česko první plaveckou medaili od roku 2012 - Aktuálně.cz",
+          "publisher": "Aktuálně.cz",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNeTh0UUtBMldHakdCUXczUXJzNmltWExwdE9QWlFmVXp2b1pKRkQzN0ZnSHE0YnpPazZsVWttOGFHUVQwamtkWEwwLU14WUtIQlkyekE3Qi1tcV9Ca25vVHpJUjIyUTNvWHhwTkppYVFaaFBPUllmeUkzVF8wLV8tUHNyUjhFb1ZiYlcxajVRRFpNd2dtb29sRTdnWU5qNkRtdlhHVF9PazZZNVU0QTBnejhpZnpncEFiSFo3RVdpelZfbWFNcmtUeEY0RlZfU2UxYlEwX2U1dUY?oc=5",
+          "published": "Sun, 06 Dec 2026 12:15:00 GMT"
         }
       ]
     },
@@ -159,10 +128,10 @@
           "published": "Sat, 05 Dec 2026 14:12:31 GMT"
         },
         {
-          "title": "VZP při kontrolách pomocí AI odhalila chyby za miliony - Novinky",
+          "title": "Zadali AI dívce jen jedno písmeno. Výsledek byl jako z hororu - Novinky",
           "publisher": "Novinky",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYUZ5NHlpNGpSS2dHV214ZUZ3N3JlS2RpdmRST19xMHdhYlFsZU5XUUlQOTdFaTRsZ245cF9Md0VXMXk0MkI4UUZvZDl1S1ZtSkVDNUtpRWRlQ3hzcmZYa2xTSGliMUthdkZyNlk3dGZBMU5CRjZSUFBYSC1kUFlVc3FLNVJFSFhBMHdHdWt4VVliWjRGaktqYU9MZ05abk1wOFdaZ3NYbDFkX1U?oc=5",
-          "published": "Sat, 05 Dec 2026 13:52:01 GMT"
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOeVNqSUpzMVltelBIVFdreEllYW15OS0yX1EzU3V1WTBHOVpoekxkdnZOdDVTNFliZkpUakhKQ2YxRlRlRkRwXzNLQnA3MnJhTkRWXzRIRzZNTDNVRjMxY1ZYaHlYSHhYVU53bC14cUpRTkxuTWV4UlRLek1tVTk4VWpFbU9LMnd2VWhBTE9ONENtOXdYWERDYzBSc0JIRk5DSXVJZXdKU256d190QkdYZngwSk5KN3M?oc=5",
+          "published": "Thu, 03 Dec 2026 14:55:48 GMT"
         },
         {
           "title": "Zemřel autor ikonické fotky pro Windows - Novinky",
@@ -171,16 +140,16 @@
           "published": "Sat, 05 Dec 2026 13:29:13 GMT"
         },
         {
-          "title": "Čekají nás těžké časy, řekla šéfka britské rozvědky. Varovala před Ruskem i AI - iDNES.cz",
-          "publisher": "iDNES.cz",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOM2ZXWjU5c0J6SEFGMW83TjVQY0dVZ1FwOTJRNnVYMHZhRDlwc3dYak52QTRER2hoc3lGSnVKNUtzdVRwcTZlQzNxaEdOTldaNFRENTFIQWFFSks0YzF6ZE9YR09pZXVWemh6VFFZNUV3LUNGM2poVlE4NXlFQmlUYlpvOUNydU8zQjZIbkJTak04TWU1akVueG1mRlRSRkVBN2puQzF0Sm1NOUNfTEhsT3pfRnI2bmJ4ZVZn?oc=5",
-          "published": "Sat, 05 Dec 2026 10:40:00 GMT"
+          "title": "Jsou peníze v bankách v ohrožení? Riziko prolomení šifer roste - Novinky",
+          "publisher": "Novinky",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWGFSd0dEcmNXNHpMcTFkMlVHSXpYTDBIRVd6VE14a3lndXlhem5JWlg1U1R5eFhINndlaGU5Qm51NExoR1A0RG82S3hIWExSNEVqWlFPVGhoMlJqUmpKYjJlZnA4enNlUFBLbkVOQlNhZ0VkdkxXZFAwdzM5ckpyVGJ5NUQxU20yLTF4U2liNDRXTnJDSHJNcFJiWXNYbGtscU5tN01GQTBrRFU1NWRKMGsyNVhDZnhUMDFZVHBFa3QtZVU?oc=5",
+          "published": "Fri, 04 Dec 2026 22:12:49 GMT"
         },
         {
-          "title": "Mladí vydělali na AI miliony. O jejich peníze dnes stojí americké banky - iDNES.cz",
-          "publisher": "iDNES.cz",
-          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPWjY0c1BfVlZRcTUyVVNWQjRmMUNPN3VMWTJxdHNuVi1HM0E1Y20wZnlsMmR0S0NSUjhLUFY1a1pkeVo4MEVzVEtsQ1RLSW95ZEVLQzlISUx6bFdzMXd1NmxhZl9yNktLQVpsb1FHbFdqZEdnbkpQQ0JUeGthWk9sVXNGNElfVTFMVFo2UU1jZTBzd2h3cmhXd3RjNjAxdDlsVVlkR1BLZ3g4Nkw4YjJ3S3l0Q3VWbUNNdGUwU1F2clpTRHlUUDhfTUVnQllSOGJwdFNsSlBUNnl4V3RqNnpJR0FvNA?oc=5",
-          "published": "Sat, 05 Dec 2026 16:00:00 GMT"
+          "title": "VZP při kontrolách pomocí AI odhalila chyby za miliony - Novinky",
+          "publisher": "Novinky",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYUZ5NHlpNGpSS2dHV214ZUZ3N3JlS2RpdmRST19xMHdhYlFsZU5XUUlQOTdFaTRsZ245cF9Md0VXMXk0MkI4UUZvZDl1S1ZtSkVDNUtpRWRlQ3hzcmZYa2xTSGliMUthdkZyNlk3dGZBMU5CRjZSUFBYSC1kUFlVc3FLNVJFSFhBMHdHdWt4VVliWjRGaktqYU9MZ05abk1wOFdaZ3NYbDFkX1U?oc=5",
+          "published": "Sat, 05 Dec 2026 13:52:01 GMT"
         }
       ]
     },
@@ -189,34 +158,34 @@
       "label": "Football (Global)",
       "items": [
         {
-          "title": "Soccer-England seal Women’s World Cup berth, Iceland reach finals for first time - WTVB",
-          "publisher": "WTVB",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQd0s2ZXRHSk1JNTlSTzZPYndEeHB3S24yNENneUUwSG1HdHEtanRaZlFialFHTVQ5UXl5a2NoNjhJRTU3SWhpSWlvTDlDMUk3RkUyUUszM0Ffc1lJcFRvSnA5OW9LX2hmX295U2xDZFlNcTlqQnZneDhFWHJtVjAxSHc1aExrbWxoY0xtVDYxUnppZmlfeUNnVWJHTENfRHRBWXhKbWhRMTlfNnMzX3c?oc=5",
-          "published": "Sat, 05 Dec 2026 20:40:52 GMT"
+          "title": "Which teams have qualified for the FIFA Women’s World Cup 2027? - Al Jazeera",
+          "publisher": "Al Jazeera",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxONmxnX3dmZWJMVkV6aDhVSktfdnhRbUFhSEdINm5tTm8xd2p6YURMeXF6WUU2NGREcGw1Q2xBanpZcEJyRVlIeWNFTHk2NXpPVnYxaFhtNDgtWVRSdTZ4ZnBKRk5nVzNlak95ZWpwNjl0QXAyTVFXMEpxa2xhZlozWWhfYk8xWUtyWWV1dkt2WFo1cW1HMW9jZG51SGtXeTRoWU5CWXp5c9IBrAFBVV95cUxON05KMnhOSzVfSnJ3SW14VXp2dFAxeEdJY3NER0RwNGt3VjNXbTJHQVdyb2RIN25vRjJ3QVhRTTJMR2t3eE9mUnRhSHNQbm8tTEwydXpabGNqWDJubmVwMDR3cWJ2NDVobm51ZmRHLTlnQWM2SDRCRjNXYmNxT3VzaEJMNEJIMEdJYUJfVHdfUWxWOGxJMV8wSzItSDhibHI2Ti1iNUpJSzFMT2NV?oc=5",
+          "published": "Sun, 06 Dec 2026 14:36:47 GMT"
         },
         {
-          "title": "U.S. Soccer to Bring Fans Together at FIFA Women’s World Cup 2027™ Final Draw Viewing Party as USWNT’s Road to Brazil Begins - US Soccer",
-          "publisher": "US Soccer",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQc05XcXdZZVMwOTBjeTRlZHNvY19PYTdSWkduT3h4eG5hblpaVW1Rdk9nNzZBS3FNZUZ2ZXRJY2JoNWtVUWpCazB2bU4yOEhjeFduSlJScXNrRmJmcVpGVDA3dmhRT1NPMGxDT2ZHUjhBVGlSTmRVb1I1N25zMmh1cnRmNU1jN2xLbXFrRGlwRmxQNU1VRW5Ob0JORUJOOW11a0YxZDNMdXpQN3pKaWFTSDJFNA?oc=5",
-          "published": "Tue, 01 Dec 2026 17:02:48 GMT"
-        },
-        {
-          "title": "Britain Premier League Soccer - Idaho State Journal",
-          "publisher": "Idaho State Journal",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOVGlEVUFvdHg4ZVFtX0Zqd3E5Z0FCUXVGUWdUTjhDTFAtQ0p1Z0doeFVza3pMMzJaMnNYakUyNUVpSHB1QmJRX011RHRoVTlkOUxkN1NteURHeFZaM1BFWkVPMFh3QW1oU0N1SlJ0bDVjalFBODljeU1vTmJjOFhzLTNKdmxYRzlWMUVwWHNTX3FiMDlRQnBNSVFYa09fd09kRzJETnZXMllOQzNVbVJvVjNsLVhqNDdvb05PREUyOEYzNmJSNWc?oc=5",
-          "published": "Sat, 05 Dec 2026 21:29:25 GMT"
-        },
-        {
-          "title": "Senegal and Morocco set for thrilling CAF Beach Soccer AFCON Senegal 2026 final on Sunday - CAFOnline.com",
+          "title": "Senegal retain CAF Beach Soccer AFCON crown for record sixth consecutive title - CAFOnline.com",
           "publisher": "CAFOnline.com",
-          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNVVR0b0hGSU9uMzJGVXhhdmN4dkNISzdjbDdxODV4S09tenU2XzVPbUVWUFpkekZfM1BPZnhBX2lMcU55MWtmVnczNlhJRGJudnBBOEZCREJoVzNnYkR2SEl6NWs4aFU5TmhnUUVaa2R1QUNuSHFrSW1Zbm9NMHYzZ0tBeXRpM3BUQVlfUGhmbzZJeDI5WmVPZF94TzI2V1gtLTdYVGdVejdib0hDQlF5MS0tbmZSTldaUG1ncFVHR09Mc00zd0w1Z0l6azJfakJRTE5GS1hoeTVHN2I5NXVTQUdCREFlOEpwUEt4S1QzRWZOdw?oc=5",
-          "published": "Sat, 05 Dec 2026 20:07:11 GMT"
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPQUNlVF9BbDdRaFRreEFSVW84VnRuc0RmQnc0WURfdzhrQUZUdkJMV1FMbWxEMDYwdFp3Qzh3WmljbEZiRUo3MWhDaFJKZ193QmVmT0Y0YjFpWks2MmdJN21Wd0Mxcms1dUJlbVF4THMxbGtXMVlmWnoxMnlSM2syaTRTdWRIQjBuaDdweF9yeDNUei1ReXBZSlpZV0V3dklIbWg4c2VXWm9IS1d5VGZfMzE2NENuV2FYVXlCV2htaEZWRUpRMVp1RDR2elhXZkxkQzRpSjJydVd2WmtFUnBQZnNMMA?oc=5",
+          "published": "Sun, 06 Dec 2026 23:14:02 GMT"
         },
         {
-          "title": "Soccer-Platini Sues FIFA, Seeking Damages Over Derailed Presidential Bid - U.S. News & World Report",
-          "publisher": "U.S. News & World Report",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVWVNZHZNRTNpaEZzZkxnUEl3Z0M4RThMMzkydV81YUZUaXN0Zko3a3loV1Q2QXNaOVdCRnY1SGhTemlSTFlXQTUyazNXZXVkc2V2aExSWDVwNGFuTnViNUpPTXJZU3pHaWZOcVRRcmlZX2xRMnJoV1cxWnI0TEJEemVMZFhjamEwU0VwVW1BMmt1OFpKdzlQVTVOclpRUTNqT21zQ3JhVVN6Y3cwckZDeGVtQjg3MGozcTh2VDhkSnlGRFE?oc=5",
-          "published": "Fri, 04 Dec 2026 20:20:00 GMT"
+          "title": "Canada Soccer Betting Growth Outpaces U.S. After World Cup - Casino.org",
+          "publisher": "Casino.org",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOT3Zta3BYTFFPbVBza1h5Y1F4YUxoZldJY1doVzlaSHJPSExTcW9uYU5IZ3dvVjZUQWVFTEF6X2lrYkFmdFB6NkJjYVVYOFdtRG81VHlwZjhnNUs3Mll0WEVKRFo1WVZXOTZfUURfOHdsSnlFV1kwZXhRaUFlZFZkRg?oc=5",
+          "published": "Sun, 06 Dec 2026 22:57:54 GMT"
+        },
+        {
+          "title": "Expert Soccer Predictions Today: EPL Matchday 15 - sports.betmgm.com",
+          "publisher": "sports.betmgm.com",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMVZIbWtQSHlqUXNlNDZYRjgzNlY5WkN4Sm14bzlkV3l3Y28wQ3p5ZmMyZmpsN2F3RmNnelV0eFdubEc3RlJaU3BhNlNrNjRIalZCNlE2UEp5R3N4ZlVJNGdFdUpqWFNsZzNSRWdyWkQxbFpvdVE1OUZVWmJpTy1pTWJGMHo3eUdnM1JxcjhkZTE3UEtZZXZIMk1RbFNOZ1NEWHhQdEh0a3RLekk?oc=5",
+          "published": "Sun, 06 Dec 2026 15:34:04 GMT"
+        },
+        {
+          "title": "What does missing World Cup mean for women's football in Scotland? - BBC",
+          "publisher": "BBC",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0ydENMRW1XZS1IRDhsZWtReGIwTm5uWkJoQXpoeWtlZ0VqLU1ZLW5GZ1ZnMnZ1SXZYejB5emoxN1VxZXpMaHNVTEp4RnA3eXhtVUJIUzJDekJvem9wa2t4c0xyZ3lyelg1?oc=5",
+          "published": "Sun, 06 Dec 2026 11:31:32 GMT"
         }
       ]
     },
@@ -225,34 +194,34 @@
       "label": "Entertainment (Global)",
       "items": [
         {
-          "title": "Marlyne Barrett, Who Starred in ‘Chicago Med,’ Dies at 48 - The New York Times",
-          "publisher": "The New York Times",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPekpiQnhMaU5PT3ZtcGVMcGdoa084UVlxUU13emdObUhhR3dfMUVzcGVZVXBCbnNjOVpWRjdCcXZHdHV2Y0dKYTZKNHNqQldVMmxSejRFTTVDSlFZY1FzSVhId2FQTEFmdzU2SUYydFJvampwLWx1TlZXclRUN282SlFIMA?oc=5",
-          "published": "Sun, 06 Dec 2026 01:37:14 GMT"
+          "title": "‘Possible Love’ Wins Best Picture At Los Angeles Film Critics Association 2026 Awards — Full Winners List - Deadline",
+          "publisher": "Deadline",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVEt6MWozUWViYzlXaTJXSXlXek90Smo3aW91NHFiSlV5VW1EQTlTQmhZQ2hZS1NnWU5IdnlGSG1ycWlvd282ZlFtT2cwbXBiSFNsQ1VhSTZHbW5DWGNGMUkzYlpxQWJGUE9zbDJLTFJzbEljRDlwRGRtcDJzWVZjMUM1RlNGVmJMVGt2MzZkbVBJN0lnUW1jWnRTNkF1V2xoZEhvUQ?oc=5",
+          "published": "Sun, 06 Dec 2026 23:55:00 GMT"
         },
         {
-          "title": "Stacey Abrams Urges Action after Atlanta Screening of '14th' - The Atlanta Voice",
-          "publisher": "The Atlanta Voice",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQVjVSU2FLVFctQjU3YUNPalFzaU1QTDNLRE1ZM1EwWXRVRjQ2RmF3eVZ1aXVDaGhzWk41ZE9TTFFQU2hZNHYtU3ZvYTJCcmpTemROcm03ZUE1VWhEZmVWUk93eXZCYlB1Nl9xcUNyODhWbUdhSEhublVCdmRYdTFuaGxBWXNyUW5EeVdlRXRiUjZVX2Vuc2todWlURnBxX2F0d0Z3TjZDMDVuN0s1?oc=5",
-          "published": "Sat, 05 Dec 2026 15:07:11 GMT"
+          "title": "‘Chicago Med’ Stars Pay Tribute to Marlyne Barrett: “A Truly Gifted Actor” - The Hollywood Reporter",
+          "publisher": "The Hollywood Reporter",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZEhtY3RFU0FfMVp0cHNjb0t2STNDdmxrMDhhOEVqdzVXRXgyV0R0cWZ2THZXcm9XS2FCelBOdFp1VW5RS09zcEFVc3lrb194dW5kWTZ6NjV1aUk2WTNkX2dXUjRZa0ZTWEY1YzlXd1d0N2VJZnpNWUxsTFdaOWpYRlJiNmhUOVhpTm1Qa1UybmlxRFY4OEVnLVVYV3liQVVNX1lJLXBB?oc=5",
+          "published": "Sun, 06 Dec 2026 18:46:09 GMT"
         },
         {
-          "title": "‘I Love Being Vile’: Glenn Close and John Malkovich Reunite to Discuss Shocking ‘Dangerous Liaisons’ Set Stories, ‘The Hunger Games’ and More - Variety",
+          "title": "Amanda Seyfried Quotes Regina George From ‘Mean Girls’ in Elizabeth Holmes’ Voice and Jokes About Her ‘Mamma Mia 3’ Contract - Variety",
           "publisher": "Variety",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUkNtRGR0cGhRdWpqdDhPcFhKalE5RjNHVjlMQWRDajB4TDJEZFh2cHBRVGloWjFhQ2NyS29tbVVjWXNSMks5TTN1UjNtTjNPUFJ6ak1NdHB0MzFJUzdpTmNuVmkyemxydTBERXFuRW5iZHNVQ1A0enBuOTlaN1VmbDZDZ1NCVWZ4SE5yMzlpVkhZRVd4ajFONjF6RkRkUVJfYWhBSUJ0ajU3UQ?oc=5",
-          "published": "Sat, 05 Dec 2026 14:00:00 GMT"
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUXZ3ampQcGZwXzlTYjQ0RFdGRnBQM0E4S21QTDh5YjBHVHVRYlJ1NFNQdFZfX0wzbWhCeEc3WXBBbmw5ZmNzbENLNURLbHlSTFZfRmlvWlczSjZ4YmtMTzM3SkRSd0puNjB4Z2dxb3hnU3hVakl6ck9SOFZ4QjJ0YmViTTBISWE1OTJSSXN2SDJudzdsSEY4bXJhc3dsdmRKNDJmeQ?oc=5",
+          "published": "Sun, 06 Dec 2026 05:14:00 GMT"
         },
         {
-          "title": "Final Golden Globes Nominations Predictions: ‘The Odyssey’ Chases History as Robert Pattinson Eyes a Rare Film Hat Trick - Variety",
-          "publisher": "Variety",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWUo5bWtNdWVvZmVZTEZjbXIwc25nSVJSbUwwc2RWQmVKVkNSVGlqMldvYXdLZ2ZWZ0hmMllnbEpZdHc2QjVmaWRQWUhiMXZjZEthRGNPc0FxR0pVckdHM3FmS3pMdktrTnZ3MW43TE5mbVJ6TndDLUx1ckpEZ1kxSlk3a1RjYy03QlpkaC1KS2ItNUlkcUNjWEJYQW9JQzdJODhxanpLa0RodWxaellV?oc=5",
-          "published": "Sat, 05 Dec 2026 20:01:00 GMT"
+          "title": "Katy Perry's Sexual Assault Investigation Is Closed After Ruby Rose's Accusations - TMZ",
+          "publisher": "TMZ",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQVGc5b2FHQXlxOWJtMC1Ld2RQNkF3aEs2dHMwRFBMTVc3WkJxN2dNVkR0X0cwdWlZY3ppeUI0US0tUTdIQ1VHdUh5dmo1OHJQMzZJRVpvT1lPSGVLeVhWZ2t4UXQtRXVQNHBZOUpLalYzdDcyN3gxUEZtbTdvdVJqaDc4NmQ5dGRsOUE?oc=5",
+          "published": "Sun, 06 Dec 2026 21:04:37 GMT"
         },
         {
-          "title": "‘Vought Rising’ Trailer: ‘The Boys’ Prequel Sets Amazon Release Date and Drops Super-Charged Footage - Variety",
-          "publisher": "Variety",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOTTRBTFo0MW5rX1I2WTJyOV8yS0xETUh5QkJ5VnU5dFRWd0drNXFZNDY5VnBRNG5SOUF1QjVCN1FkSE5CUHNOLW51MnBqSzRMT1JqSFJwUHNYODNxU29OeS1KMlIwTExBLU4zXzQyWlkzZW03X2JqTmZhd1A1WnphVFJrTFc4QQ?oc=5",
-          "published": "Sat, 05 Dec 2026 22:30:00 GMT"
+          "title": "‘Hunger Games’ leads slow post-holiday box office weekend - AP News",
+          "publisher": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPeHItMmJtclhIQXdfNlZmRU5tS0hpVkRnZThuZXZ1MThHSThxbGtJMG04UXJ2Qi01bDZVZFozdFh1S2Z1V0wwUWVGTDduYmkwbVpPazFLMUJ3eF81YVRBcms1cHFVenR6Q3R3TDNrSHUwdGJRRGQ3MWp6bXR2Q2VDTHVyeUZickl3YlZYVElYX2FjdGtzcDBnSg?oc=5",
+          "published": "Sun, 06 Dec 2026 19:04:17 GMT"
         }
       ]
     }

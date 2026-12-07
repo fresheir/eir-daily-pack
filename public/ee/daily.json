@@ -1,7 +1,7 @@
 {
   "market": "EE",
-  "generatedAt": "2026-12-06T02:58:45.091547Z",
-  "validForDate": "2026-12-06",
+  "generatedAt": "2026-12-07T03:00:31.692820Z",
+  "validForDate": "2026-12-07",
   "source": "Google News RSS",
   "topics": [
     {
@@ -9,10 +9,22 @@
       "label": "Local & National News",
       "items": [
         {
+          "title": "NÄDALA VASTAJA Heidi Jõks: Tallinna loomaaed peaks kujunema Põhjamaade kaasaegseimaks loodushariduse ja elurikkuse keskuseks - Postimees",
+          "publisher": "Postimees",
+          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPNWZMWkpXSHVtVnd4Q3ItMmFHQURBTWxQbnlwR2s3WmgyOHF1eTlRYjBObTBfdEx1Wl8zNEQtSTd3RzRsSDBXbFFpOXNKOHR5Rm5hUkstSUxYdzlfYXVqeWZHSFU0cWhrWXBHZkVhYkFKZGIwNno2NHFQbldXMWl3Y0N3MDZxWjZqVFdoZXJXcnhmeGg4SWhrUW90SzgxVDFZTElaM0JVX1Y3UWc3clVYaTRzOFpVWjZSRzFNNkNWMGI0RF9rNlpueEgwcnVLWVZ6NDM4Q0U1VW1WR0NOX2hTNVhzYWdONkFNYnZYR25iMXJGdw?oc=5",
+          "published": "Sat, 05 Dec 2026 11:00:00 GMT"
+        },
+        {
           "title": "Pärnu võrkpalliklubi alistas karikafinaali eeletenduses suurima rivaali - Pärnu Postimees",
           "publisher": "Pärnu Postimees",
           "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOM25GMEhSLVhnTDNqZnRLSl9KUG9OdTBmdTY0Q3BKYmlVdDgzaURtSzdHWUlKSjdoNHM3STFKSlJmMzFSR0t6NGhTQU5NZzlNeXNldHoyU2E3dS1xMFFmWWNHN0VnTE5FanVONTVMbk9qSXVscWhCelJURUcwdi1DZlpJUHVHMXV6bGFaSmVvbHBPMmd1UFM1dHVmdUNyeTVwOFM3Zmo0SS1XQQ?oc=5",
           "published": "Sat, 05 Dec 2026 18:23:58 GMT"
+        },
+        {
+          "title": "Prokuratuur saatis Isamaa liikmetega seotud kriminaalasja kohtusse - Delfi",
+          "publisher": "Delfi",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQzQ3T1RnRzVralMtQURlU0loQ3h6M3RrRnRja3c1Tnl0R0hibFIzTzlteUcydzVvbjZaU3BFUjRiQThBbF9JZ1hxZy1EdWotMl82Q3hsbmJtNXh2Z3RsTGFrSHVXUmltNlhsN0k1eG9VSjNoLS1tWUlFSUZBR25lM2I0Z1pTZW95YXZnMnFPeThKUQ?oc=5",
+          "published": "Thu, 03 Dec 2026 23:28:00 GMT"
         },
         {
           "title": "Miljardär Jaan Tallinn hoiatas inimkonda väljasuremise eest - Õhtuleht",
@@ -21,22 +33,10 @@
           "published": "Sat, 05 Dec 2026 01:11:00 GMT"
         },
         {
-          "title": "Turvarisk! ID-kaardid tuleb välja vahetada - TV3",
-          "publisher": "TV3",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOYm1zbm1sZzhTV0gxWGhkU2p2Snp3NDd3azh4TXVrbk1LUGZxMHN2bTl4Ml9jeGxWc1Ezbmg5VFRhd19YM1hfUmRUenE4eGlmcFZ5ZGs2SnZYLTdvYXpqRjliZkQ4Nzc0TXpRajcwNGItbUpSQzQydnI4WTBwcHd4T0tYYi1sVm5QN2pPZGtMTGRIN0tyZ2lURnFTVXNKNEE?oc=5",
-          "published": "Fri, 04 Dec 2026 17:08:48 GMT"
-        },
-        {
-          "title": "Tööstusettevõtete toodangu maht tegi korraliku hüppe - ERR",
-          "publisher": "ERR",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNLWlNdVpRMkVEbHVpUnM0TjFuSk8yUlItV3hiZWFpN1Fpc3BCeTRwS3lrT2pTN0twUXhiTmdGeWh5MjVKSEVPNHFHQnZaZGczX0dqUHpCcHlCc2ljTDcyUDVjeHhnQkZVN2hiWW9KQTZDaFhKR19ERnlZdU1CQnhzZktDci11XzJiUnc?oc=5",
-          "published": "Fri, 04 Dec 2026 06:32:00 GMT"
-        },
-        {
-          "title": "Pruunsild valmistub uueks kohtuasjaks. „Ma tahan, et Taavi Perni majale pandaks arest!“ - Delfi",
-          "publisher": "Delfi",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOWEY4UnNKcFdVc2tFRlFXczRYWUZVcjJfR3FsTXMwZkt4QWhuRHFobW1FU2NUMXB6Rjk2a0ttVlp6UjA1b1JtSlJkX1pKQUVMNlU4akpJOEJoT2UtNndaelQyRGQ3Um54cGREOVBITi1NQkRBVGRPREFYYVBFdy03ajdTRHFtQmpRQ2RHQ1hEWmIyZkhOTC1HaDNFTnFCR09vM2pQZnpnakk2d2F4UVBVSVNaTXlKQQ?oc=5",
-          "published": "Fri, 04 Dec 2026 10:26:00 GMT"
+          "title": "MUST STSENAARIUM: Rail Baltic võib sootuks valmimata jääda - Õhtuleht",
+          "publisher": "Õhtuleht",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTVQ1RkZkbF96REFtQXJFdlZ6SnJWclYzVHFseHdYSFB3RTVJNDA2VThKdHlOaVZWWDRSQ0pnTEQ4dFZtTzV2TFEtYmdnNHFBX3J1amtJTVAtT05sR2d2TVNUakdrWmJfd0lMWk5XX1lyUEMtZDZLTzRlOVBkQUdTV0JORDYxV2FmOG0waXdkVm9QcFU?oc=5",
+          "published": "Mon, 30 Nov 2026 20:25:00 GMT"
         }
       ]
     },
@@ -45,34 +45,34 @@
       "label": "World News",
       "items": [
         {
-          "title": "PILDIGALERII ⟩ Prantsusmaa välisminister külastas Narvat - Põhjarannik",
-          "publisher": "Põhjarannik",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPOGRXeU03NU0xRkc0R0F2SWozRS1lWU4xX194d0ZzeHVQZjJIcmtieXUyaVk5c1dma0hvNU1BUzRhbG9sYnNPY2taQWhoYzE4MzNZYkxoY01VOUVnTUVsakI3Qk5oNTlhYkJkb1EwaWlfQnFlaHlpUjBxNjgyY2NWLTFvcGYtRlZXRnBGUUNVM2FWOFRkRGdfUWY3OA?oc=5",
-          "published": "Sat, 05 Dec 2026 13:27:16 GMT"
-        },
-        {
-          "title": "Tsahkna: Moskva suurim hirm on Läänemere sulgemine - Maailm - Postimees.ee",
-          "publisher": "Maailm - Postimees.ee",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPbjZkNHFnTF9yTUt6TWl3VUF1ODdrV3lNeWVGMUY1amZHSmgyelNWdjJMbjBZaGdjX25rRjNiZlJxamF0OW1TRmJJaXk0YnRxUXF0WlQtVWtleV9kWG13UnFiOUtyY2IwX1dDanVBZDIwRnV6bVY5MDlEbllnMFQ0dzI0bmsyU1ptS1QzTQ?oc=5",
-          "published": "Fri, 04 Dec 2026 13:01:10 GMT"
-        },
-        {
           "title": "Šmõhal: Venemaa on talve esimese kolme päeva jooksul andnud Ukraina energiasektorile üle 40 löögi - Delfi",
           "publisher": "Delfi",
           "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPdnNXQVFuakZMdGNRVTJDTWRKdnJ5bzdkQUl0SUhMUlAzQ1FzckxtWUUtTDJGNFNBMzdDbjR5R1d2bUxlX1FPWWxfeHVMbXpiSlVyTnlrV09FalE4c1RwYVJwdUdFODJmdEV4Vm45NTQ2ZWd2eDVrRTNrTm81WE5YcGtZbnAxR3dKLXpPZElQaG8xVkFaNDVuV0hCTWpneTZFajd1b1p2eGFMb241OWNaSVV5Y1ZXaUFoSGg0NjVpc28zVzBwSFkxRWFwc2hBRjhUUXc?oc=5",
           "published": "Thu, 03 Dec 2026 18:44:00 GMT"
         },
         {
-          "title": "MI6 juht süüdistab Venemaad sabotaažis, mõrvades ja küberrünnakutes - Delfi",
+          "title": "USA PÄEVIK | Esmakordselt ajaloos: USA rahvastik väheneb. Abi otsitakse Reagani jubedast jõulukampsunist - Delfi",
           "publisher": "Delfi",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTnJzVnRUTGxEd2kxZE4wWjRWQ0JPQV9PanlQbHloOWJadTByYVVRN01uMHQwMFRWQlVHWUJLWVVIZXRKQUpqXy1KOTYzMlJlc1JqcDQ1VFhEWEtOTGlZdTFkeFpVTzFRMFVIQmdDclBMbDd1QlhLZDU4QjJ3eTRyRjRkQy1iV3pXNndabGJyWWJ6UWEzZVhZc0tKOGJ0dlBqeG1xUEVmSDJZZw?oc=5",
-          "published": "Sat, 05 Dec 2026 06:44:00 GMT"
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPMkRvbHEtOTEtY0x6d2FSX29FY0lJNENxZTg0RFNfcHMyUXlIVE1feFFYMkE2RTF5YW5EaWU1Q1FoRkxRTnRHRi11MUVNTlpsczBWdFhWVzc3UjQ3amMxUlVHNmtXaGdIZmY2Y1NfQ3d6T1owRnUtdGlFVUFIMFN6OThVVVotT3I3cTVPVHpJQ0tqU1JVUDVoUWJDemFhR2ttbGR6aWJHS2IwQTFPSnctWWM2ZHd3RWEzLUM4bUxBd1htSk1uTlFVaGZoQ1FOYzhwb2ZsbXVtWUY0YXA1?oc=5",
+          "published": "Sun, 06 Dec 2026 19:09:51 GMT"
         },
         {
-          "title": "WSJ: Rubio ütles NATO kolleegidele, et Venemaa ei võta Ukraina rahuläbirääkimisi tõsiselt - Delfi",
+          "title": "FAKTIKONTROLL | Kõik, mida pead teadma Macroni ja Burnhami võltsitud telefonikõnest - Delfi",
           "publisher": "Delfi",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOMXhhZ1VteFhJNE1oZ1F3R0IxdGMta215b1BweU1fQWxLNkIwZW15NFNXcXhFSnlTVEV1Y3huWUYxaDZiYmhCRUU2WUZsZ2V3dE9lc1RNYWRCSWpqcjRPc1FoV3hRUmMzV1lyY2JUZXdkWFk0MFctbkZmWXNiTlBqSE9VY1NtanNKNmprczNTNlZNOFZLYzRXbEdOalRNVVppNTFGSmxMN3lxZC1zZ1lIY0hDTldaZWo3SURXRVduRG9tYlQ2LUE?oc=5",
-          "published": "Thu, 03 Dec 2026 20:05:00 GMT"
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQelRBMUhIN09IRU1TR1lnVnJsaHJXQkNQWkFGNkhJdlFUMmVtM0pYYjhvMmdpOGhSb1gyUjNtTG1BLVNNN29QdmJjV2Ytc0VQbEoydWRpc0ktRXo5d2NEUWFSR05iSXljajBKYl9pUWRjMk5LZ0RLWlJydTFXN3pDS3EyZ2JUQ3NPR3BTSnlYbkFleGI1OHZlb2w1SV9VNGdzRXZFaktQNy1Wa0cyM2s2cThBcGtsUXdkU0hOVQ?oc=5",
+          "published": "Fri, 04 Dec 2026 04:49:00 GMT"
+        },
+        {
+          "title": "Hispaania valimiste võitjad kompavad võimalikku koostööd - Maailm - Postimees.ee",
+          "publisher": "Maailm - Postimees.ee",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOc2R5NHFoTjE3V3lqb251bzRiQjBybTVqelpwTVJhNGVaaHNUWmRWTUJvNllxNWREQUJSbUl2VDA0bWp1TUFubFhubC1vOFZYcUFxQ0U4NS1VWFcwcFBLOVk3RTVSM29RZFM5N2tHS2FvZmhOdm5wZ0FtSEJlQlFBLUd5bC1IcjB2bTIwOTBhcEM3WFVWb1o0?oc=5",
+          "published": "Thu, 03 Dec 2026 07:40:00 GMT"
+        },
+        {
+          "title": "Venemaal ründasid droonid Nižnekamski tööstustsooni - Delfi",
+          "publisher": "Delfi",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxON3dfa1NqejVUeER1RzlXdUEtVW9DbUhxUTdNSFQyNVVoSXNqMWVrdml1dlVaQ01VRkxRbHpTR2ZIUTI2b1VBNWVqOHJ1c29idFdrWGMzR291eDJsN0J2aVhtbFlGdm9NQmJPYlR1cGtTb0hBSHhraHQ0TnRjdlluZkphcy1Ta1NHUnhJVzFKTm5QUEVDc2c?oc=5",
+          "published": "Wed, 02 Dec 2026 19:49:00 GMT"
         }
       ]
     },
@@ -81,34 +81,34 @@
       "label": "Business & Economy",
       "items": [
         {
-          "title": "15 EURO ASEMEL 800: ⟩ Autoromu omanikul tasub enne aasta lõppu tegutseda - Kanal 2",
-          "publisher": "Kanal 2",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVVRXX0kzM001N0EtUGloajNCMERyNGNVNWd4Q1dRTWpYRzZNVHJMUHM3U1l0d0pKV0lMaWVJbm5zMlFrYmJfeXlQN3gxY3l0SzNGcDV0V25aSlV5VlJsOUFCYWFlRGpvQkhlcGhpOFhEeXJkNFFpX0JxblNMY1M0cy1qZ3ZiS1VJU3dod19sTVZuNHVsYk93bkwxUjduTlRmZ183X0t6TQ?oc=5",
-          "published": "Sat, 05 Dec 2026 17:32:55 GMT"
-        },
-        {
-          "title": "WSJ: vabariiklased eemalduvad üha enam Trumpi Valge Maja poliitikast - ERR",
-          "publisher": "ERR",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZ19ySm92Y3Y0b3RSTzd4MmZfTVcycUZKaTdkTFR2YjNoc3NVM2FLN19KMEhRQjIxbEp4Q3A1clVuZXItY2ZjYVNtTUtlaXNhd2ozTWJJZmxqVF9IVENzd2h5QXFGMmN0alp4b1ZiM1JVNnJ3U25QT19GMFFLTXpxc0ZxbzBfbERlU1hUWDN5OG1lYUFzTElmOGVJNWNfZw?oc=5",
-          "published": "Fri, 04 Dec 2026 18:15:00 GMT"
-        },
-        {
-          "title": "Bitcoini masendav nädal jätkus: hind langes alla 42 000 dollari - Äripäev",
-          "publisher": "Äripäev",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUEdVQzBnU3R2VGgzV0pIM1hUTkhXQTNyX285TUEwbG1fYXlnN3dmMl9GcHJXQ0ExdEc4RnA3Z190Y2FURFhHU0pDdkZBSEZJRUJOcWJuTXlJSF9vczZWYlM3d204WTNUS3U4OURrYk5EcTdrb2Z2NHFuMXRnZVRmb2R6eG9aeHBjNF9oR01kaFZPVGZaVnFUeFhTNGZKTjF2RzNsS1lLTEtWMVN6Y0E?oc=5",
-          "published": "Sat, 05 Dec 2026 08:16:00 GMT"
-        },
-        {
-          "title": "FOTO | Kristiine keskuses kukkus lagi alla - Õhtuleht",
-          "publisher": "Õhtuleht",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5nNmpjRFdKeVBxSERzb2RxeEQ1TlkySnluMzJ2LXY5WF9JOXpfcmhzMEZWXzhRdmFFM19nTnhmTnktWWhJN1hua2JyZVpwcXlVNUxwTWtBaFNBOXFkdTZXRlJQYkpCMFBoaFRqWFg0MmdZYTF2QmZteEZWNG0?oc=5",
-          "published": "Sat, 05 Dec 2026 04:39:00 GMT"
+          "title": "Bitcoini väljavaade uuenenud krüptograafiateema taustal: kas BTC suudab stabiliseeruda, kui kvantohte hoitakse endiselt tähelepanu all? - Traders Union",
+          "publisher": "Traders Union",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQTJJYm56V25FcldrSXlNMlF1UmNiOFR5clI4cDdyeURfRWxWNlk2REc3Xy1pcTJGQnNiNUZqa0F3aVFUSXc5SGdLQWdOYlExaWJQWXR1TFBzaHFqWGtmbEljS1hVakxrWV9SclRjcjJJWTFoVnlFeTlqa2lLSW9laGRzRExLZURxdkY4TzBOeE92eDNjWUJMZmItMnQyXy02?oc=5",
+          "published": "Sun, 06 Dec 2026 16:32:50 GMT"
         },
         {
           "title": "„Kaotasime täna legendi.“ Barack Obama, Bill Gates ja teised meenutavad Warren Buffettit - Ärileht",
           "publisher": "Ärileht",
           "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNMzZLQkFKVUFZcm1vMm9lUUN0YlRPZUFpYlRXV2tBYl9Fd3dRQlJLQ19TZkprQWRzakpDTHJlMWEzSVlnVGVoY3VfX3RpVUw0Rm9NMFpEWXI1dFcwQUZmekdCQk5fMjF4eGl4NThKMWx4ZzlpcmQ3d1NiYUNCNm1PMFFRZU43Z3ZjSGVoYWM3Mk5kMktuYldUUTF1V1BLMkU5UVkwZU45NTVLWGJuTHBmZDNtRFItYzZoMENlbVRB?oc=5",
           "published": "Tue, 01 Dec 2026 21:51:00 GMT"
+        },
+        {
+          "title": "Anthropic ja OpenAI lubavad küberriski tõttu kiirendada krüpteerimise uuendamist - Äripäev",
+          "publisher": "Äripäev",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNN2lEeFFVYVVfWjNpZjRaTmY2TDVtNDZOZGY1bWtHN0NqVFB1ZmZIVExYS0FNRXgxTTRPYkdUOUw2d2c5d0tOQ3Qxc0pueWdxUS1vLUJvWVYwa1lxemFqNVA2WXZ6clZrTjJaYzRSa3VPTEVkZ1VTR1J5NFVPVXJ6d3RLM0RqMVZLZ044LTlyMnZQM202VGlURUlkbjM4TWc5RmZJUVl5UzExb0ZyZ09JTjROMjFJNDJVTXVrbU9MTzEyM0hKS2c?oc=5",
+          "published": "Sun, 06 Dec 2026 13:34:00 GMT"
+        },
+        {
+          "title": "15 EURO ASEMEL 800: ⟩ Autoromu omanikul tasub enne aasta lõppu tegutseda - Kanal 2",
+          "publisher": "Kanal 2",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVVRXX0kzM001N0EtUGloajNCMERyNGNVNWd4Q1dRTWpYRzZNVHJMUHM3U1l0d0pKV0lMaWVJbm5zMlFrYmJfeXlQN3gxY3l0SzNGcDV0V25aSlV5VlJsOUFCYWFlRGpvQkhlcGhpOFhEeXJkNFFpX0JxblNMY1M0cy1qZ3ZiS1VJU3dod19sTVZuNHVsYk93bkwxUjduTlRmZ183X0t6TQ?oc=5",
+          "published": "Sat, 05 Dec 2026 17:32:55 GMT"
+        },
+        {
+          "title": "Investorite fookuses on U.S. intressiotsus, tehnoloogiasektori tulemused ja Eesti eelarveriskid - Traders Union",
+          "publisher": "Traders Union",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNkdJdDZ4cWtMeHVOSURaNDFESFBZTGMxNHpyeXdXX1FldFo5WERqRTJJd2tKR0ZZQzNqNUZnR0I3YXM1VERFN2p4TFE1TXRTOEVwWTJadkxhd2JjWUVXeWlhVm9LYnhVM29VaXJKQWdYZm5OU2Raa3k0YlFPanpPNlYyMHpTU3JFNUxHRzM4OWlLMDJCS1RPWHJOOWxsTWc?oc=5",
+          "published": "Sun, 06 Dec 2026 14:11:29 GMT"
         }
       ]
     },
@@ -117,34 +117,34 @@
       "label": "Sport",
       "items": [
         {
-          "title": "Selgus, mis juhtus Jaspar Vaheri tiimikaaslasega Dévoluy rallil - Ralli.ee",
-          "publisher": "Ralli.ee",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOUWxCNjhmRzB3bnZ4b21mVkx0Y25uQlpaeVR2cjJtbnVpdjl2T3RyQk9pcktCaXFGQnhjczlIcGloR1dVd0NHUFVkTXBkaHl5M3A4TkRSc3JWaXRPeWxSNXlEck1ERmh5RDBXMkxVeVZOb3VsbFEydUlYand6bXN5aWd6dXlsZms?oc=5",
-          "published": "Sat, 05 Dec 2026 21:21:04 GMT"
-        },
-        {
-          "title": "Vihaste fännide tõttu mängule hilinenud Man United tampis Coventryt - sport | ERR",
+          "title": "Vaher pidas Pajari survele vastu ja sai Prantsusmaal neljanda koha - sport | ERR",
           "publisher": "sport | ERR",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPN2ZKaHMxa0E2eGtmei1sMHpZdWpxTklvemY2U1c4OG5UVDItVWJWTGROeV9NZ3ZNNmc2czRLM25iVnZnYTF1Z3dfdldqMmRvVC1vSVpuSzVPM3BCbWJKZ3FYVENWa2NFZG1YQVAzRHJLWTZrRzFEZl9oTnVaTFBBVUZPTVIzRkJqakFnTTZ3T1ItSTA3QTJ4U040a3hBMU96?oc=5",
-          "published": "Sat, 05 Dec 2026 18:44:00 GMT"
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPN2VJRE14czA5TTJFR3dwZE4zOHcwa1lSc0pXMUV6MFptNmdzcmNQcFhEUHZuZGphX2hDUWluNWJHQV9mMktjeVFfX1g3ZFd4RTZ1ZmVUemptVHVPRFo3bTlGRzlTX0Q1VmpzeW1ST01QRGlTTzYxN1B2OTRSRjNPRURxemFIVkFpSlpuUjlWUVRQcDRYci1TNTZEenI2ckU?oc=5",
+          "published": "Sun, 06 Dec 2026 17:43:00 GMT"
         },
         {
-          "title": "Bigbank/Kalev võitis Liepajat punktiga 29 punktiga - sport | ERR",
+          "title": "Artti Aigro tegi viimaste hooaegade parima võistluse ja sai Wisla MK-etapil 9. koha - Postimees Sport",
+          "publisher": "Postimees Sport",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRk93N1hadjgxV21wQmZPUUxXTGpnMHpadkdXNWJ0eTBvY1lPRlQxTm9hM2RaMG1hOGx3VlRrNXI5ajA4TmhRd0RuZl82ZXpBQTFZY3dadUZCNF9LQzYwWldFczhFQzlUSzN5bTJaQ1NWWE5hcUxiSDBXaWNzOVU3cXh4WjRDNm5WWk9pOTVJOFcyZ21XRHNHRUtOSl9wd2pDY0ptc0p1MnpQRDY4ZmpCRldPZ00wTldh?oc=5",
+          "published": "Sun, 06 Dec 2026 14:12:15 GMT"
+        },
+        {
+          "title": "Taas Haaland või üle tüki aja Ingismaa? Eesti jalgpallikoondis asub EM-imet tabama - Õhtuleht",
+          "publisher": "Õhtuleht",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTGIxOG51bk1lTC10U0x1Tjh1bDVYQUlxeVZjUWE5d1FmX1BXb2xmVWVmNU9PeUFNSlotR0w2QkJnbURjcHQ5ZXJodjdIYl9lTzlUaEZkTC1iTEVWT2VtMnlWLVlYZnB3c2ZZWlNLb3dHaU84dFdwMm9LY3AwUmVORF9OZU5BRUtCaUh4OW83NDJuWlRrdTBCTW8zWWVEY3BDQmNZZkp6QUdpLUdJMVAtWldmOV82SnBHLVJr?oc=5",
+          "published": "Sun, 06 Dec 2026 07:55:00 GMT"
+        },
+        {
+          "title": "Siimer: mõtlesin endale õnneliku püstitiiru ja nii läkski - sport | ERR",
           "publisher": "sport | ERR",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQSG1KOW5RRkRwZEoyYTFYcXUxYUhsM3BqdUt1TXlxWGZOVTdJOHNsMEFoWnJ6dUw0WW5qbkMtQXEyLUJhVko4R0lYT0NhVFR2eUFCTEJBeWQzYzlQWDRFSHFWNW1Ra3J0WlE1ZVFwNW9ubFl0MWF1QWVWRExHTmRKRzlRRHMyRzZMaUE?oc=5",
-          "published": "Sat, 05 Dec 2026 17:51:00 GMT"
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNRHVrSC1lQmFURGJCcUstbW9GZGZfdWgxXzRmamVqU2ktQ3dSa204MXdsQ0RWWnRBczlNdkgtd3lTZGNycE5aYUx3UmVKdS1CRVExbTZCY1E3U3BHbmlqaVlJdFptU0pvVGF2eDNqbng0LXVVOTZsQlRDWTFzUmxNTm9RRHBacjlMd3pMSlpIVUNkUQ?oc=5",
+          "published": "Sun, 06 Dec 2026 15:24:00 GMT"
         },
         {
-          "title": "Ermits: meil tuleb tiimina vastu võtta, et suusa mõttes põrusime - sport | ERR",
-          "publisher": "sport | ERR",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTXpBSWF0T0ZDRnhtVzJkcFlveWhRRFhmenpTUHR1c213S0VqcUNKRkptUUhxd0I3MkFCM0dBeTJ1VTlyd1JJNUVhaUp5U3BNRjVQbE1oYzVTNzVWTTlZR2RLMGtCQlZqUHE2N05TWWpHLXBQNXo3NGtUckVjMnBUWGFvWkVHX25kWFpOTmxXb1FWekUwanVJbVV3?oc=5",
-          "published": "Sat, 05 Dec 2026 12:14:00 GMT"
-        },
-        {
-          "title": "Kas Ilvese esimene võit jäi suusasõidu, maandumise või treenerite otsuse taha? - Delfi Sport",
+          "title": "Hõbeda kaela saanud Eneli Jefimova võitis tiitlivõistlustelt kaheksanda medali - Delfi Sport",
           "publisher": "Delfi Sport",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbXVCVzVKY0Z6Mm1KdERrQ0Z1ZldBUGQxaWxXR2VKWllHNXRfT0VSVGtwRFl3SW5OXzIzYVRDR0RDZVhiTEEzNm53QVptS3FNOUN4WHB1Y3pxMkRjQlo3cnF3RzhGLThrUjhKc1VMNUk3djlWOVFsVXVnQXJvRzZmejNhYXVTMmNtQ1pQN0RYVnlrbWluSXZEcUxVYUFTR3dBYTNMUFc1VTU1YllFem5pdlQ2NmQwbFRyckE?oc=5",
-          "published": "Sat, 05 Dec 2026 07:21:00 GMT"
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPTXNOOXdhci12RDBTYUNvckxuUWxRaG5MY3hIcXlXZ1lELWJLck55dHZFbDg3amxlQU5PQk0yOTJyVjZoNENBLWdzYjVRMkhQdWxWTTdCZ0FGeUlRc2NYU01WR0t3RWVrMS1SMVlVUFV5Z1BHWjY1bkR4WHBvZ3hwYlJ3VUdReUtfaUQ4Q2YzMmZNVmVCZXZsc1dDNGtlLXQ0aVRmaDVhT0NHWkJMWnlUVFQ2SlE3bmpjUF9pUQ?oc=5",
+          "published": "Sun, 06 Dec 2026 01:42:00 GMT"
         }
       ]
     },
@@ -158,34 +158,34 @@
       "label": "Football (Global)",
       "items": [
         {
-          "title": "Soccer-England seal Women’s World Cup berth, Iceland reach finals for first time - WTVB",
-          "publisher": "WTVB",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQd0s2ZXRHSk1JNTlSTzZPYndEeHB3S24yNENneUUwSG1HdHEtanRaZlFialFHTVQ5UXl5a2NoNjhJRTU3SWhpSWlvTDlDMUk3RkUyUUszM0Ffc1lJcFRvSnA5OW9LX2hmX295U2xDZFlNcTlqQnZneDhFWHJtVjAxSHc1aExrbWxoY0xtVDYxUnppZmlfeUNnVWJHTENfRHRBWXhKbWhRMTlfNnMzX3c?oc=5",
-          "published": "Sat, 05 Dec 2026 20:40:52 GMT"
+          "title": "Which teams have qualified for the FIFA Women’s World Cup 2027? - Al Jazeera",
+          "publisher": "Al Jazeera",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxONmxnX3dmZWJMVkV6aDhVSktfdnhRbUFhSEdINm5tTm8xd2p6YURMeXF6WUU2NGREcGw1Q2xBanpZcEJyRVlIeWNFTHk2NXpPVnYxaFhtNDgtWVRSdTZ4ZnBKRk5nVzNlak95ZWpwNjl0QXAyTVFXMEpxa2xhZlozWWhfYk8xWUtyWWV1dkt2WFo1cW1HMW9jZG51SGtXeTRoWU5CWXp5c9IBrAFBVV95cUxON05KMnhOSzVfSnJ3SW14VXp2dFAxeEdJY3NER0RwNGt3VjNXbTJHQVdyb2RIN25vRjJ3QVhRTTJMR2t3eE9mUnRhSHNQbm8tTEwydXpabGNqWDJubmVwMDR3cWJ2NDVobm51ZmRHLTlnQWM2SDRCRjNXYmNxT3VzaEJMNEJIMEdJYUJfVHdfUWxWOGxJMV8wSzItSDhibHI2Ti1iNUpJSzFMT2NV?oc=5",
+          "published": "Sun, 06 Dec 2026 14:36:47 GMT"
         },
         {
-          "title": "U.S. Soccer to Bring Fans Together at FIFA Women’s World Cup 2027™ Final Draw Viewing Party as USWNT’s Road to Brazil Begins - US Soccer",
-          "publisher": "US Soccer",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQc05XcXdZZVMwOTBjeTRlZHNvY19PYTdSWkduT3h4eG5hblpaVW1Rdk9nNzZBS3FNZUZ2ZXRJY2JoNWtVUWpCazB2bU4yOEhjeFduSlJScXNrRmJmcVpGVDA3dmhRT1NPMGxDT2ZHUjhBVGlSTmRVb1I1N25zMmh1cnRmNU1jN2xLbXFrRGlwRmxQNU1VRW5Ob0JORUJOOW11a0YxZDNMdXpQN3pKaWFTSDJFNA?oc=5",
-          "published": "Tue, 01 Dec 2026 17:02:48 GMT"
-        },
-        {
-          "title": "Britain Premier League Soccer - Idaho State Journal",
-          "publisher": "Idaho State Journal",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOVGlEVUFvdHg4ZVFtX0Zqd3E5Z0FCUXVGUWdUTjhDTFAtQ0p1Z0doeFVza3pMMzJaMnNYakUyNUVpSHB1QmJRX011RHRoVTlkOUxkN1NteURHeFZaM1BFWkVPMFh3QW1oU0N1SlJ0bDVjalFBODljeU1vTmJjOFhzLTNKdmxYRzlWMUVwWHNTX3FiMDlRQnBNSVFYa09fd09kRzJETnZXMllOQzNVbVJvVjNsLVhqNDdvb05PREUyOEYzNmJSNWc?oc=5",
-          "published": "Sat, 05 Dec 2026 21:29:25 GMT"
-        },
-        {
-          "title": "Senegal and Morocco set for thrilling CAF Beach Soccer AFCON Senegal 2026 final on Sunday - CAFOnline.com",
+          "title": "Senegal retain CAF Beach Soccer AFCON crown for record sixth consecutive title - CAFOnline.com",
           "publisher": "CAFOnline.com",
-          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNVVR0b0hGSU9uMzJGVXhhdmN4dkNISzdjbDdxODV4S09tenU2XzVPbUVWUFpkekZfM1BPZnhBX2lMcU55MWtmVnczNlhJRGJudnBBOEZCREJoVzNnYkR2SEl6NWs4aFU5TmhnUUVaa2R1QUNuSHFrSW1Zbm9NMHYzZ0tBeXRpM3BUQVlfUGhmbzZJeDI5WmVPZF94TzI2V1gtLTdYVGdVejdib0hDQlF5MS0tbmZSTldaUG1ncFVHR09Mc00zd0w1Z0l6azJfakJRTE5GS1hoeTVHN2I5NXVTQUdCREFlOEpwUEt4S1QzRWZOdw?oc=5",
-          "published": "Sat, 05 Dec 2026 20:07:11 GMT"
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPQUNlVF9BbDdRaFRreEFSVW84VnRuc0RmQnc0WURfdzhrQUZUdkJMV1FMbWxEMDYwdFp3Qzh3WmljbEZiRUo3MWhDaFJKZ193QmVmT0Y0YjFpWks2MmdJN21Wd0Mxcms1dUJlbVF4THMxbGtXMVlmWnoxMnlSM2syaTRTdWRIQjBuaDdweF9yeDNUei1ReXBZSlpZV0V3dklIbWg4c2VXWm9IS1d5VGZfMzE2NENuV2FYVXlCV2htaEZWRUpRMVp1RDR2elhXZkxkQzRpSjJydVd2WmtFUnBQZnNMMA?oc=5",
+          "published": "Sun, 06 Dec 2026 23:14:02 GMT"
         },
         {
-          "title": "Soccer-Platini Sues FIFA, Seeking Damages Over Derailed Presidential Bid - U.S. News & World Report",
-          "publisher": "U.S. News & World Report",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVWVNZHZNRTNpaEZzZkxnUEl3Z0M4RThMMzkydV81YUZUaXN0Zko3a3loV1Q2QXNaOVdCRnY1SGhTemlSTFlXQTUyazNXZXVkc2V2aExSWDVwNGFuTnViNUpPTXJZU3pHaWZOcVRRcmlZX2xRMnJoV1cxWnI0TEJEemVMZFhjamEwU0VwVW1BMmt1OFpKdzlQVTVOclpRUTNqT21zQ3JhVVN6Y3cwckZDeGVtQjg3MGozcTh2VDhkSnlGRFE?oc=5",
-          "published": "Fri, 04 Dec 2026 20:20:00 GMT"
+          "title": "Canada Soccer Betting Growth Outpaces U.S. After World Cup - Casino.org",
+          "publisher": "Casino.org",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOT3Zta3BYTFFPbVBza1h5Y1F4YUxoZldJY1doVzlaSHJPSExTcW9uYU5IZ3dvVjZUQWVFTEF6X2lrYkFmdFB6NkJjYVVYOFdtRG81VHlwZjhnNUs3Mll0WEVKRFo1WVZXOTZfUURfOHdsSnlFV1kwZXhRaUFlZFZkRg?oc=5",
+          "published": "Sun, 06 Dec 2026 22:57:54 GMT"
+        },
+        {
+          "title": "Expert Soccer Predictions Today: EPL Matchday 15 - sports.betmgm.com",
+          "publisher": "sports.betmgm.com",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMVZIbWtQSHlqUXNlNDZYRjgzNlY5WkN4Sm14bzlkV3l3Y28wQ3p5ZmMyZmpsN2F3RmNnelV0eFdubEc3RlJaU3BhNlNrNjRIalZCNlE2UEp5R3N4ZlVJNGdFdUpqWFNsZzNSRWdyWkQxbFpvdVE1OUZVWmJpTy1pTWJGMHo3eUdnM1JxcjhkZTE3UEtZZXZIMk1RbFNOZ1NEWHhQdEh0a3RLekk?oc=5",
+          "published": "Sun, 06 Dec 2026 15:34:04 GMT"
+        },
+        {
+          "title": "What does missing World Cup mean for women's football in Scotland? - BBC",
+          "publisher": "BBC",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0ydENMRW1XZS1IRDhsZWtReGIwTm5uWkJoQXpoeWtlZ0VqLU1ZLW5GZ1ZnMnZ1SXZYejB5emoxN1VxZXpMaHNVTEp4RnA3eXhtVUJIUzJDekJvem9wa2t4c0xyZ3lyelg1?oc=5",
+          "published": "Sun, 06 Dec 2026 11:31:32 GMT"
         }
       ]
     },
@@ -194,34 +194,34 @@
       "label": "Entertainment (Global)",
       "items": [
         {
-          "title": "Marlyne Barrett, Who Starred in ‘Chicago Med,’ Dies at 48 - The New York Times",
-          "publisher": "The New York Times",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPekpiQnhMaU5PT3ZtcGVMcGdoa084UVlxUU13emdObUhhR3dfMUVzcGVZVXBCbnNjOVpWRjdCcXZHdHV2Y0dKYTZKNHNqQldVMmxSejRFTTVDSlFZY1FzSVhId2FQTEFmdzU2SUYydFJvampwLWx1TlZXclRUN282SlFIMA?oc=5",
-          "published": "Sun, 06 Dec 2026 01:37:14 GMT"
+          "title": "‘Possible Love’ Wins Best Picture At Los Angeles Film Critics Association 2026 Awards — Full Winners List - Deadline",
+          "publisher": "Deadline",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVEt6MWozUWViYzlXaTJXSXlXek90Smo3aW91NHFiSlV5VW1EQTlTQmhZQ2hZS1NnWU5IdnlGSG1ycWlvd282ZlFtT2cwbXBiSFNsQ1VhSTZHbW5DWGNGMUkzYlpxQWJGUE9zbDJLTFJzbEljRDlwRGRtcDJzWVZjMUM1RlNGVmJMVGt2MzZkbVBJN0lnUW1jWnRTNkF1V2xoZEhvUQ?oc=5",
+          "published": "Sun, 06 Dec 2026 23:55:00 GMT"
         },
         {
-          "title": "Stacey Abrams Urges Action after Atlanta Screening of '14th' - The Atlanta Voice",
-          "publisher": "The Atlanta Voice",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQVjVSU2FLVFctQjU3YUNPalFzaU1QTDNLRE1ZM1EwWXRVRjQ2RmF3eVZ1aXVDaGhzWk41ZE9TTFFQU2hZNHYtU3ZvYTJCcmpTemROcm03ZUE1VWhEZmVWUk93eXZCYlB1Nl9xcUNyODhWbUdhSEhublVCdmRYdTFuaGxBWXNyUW5EeVdlRXRiUjZVX2Vuc2todWlURnBxX2F0d0Z3TjZDMDVuN0s1?oc=5",
-          "published": "Sat, 05 Dec 2026 15:07:11 GMT"
+          "title": "‘Chicago Med’ Stars Pay Tribute to Marlyne Barrett: “A Truly Gifted Actor” - The Hollywood Reporter",
+          "publisher": "The Hollywood Reporter",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZEhtY3RFU0FfMVp0cHNjb0t2STNDdmxrMDhhOEVqdzVXRXgyV0R0cWZ2THZXcm9XS2FCelBOdFp1VW5RS09zcEFVc3lrb194dW5kWTZ6NjV1aUk2WTNkX2dXUjRZa0ZTWEY1YzlXd1d0N2VJZnpNWUxsTFdaOWpYRlJiNmhUOVhpTm1Qa1UybmlxRFY4OEVnLVVYV3liQVVNX1lJLXBB?oc=5",
+          "published": "Sun, 06 Dec 2026 18:46:09 GMT"
         },
         {
-          "title": "‘I Love Being Vile’: Glenn Close and John Malkovich Reunite to Discuss Shocking ‘Dangerous Liaisons’ Set Stories, ‘The Hunger Games’ and More - Variety",
+          "title": "Amanda Seyfried Quotes Regina George From ‘Mean Girls’ in Elizabeth Holmes’ Voice and Jokes About Her ‘Mamma Mia 3’ Contract - Variety",
           "publisher": "Variety",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUkNtRGR0cGhRdWpqdDhPcFhKalE5RjNHVjlMQWRDajB4TDJEZFh2cHBRVGloWjFhQ2NyS29tbVVjWXNSMks5TTN1UjNtTjNPUFJ6ak1NdHB0MzFJUzdpTmNuVmkyemxydTBERXFuRW5iZHNVQ1A0enBuOTlaN1VmbDZDZ1NCVWZ4SE5yMzlpVkhZRVd4ajFONjF6RkRkUVJfYWhBSUJ0ajU3UQ?oc=5",
-          "published": "Sat, 05 Dec 2026 14:00:00 GMT"
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUXZ3ampQcGZwXzlTYjQ0RFdGRnBQM0E4S21QTDh5YjBHVHVRYlJ1NFNQdFZfX0wzbWhCeEc3WXBBbmw5ZmNzbENLNURLbHlSTFZfRmlvWlczSjZ4YmtMTzM3SkRSd0puNjB4Z2dxb3hnU3hVakl6ck9SOFZ4QjJ0YmViTTBISWE1OTJSSXN2SDJudzdsSEY4bXJhc3dsdmRKNDJmeQ?oc=5",
+          "published": "Sun, 06 Dec 2026 05:14:00 GMT"
         },
         {
-          "title": "Final Golden Globes Nominations Predictions: ‘The Odyssey’ Chases History as Robert Pattinson Eyes a Rare Film Hat Trick - Variety",
-          "publisher": "Variety",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWUo5bWtNdWVvZmVZTEZjbXIwc25nSVJSbUwwc2RWQmVKVkNSVGlqMldvYXdLZ2ZWZ0hmMllnbEpZdHc2QjVmaWRQWUhiMXZjZEthRGNPc0FxR0pVckdHM3FmS3pMdktrTnZ3MW43TE5mbVJ6TndDLUx1ckpEZ1kxSlk3a1RjYy03QlpkaC1KS2ItNUlkcUNjWEJYQW9JQzdJODhxanpLa0RodWxaellV?oc=5",
-          "published": "Sat, 05 Dec 2026 20:01:00 GMT"
+          "title": "Katy Perry's Sexual Assault Investigation Is Closed After Ruby Rose's Accusations - TMZ",
+          "publisher": "TMZ",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQVGc5b2FHQXlxOWJtMC1Ld2RQNkF3aEs2dHMwRFBMTVc3WkJxN2dNVkR0X0cwdWlZY3ppeUI0US0tUTdIQ1VHdUh5dmo1OHJQMzZJRVpvT1lPSGVLeVhWZ2t4UXQtRXVQNHBZOUpLalYzdDcyN3gxUEZtbTdvdVJqaDc4NmQ5dGRsOUE?oc=5",
+          "published": "Sun, 06 Dec 2026 21:04:37 GMT"
         },
         {
-          "title": "‘Vought Rising’ Trailer: ‘The Boys’ Prequel Sets Amazon Release Date and Drops Super-Charged Footage - Variety",
-          "publisher": "Variety",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOTTRBTFo0MW5rX1I2WTJyOV8yS0xETUh5QkJ5VnU5dFRWd0drNXFZNDY5VnBRNG5SOUF1QjVCN1FkSE5CUHNOLW51MnBqSzRMT1JqSFJwUHNYODNxU29OeS1KMlIwTExBLU4zXzQyWlkzZW03X2JqTmZhd1A1WnphVFJrTFc4QQ?oc=5",
-          "published": "Sat, 05 Dec 2026 22:30:00 GMT"
+          "title": "‘Hunger Games’ leads slow post-holiday box office weekend - AP News",
+          "publisher": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPeHItMmJtclhIQXdfNlZmRU5tS0hpVkRnZThuZXZ1MThHSThxbGtJMG04UXJ2Qi01bDZVZFozdFh1S2Z1V0wwUWVGTDduYmkwbVpPazFLMUJ3eF81YVRBcms1cHFVenR6Q3R3TDNrSHUwdGJRRGQ3MWp6bXR2Q2VDTHVyeUZickl3YlZYVElYX2FjdGtzcDBnSg?oc=5",
+          "published": "Sun, 06 Dec 2026 19:04:17 GMT"
         }
       ]
     }
