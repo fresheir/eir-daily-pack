@@ -1,7 +1,7 @@
 {
   "market": "CH",
-  "generatedAt": "2026-12-07T02:59:56.632654Z",
-  "validForDate": "2026-12-07",
+  "generatedAt": "2026-12-08T07:25:15.774954Z",
+  "validForDate": "2026-12-08",
   "source": "Google News RSS",
   "topics": [
     {
@@ -9,34 +9,34 @@
       "label": "Local & National News",
       "items": [
         {
-          "title": "Michael Graber verzichtet auf Bundesratskandidatur – Pierre Alain Schnegg im Fokus - NZZ",
+          "title": "Das sagen Tessiner zur möglichen Doppelspitze im Bundesrat - Blick",
+          "publisher": "Blick",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMEw3Rk9HSlFnS0l4bEl0bEZJM1dLTk9taVZvR3dPSUw0LTBPeTBkcVJ3VThiUEJJVXdyZEcwUkEyV1ZUVjJBdnZEal9sTWczTEUxYkdBVUtwcm1GRXduQ3VENlJaMDBmc3NHRGp6V3YwLTJmNUh1VVczakRScmY3SmYtZzJmRFhlVWxzTF9CbElGZWJRUkNxRUh3TEJGV0lUOWc?oc=5",
+          "published": "Tue, 08 Dec 2026 05:18:55 GMT"
+        },
+        {
+          "title": "Vor allem die SVP fragt nach: Cassis verteidigt die neuen EU-Verträge - 20 Minuten",
+          "publisher": "20 Minuten",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWlR3ejJ0X28zN1Blb0R1WThsTkpOSVcyb25Pc3B5UUt2ZjdkY05RaWd4N3BiN3Y5cXdGdFBHeE4yZFowbVJ4bUhZSFJ1STdzN3ZpTEhiUVoyY0hlT3hvRDE5MGJiVDhtWEd5VVRjUXgzcGgwWm53ZG1UODVLRXM3YzBhdm1FZG4yQ2FpSFh2ZjdWOVd2ZGZRSUhfTWxTcnZneFVacg?oc=5",
+          "published": "Mon, 07 Dec 2026 13:03:51 GMT"
+        },
+        {
+          "title": "Die Bergkantone bringen den Stromdeal mit der EU ins Wanken – aber nicht zu Fall - NZZ",
           "publisher": "NZZ",
-          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOdmN0ZlVfQ1ZTdW5HZDRjWVBOeWJ3UGFTcmM1OFNyOHpRNGZWWHlva2lJY2FzOWtOTjJWX3JXeFQ0c3Q5YlNsNm55b0YxZGZyemd0ZE9pUDdfOEVTek9MRnJwd0VJUzBoRFBpMWFqelQ2UjBmVllOVldBc0ZvWHhKNGlIWW1mVThlOFE4WHhDVEdzcWJRaUZiT3loalpxSHo2QmpMUlBoR3hXWnhfSzRvX1hIY0hSZHBuUU80dzM3RjQtNERxbGRTV0owaXhZTEZ4SzM5WFR3WXZ0eDlE?oc=5",
-          "published": "Sun, 06 Dec 2026 11:07:02 GMT"
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSXFxNXJWVEZGcERXQ2tyM0dnRUVWdEQ5bE9KRmRwci0wbzdOMV9tNU1XMDA0Z2NzQlk4enRnTDYxVXZ2WlNXSlVqZ2laSzhFenlNT2tvRDJKWFVNVWRPV3V0M2Q1Mjd4bU05dHFHeldRUFpxb2JhQW1hU01EODJLaHg4SmtxUWRZcEhOdVJJS2dTN2VGUkdYOGFzTzZpWHFMR3A3VElfOU5ZakZya1otY3phVWxmaU5I?oc=5",
+          "published": "Mon, 07 Dec 2026 18:02:38 GMT"
         },
         {
-          "title": "Von drauss’ vom Walde nach Brugg: Zu Besuch beim Hilfs-Samichlaus - SRF",
-          "publisher": "SRF",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQY2p5WXh1U1lBbHJvMWxWcVVlcWVUcEhWaktOVjFxb2VQOE82Z29paTdwd3RfZWtNbDdkVWM2OXZ0cHpDVTBiekRCZ3Q5enNvMHFaUF83QUQ1bHFMaHRxOEhmWnNlNXpZYkNsNDllTVZEVDF0SVB6U1BLUVIyaXhSaXFsWDhDRnptamo0MjVCanQ4T2ZVT1gzZDhrNnluNElQOEtfei1ZZGE3ZXozd1BYTEI0ajZkS3hyaGVBOQ?oc=5",
-          "published": "Sun, 06 Dec 2026 10:36:01 GMT"
+          "title": "Michael Graber zieht Bundesratskandidatur zurück – jetzt sucht die SVP Ersatz - Luzerner Zeitung",
+          "publisher": "Luzerner Zeitung",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPLVFUYVdibkJVSVVPWG5BMnpGUGpEak4wZjFhRTNiLVNkbXNBS1NuUmE2NDdXWUp3VnBfcVg5NXJwTlhEUVFSUEZLbFlERFJXVkk0bzVvZmxYQ3ctdkIyTFRDN2FFekg1dUlvUjNmaktqWlBKdzlPSnhyQjFoQVczVVlyamdzQ3ZVcF9xQVJxejF4cEtHdUpUWTZEWEZLejZD?oc=5",
+          "published": "Sun, 06 Dec 2026 12:18:30 GMT"
         },
         {
-          "title": "Zahlreiche Einbrüche - Kanton St. Gallen",
-          "publisher": "Kanton St. Gallen",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQR0RqUEp1SXVCNnVEODNYREJjY1BTVUZtZDNWbE1IXzZCa1Y2R0c0dzFDcW9wZlJKejhRZ0R2M01FRTNyWFR6YllIS1VJOEVrMzZOYjVWbG91VFN5MFpzaHdtSmJQN1k4WmkyVnVUU0RLUV9tWTJVaWpiVmtCR0szeVE5Q1BoNGRkQ09QQ05yVTRnTURHR0VsRG9nVQ?oc=5",
-          "published": "Sun, 06 Dec 2026 09:37:25 GMT"
-        },
-        {
-          "title": "Junge Tat wollte Wahl in Zürich beeinflussen – doch ihr Wunschkandidat scheiterte - Tages-Anzeiger",
-          "publisher": "Tages-Anzeiger",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQSEtFbjZoX2lTTEY2R3hneUtQLWpqUUxxQTY1ekxEbndHa1J6dmlhTnFTSTlTVU4xMDJndWp1NS1CYXFvdFR1N21rTjlTU2RxekxPZFlHNzU0X0Fac1JSaWxILU56N2lGV2pqSTF3UGtTVFgzd1gxWnJCUTlLazhEX2ZZY1VTRXVRTjdLeDhmT3NmYWM?oc=5",
-          "published": "Sun, 06 Dec 2026 09:37:53 GMT"
-        },
-        {
-          "title": "Wetter in Versliform - Der Samichlaus zu Besuch auf dem Meteo-Dach - SRF",
-          "publisher": "SRF",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPR3pPX3Q0UC1DZFVoNmxvNjRPLTdBV2NpeDRnT1RkZG94VWFzcEVJa1dTYkpxMW8tRkpHdFE4Yi1sN0g0V3NaSHB3cVJRamxJcHA4eWZuSU1yMUxoYjF1OVc2UEtqOVVmaGVqc2ZTZmZ3QVZENm9jRFBUX0xEczBVcEhzZHNibWtfUEN6czhDRlpIRzQyNFJ5TU9MRE5aUmNhRVF6ZXl3?oc=5",
-          "published": "Sun, 06 Dec 2026 19:49:08 GMT"
+          "title": "Seit der Kindheit bei der CSS – ein Fehler löscht alles aus - Beobachter",
+          "publisher": "Beobachter",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQmh0Smhpdy1PZEdLU01qY0dsNUg2ZVZsTncwdWUzX1czb18ySVNrLUtIWnljdUg0dmU2cW5OTWJFR3VFeUxrQ0g0TTFwWVl4U1NPWUdRaHJJbE9zMXVCN01UM3lVd1o1QmVDVklmdWFHNElfcUF3cEJFZHZyQWdNWV9kdm56bEgzQU14cjM4cGNQeXBHdWRDRHplUEdLRnJBd3pQcFI3MWswVUE?oc=5",
+          "published": "Tue, 08 Dec 2026 04:00:00 GMT"
         }
       ]
     },
@@ -45,34 +45,34 @@
       "label": "World News",
       "items": [
         {
-          "title": "Wahlen in Israel: Gadi Eisenkot steht kurz vor der Regierungsbildung - NZZ",
-          "publisher": "NZZ",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVkdrUC1TSHViT2E4UWE1dUdPdGMtaUNjTXNybEFLd1NCTGtmYjAzbjJ2aEVLdnM1M1d5OGcyNGQ4THJmNEdDQTFqT0V0c01OWlNUVUZLQmcxVUxROE5XZTdjbVZjM3kwOXAtSVJYR3I0dnhyTUREb1ZpeHZMQ2dKM0xiNU1CYWxGeldlWlBKM0tkbE5mWWx6UDJFN0hISWlwN2szN2ZSRjVaazVnRkxBbmRR?oc=5",
-          "published": "Sun, 06 Dec 2026 20:32:37 GMT"
-        },
-        {
-          "title": "«Mein Popcorn steht bereit»: Rechte Aktivisten bejubeln Hinrichtung von Nidal Hasan - Tages-Anzeiger",
-          "publisher": "Tages-Anzeiger",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVUI0ZFp2YjRWS2I0aUZfaWw5NmNJeGh2LWJfZVNQSDU1a1lNYkJMbkNOdVZRQkhtUWYyQ2tOVHpVNXhHWmJsNFZDSHFOTEgyMDlXbXFaUU9ONUxuQ1ktNkhMaHFUVmkyRk9EcTZhSENiRWdYS0FCTVU3X1pqQl9nUjgyM3ZoUXZmb2puNUFJdFQ5dUd5Q1dDWEpNdmVndWdV?oc=5",
-          "published": "Sun, 06 Dec 2026 08:37:58 GMT"
-        },
-        {
-          "title": "Mindestens 72 Menschen bei Angriffen in Nigeria getötet - Blick",
+          "title": "Stellt die AfD erstmals einen Ministerpräsidenten in Deutschland? - Blick",
           "publisher": "Blick",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQlBaZUt3MlFEQWxIN25ndTBacXNYLTNhM2w3QWYwVGV0bkpadDlGbGdxQWo4VmV1MURXQjk4bldoTUhsT1F3NUF4NmdjbFBJNXdkcHJSR0dyX3piNDZYeFY5eGdCb2dCbURfTnVkal8tT0ZmaWVWMHFLZXZ2STVlWXlMVUFPN1RKaXhIam43a19oX3JoRVZKaA?oc=5",
-          "published": "Sun, 06 Dec 2026 17:00:28 GMT"
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaFNwUFppdjVYc3JWUGJYSXFocFc5emo5MnBvM1dsMjUyYWZsblRGcTZoQ2g5a3JEVGRUd0M0aVZyVVdOUU9WMlh0cG40RklHcWRKU1ljSGJBTXU3WFhRaGVUeU9BMlVWT3g1NHlXQnBHd2RSOTMzZUtIcElvNHhpNmw3WEJ1Z3JxOThLX0RSOTVNTjRkSnZJX1hwOXdlZGk0TlUxWWlB?oc=5",
+          "published": "Mon, 07 Dec 2026 18:59:00 GMT"
         },
         {
-          "title": "Geheimdienstchefin sieht die Welt auf einem Eskalationskurs - 20 Minuten",
+          "title": "Netanjahus möglicher Nachfolger meldet Koalitionseinigung - 20 Minuten",
           "publisher": "20 Minuten",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVmJyXy0wQjRPT2JMYzVlRmxVU01fMkt1ZUZqTlMta2tyRm5QVnZrMkZURFJoTVpTU3R3YVNsMWdSWkw3dHY4aFRpal9lM2dsMjFYTW00alRXWWY3cXZFSzNveDB1Y2VhVERBTmNWbmRIMVc1TUhOR08yQVoxcXl5S0RsWFBOT1RlbnVLR1l5Vk9jS1dCZnZuT0lreHkxWFJ3Y3psdTVId2M4aXVUOFY1X3BKaw?oc=5",
-          "published": "Sun, 06 Dec 2026 10:05:45 GMT"
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQblEyYkxRSVhoRVpLMnNuTWl0LTZOSlktTWEwcVkzN1ZseU1jc1pWT2dSUWlHaU5sbmZCR1cyOUFpNmE2QlNiNGJaaVc0ajRzeDFLTThnMTZZMF90b3FtaGtDdmtYZkRjN2dfbmtyem83QWxHWmxuWExkVUpsaDExRExfQjFZZ0FtUERCdFhkQXQyYnJXaFpB?oc=5",
+          "published": "Sun, 06 Dec 2026 19:28:09 GMT"
         },
         {
-          "title": "F-16 bei Hormus: US-Armee bestätigt Beschuss durch eigene Kräfte - Blick",
-          "publisher": "Blick",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOeUxpM3d4ODgyS05Lal9YaS02RVYzUGE2bVl6RkF2N3JKeEdNcmd2cnRNdnhUQTVvN1o5UG12dmJ2VmtZVUVkLUlRb3Bkd0J3M1J5VXF1eVBwUUw0TVJMM1FWSmxGbjRjamZuTzBhV0dQMWVsYzg0Z0pKS3dEUmstMGY1VEdPTG05NTh4anFwV19JQ3hvSVltY01ZSHRSOFJ0ckxYeg?oc=5",
-          "published": "Sun, 06 Dec 2026 23:08:23 GMT"
+          "title": "USA unter Trump: Trump droht bei Shutdown mit weltweitem Truppenabzug - 20 Minuten",
+          "publisher": "20 Minuten",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPaG8wUWhES3lSdkJxb09IYjQxakNEaXU0eXh3N21PX3hwYzNvYTJBNDJfNk13MUVsX1kyXzNFWklvMnJYcC1hX19iUjY0dE1LdnNDd3Vvdm96QlhzdEhMSHlsRVQxSzVPTHZnSDdvdXVqQnROU1BYSnVIZjRweXc2dTFoTWNnZTZvSjJnOENWN0phS2VXSWVEMVltTnJyQWE3YzJjZXg0UlpvOEh1amZuT0FBYi00ZU0?oc=5",
+          "published": "Mon, 07 Dec 2026 19:25:00 GMT"
+        },
+        {
+          "title": "Koch Liang (42) auf dem Heimweg in New Yorker U-Bahn zu Tode geprügelt – Verdächtige sind 12, 15 und 17 - 20 Minuten",
+          "publisher": "20 Minuten",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdHYtcUxtOUotel9IR0QwT2NVTkxfLXI5WE9MdlVnSEJVYzV6aktKMjltOTN3QzhxWG9LYkVNWWdEclVOS2pUejB1SGhZYTl1ZmszS1dzdEJkcFEwb1lDWHo0MXNxZnRKSUVfQUxoVllxWEVzQVU1QWNnNmxUZTZDaXROSVkxeDJ1cUJDLTZRNzA0ZzJSMUNVR1N2Q3JDczdtTUFYRFRsRXEzcmtzNDdMdlM4QjZubk0?oc=5",
+          "published": "Mon, 07 Dec 2026 19:44:06 GMT"
+        },
+        {
+          "title": "Weihnachtsbaum und Krippe auf Petersplatz eingeweiht - Vatican News",
+          "publisher": "Vatican News",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSVkzQnJnNmxPR2U3SWlhNE1CdmM1clJuQUhnWUh1TUxPNkVzeXpHODJjNWszUldjakhmcWZYRkpBMGJZWTV1MFZOaS1sSmNxc0MwQ3JpR3VzY3cwaFVuVkpJak5UVVBVSXJIeUdlc2dTN3ZCTXNMQXdUSEF2TDFLLWVCbWF1Y1ZJQXZrdzdvZFlfWGM3Umx5SjBia1o3c2w5dGh6Vm9qSHk5U2dOVmU4Q2hCRkJQSzg?oc=5",
+          "published": "Mon, 07 Dec 2026 17:49:18 GMT"
         }
       ]
     },
@@ -81,34 +81,34 @@
       "label": "Business & Economy",
       "items": [
         {
-          "title": "Fall Jensen Huang: «Präsident Trump profitiert von Nvidia» - SRF",
-          "publisher": "SRF",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZUNXX2Z3dGVYTXBLRUMtVkpEQlQxbFZwVjloQU1yWV9vOXNUM0RfeTBqbGRKaWQyTEx1M0xDbFZKc1J0dkdrdVM2SFpPQ0hLUE5yaEdGMFEtcjhINWhFdjB6UG50cDJKTWg0NXBZYTRSdnVSbFBiSWFZYXFIaEtIS2gyYVdFdjlwZDV0aGlTV2RxSTJHdDdfWmZRNHFWbUFXb0Z4REw3SHhkamI3VWxXRV9mWF9PZjJDMEJV?oc=5",
-          "published": "Sat, 05 Dec 2026 20:36:15 GMT"
+          "title": "Jetzt verteuern sich bald auch die Saron-Hypotheken - Blick",
+          "publisher": "Blick",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbEdOU0tDSGNRMXlpNmhVR0xwU19EbkZVTjN1OTQwR25Mb2NYSjFaNG9tZXR3bXNGOWtUZl95WGN6MHFnOU5GYnBwNFRhR296R1NxNjdtbTlKWm1feUhFUnoxN1dZOUZQcVNYdU9oTDUtTXFuQ3JqRlpYbEd3TWpzZ2FqVkNXQk1nUEVzMWRjdFlFemdXZzVoVUxsb2pLRnp3ekdmTlBXclE?oc=5",
+          "published": "Tue, 08 Dec 2026 05:57:01 GMT"
         },
         {
-          "title": "Gebühr gegen Temu könnte ausgerechnet Galaxus verteuern - 20 Minuten",
-          "publisher": "20 Minuten",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNSE12Sk5IQzZGRlVSdHRaaW1IVnNNOVdtQUFmemJfMnpOTHFaeTNReVMwenR3ajBZX0I2R3ZjNXRlVTY3YnFVNjNBZjI5dFl0RjJZb2NvendScE1FQU53al9YVGFjcElzUG45SVdRT29hUXZVaGNjTFhrYzN5d21fTzRpLTNrVDFpeFEzMENuZzJFVjVvTEJRWHp2WTQ5VF9tbnc?oc=5",
-          "published": "Sun, 06 Dec 2026 09:18:32 GMT"
+          "title": "Wie der Nvidia-Skandal Chinas Hardliner in den USA stärkt - NZZ",
+          "publisher": "NZZ",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOalZrUWEzRGdac29MNEYtRzhvTkQ3SHpoamtISDBKeVhjZUxyLXNlSXk0Sl81SXE2SVQzLVBUR2tkMGJ3THJjMmtTSWRLSmwyU2gyazlKTUQwcXg2X2R0TjhmbUZNQkRIWkRjQ3hESTY5U3M5T0t3ZlJrUTlMUjhZNkxUaWF3OTVUb01wMGZJdXo1UUFhOFJOck1mREtlSFBMb0tXTnNjY2ZYY01nZG1uMk1B?oc=5",
+          "published": "Mon, 07 Dec 2026 04:30:00 GMT"
         },
         {
-          "title": "Gewinnen! Zwei Nächte auf dem Bürgenstock, Dinner inklusive - Gault Millau",
-          "publisher": "Gault Millau",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOVEF1Y0NUeGpLNXdSV2RyQ2hvaUhhMFNKdUZDX2EtY2dhMDI5YkZXX3FRUXpmTzNucjRkTnhTcVlHendqTHN0aXdBUVhiMi16VDc2bFlxblYtcEhVaW5RWGowNHRSNTc3QjhMY2VJeFF6TzRyeEwtRS14ZDU2N3F0WEh6d2Vnb3VSeE1WOQ?oc=5",
-          "published": "Sun, 06 Dec 2026 19:18:30 GMT"
-        },
-        {
-          "title": "«Ich bin gerührt, dass wir unter diesem krassen Zeitdruck den Neustart geschafft haben» - Tages-Anzeiger",
+          "title": "Mutmasslicher Cyberangriff: Hacker fordern von Nestlé 80 Millionen Dollar Lösegeld - Tages-Anzeiger",
           "publisher": "Tages-Anzeiger",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSkZMV2lMYUtGVElNcnlFVFBvTjFTMHY1bC1sa1pNVUhTWkhkTkFWZFE2WUlEbE5RUlIzMi1yVHNvai1ieG1YMmxGSUFsektOZXRFbWcyVnltMWFhTVU4dXctX1p2RDNwZDdXa1Q3aUpsWGl1SEpDNE1iVHoyWDRHaDVxcllXT0h0TnpHUjBVRkItTlV0c0VEQ0Q3eExYZw?oc=5",
-          "published": "Sun, 06 Dec 2026 21:14:52 GMT"
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTVF4R0NrVl9BU1lZVFVYYzVBczZSOHVtYWtjUmU1ZFlfaVJKV3hCWHA4dkM0NTJZZjRVQ2hvT0RJNkZRTXlOMWRuVXF6MGYtbzd1dkRIWEUwNjBBV1F1N2F1SEhWS1dIdTdzbzNQcTNPdGRqNEhYeGxQUEpXYUs3SjNlNV9RLXdzNGpjUXpFZ0I4OGhKcHpGVUd3QjBDLWU1?oc=5",
+          "published": "Mon, 07 Dec 2026 18:17:13 GMT"
         },
         {
-          "title": "Tarifdschungel an Schweizer E-Ladestationen - SRF",
+          "title": "Geplatze Mega-Fusion: Space X und Tesla können sich nicht einigen - SRF",
           "publisher": "SRF",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOb2ppc3p1ck9TWUliTm5sN1RIS2dxT01WT0xMdFpBem9RRjA5ZHl1NDkwVllQSkFXeE12UmFVMWl2M2VtamV1OGVuVjUzemVvNHR6Mm5yWS05YS0tOUthSTE1YmQ4Y0ZoQmFlWGVwYm9GUFA5Z2YyUVlXODFKZGtDUUxyaG83OWhBczFQQWVUbjZ1Z3RwcnBIRzBLMFA5S0k?oc=5",
-          "published": "Sun, 06 Dec 2026 09:58:10 GMT"
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUk85S2dBVm9TLTRzQWhZTlM3YlYxeEF2NWlOM3ptd2tKdC1zMmw4NlFyZVZUNUc0Yi1NekxQNEp0b1BhV3JHcGtGR0JLaENUSzU3SjJLcnBuUFNlNGdFSDN1SVNrOGREOUIwbV9nWFkwLWFUcUZZZ3lxcGRicEVOTFU1MGtoOGdKMU85RVdFM1B1ZTNWUXZVQnlrSGZDaHB0QWdN?oc=5",
+          "published": "Mon, 07 Dec 2026 13:13:39 GMT"
+        },
+        {
+          "title": "Jensen Huang: Finger von Nvidia-Chef sorgen für wilde Spekulationen - Nau",
+          "publisher": "Nau",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObnZNSVF6c3dRS3dPWXFtV1BEdHI0VU9jQmUxYkZoaWFxNkZVSVlzTnpxRG1ackl1dFZKZjhTV2FOOUZmR01VbkZjMEVKc1YxcXpVREg3WjVEdHlORHJGNDd4SHRfbGpjUV9BVlA4T2dJc2ZOYm00ejN2cjRFb3ZoTmV6VVRDdklqTGt2Qzl5QlhHY1JBd3RuR1dMb3c0SVlvM2ZSMzdvUHEtcUU?oc=5",
+          "published": "Tue, 08 Dec 2026 03:06:25 GMT"
         }
       ]
     },
@@ -117,34 +117,34 @@
       "label": "Sport",
       "items": [
         {
-          "title": "Odermatt bricht mit Sieg Rekord - Grammel mit neuem Topergebnis - Eurosport",
-          "publisher": "Eurosport",
-          "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPb2x4UHd0dlotSE9ZSEoxSjAxaFVudkNWb0lNbUYwVVZfdjg5azJZOTA4bk51dUEzdGp6N2lDOFdkT25KTndBODIwaFpPXzJteno5aGpDTU0xeTJNQlprdm5qeXJHRy1QbkJSQ3FteVFtTk5OaTM3LTlwc2E5N0ktV0xOelZNT1lxYTlLQXE3ejRwNG93QXJqTWFvTTM2YTZmSlBXQ01yTm5XcnhMYUowWnJpSVlnRnRLSjFPV0dfRTJNMFlNOWJ4cWUtdHFpSFZJazJNOV9SMDNsVjBxTWw1WUdhTDdrTEVZQ2tkYmNXR01LSW5MdGxROA?oc=5",
-          "published": "Sun, 06 Dec 2026 21:04:00 GMT"
-        },
-        {
-          "title": "«Wir werden nicht jünger. Wir werden sehen» - 20 Minuten",
-          "publisher": "20 Minuten",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNVDF4M2d3RUlURTBlSXVUdFNOYUhxSGNBV2pxRUtLLTBlS0U2UXBid3NNQnZLcEE1bldkNHEwSENtTnpmRDlWSl9KNHFtdzdIU19BZDlFRlRObnAxb0tDbUgtUThjRHMxdXo4aXlVNF9jY2NMODlFaWtKaTdXQ0lPYWpvdnlDLTVSUS1wUG1UR2FmMTdMc2o3T0dLdzJpN0E?oc=5",
-          "published": "Sun, 06 Dec 2026 09:03:38 GMT"
-        },
-        {
-          "title": "3:1-Sieg gegen GC - St. Gallen behält im Duell der Cup-Verlierer die Oberhand - SRF",
+          "title": "Unihockey-WM in Tampere - 9:3-Erfolg: Niklas Graf und Jan Zaugg führen die Nati zum 1. Sieg - SRF",
           "publisher": "SRF",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQenh5UlM0YlJ4b3FCZ21XQ3BGTkhOME1GX3U5aFIwLURnelpZcHFHQzZLWXFERFFORnF0dzBabW5zU1VBcG1lRk5fd2x6Z1k1THJlcmpGcDEtTmhzVDkwaEk0UkhMeVFDRy02U2pOLXNVUm9zZF9iWE1Hb1ljZ0JsdW5lVWo1aFkyYVBEcWNzZkwxRTNsRGdxQ0dkb05yNm4zMlFocFZ1QkMwMmp6eDFzQWN4Y1FKVUhJLUpoQTl1OA?oc=5",
-          "published": "Sun, 06 Dec 2026 17:25:26 GMT"
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPZmJCSEtTMDVFVERCOE0wVEJWS3ZkZnZ5LXNUUkFNbUNVaWItOEg5Njk1eG1Mei10dHlFRlI0ZFhqRXE5SFpsTm5Yd0JMTm5wS09TMTdwVG5pVGZUYURCWGJzalJ1aG8ycGFkRnBlWVBxUHowM2VYd0owMUJCeGV2aGswd3RtaVM1VmFHYndsOU82TllVS3RPaFU0djZHXzNnZzZaeUpSNVRZeFRySmtaZUlzcVdpVlJ4aUVNdklKbE9BdEdESjZtRUh5NmF1Vkk?oc=5",
+          "published": "Mon, 07 Dec 2026 17:19:36 GMT"
         },
         {
-          "title": "Trainer schlägt Alarm: Der FC Thun läuft auf dem Zahnfleisch - Blick",
+          "title": "Devils mit historischem Spektakel – und den drei Schweizern in Hauptrollen - Watson",
+          "publisher": "Watson",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQeXExUTZOQl9FZjgwb29qMVFQSVBMTXB5X2VqWUdST0s1OTRISllSNzdJZFoyMTBGYmItVDIyVU9tNXI5LWVRZHd3UndaSHEwQl9OaGFOQnkzQnVhcGdIQVZKaTlLUmNlbGlsd2dZVE5BQmZDNUdUbXF3bVNuUlNObjg4VHFzTXF1?oc=5",
+          "published": "Tue, 08 Dec 2026 05:20:56 GMT"
+        },
+        {
+          "title": "Ski alpin: Nach dem Sturz wird Alessio Miggano am Montag operiert - sport.ch",
+          "publisher": "sport.ch",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQWWpKMURIT0kyNWJRQlY5V2J1UVU3OVN5bnVXd1hJdTloZFlUVGxucy1ONkFRYzZheXRyeWtIMTRQYlNlckwyTFJUSUlON2oxS19jdDMtMUdtZzNjc0JKYVJxS0NrcVAzd1BUOVR6WVByNkFmLWhOWU5OelZrcXVSVjBfbzZrMkU?oc=5",
+          "published": "Mon, 07 Dec 2026 07:05:07 GMT"
+        },
+        {
+          "title": "SCB fliegt mit Baumgartner – kein Trainer-Effekt bei Biel (B+) - Blick",
           "publisher": "Blick",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQbHVVelRZVERrLXlZLUlURkQxc1A2Q2Q0UDhBMzQ3eC1tbkhKOHFkODVZVkh5anJjTnk0cFdGdFRMWmEtOGFqZGVYYXRvS1NSR2FGdUM1ZWNTd0k0aXFxTkVpMVpXWTdQYUtBSTZuR3RxWUwwUUZJdVhaOXZON0hJcGVIY3UyY3BscEtxVF8wQ0dINWFvdmJCVDlBZ05iMU9NSlNwcVJzbk1MNWV6U28tOXNnLWxJVGdhSHZBVA?oc=5",
-          "published": "Sun, 06 Dec 2026 23:16:25 GMT"
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdmhvUExyVEJncVNIVFIxVUNBSENuY0tpQjRUOUtFTTBwT1BMeVFfSEpNRTlNakJwM3dQX3l3OTNLTmRGQ0ZDdVRWeEtsT2gxRW1lR3dSSUtJMFJEeDMzZWFQRVBUSWNuSTBUSzNKMUt1V29hMC1mTXJiblhpT0lvdUl2bGVQOVN2c2QtcGhFQ3BodUdXQVNNVWRiLTRIQzZoM0ZXelln?oc=5",
+          "published": "Mon, 07 Dec 2026 08:39:08 GMT"
         },
         {
-          "title": "Unihockey-WM in Tampere - Schweizer zeigen Moral, drehen die Partie, spielen aber nur remis - SRF",
-          "publisher": "SRF",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQaVlWY1pHdTJoNjJTMmR5dEY3THFSeDBtcGYybjVGZFVWblFPeUc5SWpsZFF2Wk8wMVFxSjJDamZ5RTBjTlRyV0o1ZU9rdWNtVXI3cXpjZ085S2x2STlLaXIzblo4TUtFdUk4M0NRTl8wOUFweWdVY3RVQVpFaFVlN0JST2Z5cDBlZ2lzNzAtQ081Rlk2am5mMks4TzV6X3dwTWRSeml0ZTV3b2ZubjBUUUZFOUEwcXBTaVJ1eUpGV084aWZPS002M1NuTFJIUQ?oc=5",
-          "published": "Sun, 06 Dec 2026 15:22:49 GMT"
+          "title": "Ex-EVZ-Spieler wird Trainer in Olten - Blick",
+          "publisher": "Blick",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQbGszU3ZqODlUZnZCME1aQldnYk94NXVrVUlTMkVPN3NxRWh2WG5LZTJTamFjNWhZMjdWX0NrOWZEbnJCdjhFbnFWZ2piamlrVjVnaVRWaFNSMGsxV1R2bU1KaXhyVWdlN1dDSzRnbEgyUHhOcDJoVEhtel9FV0t5dllLRVFvQ1FUY093aFV3?oc=5",
+          "published": "Tue, 08 Dec 2026 01:23:05 GMT"
         }
       ]
     },
@@ -153,34 +153,34 @@
       "label": "Science & Technology",
       "items": [
         {
-          "title": "Bitcoin-Absturz - KI wirft Fragen zu Sicherheit des Finanzsystems auf - SRF",
-          "publisher": "SRF",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPd3hvTXo0RW1mNFNpbnc5eUdzQ1dxOEJ5ZFFCeW1aUW1QUXVOUm5fSFJYRXk3SV9ubDJTV21kRFdrTVZ6bE9UOHVVQ0RPa1ZKNWtza3FCMnNZVVZMdTIwVkpmdi0tSEpReUhGMGNiM1VqNk9CN2F4ZXNUR2FhejdqNHYxVW0xbFZBc3haQ2dvdlc1T3JjNnBJc0FOaVZXY0RMME1UbEtUSF8?oc=5",
-          "published": "Sun, 06 Dec 2026 09:26:37 GMT"
+          "title": "Nvidia-Chef Jensen Huang: Seine Fingernägel fallen auf – Ursache bleibt offen - 20 Minuten",
+          "publisher": "20 Minuten",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPckJkTGxPTWNEcmQtY2VBM0xCUVl3d2FWODBnVUR6eTBOdy1GcU1qV2lmQVk1bkV1NXdVTlhzZ3lrRlF0aFIzazd1V0xEdWQ3Tjc2VkNKRlMyWDNfQmtIMEJ3bXI2bVZGNThPVGw2aTQ5cWhhZkxaTUdGbmdnWDNabkJGV0tVeHh3UnRra3lqZmFSc2RqV2IxOUp6RDc3dlFCa19qVFBPT3kzUUE?oc=5",
+          "published": "Mon, 07 Dec 2026 15:52:10 GMT"
         },
         {
-          "title": "Neuer Mega-Bitcoin-Absturz: Kryptoexperte ordnet ein - Blick",
+          "title": "Bitcoin unter 42’000 Dollar: KI-Angst erschüttert Anleger - Blick",
           "publisher": "Blick",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTUJON3g5cU1JNmNxR0hYTU9pdHVwNUxYYkdYeWlrZFladDRUV04xM0Y2ZS1nQ1p0Zi00M0RPRHZmRktPQlM4RHZ2T0hGNEEzVjVLdW1EMzcxaWtGdkRJMnFDci1DZlJUam9IX2hTTGdoWVd5ZDFlbWJfYy0zQTBJX1V2MEN6NFBKX3BUT1pMS3dRdkt5VXBNUkwySmZ2eldpbTZud3p5TEFrMU5ybVBF?oc=5",
-          "published": "Sat, 05 Dec 2026 14:15:00 GMT"
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOUTB2UjVPejJ2WTVVWjFiSXZKdl9tTXROZWI3SUxIMzJyNGJfSFhyTkM5RzhvdWhEZ05rdU1rM1NRTzZYRWJLSVluckVWN0lyeUNlR3Y1Tm5mUi1tN0JKLWlIUkVOeXRYblhlekVFdFdaR296dF9HN2FDSTlMS3o1VXplemwtUDlIdEhZeXRPRERaaFl2N2JjNXFyeDBIdlQ0ejBpRkNn?oc=5",
+          "published": "Mon, 07 Dec 2026 11:30:26 GMT"
         },
         {
-          "title": "Ein Comeback wird zum Fiasko: Die Erniedrigung des Jensen Huang - NZZ",
-          "publisher": "NZZ",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQeE44YlAwYkJkVzZyNGxEa0RPazYtWmg0enhjc2p5SENfUS1FbWZ2NGlBUGk5Y18zaC1iY29fb3I2RjUtYktLZ1FBYjVRdDNRZHFMbXlZcnZzamc2NzB0M1lBN0JDZ05KbDNTX1l6Q0Z3Q1dNUmpTUXUtS2tSZjN3QVlSNXZOUFljWWNVTE9JckZlWVB2anFlQTB0c0xiVElaQ0lGcmRERQ?oc=5",
-          "published": "Sun, 06 Dec 2026 04:30:00 GMT"
+          "title": "Nestlé erpresst: Hacker fordern 80 Millionen Dollar Lösegeld - Blick",
+          "publisher": "Blick",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxORzkzaGlPeGc4elc1a0lPdWdFOUtkNE5td29jZUE0c3Y5M2hoQlpMdjVCLW0xT1FOVXJlckpJMzR3ckJud19NYVhJcldoZkQ5UllRQVJubGVoUVdIN09VMWZpRndyb3E1Zjk2a2RzZEp0V3dvV25adzhOb1FDQzlFaVZaMnJWeEVnVG9zR2JmbkxvREZHeVNBVlFkZU1UVlNOT0E?oc=5",
+          "published": "Tue, 08 Dec 2026 06:46:57 GMT"
         },
         {
-          "title": "Robotik: Zwei Aargauer Kantischüler mischen international mit - SRF",
-          "publisher": "SRF",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNWR1c0NwRjI2QTVpbG9HbG93Y3Q2RmVyaXZzOWdvYjBrNy1rYlZUZ2o3US1ySUFHb2hoeGxSc1RPc3h2NlBydkxKTm9MOW9rV05sZWt6Q3Y0TWxNRVFyaWNQV2V4N0p1Q1hHNTVyZHBsUThzeDg5YWdieFdHN2d5M3pFc2RDZnRHTTBlZnNjT0lCR0ZObWRwMUFPMVRoUFRBbkpvZHIwRVJrdm9oSGlYNkIwTWRpaFR2M0FpZ3BfNDA?oc=5",
-          "published": "Sun, 06 Dec 2026 09:10:47 GMT"
-        },
-        {
-          "title": "Drohne knallt direkt hinter Fahrer auf die Piste - blue News",
+          "title": "Vorsicht, wenn diese Schweizer Behörden-Nummer auf deinem Handy erscheint - blue News",
           "publisher": "blue News",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQc3NzYVh5dmt3WDRtOFdOM0tfQjRvWGwxZlZhaEdDdm5PenZWTXZIM0x5UDNQWGFhdlNKM09NUmc2Z2UtTHU1c3dJSllpc0dSUXVMeWNmSl8xemxva0czQnUtbWFiWlhLNktXdTVnTTcyS1oyNzJZdFBfa3NzSW9MLXNjZkJtakNqNVgwZ1VlNVlaUG9QV2UyQnl5X1VlN2l5cEJBOGFObFpKRlFFWC11Zll4MDk3QVZxUFE?oc=5",
-          "published": "Sun, 06 Dec 2026 18:39:00 GMT"
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPX2E4RFB1dTNwUzktdlE2djdqWU1KbEpwMkI5THhGSnViM1Z4WUR5Rnp0cUNIQ2U0bjVfTncycHRkMGNMTVJLM0lyM0x3SmV1Qmdvd0FDS0VMWHZ3UUhQQ2J5OHhjOEgwMDg0elYtNVRReGlFZF8xWndJOFR6S0lidmxLaVFmWlczd2RueWhzWnNlNHBNd1YwSg?oc=5",
+          "published": "Mon, 07 Dec 2026 09:22:00 GMT"
+        },
+        {
+          "title": "Börsen-Ticker: Das aktuelle Marktgeschehen im Überblick - Cash",
+          "publisher": "Cash",
+          "url": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxNeUI4R0NNcDZVdVVrU2JCNWV4TC1CZjVJZkI4WXBPZW0tNUJncmJyYk9lZXpwLW05ODZ1U212a3VSVE1iOXNUc3pxc2Y0aUNKZ2pRQS1acUVlcEFiV1UwTWV4YUU0X3AxSXE2RUthb1d0UkNYelpIWEFEWGl1SjVwd3FDMmprTm1uUU5zSlU5N1pQNG1wRi00bzA2dGhUeHpFRHVmVUpEclFkcDBsQ3N0cVItVXppcEtyN1hkUW9JV1BKeDdGVHUyc29XUWl2WktjcENzdmhmUlZ0cEhfdU82NmhlMUROa1ZneHAwdVk0LW1BTTdrM0xMYlJlc0JkWEpHdEwtc1BMMkVzOTloR0JyZnU0Z2VhelkxME5hQ3BMNVJoaWpTR3A1dEFaclF2OWt2eFkydzNZQlRsY3ZMQU4wc19rcHpMeGFYZ29LeUhENHg3a2p1?oc=5",
+          "published": "Sat, 05 Dec 2026 08:00:00 GMT"
         }
       ]
     },
@@ -189,34 +189,34 @@
       "label": "Football (Global)",
       "items": [
         {
+          "title": "Five things England need to do if they are to win the Women’s World Cup - The Athletic - The New York Times",
+          "publisher": "The New York Times",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZ2hLdjF2ZFNBUjFrWUpBdmQyWUpvN3BwazVTQ1pmZ2loNDFiS1NoUmtXNldYNE10RHR5YV83SGNKR0pIbGpKYzVKY3NsSWJjaURsbE5ySm5JWFRXb0NUajhRQkxVZlMzX1E5Q2twTHFFUDRSc19XMHRtaVRmY2hKN3dOQVZJdHJSZnZBV2l5QQ?oc=5",
+          "published": "Tue, 08 Dec 2026 05:13:23 GMT"
+        },
+        {
+          "title": "Bayern Munich’s transfer strategy could hinge on Champions League results - Bavarian Football Works",
+          "publisher": "Bavarian Football Works",
+          "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNZXR0ZlJScUJSS29GQVVqak4xajVKaWxjX3M2X1JsZnIyVnBhaDluU3BLY2VmU0xJQnJHVlpvX1U2RXl3RlMtUzExT050bUdfT0JJODJxN0M5M2xJUjgxajY2M3ZEemtsdThMSU9GTjlLb3p1SUxQQmI3V002T2RQYkZGV1I0NGxaZTctUk9OXzZuSWxqUnhJRHVTZ2xDYkhZTlc4QWZFNTRtX3o4Mkw1OEJvTzRuU01qZDJHSFg2dzZ4eGJCalhXTkN5bWxWcVh0QThlUEpIbWJ0RmstMEoyNWxNcmcwQUxCU3JoOUJEYkItel8t?oc=5",
+          "published": "Tue, 08 Dec 2026 03:00:00 GMT"
+        },
+        {
+          "title": "Football Regulator probes suitability of individuals named in Man City guilty verdict - Reuters",
+          "publisher": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNcDhVcEsyWlFNUHJQejZHUC11a2g2S3RieWRzVHpGYW1uZ2VhSHNvQUZ5bWFKSmk4aVBiTFZQLXh2SEZUcEVOLTltQ3ZfSlZaNUIzNG9oNUp4OXpBVkhBZVZhSk5YQl9RQUVRU19xTEl1d0RfeTZ5VkFGeldKSWpyVG5CeEhuSVl0M3hRUUtDRnVncHlKdmhrSy1oeENCa3NEMExtREJmeVBvVFNRV0xMT0phaGNRM0xrZU95Qmhxa2tvc2VOV0dB?oc=5",
+          "published": "Mon, 07 Dec 2026 14:20:01 GMT"
+        },
+        {
+          "title": "‘Soccer is a big part of our culture’: Orlando sports chief on 2031 FIFA Women’s World Cup bid - World Soccer Talk",
+          "publisher": "World Soccer Talk",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE96QWxQVm56dWxnbjJIVXBJNzR2VHk4cmp3QUhHS2lpQV9xSkVZTklEeTdndUU4TzFDSlRkaW0xOXoya1NTa3ZaUEN4ZTk4NHQzUXNuQ011M3VuNUNIYy1lbThrMGVwOEg3V2ZsUWYwOUR3U2hWYjVTMFViSkrSAYABQVVfeXFMTlVaT1ZUWmx6M0Z5UEVjMnNtLTdoRnBUVUFydFZaODV5bnphZlhYT09yVWtHZXJVd2ZPV2dDN0dLZzRxTURHZURnSktfYjNkY2ZLZVdCOWRFT0NzTXVJRG41bUtmdG92TklYeV9taXd4dmNleXpTaFRRakpTTzA3eXI?oc=5",
+          "published": "Mon, 07 Dec 2026 17:29:17 GMT"
+        },
+        {
           "title": "Which teams have qualified for the FIFA Women’s World Cup 2027? - Al Jazeera",
           "publisher": "Al Jazeera",
           "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxONmxnX3dmZWJMVkV6aDhVSktfdnhRbUFhSEdINm5tTm8xd2p6YURMeXF6WUU2NGREcGw1Q2xBanpZcEJyRVlIeWNFTHk2NXpPVnYxaFhtNDgtWVRSdTZ4ZnBKRk5nVzNlak95ZWpwNjl0QXAyTVFXMEpxa2xhZlozWWhfYk8xWUtyWWV1dkt2WFo1cW1HMW9jZG51SGtXeTRoWU5CWXp5c9IBrAFBVV95cUxON05KMnhOSzVfSnJ3SW14VXp2dFAxeEdJY3NER0RwNGt3VjNXbTJHQVdyb2RIN25vRjJ3QVhRTTJMR2t3eE9mUnRhSHNQbm8tTEwydXpabGNqWDJubmVwMDR3cWJ2NDVobm51ZmRHLTlnQWM2SDRCRjNXYmNxT3VzaEJMNEJIMEdJYUJfVHdfUWxWOGxJMV8wSzItSDhibHI2Ti1iNUpJSzFMT2NV?oc=5",
           "published": "Sun, 06 Dec 2026 14:36:47 GMT"
-        },
-        {
-          "title": "Senegal retain CAF Beach Soccer AFCON crown for record sixth consecutive title - CAFOnline.com",
-          "publisher": "CAFOnline.com",
-          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPQUNlVF9BbDdRaFRreEFSVW84VnRuc0RmQnc0WURfdzhrQUZUdkJMV1FMbWxEMDYwdFp3Qzh3WmljbEZiRUo3MWhDaFJKZ193QmVmT0Y0YjFpWks2MmdJN21Wd0Mxcms1dUJlbVF4THMxbGtXMVlmWnoxMnlSM2syaTRTdWRIQjBuaDdweF9yeDNUei1ReXBZSlpZV0V3dklIbWg4c2VXWm9IS1d5VGZfMzE2NENuV2FYVXlCV2htaEZWRUpRMVp1RDR2elhXZkxkQzRpSjJydVd2WmtFUnBQZnNMMA?oc=5",
-          "published": "Sun, 06 Dec 2026 23:14:02 GMT"
-        },
-        {
-          "title": "Canada Soccer Betting Growth Outpaces U.S. After World Cup - Casino.org",
-          "publisher": "Casino.org",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOT3Zta3BYTFFPbVBza1h5Y1F4YUxoZldJY1doVzlaSHJPSExTcW9uYU5IZ3dvVjZUQWVFTEF6X2lrYkFmdFB6NkJjYVVYOFdtRG81VHlwZjhnNUs3Mll0WEVKRFo1WVZXOTZfUURfOHdsSnlFV1kwZXhRaUFlZFZkRg?oc=5",
-          "published": "Sun, 06 Dec 2026 22:57:54 GMT"
-        },
-        {
-          "title": "Expert Soccer Predictions Today: EPL Matchday 15 - sports.betmgm.com",
-          "publisher": "sports.betmgm.com",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMVZIbWtQSHlqUXNlNDZYRjgzNlY5WkN4Sm14bzlkV3l3Y28wQ3p5ZmMyZmpsN2F3RmNnelV0eFdubEc3RlJaU3BhNlNrNjRIalZCNlE2UEp5R3N4ZlVJNGdFdUpqWFNsZzNSRWdyWkQxbFpvdVE1OUZVWmJpTy1pTWJGMHo3eUdnM1JxcjhkZTE3UEtZZXZIMk1RbFNOZ1NEWHhQdEh0a3RLekk?oc=5",
-          "published": "Sun, 06 Dec 2026 15:34:04 GMT"
-        },
-        {
-          "title": "What does missing World Cup mean for women's football in Scotland? - BBC",
-          "publisher": "BBC",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0ydENMRW1XZS1IRDhsZWtReGIwTm5uWkJoQXpoeWtlZ0VqLU1ZLW5GZ1ZnMnZ1SXZYejB5emoxN1VxZXpMaHNVTEp4RnA3eXhtVUJIUzJDekJvem9wa2t4c0xyZ3lyelg1?oc=5",
-          "published": "Sun, 06 Dec 2026 11:31:32 GMT"
         }
       ]
     },
@@ -225,34 +225,34 @@
       "label": "Entertainment (Global)",
       "items": [
         {
-          "title": "‘Possible Love’ Wins Best Picture At Los Angeles Film Critics Association 2026 Awards — Full Winners List - Deadline",
+          "title": "Golden Globes snubs and surprises from Tom Cruise to 'You Can See Everything' - PBS",
+          "publisher": "PBS",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNYTU0Q0pheF9ST2dHRUNVV0g0QlNpWEpwd3ViR183QW5uM1pWUXZjdFBLaGJiaVFLa0lRdkNZYVJjRm1BTkwyWmtVbXNiUW4yRG84aEoxT01uMjFVNHBWX3oyQktPU0NyR3g2UDNPVndKNklOTlRlWWpqMlVjbm9mYW9kR0ZCcHVzcDdZMTdpZWV1Z2JPLU1ONFRYZnVpU0dMWXVIUUQ0ajRYdkdxamfSAbMBQVVfeXFMUEQ4aTREVUhSQURFeUFCQ0hSZjY4MHRnR1FjYXoxaWVTZmhnbjduX1RPV2hBYXQ5N2V1LWltY1R2UGo5ZlBKeWk1YkJ3ckVULS0wWTF3UDYtalVnOVlZRk5HTkxSVG1PdWs5MV9DdDZxQjdBV0RrQi1hYU81YTRGQ0MzYU9EWkZoSExKWnlYa1ZCdHZKUE1KdTc0V2E5ZndDdWNpWVpaQi1fSWVNN0o5ZUEtdEU?oc=5",
+          "published": "Mon, 07 Dec 2026 19:46:27 GMT"
+        },
+        {
+          "title": "Mariah Carey, John Legend, Lainey Wilson added to Super Bowl LXI lineup - ESPN",
+          "publisher": "ESPN",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcmV6anVFZmhsQ0U0S2V5cVp4dlFsU1d0Sk1ja3RYNjN5UTgzS3pCcV9FUDRvSWwyTV81dU1ZcTYxRUFieHJObGNNV2puLThub1I1elFld01EdGo5eGszWUliSGxkZlRlVjB3cW1qZk9TcHFMZFphS1B6MFpjd1IyZkJrQi1KMHdWNUVoX2o5b2tOZ19aSHFEQmxzOFVZV21oR3FPbkh3?oc=5",
+          "published": "Tue, 08 Dec 2026 03:16:00 GMT"
+        },
+        {
+          "title": "WWE legend’s grandson, 3, died by gunshot - AL.com",
+          "publisher": "AL.com",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNUERIWHRPYmdYa0ozTVg3dGo1VlFGMTd3ZktEakszSHRCN2tPYVBpeWxKTGY0ODY4angtVE9RX0IxWm8yRTdLMGVYTmFfNFFEV0U1OGhVQWtkcG1TdmRoX2hyZ0tCcnBYMG9nYjRlVXZsNktDRkNud2Q1Zk5TWG5jNNIBlAFBVV95cUxQR1FtUEpCN0Z2bGhiMnQtX1BWNHJialJiRTROeC1adlQzR2RUbGZSYTBBaWFjek9LelRzQnF1NHQ2WGxqMGF5WG9BMjNuMmRudUZyTURMOUpIYi1wSnBabUFmZnNQRmRqWmIzUXItUUp5c1NWUDB0ZUhDamFUTS1vbDRacnYxRlloMEhuSTloMHdMWmRl?oc=5",
+          "published": "Mon, 07 Dec 2026 23:14:00 GMT"
+        },
+        {
+          "title": "‘Beach Boys’ Mike Love Cause Of Death Revealed - Deadline",
           "publisher": "Deadline",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVEt6MWozUWViYzlXaTJXSXlXek90Smo3aW91NHFiSlV5VW1EQTlTQmhZQ2hZS1NnWU5IdnlGSG1ycWlvd282ZlFtT2cwbXBiSFNsQ1VhSTZHbW5DWGNGMUkzYlpxQWJGUE9zbDJLTFJzbEljRDlwRGRtcDJzWVZjMUM1RlNGVmJMVGt2MzZkbVBJN0lnUW1jWnRTNkF1V2xoZEhvUQ?oc=5",
-          "published": "Sun, 06 Dec 2026 23:55:00 GMT"
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQRTV3d0NGbXQ2OXd6TUw0eHZqMDY3UUU2S0ZlZWVLVlZfcngyU3J6S3NUU2k0Vnp3TFF2TWZGOTQtTmNDWjdOdGFVcmw4eTBidnhGa0Zjc2hUeHQtQ2htelpzc3czQTYwU2h1MHRFYktRdG5ZRzR2WTZWVjh4eFdvNG1R?oc=5",
+          "published": "Mon, 07 Dec 2026 23:28:00 GMT"
         },
         {
-          "title": "‘Chicago Med’ Stars Pay Tribute to Marlyne Barrett: “A Truly Gifted Actor” - The Hollywood Reporter",
-          "publisher": "The Hollywood Reporter",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZEhtY3RFU0FfMVp0cHNjb0t2STNDdmxrMDhhOEVqdzVXRXgyV0R0cWZ2THZXcm9XS2FCelBOdFp1VW5RS09zcEFVc3lrb194dW5kWTZ6NjV1aUk2WTNkX2dXUjRZa0ZTWEY1YzlXd1d0N2VJZnpNWUxsTFdaOWpYRlJiNmhUOVhpTm1Qa1UybmlxRFY4OEVnLVVYV3liQVVNX1lJLXBB?oc=5",
-          "published": "Sun, 06 Dec 2026 18:46:09 GMT"
-        },
-        {
-          "title": "Amanda Seyfried Quotes Regina George From ‘Mean Girls’ in Elizabeth Holmes’ Voice and Jokes About Her ‘Mamma Mia 3’ Contract - Variety",
-          "publisher": "Variety",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUXZ3ampQcGZwXzlTYjQ0RFdGRnBQM0E4S21QTDh5YjBHVHVRYlJ1NFNQdFZfX0wzbWhCeEc3WXBBbmw5ZmNzbENLNURLbHlSTFZfRmlvWlczSjZ4YmtMTzM3SkRSd0puNjB4Z2dxb3hnU3hVakl6ck9SOFZ4QjJ0YmViTTBISWE1OTJSSXN2SDJudzdsSEY4bXJhc3dsdmRKNDJmeQ?oc=5",
-          "published": "Sun, 06 Dec 2026 05:14:00 GMT"
-        },
-        {
-          "title": "Katy Perry's Sexual Assault Investigation Is Closed After Ruby Rose's Accusations - TMZ",
-          "publisher": "TMZ",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQVGc5b2FHQXlxOWJtMC1Ld2RQNkF3aEs2dHMwRFBMTVc3WkJxN2dNVkR0X0cwdWlZY3ppeUI0US0tUTdIQ1VHdUh5dmo1OHJQMzZJRVpvT1lPSGVLeVhWZ2t4UXQtRXVQNHBZOUpLalYzdDcyN3gxUEZtbTdvdVJqaDc4NmQ5dGRsOUE?oc=5",
-          "published": "Sun, 06 Dec 2026 21:04:37 GMT"
-        },
-        {
-          "title": "‘Hunger Games’ leads slow post-holiday box office weekend - AP News",
-          "publisher": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPeHItMmJtclhIQXdfNlZmRU5tS0hpVkRnZThuZXZ1MThHSThxbGtJMG04UXJ2Qi01bDZVZFozdFh1S2Z1V0wwUWVGTDduYmkwbVpPazFLMUJ3eF81YVRBcms1cHFVenR6Q3R3TDNrSHUwdGJRRGQ3MWp6bXR2Q2VDTHVyeUZickl3YlZYVElYX2FjdGtzcDBnSg?oc=5",
-          "published": "Sun, 06 Dec 2026 19:04:17 GMT"
+          "title": "Stadium seating and tallboys: A Kennedy Center Honors unlike any other - NBC News",
+          "publisher": "NBC News",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSDViOEZYSEJJQ0xCUkF1WmhObWZBQ0hQUHhPSmN5YnJMT2VyY2ZFdE9WSTJ0SG5TWHVvRHpHOHJ2RTlhaXFrM3V6UUdxTU5TbmhkZlNWVXdMX3NWcmdEalpUdGFYZEJNUzFZOWlEQjJnNURrdEl1ZnFyUFFfZHdqRXRhV19GT243dUFxNmxzOV8tX0ppT083bk9WLVg2RWxOZW1fdWptVjdIbzU4UTg5cFRTWQ?oc=5",
+          "published": "Tue, 08 Dec 2026 04:05:00 GMT"
         }
       ]
     }
