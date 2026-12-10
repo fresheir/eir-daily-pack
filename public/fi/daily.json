@@ -1,7 +1,7 @@
 {
   "market": "FI",
-  "generatedAt": "2026-12-09T06:27:35.274701Z",
-  "validForDate": "2026-12-09",
+  "generatedAt": "2026-12-10T10:09:40.745617Z",
+  "validForDate": "2026-12-10",
   "source": "Google News RSS",
   "topics": [
     {
@@ -9,34 +9,34 @@
       "label": "Local & National News",
       "items": [
         {
-          "title": "Miksi Zelenskyi tuli kokoukseen, jossa muut olivat etänä? Asiantuntijat: Zelenskyi sai sen, mitä halusi - Yle",
-          "publisher": "Yle",
-          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1SXzVRUGxpcTZFSXhPb21VbDhvazBnWVF6NEpXSllhaVQzeVFpNW9QLVAwQUt0ZDdJMWtRSF8xUWxIUQ?oc=5",
-          "published": "Wed, 09 Dec 2026 04:30:35 GMT"
+          "title": "Rydman esittää Helsinki Priden ja Pro Lapinlahden jättämistä ilman rahoitusta - Helsingin Uutiset",
+          "publisher": "Helsingin Uutiset",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9HaTJxS1ZsTHFvLTh0SzI2blhMRVJocTE3Rlo1RU1ZNFUtN2pCV2N0ZndjeS03a2JFNFdaT0dHbWJ6aGd3M2tEdUhqaHhTTXlEZi1oMEJkaVktZ0lodXd1WU93?oc=5",
+          "published": "Thu, 10 Dec 2026 07:13:48 GMT"
         },
         {
-          "title": "Poliisi ja hyvinvointialue kertovat tänään Karfin perheestä - Etelä-Suomen Sanomat",
-          "publisher": "Etelä-Suomen Sanomat",
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1rQlJ4blZSbTl6dUlzc0Q5R2RteFZSZG1RVHh1ekcwaW42dzdhSF9SVFY4U1RWNmZVTEZha2t1dWl2MWhwa3MtTE51OHFBdDRtM1NOdkppTQ?oc=5",
-          "published": "Wed, 09 Dec 2026 01:29:46 GMT"
-        },
-        {
-          "title": "Move-mittaukset | Sinnikkyys ja pettymyksen sietäminen on kadonnut, sanoo kokenut liikunnanopettaja - HS.fi",
-          "publisher": "HS.fi",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5LTGx6ZVpOTUE2ZTFjTWVHeUFGN250R3MwZmo1Z2VhdEgwc2p6UEJwdWw2RjZaN01PcFlCcTdwUFUtT1Z1bFVkUGxDYnNKRmJvb3hEMDM1UXU0X1FM?oc=5",
-          "published": "Tue, 08 Dec 2026 22:05:00 GMT"
-        },
-        {
-          "title": "Tulipalo Keravan Prismalla – ”Sähköistä kipinöintiä ja kauheaa pauketta” - Ilta-Sanomat",
+          "title": "Miten Orpo kommentoi oikeuskanslerin Garden-päätöstä? Suora lähetys kello 11.45 - Ilta-Sanomat",
           "publisher": "Ilta-Sanomat",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5peDVKSzE5RFFWVDhUYjM0eUxQVnVMVHhuMEdoZENNbFoyTWZoWC1Ed2k5dTVXQ1RCYWxBU18wRXIwb21kMGJKMzFHai0yTkpIbkpPaVExbE5FR3FZ?oc=5",
-          "published": "Tue, 08 Dec 2026 20:48:00 GMT"
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9IcHVPUjg0V3hybDdIUnE4SURoajdnbHhoV3ZaRmMzOG41TVdZVUR2RDhLelV5WkQ0VmNDekdzMGZUVDFIM3AtOWlXWXlwVDNlQTBGeG5mb0ZWekdpbXpsWA?oc=5",
+          "published": "Thu, 10 Dec 2026 09:17:00 GMT"
         },
         {
-          "title": "HS: Zelenskyiltä paljastus Stubbista – Yksi asia häiritsee - Iltalehti",
+          "title": "Varoitus kuskeille Pirkanmaalla – lunta tulee - Aamulehti",
+          "publisher": "Aamulehti",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5DR3hiZ3JhTlRwTmhjMExvdDgxUWs5OTZINW5yMUhPMndTdXdtaXFKS0UxSklncXk0LXU4blpRcy1PaXkyWUJOSXo2NlllRzg3N25NN1dtUVc2ZkVhSWZiajg2cXhtc0dz?oc=5",
+          "published": "Wed, 09 Dec 2026 18:28:00 GMT"
+        },
+        {
+          "title": "Zelenskyin vierailu sai somevaikuttajan raivon valtaan – Somessa vahva reaktio: ”Miten edes kehtaat” - Iltalehti",
           "publisher": "Iltalehti",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBPN3RZbkF3YmNPei14X1pfbkpESXItWmtPUkhhQTNRdkd5NUllV0QtZUNFNlZrT1hfblZVa0NDcnBPTlN4QnNzS1JLanVjbFlmS2NHb2JSNG9uZnk5c21KUmRPWHJQM1d2MG1IM1hhQW9vbV8zeE9KOE5uMmM?oc=5",
-          "published": "Tue, 08 Dec 2026 20:30:10 GMT"
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPMjVpaEN1QWEtcGlkRndtbTBEdElpSmprSmlwclJYT3ppa2E2X3Y5a1BVa3c5VnR1emJrU3VzaWZpbVU0SDJyY082RHlSb3h2MjF6SVNieTc0MVVYNFZPazRWdzdDdm1PSERTQmoxdXM0YThLNzJ4M2Y5eG0xbG5LaEdlSQ?oc=5",
+          "published": "Thu, 10 Dec 2026 05:04:06 GMT"
+        },
+        {
+          "title": "Perussuomalaisten ay-linjauksia moukaroidaan nyt lujaa – ”Vasemmistolaista” - Iltalehti",
+          "publisher": "Iltalehti",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBWU0VkZ25HYTlGb2tqQkI2SzJjMVBMcXBRSGpPTVVVMEZsWDFQRkZQMkJRNWduaE4wNWJwVTB5aWZQd1dhYXJKZFdfdVBsaHRHendmT0ZOdm1OSVFIQURHUmMyWkc4TC1aak5VQXZaaS1XajQzczU4dThfRzZINHc?oc=5",
+          "published": "Thu, 10 Dec 2026 07:18:49 GMT"
         }
       ]
     },
@@ -45,34 +45,34 @@
       "label": "World News",
       "items": [
         {
-          "title": "Ikoninen pilvenpiirtäjä iskun kohteena Saudi-Arabian pääkaupungissa | Uutissuomalainen - Hämeen Sanomat",
-          "publisher": "Hämeen Sanomat",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5OeVlTcWRPT0s4azJCc3VQVThheUd2ejNZaHN6RFFlSVN1NE9yUGtkQkdrWFgtODZOWnhDZTVxamdsNlN0ekViRnFEdFB2c1k4ZDFLNmRDM3FCV3psQVB0ZkNtcm0?oc=5",
-          "published": "Wed, 09 Dec 2026 01:47:15 GMT"
-        },
-        {
-          "title": "Ukrainan tuki jälleen Trumpin pelinappulana – edustajainhuone äänestää tänään hallintosulun välttämisestä - mtvuutiset.fi",
-          "publisher": "mtvuutiset.fi",
-          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNd2N4Vi1xNXBuZEZlTjZaOTJfSXlVWko2TC1vUXNzaU5JWE1VWENDYVlDZkZsa0xaRmFYS2xEeXR3QnJxYzI2U2cxS2NFTTZ6eEd5cVhQQV9XNFB4SEh1Y1pzN0E4elRmZDVvVEM0RWZ2NHRNWUVoTS1SLWQwUHpVVld2RDRFckF4WkF5WU5vRzRaN21NdlZJX292Qkxrb044X0lZMzJLdmxid1ZITF92SHlXSVE3WW4ybDhoa1JwcWt1bWxuVDZKVHVSalVic3puUy12a1BWbm5vQzU5WUJTcw?oc=5",
-          "published": "Wed, 09 Dec 2026 04:59:05 GMT"
-        },
-        {
-          "title": "CIA:n johtaja kertoi ikävän asian Putinista – Peskov nokitti - mtvuutiset.fi",
-          "publisher": "mtvuutiset.fi",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNdkV0OFNGMkF1QzREbW00NFRiRkg3bnpZZUZNOERFOUpDTWs4OVREbnZsZXM4QW1Da0h1RWo4SDZmZzUzZmZCMmdsMndqV2FJRmxwMTFXTGxxd2huNnN1amt4VXdLd2twcERJSi1ubmNUWVJ1cVRSdWN3VDJzMGVvQTVVWEtsdy1UbTNQR05PQTE3emNlQURHUHhfQ1BFS1NIMHRNMQ?oc=5",
-          "published": "Wed, 09 Dec 2026 03:59:00 GMT"
-        },
-        {
-          "title": "Ankara pakkanen leviää Suomeen - Iltalehti",
+          "title": "Suora lähetys kello 11: Nyt puhuu Vladimir Putin - Iltalehti",
           "publisher": "Iltalehti",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9SMDl6LXhaOUV0eGhxTnVwTU9xMlFwa3VPdlVyOVRFRnZPWlpLNHQzSFFuamNad3RXWjJVTHlnbHhsUFlGQWtDUGZ2VW93b2lQUlE3aExkUkEzNTZXVEdySDg2ZnQzcmNJWXlEQlZGSmxyR0FTZ0UyTDl1RHFJYms?oc=5",
-          "published": "Tue, 08 Dec 2026 20:28:03 GMT"
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBQTng2cVpBLXh1TWhRM3lsQ3JYd3J3UnFzTzBUOU1QeTBrelZibkxLamdYVExHTWI3V0NwRmdmMWJFZmZUemxJWTdFSUNVTWlsaGRHaEVIRDJ4VlhJcWMyWGpPeUVnYlJ5QVN1N04yU0MzUmtsbWgteEIzblU?oc=5",
+          "published": "Thu, 10 Dec 2026 08:20:32 GMT"
         },
         {
-          "title": "Maailmassa tapettiin 35 toimittajaa työnsä takia kuluneen vuoden aikana - Yle",
+          "title": "Ukraina, Yhdysvallat ja Eurooppa kokoustivat rauhanneuvotteluiden edistämisesta ja turvatakuista - Yle",
           "publisher": "Yle",
-          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9tVUwyTlRZOXVmZjZvWFFNTTJDeHM1MzdMT2hrRm5YbkR4d0J1eHp4Smd2enF5ZUpDZXlGbUdWSEdXUQ?oc=5",
-          "published": "Wed, 09 Dec 2026 05:00:45 GMT"
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4tNHk2MThvS254LXI2RDRwUnVWb01KRktxQ2psaE1ERmduby1XMzFQb3NoNFBJTFJLOW1TOWxYM3RXYXZsNjJPTEgySnhFVF9xT0E?oc=5",
+          "published": "Thu, 10 Dec 2026 04:31:27 GMT"
+        },
+        {
+          "title": "USA:n oikeusministeri vahvistaa, että FBI:n johtaja vieraili Venäjällä - Hämeen Sanomat",
+          "publisher": "Hämeen Sanomat",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBmbGFxMFlvdGFIYWNLcXROOXBKeTI1dUExSTM1SjdBaXNQUU1DRURXR0dsdkNNVmFyNUltZGZtaThSNFA4RXVscENaalMzblJacTJ3QjF1WUQ0VlgzWnhMY0Jud04?oc=5",
+          "published": "Thu, 10 Dec 2026 04:32:47 GMT"
+        },
+        {
+          "title": "Vaikutusvalta | Yhdysvaltalaislehti Politico valitsi Euroopan vaikutusvaltaisimmat henkilöt, Stubbin sijoitus putosi - HS.fi",
+          "publisher": "HS.fi",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBuRlNHcmFtZ0cxSWRkZ0t6WURyYUJjQW55RUlVcFc0WVNqdktmR0EtZThGcDZQVnd5N2VhMldGeHRfbDhYRGJQcU5RYVVuMmtXS3hOUGlwU2I2eGdo?oc=5",
+          "published": "Thu, 10 Dec 2026 09:28:00 GMT"
+        },
+        {
+          "title": "EU haluaa digitaalisen euron – myös käteisen asemaan tulossa iso muutos - Ilta-Sanomat",
+          "publisher": "Ilta-Sanomat",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1vbWNteVFtZHRzelV6RGpRa2p5ZzFseHVBSGZZc2QwYzMyY3NMVlFGYTBiZGV1WEJVVE1XbnliWHV6OHZRR0FCeFdmNUJFOVA0S1N5OUJaSzQtRm9j?oc=5",
+          "published": "Thu, 10 Dec 2026 02:27:00 GMT"
         }
       ]
     },
@@ -81,34 +81,34 @@
       "label": "Business & Economy",
       "items": [
         {
-          "title": "Talouskasvu edellyttää koulutustason nostoa ja työvoiman tuottavaa kohdentamista, kertoo Suomen Pankki - Yle",
-          "publisher": "Yle",
-          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFAzR1UwUXVieHhKelh2MkNlbEl2ZENDRWFJdTBTc3hndWlqTDRpSHh2amJvd1Y1b3A0eVlLZS13NGp2dw?oc=5",
-          "published": "Wed, 09 Dec 2026 05:00:48 GMT"
-        },
-        {
-          "title": "Pörssisähkön hinta pomppaa tänään - Yle",
-          "publisher": "Yle",
-          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1oakxodTBhSEx4VzVYRGVTblhza1JDUnZaaFdBQ2wzdUJNS1k4dW9yU0RLRGNvVUl0VHFxRG1XcGFaQQ?oc=5",
-          "published": "Wed, 09 Dec 2026 05:20:24 GMT"
-        },
-        {
-          "title": "MARKKINAT: Aasiassa pörssit punaisella tekoälyhuolien velloessa - Kauppalehti",
+          "title": "Fediltä korkopäätös, Suomen Kiina-kauppa mullistui ja Smuuti Skin hakee kasvua – Katso Talousaamu kello 9.30 - Kauppalehti",
           "publisher": "Kauppalehti",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1PQ1JmNThwQTljTzNnQzlTX1NYb0ZpUXJTbEh1MkJsUjM5RWpmRWRpMXhJdHB1TUlVeHE3cGRMSjctbmRhQ1JzNWdPWkc5ejU5bTM0N1JzQllETTlaQnJmVlF4YVpGUGxQNThFVUFTRFNYbFNKUFMxZDlGT1FqUQ?oc=5",
-          "published": "Wed, 09 Dec 2026 06:05:07 GMT"
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBiOEFPMVd5RGV0NlNnd2EyUWU2MVZSWnUwM2FBaHYtZDctWWVNOXZ1Ul9jM29WTmNWTjMxVk1rZlh1Y0l4amdqQjBWRjVRV3pFNnhXTWRsWWVoQnpuM2w5SmkyNllrWHlyRTZjX3k2bmdnRm5Bc0pmMXh0U0RtQQ?oc=5",
+          "published": "Thu, 10 Dec 2026 06:00:53 GMT"
         },
         {
-          "title": "Tekoäly | Metan kohuttu tekoälyavustaja saapui Suomeen - HS.fi",
-          "publisher": "HS.fi",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1jVVZ2ODFXZXA2SEVudjFmaldRQ3RoN0hSWDQwQ0hsYnRxRjBnb215VXVOWldTSTdQemRtdnNlTmlTMHQ1WnlTYmVSSldNNm5mdGdUVDJqdFBUQQ?oc=5",
-          "published": "Wed, 09 Dec 2026 04:49:00 GMT"
+          "title": "KKV: Postille yli 80 miljoonan euron seuraamusmaksu - Demokraatti.fi",
+          "publisher": "Demokraatti.fi",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9SUmphVmpSNWF2X2pOUUFvTTQzRkJkQS1KRmc5OGU1bVp0a1p4TnBSNTJvRWdQRklEcWgxdlBlZ0N5ZlA5NTB3elFKM1hVbHp2RDlmS1RaVnFrN1BkRk9pY2RSRDRPcktQUk9DOHJ2a0RnVWswSjFjUTRCNjZOUQ?oc=5",
+          "published": "Thu, 10 Dec 2026 07:17:00 GMT"
         },
         {
-          "title": "Bensa halpenee – näin käy dieselin - Ilta-Sanomat",
+          "title": "Jensen Huang sai palkanalennuksen – tienaa jatkossa yhden dollarin vuodessa - Etelä-Suomen Sanomat",
+          "publisher": "Etelä-Suomen Sanomat",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9fVkJ0V1JFZkhUTUhHZ1UwZEMza19TRXJoSVhwNHV2YnRHTTBPWDRwMkRYWUJSTHRsWlROWFJMbThaX3RaYlJ6RDlER3p1QzY2cnBLYkZyZw?oc=5",
+          "published": "Thu, 10 Dec 2026 05:40:26 GMT"
+        },
+        {
+          "title": "Suomen talous kasvaa – työmarkkinoilla odotetaan yhä käännettä - Verkkouutiset",
+          "publisher": "Verkkouutiset",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRU9QZFhsZ01PU1NqSFluUUlPSm9OTVgxNEFDaGhOQ19UYnNBNWVpaklSdnZfUVFhWjlucGk3SDhJS3RtQlc4Tm13UWhHUTN0Y1gxenJ5cFFxaGhSakxsQ3h6SWcxYkVucmEzY0lrcjhYYVpxeGNJaHNjOTRoekhRUEF6QWRHQjJPRGpmYm51dVJSSENDVWdR?oc=5",
+          "published": "Thu, 10 Dec 2026 05:20:53 GMT"
+        },
+        {
+          "title": "EU haluaa digitaalisen euron – myös käteisen asemaan tulossa iso muutos - Ilta-Sanomat",
           "publisher": "Ilta-Sanomat",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE43Y1NRZjFlZGkyaDV0UzJhRFVFWjY5bFRXcF9ibGFMZi1LWlpEZ1VUY0JLdXlGempKRUFSR1d2MXJfbHZlNlJNSEdvTmJPM0JXaWs2M1U0RnFyZUd2eEZHRjRhVEY?oc=5",
-          "published": "Wed, 09 Dec 2026 05:45:00 GMT"
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5tVnNLbzB6eFY2cnhZUG4yZThodFNqMWdOcHNkR1RENHNXdFp1bG5pM3FKS0c4R081eHhHQ254UFJTaTRkYXBqYXV5TGhobzYtMU85OV9GbWhWcm9xV3V3ekVYaEw?oc=5",
+          "published": "Thu, 10 Dec 2026 02:27:00 GMT"
         }
       ]
     },
@@ -117,34 +117,34 @@
       "label": "Sport",
       "items": [
         {
-          "title": "Viljami Marjala, 23, teki heti voittomaalin NHL:ssä! - Ilta-Sanomat",
-          "publisher": "Ilta-Sanomat",
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9qU1BKYUQ5MVJvZTJmSWlMcDJkRl9vUmJQM19BbVFLTGNPRkxvZjFQQzA1M2d2UFQydXBCREdaSk5hYlkyelZJTnZCM05sUDNqSlI4VlN3cw?oc=5",
-          "published": "Wed, 09 Dec 2026 04:45:00 GMT"
-        },
-        {
-          "title": "Jääkiekko | Aleksander Barkov teki historiaa NHL:ssä - HS.fi",
-          "publisher": "HS.fi",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5JQm9LbFVUZnNqOG02cGFSQ2VMNVdvZWtrdlRNRU4wNXRhS0pCd3lvNHdpc211S2lxYTZDMmVfaktOLTdOb1lFbUN0S3BHVW95dkMySHZLTllwR1Nw?oc=5",
-          "published": "Wed, 09 Dec 2026 05:07:00 GMT"
-        },
-        {
-          "title": "Suomi varmalla voitolla lohkovoittoon MM-salibandyssä - SSS.fi",
-          "publisher": "SSS.fi",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNcVRwNzVZcExTWWdkaWVRX3Z4MHNvLUZJcWZSSElvRUFjd3U1dXVGbTJ3dkRKN0pjWVhWdnRINVhkd3BwemVNeFc0UHNwY19tZ2JwcExHS3hNeWlXaWpScUxaN0ZlVjdTSlJVeGJwQUdfdm92czFqak1IYmdRWVYtQTg5RTl4ajhC?oc=5",
-          "published": "Tue, 08 Dec 2026 19:37:43 GMT"
-        },
-        {
-          "title": "Bayernille šokkitappio Münchenissä – Barcelona kaatoi Cityn huippuottelussa - Yle",
-          "publisher": "Yle",
-          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5UTVV1MU1fd0pzaFNDU3FzLXdONmtrMFNiSkYtekdPTTlBZDN6alBFMVZOeHhvakQtZldXeDhKdkhxUQ?oc=5",
-          "published": "Tue, 08 Dec 2026 22:09:40 GMT"
-        },
-        {
-          "title": "HIFK:n 18-vuotias tuuraajavahti Vili Varonen nappasi nollapelin Liiga-uransa kolmannessa ottelussa - Jatkoaika",
+          "title": "Tappara ja Ässät pelaajakaupoilla – Dylan Fabre ja Nestor Noiva vaihdettiin päikseen - Jatkoaika",
           "publisher": "Jatkoaika",
-          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNaFhUazF1OGhITWNRZTZYeVRVNm5GTWVNc0R3MVRSVUd1OVljTWdQWWNzeGFlR2VVME04N0Q3NkNHeG1hMTQtSHpnU25UaGFQMDNYTmlsOGxISUtjUnhMeHNWYTVnU2RSZkFJV21qNWFSRTZDX2ZmcjB5dU5qVmhkNkNNeEJFdlpsY1NNR0thbDcwdUUwTUxnWnZoN3gtQjM4aHVoalI5Um1oVFZUR1FWYy1aVXI1ODl1OXBidUJ0b29yOW9pRVZTd3hrdWdMaF9xT0pFWA?oc=5",
-          "published": "Tue, 08 Dec 2026 19:03:09 GMT"
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPUXh1c0JuejFQMzJtelpJMF9oTWtEVkZMMm1pbVFVR0lsWTRVRy1QZFp4b2dWbmlqM0dNOUVXWDczTjFXTHNpN18zbHJadGFDNE5iZmtqT0VwRWhpZ1FvaFFPQ0NUTDBoaVNqTFFkTzhWazV3RlcxazZQbnpETXgxdGR3bndPcU5IcGJ1aUc4aXlaRkhlNWQ3bXA5T1NUN1dSWGNKX2wyUGhOTmFtcVdDWWFIaHM1VkxnUTRkUHUtdDJGdnJSOW5INzhqYW9zYkNrUFotSzNxRFBnUGtzMzJpaFhB?oc=5",
+          "published": "Thu, 10 Dec 2026 08:37:35 GMT"
+        },
+        {
+          "title": "Mikko Rantanen hirmuvireessä - Ilta-Sanomat",
+          "publisher": "Ilta-Sanomat",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9NWm9qS1NzdmJJM2RhaGJJVXpGeWFoZXRhRGVsbTU0OTJyVXNSb3hodVJ4eXlBSnMtaXJBVlg2NFBKV3lQLWNqSXNQMkRJcGlETkFlM04wOA?oc=5",
+          "published": "Thu, 10 Dec 2026 05:38:00 GMT"
+        },
+        {
+          "title": "TIEDOTE: Patrik Bartosak palaa joukkueen harjoitusvahvuuteen - Lahden Pelicans",
+          "publisher": "Lahden Pelicans",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSXBiZ0lPcnp4UnJHQk1QWmY1UTBRdG8yQVFQVzc4SlBiR29SSUdlWFhhckJXZnhpZU85VTVBemZCaHFGeVQ4Vnk3amZfZjBxal9ya3hmdU05VG4xZ2lLWUlRdVdpY01MRUpVUkw3dnhybzB1VktQaE1SN2xkYUFKSG9jTHR1OGJJRjRMa0RUbmQ5b0ZkZGItMlBfdzAtM1kwcEJWVmtFcGJzQUk?oc=5",
+          "published": "Thu, 10 Dec 2026 06:03:18 GMT"
+        },
+        {
+          "title": "Olli Jokisen joukkueessa tapahtuu – Ovi käy - Iltalehti",
+          "publisher": "Iltalehti",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5IZFRQclZ2MkJjaHJydm1MZEpCQldCRkY0V1U3ZGhBdHpIOUNiV1o0eEFEZnpZOHNnTGN3SXBJQWFXaTk0TEtmVXRSMlZRb2Q1T2FRc1AxbzRENzhfekhZQllUc3dKa1o4b0pHeV9pT2VoWnNjVDl0NmxucUI4UQ?oc=5",
+          "published": "Thu, 10 Dec 2026 08:59:25 GMT"
+        },
+        {
+          "title": "Mestarien liiga | Real Madrid tyrmäsi Arsenalin, Kylian Mbappé pitelemätön - HS.fi",
+          "publisher": "HS.fi",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5DdEFXNm9Cc1JTSHF0YzFIa3NBaENXMWVuR1lEbnc5MktEeDBOeV9FT0dOWXJTMHl5X3NsUW5IeXFYTm9iZERpUzU0ck93VktVUmZtaXdCb1F6NFJz?oc=5",
+          "published": "Wed, 09 Dec 2026 22:10:00 GMT"
         }
       ]
     },
@@ -158,34 +158,34 @@
       "label": "Football (Global)",
       "items": [
         {
-          "title": "Football - FIFA Women's World Cup 2027 Draw: When and where is it taking place? All the key information - Olympics",
-          "publisher": "Olympics",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNTWZ5dENrSzZTRndFT3RhbHBMbnFhbkFrUGxoZmladUpoOHNheDJya1NuaVBmYzNDaGFGazZDX3hlQjRMN2VYWk9QUGlJUmYwbEN6WlN4TDhuT2ZFamJDbHp0MnZ3UmNRV0lUR1d3UWVHV2RXUm1nZEctc2FWYWx2VnpiNktGTExKcjNZWEczUERIYWIySF9zd2JLLUdQR3l6?oc=5",
-          "published": "Tue, 08 Dec 2026 14:50:00 GMT"
+          "title": "Brazil’s soccer-loving girls watch closely and dream big as Women’s World Cup draw approaches - ABC News - Breaking News, Latest News and Videos",
+          "publisher": "ABC News - Breaking News, Latest News and Videos",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNG9BamJpZm5qeFhhRWQyTTVRQUxtcllyOWpjUWNpV3BkQ25qbUVMblZQamhVQTVYMzdJNmpoNmRXVTVmRzI5YnZxeVVZa0t4U2V2bVFyZTJ2LW1qZHNNa2ZZQXFORDNxNGQ0aEV3ZVhDMmx6Z1dPUlhVVmRyaTAzWWNOQkpLaEhzdi1jLVJJZVRNMUF0MExjRnRUZS1USVlaYWJZaXBjVHnSAa4BQVVfeXFMT01DNlVRYnp1MGJuT0pfSnBRZ1Y0VkR4X04zZVJRWF9MRHhfSFNRZWF1OFFvNjlpRGlPbkVLTjRmSjV6RGhMQzhKb1JoYk5QOHJOXzZ5T193RklWRnFpS3YwMXVkb3FadmhSaF9ZVW5TTFhKTE9SZmxkbXhWa1pYVVNtcGpDZE5mTkZpYUJTdXNyNzJNb1pFT2c5NnZMLVNCc3BJaFdBaFlOVU04aWN3?oc=5",
+          "published": "Thu, 10 Dec 2026 07:37:35 GMT"
         },
         {
-          "title": "Football: Ito scores 1st Champions League goal as Bayern lose at home - Japan Wire by Kyodo News",
-          "publisher": "Japan Wire by Kyodo News",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBIUTNvWWJRNmVaU3ZxMnI2Z0gxVWhxOTluUzN6N0ZxZS1zWWJqWlVQaDN6M3RoWmwtRDFwcUdPSFJCMzdIQ2VIMF9iSEhuTTRvQVZsY0xVUkUwZw?oc=5",
-          "published": "Wed, 09 Dec 2026 02:40:00 GMT"
+          "title": "FIFPRO highlights glaring disparities in women’s soccer ahead of 2027 World Cup - The Japan Times",
+          "publisher": "The Japan Times",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPRlMycVhlalZzdzMtNzZFWkpVUmo4WEFvS1BlYWNSaU5vQTN4d1NJbHE3RVg3VWRudmo1djdwVC0tUVJPWGg4SmdLeXNUcVVYOTF3dk9nMUFwRk1ialpNMlZUTUtNT3labEdRTDVXUXByVlVRT005RTZNOHl6NUQxV25qdXo4dWM?oc=5",
+          "published": "Thu, 10 Dec 2026 04:18:00 GMT"
         },
         {
-          "title": "FIFA Women's World Cup 2027: The Road to Brazil Starts Here - Netflix",
-          "publisher": "Netflix",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8xQVVnWWJQQjNESUx5Nldjd0xSZFBsUDl6d2FldzVvR3Q1UWhwU0FQaGF4RFNIdk5qdTh3Mm01bFFmSkNpOWJUdHFJVVRyRnpLbzk1TnZRSjB3d1NIUnJIY0Y2UTFoa0dHWlFXSVpNY0ZlVVE?oc=5",
-          "published": "Sun, 06 Dec 2026 08:00:00 GMT"
+          "title": "Women’s soccer players’ concerns over prize money and facilities laid bare in new global report - The Athletic - The New York Times",
+          "publisher": "The New York Times",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQeE84SmFfS3h2WXluSnMtZm1xVVNfd3FJdmtPbXJDc3FEN3pRUm1kRnN0SHRtRC1pRGpaQ21FMnA3VERnd3JYTGg1anFZajc4QjVvcTBzVlRJc2pxZkFyd3pGd0VOMGFCZjNvUDA5R19hQWs4THVNYjE4VUJCMTNJeXpYcWZoN3FCaF9ncjdXVnhNN2UwWWRnRkR5SGs?oc=5",
+          "published": "Wed, 09 Dec 2026 14:14:38 GMT"
         },
         {
-          "title": "Road to 2031: Major Women’s Soccer Events Ahead of the 2031 FIFA Women’s World Cup in the United States, Mexico, Costa Rica and Jamaica - U.S. Soccer",
-          "publisher": "U.S. Soccer",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWmQ0dU9uNmVia1RTc1FWNkZNSjFBRGZnT0swUkMwYTEyNXBIMlROZVFfWXowZjllVlQ5blFhdmtKT3I0QXpxY1NpVXNBUVJhUVU2R2huaHZOOTJCazRkNDJEM1BLWERTQzFNalVadFpwRXI3akRyd2xVNXh5Z2xpT05rNEpfUHFva3c5MVNMaHlJbXh5b1ZMb3lhM1JYZGc?oc=5",
-          "published": "Fri, 27 Nov 2026 08:00:00 GMT"
+          "title": "Hapoel Beer Sheva-Juve!, Matchday Stats - Yahoo Sports",
+          "publisher": "Yahoo Sports",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMVd0b2pmOWxoU3dTeWFqdF9BcVNnNkQ3bDBYcFpONnI2NXZyd0lZYkttcUNMeFFzQWRRM3g2T3ZTNXMzaG9BTUVpOTRmMDlaZE44TXg1NUhDdExxYkNqd002eFI2djk0NFFaM0ROMG1FSzBmSGlLUzIzaWpiT1o1LW5VUVdhY1R0Z1pVWlVpblM?oc=5",
+          "published": "Thu, 10 Dec 2026 09:00:00 GMT"
         },
         {
-          "title": "From a 38-year ban to the World Cup spotlight, Brazil’s women seek football breakthrough - The Sun Malaysia",
-          "publisher": "The Sun Malaysia",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQlR4WDVnQmotTk54MG9hblQ1ZVJWQXB0N2pZbS1taXgxTk1DZWlHLWJQekhvRmN2ZG9sRVdaMXdNd29kcU54ZUlIbF9KUzljeERWTGtuRl9RTC1MczRmemZZMTlSMDZHOEEzMFhmRWR5dGlpbEhVdUVhUGd0YmpwUWJ5bk84ODd1MkJueUQtVUprUFp4SkZRejVkblJFa2NKeS1qbXNqMklZeUZpdFFWZFdB?oc=5",
-          "published": "Wed, 09 Dec 2026 04:08:03 GMT"
+          "title": "Fifa peace prize will not be awarded this year with future uncertain after Trump backlash - The Guardian",
+          "publisher": "The Guardian",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPUHEtYS1FQ3FxNjJxb0dCVUhQdVNGX0dvanVIQTVxdncwNWhieElDRHJhekFmOTVHOTlVWE9IX0Y3RkFzMHptMHhlUHBWM3I3MUJ3bi1FMUREWHpPOWhsd1N1RThoelRpRk50SzRndlZtaTRhUkxHRnQ4a0JpYUY3UXV3eVppQk12Y1VheWhsQ0FoYXZmUDM2cnBSbVlMdjdqVl9LUEVmQ2FWZ1VvNGZZRl9WOTAxVkdkLS1mV21xeWN0enI3TDZuSGJQbWc2QUJaTFVpSQ?oc=5",
+          "published": "Thu, 10 Dec 2026 08:02:00 GMT"
         }
       ]
     },
@@ -194,34 +194,34 @@
       "label": "Entertainment (Global)",
       "items": [
         {
-          "title": "Mountain lion seen steps away from child walking to Southern California school - ABC News - Breaking News, Latest News and Videos",
-          "publisher": "ABC News - Breaking News, Latest News and Videos",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTDN1M0lBMXFabGxERUxmWjAzdGpOajI4ZDJXVmxGYWp2SjV4RVNMTTNVaFVLanZ1b3dmZ3pMdmd1MmY3NlI5Q19Wc05Udm52Qkk2bjIyMng0QXlJNlJWd0l1TzU2N2hyZG9wZjQ4Y1RPXzJnaVRud2NpcHdPVGtzODcxX0p5WmZPN2NMajEzc2FvZ3ctMWhsX1RIdUprVmZLM3A2YdIBqgFBVV95cUxNZFFDVDRwaTRadlFtbzBmVEhIZ3lCc3NLZUJZbFNVQ1RFMkpFR3lkWWJXVmkzWndMY3BVZGZtdFhRUUxuVDc0SEdrbk9XN1NlWnVZdV8xaVB2c2N3LUNwdWRINDRJR0dUejRjZGhWeU1sSHBQTEtOX3FRa1hlS2VfUWY2b1ZNenVPX3VqU3VJeDJsWnN1NHlNSWEySHdNWklCRE5kWTFQOGJuZw?oc=5",
-          "published": "Tue, 08 Dec 2026 16:33:59 GMT"
+          "title": "Dune: Part Three review: The last film in the sci-fi trilogy is a 'shockingly bleak' but 'superficial' blockbuster ★★★☆☆ - BBC",
+          "publisher": "BBC",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8zbUJEWWE1RXllcEYyVjBueDJyUW54em8tZEQ1cWFPcGtqVDdIN3BIaHlYRlB3c3BWRWpyY0xFdFVaSU9rQ2xzNHBZcU1jVTJHa0dHNGw0S1o2eTVZanJrUVhRaEUtRHJVVVlHcGxkTm9KMFdEc1E?oc=5",
+          "published": "Wed, 09 Dec 2026 22:00:00 GMT"
         },
         {
-          "title": "Comic book icon Frank Miller, creator of ‘Sin City’ and ‘300,’ dies at 69 - AP News",
-          "publisher": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNYnduN0tpNVEyTC1Yck9KX2dteHJWbFJiWEU2SXNCeHBoOUVaSU1FV2pmbmw2X2RoODZ3NnA3OWZvNmp6TEVxeHpfYlVwMHRucC1fUkx2NHV4Sjl1eTZWazQzZ0g4SkEwTk9rN3YtaFk2UllXYk02YlF3OG9FT191ZGtxcmdiRzZtcmtaeHFhQTZiREZheVNETmItYWJaUQ?oc=5",
-          "published": "Wed, 09 Dec 2026 05:54:00 GMT"
+          "title": "The Nicky Hilton lobster salad controversy perfectly sums up 2026 - The Washington Post",
+          "publisher": "The Washington Post",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQYmFjdnBnQ0tQTVFjd3RPR3J0TXBUdDY3R0h1WWdyaFdSQkd4cmIyVWZhS3c4Y0tSQVVJS2JxTXBtdWVCZ0duQU9EVWdybzhmM0lDU2hwVzlkTUpLT1BoTFo5NHRBTHBLQVJRalZKS2RuTjFiRXJaMm8zS1JiYWd0NW00bEQzdGFZVE8xcUN3RnNaWjJRd2pYT2FJWC1NQnN6VThUQ2lmckN5LU5HbUdR?oc=5",
+          "published": "Thu, 10 Dec 2026 03:51:52 GMT"
         },
         {
-          "title": "Pro wrestling legends' daughter releases statement on tragic death of 3-year-old son - Fox News",
-          "publisher": "Fox News",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNU2M2RktHMnB5MnBtUmwweF9CekxDOWFzWXdub1NNU0lWZkltaHl4VklsV2poeEduU1M4VWNMRmJlZzJZVENSbUxlZmNSLU9Lb18ySEp1cFFtekxvRjlCM2ZtWnplZUN0WVZlaEUyZjFxSVVFR3AwZjlOSVdlckxBMWJYREFuQm0wbTRWbDE0X2M5aDJUMXJwdy1sVTV6WkJmdlQ3SVU3MWpqckotVllQVVpFQzFTOVU?oc=5",
-          "published": "Wed, 09 Dec 2026 02:12:08 GMT"
+          "title": "Horoscope for Thursday, December 10, 2026 - Chicago Sun-Times",
+          "publisher": "Chicago Sun-Times",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxONGJ5SzRJVTY4R0F3a0lTQTRQQWZqVVBiQm1UbGRZbW5HeFowQkFpZzVwRTl0SzdzckhnZElFME9aNTUxc0Jqa2RYRzJsSEpvNjZaQXpfVHF0ZnZDX04yazRfcFFiOHJ3SnZjMTFmYjdzRDltOE1xNW1DeF9BWXNrOFE3cVhCNktXZlAtdnlGRHFqakNaQ2FDVQ?oc=5",
+          "published": "Thu, 10 Dec 2026 06:01:00 GMT"
         },
         {
-          "title": "‘Scream 8’: Isabel May to Return as Sidney Prescott’s Daughter, Vanessa and Joseph Winter to Direct (EXCLUSIVE) - Variety",
-          "publisher": "Variety",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRzc0VGhJUXpSNTF5RnNpQnM3UEVaTXV6ZWFwQkRSa2p1REtNaUZuNkI5Q2NVMGFPem0xWTVzNUtNTzhMOWh4VzZUU0RtRWlLdV9MMktYUlo3bkJCM0x6c3gxX1FMSkM4ZDgtRmIyTzJPdzhsSWtBYlYyR01uaV9JT0NMT1ktem5XTUtWbDFjaFQ2aklUbU9BNmNBMTg1US10MFJZem42Mks2cHdIaUhKaDBzWC1PMDI2?oc=5",
-          "published": "Wed, 09 Dec 2026 00:00:00 GMT"
+          "title": "Taylor Sheridan Drops Out of Congressional Hearing on Federal Film and TV Tax Credit - The Hollywood Reporter",
+          "publisher": "The Hollywood Reporter",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxON1JNT2l4NGhuUlVNZ0NwSDI1S1lFOGMwV2pnU2dCaWRSTGdERzRhMGNjT0R0V1dMNnFaU1R0c0dtVEZhMGJUY3RaQUw1UUczLVNSejB0eThBLWVpY3lXdjRVTTVMR1J1dnQwc2JSQU0xTTFVeEJFS0NTa2dDMkQwdnV4UXdQQ1pieFF4ZUo0S3R1bVlTZ0ZYTkFodUNVaVdvX05Vc3dpSlZFWXdaRVNMekxJNnltSUxQZElpeQ?oc=5",
+          "published": "Wed, 09 Dec 2026 22:02:16 GMT"
         },
         {
-          "title": "Academy Women’s Luncheon Photos: Taylor Swift Mingles With Jessica Alba, Eva Longoria & More - Deadline",
-          "publisher": "Deadline",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1NMEJ0VTRBU0p5blYySzhTVUFncTlLb05hMkdralk2eHZkWXZ3bjhBVmt1UkdZbzQxY1B1cnF2NEsyQ3BQcy02QVNiYlM2ZzctWmJZVnJoVm1Cdmx2MDdSd3h0YkxtczlOMEE?oc=5",
-          "published": "Wed, 09 Dec 2026 01:50:00 GMT"
+          "title": "Princess Love Tells Ray J She Wants a Divorce on Live Stream - TMZ",
+          "publisher": "TMZ",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPUVYxX0ptMWgtNG1ZUllWWTY0Q3ItYjI2R3RmVExyU1BEUFN6d3FTOTlZa0xjdG14djdERWpuVEJiMHFZUmtwNVRULUd0U1FFSHVlNWNCd01Ldzh5Q1BORjJrTFVweWdEZ3pIbVV0NFdLalhXLU9LNF9YYnhmMEg3ZkV3?oc=5",
+          "published": "Thu, 10 Dec 2026 02:18:57 GMT"
         }
       ]
     }

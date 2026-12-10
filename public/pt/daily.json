@@ -1,47 +1,78 @@
 {
   "market": "PT",
-  "generatedAt": "2026-12-09T06:27:05.774810Z",
-  "validForDate": "2026-12-09",
+  "generatedAt": "2026-12-10T10:09:07.328246Z",
+  "validForDate": "2026-12-10",
   "source": "Google News RSS",
   "topics": [
     {
       "id": "local_national",
       "label": "Local & National News",
-      "items": []
+      "items": [
+        {
+          "title": "Sistema informático dos CODU do INEM volta a funcionar após falha de duas horas - RTP",
+          "publisher": "RTP",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZTBmeWpMYk9TS3lWTjQ4dFJXa1dkTjNHeThHSk10SEdjNGNrVEJHc0p4X3IyV3huQWtYS0ktNVpQMWQ3aGRkUXpXbXlYNDV3bzlrNmducjRoeF9KbFVuZG5oQ0hFRGNNUFEwaXQ2VWNkdkpXZmdvaEwtWUg5YXhiUlJPdERNWlBNUnRadWI2eGNaUHBlblZkM2pWbW94eEJLWlR2bjRDRzdyWG5ZYk9iWTZkaEhIbjFCbmZQdTNB?oc=5",
+          "published": "Thu, 10 Dec 2026 07:30:51 GMT"
+        },
+        {
+          "title": "São Miguel tenta reerguer-se após o mau tempo: “É triste ver uma vida ir por água abaixo” - Público",
+          "publisher": "Público",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOSHlBWGNxT0J5MlRyd3F1cDJYWnZLbVh5OHh4OUhFSkVBblRJaDFZN09TRDlSX3I5aHVCblY3ek5ORlJteFpvaG5US0lKS0FlLUM5bTBCcHlNaDdBWHZ3Y29IOXJlS0t3cFJ1UlhNSGZYT0ZKODkxWWc1bGJHdEEwM0VMNEVwZzBIZ1I2LWdxdVFlanRBWUpWeHdVbnU1VkRJUk9hdDZ0VnpuYWVZLXpEbFRhelMyZ3cwNkw3UEFiMmJXdExzb2JGVDNaVHU?oc=5",
+          "published": "Wed, 09 Dec 2026 20:28:32 GMT"
+        },
+        {
+          "title": "Piloto desaparecido na Galiza \"tem de ter perdido alguma peça de controlo do avião\" - Jornal de Notícias",
+          "publisher": "Jornal de Notícias",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQS3pxemdxLUd6N1cxM1Zkd3o3R1VMQ0ZnUDhKUlJQRUlqbkoyMDRrVjI0by1Jem5yWmxWVXhBOXpObjdRemdPM3pGdG5mUXVhdk1XRUF0djd0ZFlYMTJFRE5mTjI3SG03M2ZOT1U0ZWJnNWJsNTVnZlFSQkZEeGhKNmJtZ0FDUm5jZVU0emxhZE00dlpvckpJck5vQS1EUDFHeGpwNFl0V1lmT04wcHdtN2hlTjlPNXRmQ3JMeA?oc=5",
+          "published": "Wed, 09 Dec 2026 20:40:00 GMT"
+        },
+        {
+          "title": "TAP: Pinto Luz assegura que \"urgência\" da venda de 100% deve-se \"ao timing\" de Bruxelas e ao prazo de validade da oferta da Lufthansa - Expresso",
+          "publisher": "Expresso",
+          "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOMWlnZDdaOEpnd0Rackl4TDBZaDYtT0owOXJDWG5odGVBTURMc004dzBHSUFwSGJod2VkZVZKQzE1M21ScGdkOUZXY1E5Y1IzakxNVTJjR2JVZl9kbkxNa01yOFU1WmxvaDczZ2xubmkwSWNBbTI4S21aX0JsVXUtNkQ1M01fTVpsXzBjWGtrYjk0U2tBSlZjdXVlcDNUWllvb1VkQnBfMnFwNVQzcnFkQmQyeHRWazBZYTZhZFZLbjFqdjc4TTg4LV9kUDVqZHdHczJkUlVRVHRibnBTdTcySUlXRk5oQWJBS1o4dWdyQ253aTNQdUctdWJGWWJhemg5cndzMzE1M1FIOGxoRG1YaVB2ZFJoMGs?oc=5",
+          "published": "Wed, 09 Dec 2026 10:40:48 GMT"
+        },
+        {
+          "title": "O discurso de Carlos Moedas que gerou controvérsia entre a família de Lobo Antunes - SIC Notícias",
+          "publisher": "SIC Notícias",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPSUZOMVRzTFBJbFVFenp5UUFiTnBEbktKdDB3MkVwN2Ryc3RIQXpmVWs4THJaa1dEWWxtRC1WcEJWRFM4cVZoZEJScW9jWjJYRVloTUdpYjhlR29ROEJRMlpMcHdWOG81U1JVS3Q3WU5oS281NU1ncHN5aGNYWHJPZXVwakE4MlJyZ1A5Ym9lRVF0YXNFWVZsZ2d0MkUxZExaZnd2ZURwMFM1djBsYzJ0TXhBUGFGeTVrWDVaSUo3b3NTZzBtd3lZUlFoTUptUGFBQVE?oc=5",
+          "published": "Wed, 09 Dec 2026 17:55:07 GMT"
+        }
+      ]
     },
     {
       "id": "world",
       "label": "World News",
       "items": [
         {
-          "title": "Netanyahu fica ou sai? Israel em suspense até à votação do governo Eisenkot - Público",
+          "title": "Rubio acusa Zelensky de \"ingratidão\" após declarações sobre envolvimento dos EUA na guerra da Ucrânia - RTP",
+          "publisher": "RTP",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQUUZQYVJqLWlEU0ZlSkJtai01MTF6XzliTl9wSDhMLXdhWVd5bmxRTWRKWlJTRUxjUGdYcjJTLS1mRUNBamtRcHphTWxSZjU0dW1GNUxZREJFcTZFTUppRUZINlVGQUk1T1ZfSkhkaTV2VTZJWW1DT1N3RTFrMU9QSmx5eXR5OXdHb0ptaWk3bHozaXhSdV85VU81aTFPd0hYQ3ZVdWNhUWo5NXZuS3M2UWlWVWtMUkdZaFhCcDl4eFdrYVZrV3B3dzA2Yi1GNTVGMWd6ZTJhejhidw?oc=5",
+          "published": "Thu, 10 Dec 2026 08:29:26 GMT"
+        },
+        {
+          "title": "Eisenkot anuncia ter condições para formar novo Governo de Israel - RTP",
+          "publisher": "RTP",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQWTBIRzVCWFI0RXhUZTc3UzgzRzlnYkpmQS1oT0IzZi1ONVY0VnVubzQzLTJmNmoxLUJGalYyNm5Tb3RqR0xZdGt0VjNGT2Fnc0VwRi1pTFhxVzNIYTZ0R2V3WjdHX3QwT1lXTlFDbHVvNTZSRWc4VjJ4XzBzUUgyeU5wMzJYQU5fU0RfUnl6bnF2RkZJYnZET2h3?oc=5",
+          "published": "Sun, 06 Dec 2026 20:25:19 GMT"
+        },
+        {
+          "title": "9º congresso ordinário do MPLA arranca hoje em Luanda com João Lourenço como candidato único - Novo Jornal",
+          "publisher": "Novo Jornal",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNME9ER0VTbDJoeHlGMTAyWnZvUjc5Wks0MmZjb3pLZXREQlAySkxISkU4UTFHbGJDU3Fic21xQ0N6NnloM0xIOG1NYjdOdXRiZFY3YjhMVEt1UmFlcTJDR1Z1WHBjSlplZ011ZWczc1Q2cDVfREx4T0JxY2xjbFBweEtFUjlhZXF3YjEwZDdWRU12WHFpbUtGWXRnR0ZHSjZ1WU8tOVlyNWgySEdYRElDWHVWU2JzTC00Wk1nRzNvcXpMcnRjZm51NHNmdjJKSm1RdGpkazJkaGpwUGlX?oc=5",
+          "published": "Wed, 09 Dec 2026 08:15:16 GMT"
+        },
+        {
+          "title": "El Niño e vórtice polar empurraram planeta para primeiro mês acima dos 2 graus - Público",
           "publisher": "Público",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOLWFOeXpTSTMyYzQ2dFJmN3gtVFBkWFJrU3VlUHlHa2NTOS1QQlN0TWd6UFB2UndGczl2dlFtMnBDSFlZOGNRUU1LTTJvWEdvaXdfbHhFVjlaRmlNVjNBQUFzZ3EyRm9DVDF2eU5RY25oaldzODhzOE9tdFdqYVZKWFU4VXVVSVFKZVJuT1hWMVU0TEhUZllfM0k4d3p3cm9hcFhDRUk1aE9aSEVKc3pnTGJXTnkxbGowZmpN?oc=5",
-          "published": "Mon, 07 Dec 2026 21:30:00 GMT"
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOQ0IyeGtZSU1aWTFYQTBHMXd4NEtkVl9XTERtdU9hY2VFN2lDcE5NRDdUY3p5dF9YTU9mMnFybU00VmRac194YVNfTkcyUkZKUDhFMEN2aU5HZHF5MGpIRGZPY0RBZV9hMzVtOEVkajh4OEpuTFZWbklMZzl0M3RfY3F4MDJMZEF5ZDd6MDRRVDRWbkg4SEFkSTgyMEJTOW51WHo5YVJvZnd3NmNxd1ZRMTVPSHVDVDN5cDZWSQ?oc=5",
+          "published": "Thu, 10 Dec 2026 03:01:00 GMT"
         },
         {
-          "title": "Primeiro político de extrema-direita eleito chefe de governo na Alemanha desde 1945 - Jornal de Notícias",
-          "publisher": "Jornal de Notícias",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxORllTOTRJMG45UzdaVmI1X2laOWRsMk01X3RKUzFXa1ZabmdQZW0wR1pzVHdtS0hXNzU0cXdZYUROdkIwZDU3dzJoazRFN3NhZGlfVDRfRzFfdmFtN1FSSXlVdHBSSmhheTBaVEVaWEVQckEwaF9kejFySUc4UVJZR3ROeDFrR1dXSlhvQXJReFVWcFNSM1R4WVlad2JzcWpvTDJuRHZvd25VZXpYbHZ3ZDN0Yi0xcDFFWFVqYnUwbFjSAbQBQVVfeXFMTzlGdFhLNmhJeTVjbmM0R29jYU1wT1pWUFlMaXdXdE9BN1Fzc1ZWRUFrTUlTdGN6NFJvMGZhWDRKSFN2SmlRd2lFbjFLRDc5aVNWZ2pCM1UwQ1BqTXJFY3pWMFNNNHVOV0tpTjNFTGNzY0ZRZFRoTURVTlJnUXFJblU2ZURMdFJXeXJEeXowMDhiNGJMYmxaU1gwT0V0RUpEc1psTFl0ZDc0Z3FSX0lVM2MxdS15?oc=5",
-          "published": "Tue, 08 Dec 2026 12:24:00 GMT"
-        },
-        {
-          "title": "Trump ameaça retirar tropas da Europa e suspender ajuda à Ucrânia - SIC Notícias",
+          "title": "Protestos em Beirute: dirigente ameaça \"cortar a mão\" a quem atacar membros do Hezbollah - SIC Notícias",
           "publisher": "SIC Notícias",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPUXY4R0thTl9nYTU1YTE3ZWNxM3JYVmViaUxBWm9qWHZrMlF0LW5FNG1rVTFPVzhRX1NHQTc5OGZFSF9qSWN1RWFCbk5PczFiZFZfYWRSdkoxSm9pcmplMDhPSGNlRElzZnBvQnlHYl9rXy1qSkNQcHl4bEFqaGowQ09xZDBCdUhDSGZvOHE4ZzRCQVMweHVDZ014YWdFcjZkLWF1OG5mT3QwdlJSMm1LWV91Nk5vVmR2ZHE3cQ?oc=5",
-          "published": "Tue, 08 Dec 2026 09:02:07 GMT"
-        },
-        {
-          "title": "Alexandria Ocasio-Cortez anuncia candidatura ao Senado e afasta corrida à Casa Branca em 2028 - Expresso",
-          "publisher": "Expresso",
-          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOLVc4UDF3dnV6X3BzSEc4ZnRKdE1fRHFpRHNNUFlPbjVvVHUwYmtrMjhtR2N2bHhXOVd1QVpwX1hWalNORG1Jd0lhbG9jZThTRmU1SWNnS0ZHb2pmU3NaeU1sWXVOejRzcVFNU005cGpmYVZXQ1BoZGZtOU1ydUNUZWw2cEFpV2lwdXdXTWVRekNTUlI1SGJzWUFxc3VIbFFlODcyVGNNUWFoaVBOc3lSTUVHWUE2QTVLc2Z6ZDRKWWtyby1mVFp1LV9od3c4MU03TjFV?oc=5",
-          "published": "Tue, 08 Dec 2026 17:35:50 GMT"
-        },
-        {
-          "title": "Guterres pede às gigantes da inteligência artificial que revelem quanta água gastam - Público",
-          "publisher": "Público",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQblZ2eko2OFhoTjYtVnZvSERfbzNOR3JlMENHY01fR1pabmRXNlpuSmhjeU1KckNVTkJjSUVXTkE3NU5RVFJJRXF0UFR1azZ0NkVXX2JOVk1LMjRLbnFxX3Y0c29Hbk04VWtRNkZOeUs0X0hLV014UkpUQWFlbkNRZzQwS0VKNE1nQWR4LXA1X0RfMmg3bmV5eVZGTXprTjRxYkhXSVFpVXYta2tjSkF1ZEEyRXI1cmdpbTV5WWVWTHRGZEpHcVJV?oc=5",
-          "published": "Tue, 08 Dec 2026 09:19:04 GMT"
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPZVFLNGhRd0tPRjdOZm83cXhRNnlPTmxVWjU4R2liZ2xkWV9qVHZ5WHRhbVYybGpDMDh3U0JDbkZhbG83MkJ3WGJfZ05fMkM1aEcxQXRDRS1EVjBUWmo1SUdkcUxaZzRkTlBRaFVGb2tsN3dxU1ZRU1poVUdPQXlFSW9tTW84dWRHUlBSVDlaQ0txYUpKZWhiUWVEVzZTNlVKVTE5V3ZYZnFydHQ3Q3BlcEViNkxPX1dEZW5OT05TVVZSMndQZ21UbEt2ZC1feGM?oc=5",
+          "published": "Fri, 04 Dec 2026 13:43:21 GMT"
         }
       ]
     },
@@ -50,34 +81,34 @@
       "label": "Business & Economy",
       "items": [
         {
-          "title": "Lisboa segue quedas europeias sob pressão do grupo EDP - Jornal de Negócios",
-          "publisher": "Jornal de Negócios",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMlE5UnpnVkhXOWYtOTlkdDczanlUd2EzdnprU3k3V0pIaTVnVS1Yc25JTU84VG82T20xWjRKSHBvdEFzMlVCWlNCaE1JekFvZGpETE5SZ3BUdmQtRmN0dGZzYWdMZFNFTF9oLUhDU200dFpxVXFMY1NZa3AtbkVyNHZvTjlsX0FGRm5ZVlJzSzJrOFBoN04yTEZGV29ETmNabHBkUVhlQkZtbkh2a3fSAagBQVVfeXFMUFp5QmhGYTMzODVzNkx4RnlrUmVFcE5kNnUweElTVmRHdXJkOEw3NTg0VWhJeDRXM3BMVEFlTUwzMVp2V3pmZGltbE43SmlSaVpOeFBhT25UcmZaQzJtTFZkUzdFVEU0Znp6Y0M3ZklwdzQ1Z1dERmtPNGg0YlR2RFVyeUdORHRrblAyRXZBTHJvNkctQXp6Nm1WTUtTWDktZ3RSdV9JQnNz?oc=5",
-          "published": "Tue, 08 Dec 2026 16:55:53 GMT"
-        },
-        {
-          "title": "Empresa de Singapura DayOne assina acordo com Abrantes para investir 5 mil milhões em centro de dados - Observador",
+          "title": "EUA. Reserva Federal sobe taxas de juro e Kevin Warsh garante que pressão de Trump não o \"apoquenta\" - Observador",
           "publisher": "Observador",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQa0ZmR3V6N3hreHZfb1IyZzJmWTJwRmhJNzJ2QjhERDFjc1FJcFV2Q2pqdTZkUVZoQWlvaWpaSnBTVzJoQUIzQ2ZHRnIxVFpHQzBoN19abGFueG1OZEFOa3JKc0NDeVc4ZS0zMFE3UC1yQ19wcXY0WHRMSkRSNG9LeVNaYXRiRUx6ZWFyZTFrZ3VHVU0tXzJpZ2QtV3dreVdhOGY5TEpySzJ6VlNpbTRodzE1c2dJX0ZWRm52QVJwQlVibWhHY1dGYjYybnhmZzNG?oc=5",
-          "published": "Tue, 08 Dec 2026 14:05:00 GMT"
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNcExTcWtVQlNacWlSX1B5RmlOM2ItTGN3R1pzZ29qeHVDU0IxZF9EMnJpT0R2Q1NLY2Q0Ni1jbTNmWnhvRU1mSVAzUEhxVFlnMjNvUUdVQllWdDVJU1dqY19yb2pweXRwR3VGZmlZOFA5bl8wRi1WQnJwdTVaaDNWNGMzbXZpYzdkMVdsZ2NLOHI2NmFld2xBY3lhU0V6ZlJjZ0N1SDdDbnd0bTFFZEV2Ty04SW8zeWpieVhZ?oc=5",
+          "published": "Wed, 09 Dec 2026 22:07:34 GMT"
         },
         {
-          "title": "Departamento de Justiça dos EUA acusa executivo ligado à Megaspeed de desvio de chips para a China - Jornal de Negócios",
+          "title": "Afinal, megacentro de dados de Abrantes é só um. E DayOne \"poderá investir além dos 5.000 milhões\" - Jornal de Negócios",
           "publisher": "Jornal de Negócios",
-          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPQTRhZG5HZkNFSnRaQjVFMHhDZTYwempURkRTLVhXd2g5dnFjRVdFNTlXcWVWbkg0cTlkS0J5em5LT0dDZE43MEc2VGdiMjhZWXJ6ZklZcDNiTDYxOUhYTkhBYThYcFlOQktBTlFVUzZBYW51OVB0RWNPR1BfQnNZX1Y0S1c1RU15WE81VVQ4STBaYWV1LTd2aldYTnZvZ0pwa2tsTktZRXBaUDZYM2tkRnNFcXBleHRJUmU3X0VLa2Q3dTJyR2ZCaWxaNkdSMjZUM0xpS1pBZE8xOUU?oc=5",
-          "published": "Tue, 08 Dec 2026 16:36:00 GMT"
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQTzhJUUFsLTZ0TWN3bndSWVpESVBoRkl6dUtRakgzYlg5eU0tQVVuek9NczlOZk9idUFwdll4Y2FXM2xsbGdkU1NDQ3oxUzhFaDZDLTI1SHJRak9DNVNsNHZtejU1eDA2TjNpRXNzbmZkSkVtMTdfS1BjSWlTanB3c19CQ01jTFZYXzN0TVVWVFR2b19RQm11SnFleUM1WUhfMlNFX0Jkd2o2N1VBbWYwc1B1bFpZQkJWZ1EyREhpZWJqYV9hTWE5dEtmRTJQOVZyX2h4dERpUjQzdWd1LWM5WEEzYVpxekZxam9R?oc=5",
+          "published": "Wed, 09 Dec 2026 15:08:00 GMT"
         },
         {
-          "title": "Tarifa municipal em estudo: quem gastar demasiada água pode ter de pagar mais na fatura - SIC Notícias",
+          "title": "Empresas podem recorrer ao FCT para pagar despesas com creches e pré-escolar - Público",
+          "publisher": "Público",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxObFQxTThocTBDdlp4dk1FdjFQaVZBTTd0ZldaYmxwakRaZVJnMGlBdzNOdzJpbUlkZERxeGN5N3pVbVY3Y2dta3ppUkpQLS0xUE9wWlY4YTV5alV3Ulh3NE1QcXlqOHhsM3VaalRvVUdHbVZ2QndiY1VnUVNlOWJXb0RjZm1XT2l2OEN2OThNcWgtelJ3d294OVBmY0wyazJ1aUlGUURGaHMtSTVyZ3UtSHQ1SkZ2UzVCWnlGRg?oc=5",
+          "published": "Wed, 09 Dec 2026 19:30:14 GMT"
+        },
+        {
+          "title": "Alegada fuga de dados de 11 milhões de registos em Portugal está à venda na internet - SIC Notícias",
           "publisher": "SIC Notícias",
-          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQNk1NSl9IQ3Q4a1lTVEtyS3dUaVFrYmp1aVZ2cHJEWW9xRjRzd3N6MGF3cjJSUU9TUWZ4Vl9adUtYeWFFQVU2YXBqSV8xZDl6UjM4WW5OUFU3TVpSV2hITWI1RllWRmJuT0RtMlhySzFKQWZYQ3RteHJ2MGtWZ3YwdU1WcmhjRENBM3hSaHFZeUFDcUtFWm1SVTkwNkR3MHlkMThxMGJoYkhrWXUwdThsY3JPVkZYYzdON0cwWlZPeWFYdFdCa0E1aS14ZmYwTEtncUZiRHkzcWlZQzA?oc=5",
-          "published": "Tue, 08 Dec 2026 12:16:51 GMT"
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPLVZaSEMtd0k1akgyMG03TUxRbVJjbkYzN3AyR2RvdUE4LWxVN3pRRXhSMHRaZ3otakN6SjF1U2lLek1tb201RWdDLVdOWEJfckVaZTRFeVEtb25QcVpUWkd6dTd2V2RYN1pYV2RUM3NOZ2FBbkt2WTNxZFVSTVg2WU9TX1lPb2s2MXFpcVRXS3JOLTUwYm5HMFhuZC1Pa3VaZ2lIUmxtM01KdGpOWGw4T0ZSV3FodE1PU3o1UmRZZlE2UU1pdE5tVDhSajBWc1RDc3c3Wg?oc=5",
+          "published": "Wed, 09 Dec 2026 21:16:23 GMT"
         },
         {
-          "title": "Tesla e SpaceX desistem da maior fusão da história - Razão Automóvel",
-          "publisher": "Razão Automóvel",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE12dzlvWVVuaENmdVpqLTBaWTBNamYxemc0aWpOb2g3N0RXTmlLVXFWTmtmMXJ1c09oV09HY1dhNklSNUtneEZBZmZOOWFZdHdQaFBpZG9HS2VzanlwNjYydHFVM2NIUzZUM3F1OGxUX3V1YlBIYzFv?oc=5",
-          "published": "Mon, 07 Dec 2026 12:37:33 GMT"
+          "title": "Hoje é notícia: Renda média vai subir; Mais reformados pobres - Notícias ao Minuto",
+          "publisher": "Notícias ao Minuto",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPc2lPVGlBbWlaS1FuNGxfbEZ5ZDZjRTlKcWltNWF0ZVU0UGw3T3phRjRBSDJoVnhlRkgyV2ItM0hmQldGckUwMWQ1LUViVWNaWnZBcXplekM4Z3JYLVFnQ014a29MUGdxdi1fWkk3Q3JIeWtpQTNxQk1tdko5VXV0YzJYaUowbDJqVDF0d212cmwwbmNXejNfV0JJc1luMDFoUERMNUt3N20?oc=5",
+          "published": "Wed, 09 Dec 2026 07:02:44 GMT"
         }
       ]
     },
@@ -86,34 +117,34 @@
       "label": "Sport",
       "items": [
         {
-          "title": "Liga Campeões. Roma - Sporting CP - RTP",
-          "publisher": "RTP",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOSXBwaEtEN01idXh4RFdvX2hCQkZDSnU2RlJPRUJORzVtTi1oSV9VSTd0b3dXbVFRN29NOXg1bEI5czVZZ2xDUFpaSjVBNGFWVGY4eGFVaWVhcUhieVFwLTY4Z0lFZHZidVlRQnY2bzVEMVIxWDJnZU11LWp3Y2tjckhn?oc=5",
-          "published": "Wed, 09 Dec 2026 04:51:02 GMT"
-        },
-        {
-          "title": "Baixa confirmada para Anfield: os convocados do FC Porto - A Bola",
+          "title": "Borja Sainz Eguskiza: o herói maior dos heróis de Anfield (as notas do FC Porto) - A Bola",
           "publisher": "A Bola",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONVEyXzhNR1Iza1NIZV91T1FRbTh4VTd4REpFRl82RHZheEJSdVRXeVRuTFFHaWFKQUxIaUQyMHVfclVjQzM2SmZZeVlpYkJIME82czR1ZWJnZmtNdGhrNTY2ejViTFJId0xfZk5pMXgxM1pJT1FjZ2NKNmo3NXBVSDNwZDRLWVMtNlJrd3RsMEx2eXVaRWM3RDRDdVoxdDVOLTdfN01WOFU?oc=5",
-          "published": "Tue, 08 Dec 2026 14:19:00 GMT"
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPaV9FbTcycVk4Tlh6RWtOVXVMUWVwb2RLVWs2S0RqS3FfRUFzM1YwX01ZbGVWSHU5ZGJJZlYxLU1PTDlFZHJDcWxMbmRIQmFfOG0xM2ZFemQwdDd2VWIyZHc0TFFoQWdHZDNwUy0tM09mMGpxRHRlbzZ6OG0zaENSWXE4WXc1b3I2REZ6OGRmd1BFemNnYUJWSzFneWEtV3FNVWJNRW94S19HQm1raXBXMFFlOF84d05odW1GX0hnbEhuN0ZzbFE?oc=5",
+          "published": "Thu, 10 Dec 2026 09:15:00 GMT"
         },
         {
-          "title": "Futsal: FC Porto volta a golear e mantém liderança no campeonato - Maisfutebol",
+          "title": "Benfica impugna centralização dos direitos televisivos da Liga - Maisfutebol",
           "publisher": "Maisfutebol",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPekk5alplRnBsd29HNm1tRW9CV1FSeFV2aUNEY2dleld1QkRfQUpVc0M0S3g5UE53SkVGVlZ4akx2eFlyQkNyRHZ4MnczS3JxSTlCVDBnYkVCb3pMT3JVLUMyTnRnMjBQdkpvekZSTzNPN093YXdfN01QV3hYSFBQTGI5bF83bkUzQmlkX210U3I1VFRacmRoWmlEWE55dTUzRVJTeDUzZ0F5VnVKYmF4Rg?oc=5",
-          "published": "Tue, 08 Dec 2026 16:37:27 GMT"
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWjVGNm5CbjhDVkw1dWsyRGNVTlNrUGJYOURVT19wOGlNQnJucHhJRUxTMUVZdW5JWThNakJBZ0lfOHRocGdRRTI5WHFwRHkzdU9Kckp6OG16d240ZE1tWXh4WkZoTXRuYzZqY3N0Vk5nbmtXRTdKeUwzX0FXMmZXVHgxSlBhQnFYbTVlOWFsUGk1a3V5eGl1blVJelFuRjlPQzlqYXlBdHk?oc=5",
+          "published": "Wed, 09 Dec 2026 21:37:03 GMT"
         },
         {
-          "title": "Gabri Veiga: \"Aberto a ficar pelo tempo que o clube quiser, mas é errado pensar que o FC Porto é Gabri-dependente\" - O Jogo",
-          "publisher": "O Jogo",
-          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQdnB5WXFsRExwemh4eEZuU1pjNlVHZVJMdGgxeGxBQWZib2U1XzdaLVhVSm1ZRDZlcFQwdllEaGt3UHU3d0NsWUxEaUl1WHQ1ZTRhc0M4V0VFWGhBM2Z5UFpqSW5hWjhLM0dzRDRrY0dYWG95VUY5YXhnREEtYTY5Tzg2NXZSYmhaRTU3NzVwb2xZVmxtajZoLUd0TExqV2RydDVGZ1BXM1JrSmgwUktBMkxPRUsxMURibDRIQTBQZHhYZ3VEMnFSOXV4eG1WNnFSYk5HVVNUM3BPS2RQWFkwS0ZaTHlTYUo3UVRB?oc=5",
-          "published": "Tue, 08 Dec 2026 20:10:00 GMT"
+          "title": "Oficial: João Pereira sucede a Mitchell van der Gaag no Marítimo - A Bola",
+          "publisher": "A Bola",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOaC1fZGhYT3FKTXhraFNwNnA1ekNNLTN4MG9yNkFsTjN5Q0NDaVNJNldsRXExTGNYRzBScDRFb25aWDlrVHBBTTFwS2JTWnNKVDFWT2N5UWE0eDVoLWlWQ0xMaWw4dE5MQlVEQVE4bDl4RnJtdWV0bGpzVTh6ekFHdlVxVXE1WHNVV2ZZUF9yN0c2Zkx5ZG9NTy00VG1rU19aN2Q5ekxZU3NhWjRBLXl6elBtZw?oc=5",
+          "published": "Wed, 09 Dec 2026 19:20:00 GMT"
         },
         {
-          "title": "João Pereira já assistiu ao treino - dnoticias.pt",
-          "publisher": "dnoticias.pt",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQYVBHdkNGZ0VrTmV4MThRZG5nWWdVSEhHZUJIeWpvaWE4djVYYzVycDlITWMwVGRPbENIUXY4NHAwVnowejVhaEM2aHNuMjFoMWZ1RWNsQTZ3NGZ2VkR3ZmQ0RFZKb0h5TVNPdWdDTENFS3BtRzdQTlFYY3NZX0g5OWFtZw?oc=5",
-          "published": "Tue, 08 Dec 2026 15:46:00 GMT"
+          "title": "Benfica: Marco Silva revela três ausências - SAPO",
+          "publisher": "SAPO",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSnhKZEVSVE94ajcyNEZucndpekhwNGw0aDV4bllYQTFqU3lQTVlyeWh2OF9MeEwtZmtmQ2QyUW9UclpEaU85NTU1ZnFWcFpmaDZRaFg0bnRKYmhDYlkwd21FaHV4VFlkMkJKRFgtZXVFTDcxNTM4S29NVEtQQmdOdkhHX0MyblpWSlJmcV96NXdYUFk?oc=5",
+          "published": "Wed, 09 Dec 2026 13:56:00 GMT"
+        },
+        {
+          "title": "Real Madrid, uma vitória de tirar o fôlego em Londres | Futebol - Público",
+          "publisher": "Público",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPSWFVRFA3MHJLVndseHRIOXlMVHk4OG84U0pFS0RLQ0dUZzcxRmQ4cm9hdm1fS2VQQXdjZ216bWl1WFpOcnBteGlGdXhmbDVsOXRETE9adk4zYUlaTUthdkw3N3R1dHUwdmJGbDNRZFVBdUJNY3J2RkFWcDV2N3R2b2Jabl9oaElnUGF3QjhOZFRCRllDMTlHVXd0SXJNalZS?oc=5",
+          "published": "Wed, 09 Dec 2026 22:01:14 GMT"
         }
       ]
     },
@@ -122,34 +153,34 @@
       "label": "Science & Technology",
       "items": [
         {
-          "title": "“Já posso falar com o meu neto”: Maria João Martins, de Viseu, foi escolhida pela UNESCO entre 6800 candidatos por ensinar IA e isso já une gerações - Expresso",
-          "publisher": "Expresso",
-          "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPbHMxV2lnZHJJaWw5ZmpsY1czb2JtMTJQQVN4dEVCbVg1RkZ6WXRmb2N5bC1WbkJmakZIdWotcThidjBxaklRRWJOaDZiYW0zMDlxeUVhRDNfbTlKTzRRRlNVRTdianlIRkIxTkZDRHdYQm1zZkJndVlOdVhjWkZtY3BSemE3eFgxUURpQTllN3RURlNiREJQcEszcUxiVTFORWZtclRmZmlNT3BnVWIyLVNpOFZuVE9wWG5Ed0tOU29SbUQyUUg5VkRlWFVMOUd2ODZwVVNEM0RMaktCNjVKQjZjMDlVM1IzbDRHWkdLOWdRR0FGQk9jY0p2STRoYnBQNDZpWjQzaTRHQjEyRFM5d05SVQ?oc=5",
-          "published": "Tue, 08 Dec 2026 09:00:00 GMT"
+          "title": "Alegada fuga de dados com 11 milhões de registos de cidadãos portugueses está à venda em fórum de cibercrime - Tek Notícias",
+          "publisher": "Tek Notícias",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOWHZJNGxNYjMtbG40aDJWZ0dyV0wzeTZmLXEtYzE1T1VQTi1WZk13RlVEMlF3SGNlWnVobGh2NWJnWTVUdjAtVXNuR1ItdXJ5amxDS3pvc2xfNy13RFRCZXBLd0VWZ09xT0x5YnFaQnh5NktKRERhcWpOckMycTFVRGRXOWlYUlcxS3ltMHBTVDJ0V3ZWeENWdzkzcktfdTdXSkFHeGs0OFpaS1NKV2JkZVhZQ25YeUoydXhMMkwwVzBVRzZSQ3VWRlJJeVROeUpZcFZkQ2J5OHFmaU9UQjdJ?oc=5",
+          "published": "Wed, 09 Dec 2026 14:06:43 GMT"
         },
         {
-          "title": "Irmão de Lobo Antunes chama \"pirata\" a Moedas e acusa-o de usar IA na inauguração de biblioteca do escritor - Observador",
-          "publisher": "Observador",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNRnZVM1czbms3WjlDTGZ1SFFSWFpNMVpDVXl0Y21yZTFINGpOSUxFRGtadzdZRnNFOGJJTFNxLWU2QXdtczFNbFEydkE2MVF5enltalg2VkQxQnFSQlk5THdpSzlDTDJXc2kxOXhzNmFRTVJhNF9LZVp5b1lrM1Z1dWJHbWhxY0trSC1KcVFHNUE4NUp3Wk9pX1ZXSmpoMUJrQzhiWWVwOHJaS0Vma0k2QXBWbFNYVWNsOWdVT0ZPNnI3Z2VlSjNKX0kwV1VSVUhobm5DQzBB?oc=5",
-          "published": "Tue, 08 Dec 2026 19:27:00 GMT"
+          "title": "Robô humanoide Iris é rececionista em Cerveira - Jornal de Notícias",
+          "publisher": "Jornal de Notícias",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPRGRMTmdTclVUd3czV2dXSmFfcEliYXlJOEQwdUwzTGhNWks3UnFsYkl4QlpfQk80aldkSXA2aWE1OGFWdjdqdlJJaGtCUVlKTHNaSDRXRGwxUlREWGN6d2hweXA5SlZpc0lLUVRBZm9nd3NVR3FaX3BqWHczT083Nkw5clB4MGplTzJUT05R?oc=5",
+          "published": "Thu, 10 Dec 2026 07:01:00 GMT"
         },
         {
-          "title": "NASA divulga primeiras imagens do telescópio Roman que revelam vastidão do universo - Euronews.com",
-          "publisher": "Euronews.com",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQa1JyT0tId2pobmwtVkx3NnVNMnMzcGF2QTNQQXBJeWh4dXkxajlMdDdEdHRlZldTcnRFd1NUOW52WTRuYXFwc3lPaDJkNWZJVlJXOXNkM3hvWF91TE5nUEIybll5TVowdFlnNmgycldlZkFtUHF5SFhMMHV6TUs2bXZ6MkI5cWlHOS1hNTVvTENCQ3NVUnhVU2h4UG1aV0N0RUxTV1o4QVRXbkFXZU5tTDdYMG5GWUxnM2c?oc=5",
-          "published": "Tue, 08 Dec 2026 05:02:07 GMT"
+          "title": "Família de Lobo Antunes acusa Moedas de usar IA em discurso de inauguração de nova biblioteca - Correio da Manhã",
+          "publisher": "Correio da Manhã",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQOGN0cS13TVNOb1BDN0ZpV0dHbU05U0UwRkZpOWtVb3RHZjZaWnFZMXhLc3pEbEYxWmlzbmxOVzh0UGQ1WDZCdjNQNmFtWjhGOG96MzE4anlES21OaVhwT2JBS2tSTDIyaWstYmpnczQ4em5Ldndjd0ZxcTVUYTNRLTBjX0JlTkFFNVI0WkEteWF0VnBkSjhIaWZsMEFqMWRhM3ZUTVVxWTBrVTJMOUR3aHRQLTlQVkF5bzd30gG2AUFVX3lxTE5GRVVMa0NreTVmTVh1NktvUkRpc3VVdDk1eXVwR25HWjdkaXBzelNzMkZQUWhkcGlXV1pVbUJsVjEtM04yOEgxNHVlNkZPdjMwa0xuWW5RQmFndDZIeUxYcklTTTVOaUJaQ3JxTExXUHJCTlJuOEVUNVVGV0I4c0JDdHJsTG52VTRNRTFpUHNaZUNZN2U2QnlSd2ZEZDRaUmZ0b3hjQXhnSEtjN0dpNGV0VzJuOGt3?oc=5",
+          "published": "Wed, 09 Dec 2026 12:30:00 GMT"
         },
         {
-          "title": "\"Incidente de cibersegurança\". Ataque informático paralisa portal do Ministério da Justiça - RTP",
-          "publisher": "RTP",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQOHVFWEUxWS1NMkVndElNSEduMWduOGVkQkNNdmpkM0ozX1ZNc2lLTW1YMURxUGhYVjVTNlo0bjBRWkJEYUV0VnFPakM5SXpBbGtlbzVJT0RfQ19sZnZmV2c4SG80N1NqbW1vRDlRTGppLW1lM0R4cnpCNENac04yeERjSFdwVVM5Q3ZOYjN2TExFTGhQR0hRTzRfY0xQWUJST2RzTm04RHJhZFhjMkxQRWdtellTbXVyY2VZR1FKTHJiS09HdkZ3VQ?oc=5",
-          "published": "Tue, 08 Dec 2026 14:38:11 GMT"
-        },
-        {
-          "title": "Ministra defende leilão para data centers. “Queremos os bons centros de dados” | Água - Público",
+          "title": "Sistemas antigos e falta de técnicos expõem Portugal aos ciberataques - Público",
           "publisher": "Público",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQTXEzSDdpSG9jcjh2TTBwQWQ5cUpYQ3ZFRHVENDJSMXBqajc1bUladFYwSnNUc21FSk15ZFhIT1hhT1FMZkx3NUU4ajlJYlh0YjlSYnJBYXhSa24wdTlTVGlydjBfdkc5X3J2QnQ5Uk5sYlFyTm54OWVhdmxuRkNBVnRCcF83V0pDZW5yNlpRbEhSczVNaVlsbXhsY1JTaE1SaGJtM3VVR0ZSeEt6bFo5MGJ0RGJsTzI4MTRr?oc=5",
-          "published": "Tue, 08 Dec 2026 17:12:41 GMT"
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVnlHSkZCYUJ4c0VBaExHTVVONTFoX0ozM1pFWW1sMWZaN0JHS1ZmOEEtWjNnVGx2WC1PQlpSZ2c2TW83bmFUV1d2M0ZmY3Z0U0F4bzRvNDlLeU1ZNlh6UlNkRWxyMldTSWF4NFhHbjJlcTJuTVRZQk4tWkFZcUdzaDhhT2FOZzM5SzVrZFBORDJ4RFJQMUh3NXN0UVpVdnZOMno3VVV3b2tKWmpmOG1URndYVjdER0E?oc=5",
+          "published": "Thu, 10 Dec 2026 06:18:00 GMT"
+        },
+        {
+          "title": "Nvidia corta salário de Jensen Huang para um dólar e deixa vários alertas - Pplware",
+          "publisher": "Pplware",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNDIzeXVjRXdRZ0RqZTVDc0JlelRGZHFiT1VMTzZla2RUTG1zRjB5VUdwcW9jWVFURWNaTHpURXVRaWlqLV92Qm1XZnVJQU5yallJTG5zTkhaWWQzMzhnQlFlS241QVY0YzdFT2FRVVl6eERFaHRwSWVlSmo5Rk9lMFVqX1AySmxrY1ByRlN6TC1wMGtRZWtkRkFLNzllRi1STWZBc29QTTJBMUJscG1HX2NPMDdMZ9IBuwFBVV95cUxQUC1hN2pLWEtuQmxpNWM0cHhaVHlMTGNBc2pVazFhQXB1d1g3bi1qWkRNOFdFNGlaMjhVM2d3ZFl4VHBfZmNHMENDU3I3RmVWcURpOUJ6SmU1OEZEZVBHelpTdkF0ZUQ4SEg4c1l5MW55Q3QwU3p1aG51WlQyZlgwcXJEUDBGTFJURGJTRmhVMTViZFJvbUtiNU9nazBiVnJiZG8zaUtYZVJBSkdyT0tob1IyMlMyRWZ4RGh3?oc=5",
+          "published": "Thu, 10 Dec 2026 09:03:59 GMT"
         }
       ]
     },
@@ -158,34 +189,34 @@
       "label": "Football (Global)",
       "items": [
         {
-          "title": "Football - FIFA Women's World Cup 2027 Draw: When and where is it taking place? All the key information - Olympics",
-          "publisher": "Olympics",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNTWZ5dENrSzZTRndFT3RhbHBMbnFhbkFrUGxoZmladUpoOHNheDJya1NuaVBmYzNDaGFGazZDX3hlQjRMN2VYWk9QUGlJUmYwbEN6WlN4TDhuT2ZFamJDbHp0MnZ3UmNRV0lUR1d3UWVHV2RXUm1nZEctc2FWYWx2VnpiNktGTExKcjNZWEczUERIYWIySF9zd2JLLUdQR3l6?oc=5",
-          "published": "Tue, 08 Dec 2026 14:50:00 GMT"
+          "title": "Brazil’s soccer-loving girls watch closely and dream big as Women’s World Cup draw approaches - ABC News - Breaking News, Latest News and Videos",
+          "publisher": "ABC News - Breaking News, Latest News and Videos",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNG9BamJpZm5qeFhhRWQyTTVRQUxtcllyOWpjUWNpV3BkQ25qbUVMblZQamhVQTVYMzdJNmpoNmRXVTVmRzI5YnZxeVVZa0t4U2V2bVFyZTJ2LW1qZHNNa2ZZQXFORDNxNGQ0aEV3ZVhDMmx6Z1dPUlhVVmRyaTAzWWNOQkpLaEhzdi1jLVJJZVRNMUF0MExjRnRUZS1USVlaYWJZaXBjVHnSAa4BQVVfeXFMT01DNlVRYnp1MGJuT0pfSnBRZ1Y0VkR4X04zZVJRWF9MRHhfSFNRZWF1OFFvNjlpRGlPbkVLTjRmSjV6RGhMQzhKb1JoYk5QOHJOXzZ5T193RklWRnFpS3YwMXVkb3FadmhSaF9ZVW5TTFhKTE9SZmxkbXhWa1pYVVNtcGpDZE5mTkZpYUJTdXNyNzJNb1pFT2c5NnZMLVNCc3BJaFdBaFlOVU04aWN3?oc=5",
+          "published": "Thu, 10 Dec 2026 07:37:35 GMT"
         },
         {
-          "title": "Football: Ito scores 1st Champions League goal as Bayern lose at home - Japan Wire by Kyodo News",
-          "publisher": "Japan Wire by Kyodo News",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBIUTNvWWJRNmVaU3ZxMnI2Z0gxVWhxOTluUzN6N0ZxZS1zWWJqWlVQaDN6M3RoWmwtRDFwcUdPSFJCMzdIQ2VIMF9iSEhuTTRvQVZsY0xVUkUwZw?oc=5",
-          "published": "Wed, 09 Dec 2026 02:40:00 GMT"
+          "title": "FIFPRO highlights glaring disparities in women’s soccer ahead of 2027 World Cup - The Japan Times",
+          "publisher": "The Japan Times",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPRlMycVhlalZzdzMtNzZFWkpVUmo4WEFvS1BlYWNSaU5vQTN4d1NJbHE3RVg3VWRudmo1djdwVC0tUVJPWGg4SmdLeXNUcVVYOTF3dk9nMUFwRk1ialpNMlZUTUtNT3labEdRTDVXUXByVlVRT005RTZNOHl6NUQxV25qdXo4dWM?oc=5",
+          "published": "Thu, 10 Dec 2026 04:18:00 GMT"
         },
         {
-          "title": "FIFA Women's World Cup 2027: The Road to Brazil Starts Here - Netflix",
-          "publisher": "Netflix",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8xQVVnWWJQQjNESUx5Nldjd0xSZFBsUDl6d2FldzVvR3Q1UWhwU0FQaGF4RFNIdk5qdTh3Mm01bFFmSkNpOWJUdHFJVVRyRnpLbzk1TnZRSjB3d1NIUnJIY0Y2UTFoa0dHWlFXSVpNY0ZlVVE?oc=5",
-          "published": "Sun, 06 Dec 2026 08:00:00 GMT"
+          "title": "Women’s soccer players’ concerns over prize money and facilities laid bare in new global report - The Athletic - The New York Times",
+          "publisher": "The New York Times",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQeE84SmFfS3h2WXluSnMtZm1xVVNfd3FJdmtPbXJDc3FEN3pRUm1kRnN0SHRtRC1pRGpaQ21FMnA3VERnd3JYTGg1anFZajc4QjVvcTBzVlRJc2pxZkFyd3pGd0VOMGFCZjNvUDA5R19hQWs4THVNYjE4VUJCMTNJeXpYcWZoN3FCaF9ncjdXVnhNN2UwWWRnRkR5SGs?oc=5",
+          "published": "Wed, 09 Dec 2026 14:14:38 GMT"
         },
         {
-          "title": "Road to 2031: Major Women’s Soccer Events Ahead of the 2031 FIFA Women’s World Cup in the United States, Mexico, Costa Rica and Jamaica - U.S. Soccer",
-          "publisher": "U.S. Soccer",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWmQ0dU9uNmVia1RTc1FWNkZNSjFBRGZnT0swUkMwYTEyNXBIMlROZVFfWXowZjllVlQ5blFhdmtKT3I0QXpxY1NpVXNBUVJhUVU2R2huaHZOOTJCazRkNDJEM1BLWERTQzFNalVadFpwRXI3akRyd2xVNXh5Z2xpT05rNEpfUHFva3c5MVNMaHlJbXh5b1ZMb3lhM1JYZGc?oc=5",
-          "published": "Fri, 27 Nov 2026 08:00:00 GMT"
+          "title": "Hapoel Beer Sheva-Juve!, Matchday Stats - Yahoo Sports",
+          "publisher": "Yahoo Sports",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMVd0b2pmOWxoU3dTeWFqdF9BcVNnNkQ3bDBYcFpONnI2NXZyd0lZYkttcUNMeFFzQWRRM3g2T3ZTNXMzaG9BTUVpOTRmMDlaZE44TXg1NUhDdExxYkNqd002eFI2djk0NFFaM0ROMG1FSzBmSGlLUzIzaWpiT1o1LW5VUVdhY1R0Z1pVWlVpblM?oc=5",
+          "published": "Thu, 10 Dec 2026 09:00:00 GMT"
         },
         {
-          "title": "From a 38-year ban to the World Cup spotlight, Brazil’s women seek football breakthrough - The Sun Malaysia",
-          "publisher": "The Sun Malaysia",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQlR4WDVnQmotTk54MG9hblQ1ZVJWQXB0N2pZbS1taXgxTk1DZWlHLWJQekhvRmN2ZG9sRVdaMXdNd29kcU54ZUlIbF9KUzljeERWTGtuRl9RTC1MczRmemZZMTlSMDZHOEEzMFhmRWR5dGlpbEhVdUVhUGd0YmpwUWJ5bk84ODd1MkJueUQtVUprUFp4SkZRejVkblJFa2NKeS1qbXNqMklZeUZpdFFWZFdB?oc=5",
-          "published": "Wed, 09 Dec 2026 04:08:03 GMT"
+          "title": "Fifa peace prize will not be awarded this year with future uncertain after Trump backlash - The Guardian",
+          "publisher": "The Guardian",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPUHEtYS1FQ3FxNjJxb0dCVUhQdVNGX0dvanVIQTVxdncwNWhieElDRHJhekFmOTVHOTlVWE9IX0Y3RkFzMHptMHhlUHBWM3I3MUJ3bi1FMUREWHpPOWhsd1N1RThoelRpRk50SzRndlZtaTRhUkxHRnQ4a0JpYUY3UXV3eVppQk12Y1VheWhsQ0FoYXZmUDM2cnBSbVlMdjdqVl9LUEVmQ2FWZ1VvNGZZRl9WOTAxVkdkLS1mV21xeWN0enI3TDZuSGJQbWc2QUJaTFVpSQ?oc=5",
+          "published": "Thu, 10 Dec 2026 08:02:00 GMT"
         }
       ]
     },
@@ -194,34 +225,34 @@
       "label": "Entertainment (Global)",
       "items": [
         {
-          "title": "Mountain lion seen steps away from child walking to Southern California school - ABC News - Breaking News, Latest News and Videos",
-          "publisher": "ABC News - Breaking News, Latest News and Videos",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTDN1M0lBMXFabGxERUxmWjAzdGpOajI4ZDJXVmxGYWp2SjV4RVNMTTNVaFVLanZ1b3dmZ3pMdmd1MmY3NlI5Q19Wc05Udm52Qkk2bjIyMng0QXlJNlJWd0l1TzU2N2hyZG9wZjQ4Y1RPXzJnaVRud2NpcHdPVGtzODcxX0p5WmZPN2NMajEzc2FvZ3ctMWhsX1RIdUprVmZLM3A2YdIBqgFBVV95cUxNZFFDVDRwaTRadlFtbzBmVEhIZ3lCc3NLZUJZbFNVQ1RFMkpFR3lkWWJXVmkzWndMY3BVZGZtdFhRUUxuVDc0SEdrbk9XN1NlWnVZdV8xaVB2c2N3LUNwdWRINDRJR0dUejRjZGhWeU1sSHBQTEtOX3FRa1hlS2VfUWY2b1ZNenVPX3VqU3VJeDJsWnN1NHlNSWEySHdNWklCRE5kWTFQOGJuZw?oc=5",
-          "published": "Tue, 08 Dec 2026 16:33:59 GMT"
+          "title": "Dune: Part Three review: The last film in the sci-fi trilogy is a 'shockingly bleak' but 'superficial' blockbuster ★★★☆☆ - BBC",
+          "publisher": "BBC",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8zbUJEWWE1RXllcEYyVjBueDJyUW54em8tZEQ1cWFPcGtqVDdIN3BIaHlYRlB3c3BWRWpyY0xFdFVaSU9rQ2xzNHBZcU1jVTJHa0dHNGw0S1o2eTVZanJrUVhRaEUtRHJVVVlHcGxkTm9KMFdEc1E?oc=5",
+          "published": "Wed, 09 Dec 2026 22:00:00 GMT"
         },
         {
-          "title": "Comic book icon Frank Miller, creator of ‘Sin City’ and ‘300,’ dies at 69 - AP News",
-          "publisher": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNYnduN0tpNVEyTC1Yck9KX2dteHJWbFJiWEU2SXNCeHBoOUVaSU1FV2pmbmw2X2RoODZ3NnA3OWZvNmp6TEVxeHpfYlVwMHRucC1fUkx2NHV4Sjl1eTZWazQzZ0g4SkEwTk9rN3YtaFk2UllXYk02YlF3OG9FT191ZGtxcmdiRzZtcmtaeHFhQTZiREZheVNETmItYWJaUQ?oc=5",
-          "published": "Wed, 09 Dec 2026 05:54:00 GMT"
+          "title": "The Nicky Hilton lobster salad controversy perfectly sums up 2026 - The Washington Post",
+          "publisher": "The Washington Post",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQYmFjdnBnQ0tQTVFjd3RPR3J0TXBUdDY3R0h1WWdyaFdSQkd4cmIyVWZhS3c4Y0tSQVVJS2JxTXBtdWVCZ0duQU9EVWdybzhmM0lDU2hwVzlkTUpLT1BoTFo5NHRBTHBLQVJRalZKS2RuTjFiRXJaMm8zS1JiYWd0NW00bEQzdGFZVE8xcUN3RnNaWjJRd2pYT2FJWC1NQnN6VThUQ2lmckN5LU5HbUdR?oc=5",
+          "published": "Thu, 10 Dec 2026 03:51:52 GMT"
         },
         {
-          "title": "Pro wrestling legends' daughter releases statement on tragic death of 3-year-old son - Fox News",
-          "publisher": "Fox News",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNU2M2RktHMnB5MnBtUmwweF9CekxDOWFzWXdub1NNU0lWZkltaHl4VklsV2poeEduU1M4VWNMRmJlZzJZVENSbUxlZmNSLU9Lb18ySEp1cFFtekxvRjlCM2ZtWnplZUN0WVZlaEUyZjFxSVVFR3AwZjlOSVdlckxBMWJYREFuQm0wbTRWbDE0X2M5aDJUMXJwdy1sVTV6WkJmdlQ3SVU3MWpqckotVllQVVpFQzFTOVU?oc=5",
-          "published": "Wed, 09 Dec 2026 02:12:08 GMT"
+          "title": "Horoscope for Thursday, December 10, 2026 - Chicago Sun-Times",
+          "publisher": "Chicago Sun-Times",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxONGJ5SzRJVTY4R0F3a0lTQTRQQWZqVVBiQm1UbGRZbW5HeFowQkFpZzVwRTl0SzdzckhnZElFME9aNTUxc0Jqa2RYRzJsSEpvNjZaQXpfVHF0ZnZDX04yazRfcFFiOHJ3SnZjMTFmYjdzRDltOE1xNW1DeF9BWXNrOFE3cVhCNktXZlAtdnlGRHFqakNaQ2FDVQ?oc=5",
+          "published": "Thu, 10 Dec 2026 06:01:00 GMT"
         },
         {
-          "title": "‘Scream 8’: Isabel May to Return as Sidney Prescott’s Daughter, Vanessa and Joseph Winter to Direct (EXCLUSIVE) - Variety",
-          "publisher": "Variety",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRzc0VGhJUXpSNTF5RnNpQnM3UEVaTXV6ZWFwQkRSa2p1REtNaUZuNkI5Q2NVMGFPem0xWTVzNUtNTzhMOWh4VzZUU0RtRWlLdV9MMktYUlo3bkJCM0x6c3gxX1FMSkM4ZDgtRmIyTzJPdzhsSWtBYlYyR01uaV9JT0NMT1ktem5XTUtWbDFjaFQ2aklUbU9BNmNBMTg1US10MFJZem42Mks2cHdIaUhKaDBzWC1PMDI2?oc=5",
-          "published": "Wed, 09 Dec 2026 00:00:00 GMT"
+          "title": "Taylor Sheridan Drops Out of Congressional Hearing on Federal Film and TV Tax Credit - The Hollywood Reporter",
+          "publisher": "The Hollywood Reporter",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxON1JNT2l4NGhuUlVNZ0NwSDI1S1lFOGMwV2pnU2dCaWRSTGdERzRhMGNjT0R0V1dMNnFaU1R0c0dtVEZhMGJUY3RaQUw1UUczLVNSejB0eThBLWVpY3lXdjRVTTVMR1J1dnQwc2JSQU0xTTFVeEJFS0NTa2dDMkQwdnV4UXdQQ1pieFF4ZUo0S3R1bVlTZ0ZYTkFodUNVaVdvX05Vc3dpSlZFWXdaRVNMekxJNnltSUxQZElpeQ?oc=5",
+          "published": "Wed, 09 Dec 2026 22:02:16 GMT"
         },
         {
-          "title": "Academy Women’s Luncheon Photos: Taylor Swift Mingles With Jessica Alba, Eva Longoria & More - Deadline",
-          "publisher": "Deadline",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1NMEJ0VTRBU0p5blYySzhTVUFncTlLb05hMkdralk2eHZkWXZ3bjhBVmt1UkdZbzQxY1B1cnF2NEsyQ3BQcy02QVNiYlM2ZzctWmJZVnJoVm1Cdmx2MDdSd3h0YkxtczlOMEE?oc=5",
-          "published": "Wed, 09 Dec 2026 01:50:00 GMT"
+          "title": "Princess Love Tells Ray J She Wants a Divorce on Live Stream - TMZ",
+          "publisher": "TMZ",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPUVYxX0ptMWgtNG1ZUllWWTY0Q3ItYjI2R3RmVExyU1BEUFN6d3FTOTlZa0xjdG14djdERWpuVEJiMHFZUmtwNVRULUd0U1FFSHVlNWNCd01Ldzh5Q1BORjJrTFVweWdEZ3pIbVV0NFdLalhXLU9LNF9YYnhmMEg3ZkV3?oc=5",
+          "published": "Thu, 10 Dec 2026 02:18:57 GMT"
         }
       ]
     }
