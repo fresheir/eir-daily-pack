@@ -1,78 +1,47 @@
 {
   "market": "JP",
-  "generatedAt": "2026-12-10T10:10:41.256890Z",
-  "validForDate": "2026-12-10",
+  "generatedAt": "2026-12-11T11:24:10.828346Z",
+  "validForDate": "2026-12-11",
   "source": "Google News RSS",
   "topics": [
     {
       "id": "local_national",
       "label": "Local & National News",
-      "items": [
-        {
-          "title": "Flights cancelled across Japan after outage hits travel software firm Amadeus - BBC",
-          "publisher": "BBC",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5PUUc0TXFkdmRUR1lOWmNXZzRUOUpLWkZnQlB5Tmpldk5Edk1PYUFRVTdfcU42dWxoN2J3SjN2MExvTDhyVllqS2pBc1N4bDBjNGc5QVkxWjR3a3M?oc=5",
-          "published": "Wed, 09 Dec 2026 14:14:29 GMT"
-        },
-        {
-          "title": "Are critics of the Japanese prime minister’s makeup costs asking the wrong question? - CNN",
-          "publisher": "CNN",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQQ1JnV2hITDNMX29xdTlWS1lWVDNzeEU5dkVqQmp5cktpd3RKX0VPYmkwVDFOblJuLTZOYWdYVFRzVFI2X0EwYkpTbm1yV2VBUERvU3BOZWx4eElHRDZ3bEVZWFdtbXFWcU8zdWZzVDhRZlhVVHFIUE12MjAxTXBObk9RUV8zQ1RwMHc?oc=5",
-          "published": "Wed, 09 Dec 2026 09:06:31 GMT"
-        },
-        {
-          "title": "The Women Who Built Japan’s Economy Now Struggle to Get By - The New York Times",
-          "publisher": "The New York Times",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOVWhKOTh3dlM3VWpxS1lWb2prTV9lWFNBNTBOaE5Qc0RZLWJoQjlHSDJTckpKWHduZTZ5UkNsQ0RiSEZLRV9ub0taV1ZMclpGNU9jeWhWY2VfZnR3Mnk3TlNZNW0wQkNVYmViYnBvaVkxTkw4Vnk3NnFaM3ZDYUg3aG1B?oc=5",
-          "published": "Tue, 08 Dec 2026 05:00:16 GMT"
-        },
-        {
-          "title": "Japan's military buildup reaches an island paradise where war ghosts linger - Reuters",
-          "publisher": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUXd5ZnNWWUM2OVVra1hCMGtZOE5CT2lZczZWa1pvSlJhU2ZfSENBZ1pvMEVOTmpwWjRsbUhMUzVQaWRQZ0hxMHNqRmJ0dkJtZXBlZVc4bWxaMVVta3Foc3FvRzd1YWZTc1BOSGRHUDVFdFVaaE1STUdGSkZxeGR4N19jVkQwcVA4bVlSeVZfeWJOOGpxUU56S3NsakxzNU5wTnhtM3lDX0gwSC1UN1lIXzMzaERXSkk?oc=5",
-          "published": "Thu, 10 Dec 2026 05:29:24 GMT"
-        },
-        {
-          "title": "Russian Court Extends Japanese Journalist’s Detention by 3 Months - The New York Times",
-          "publisher": "The New York Times",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONl9VZmV0QV9TdE9LcHJDMTE4aXdtV1g3NVJNTnN5dWdwSmUtbkQxYkJYazFwcDNhWHN3c2o5Z0tTdndxeGZuYzZESWlLZzR0YnNRMm5yd0dRaVotbl9TTVRGVjZBekJFdjB3RkNKRHozWnhsaGRiS0pkYnl2YXdKRXloaTVzeUZT?oc=5",
-          "published": "Thu, 10 Dec 2026 05:45:50 GMT"
-        }
-      ]
+      "items": []
     },
     {
       "id": "world",
       "label": "World News",
       "items": [
         {
-          "title": "China flexes military muscle at Zhuhai air show as US rivalry intensifies - Reuters",
+          "title": "Eisenkot unseats Netanyahu to become Israeli prime minister - Axios",
+          "publisher": "Axios",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5Cem0wdlFIbmFLWEtCNlNHemEzeGtNejRJaU5qanlvM0JCcVRNZm41RzFlcHN6YmtkcEhFeFVBOVR1eU9rVmtIV1kzWTNxWUxsWjhaUUZPZHhDRXlITy1sQXBpUGlSam1scmZqMEJiZU16N2hIaWYxZkc4MW8?oc=5",
+          "published": "Fri, 11 Dec 2026 07:48:10 GMT"
+        },
+        {
+          "title": "UK probes passport data breach after flaws expose Harry and Meghan records - Reuters",
           "publisher": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOblp4ZDB0R0F2QTdtVklJVHg1U200cXNWUS1fbFVhbHQxQUhiMHR6cWRhTUdOQjdEMU54WXFrVUt6a011eER0SUFRZ3dNVjNLczZnakpyb1RYc1Y5WUpWSW03UHk4TVBqZTlad3o4TEc0X1NIWEQ5UzB0MnZSdWxkLW1KcndrOEtraTdvOUo3bElTMXYzalJjNkRfSUhtNkExMFJQRFZvZEtOR1ZQMXZfSDRpb0w5MG1ic1BWVWx2RFRXcHN6cEdGbmJ3?oc=5",
-          "published": "Thu, 10 Dec 2026 06:50:37 GMT"
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPekRURHRIaVBHMjJ6blBKNGQ1Vms4X3gxWVQxZnR0aHNyZmVJbndvSVlnRzd5SzZLOWI2MzlyRWlnZWUxRTV3U1FXWURZa3J0dEdsdkVyWnQ2RnBOaW5YNHhJbWdjLVVVRTBQNE5qZnBSOUUtcjFhSmYtSDljS3dRZXJDNnFLNFY0VWVBVzZ3Y2EwejZCMXdkQ3pHWktNZC1jWUxpTjE3UERJNlA3dEJ3ZjNtdjJlc0RsUXNvbzVYc0hvU3Byb3RBaGt0ZFZtUQ?oc=5",
+          "published": "Fri, 11 Dec 2026 10:14:15 GMT"
         },
         {
-          "title": "Supreme Court wrestles with Trump’s 3rd-country deportations - Politico",
-          "publisher": "Politico",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSmt2ajNwbmZQbTRFak1zNmpUSXJxZ29UOGVibWt5VE1mRE9YNGF6a1FMcm5SWGpfeTBhMEU0WFctWGtCY2RzUE9WRVNnNV9EbFdUR1ZxYUFZODhkSHRnTkxvTjdZTldmd0NONFRhUzNSQ3dERVBwVUFnTmhPcFFTd3NRWktlTnJDUVBHMW9VNEdPV1ZNd1E?oc=5",
-          "published": "Wed, 09 Dec 2026 18:56:00 GMT"
+          "title": "Australia Under Siege as Cyberattacks Spread to Banking, Retail and Government - The New York Times",
+          "publisher": "The New York Times",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQOVk1TUtPaEFEcmY0NklsS1BHOTQ2Qkl3ZHVQM3VBMXM2T3NzcDFFR2FoRHhkbVhQV0R4RktMNmM2X0RhMmpua0VEMnRDVjk4T1dqQXRfZnF0N3RzNHNkeFNkTFJITV84eGhSb01SeVd1MnBKR0tscmRKMDJYaUtBbkF3?oc=5",
+          "published": "Fri, 11 Dec 2026 06:29:28 GMT"
         },
         {
-          "title": "Saudi Arabia’s Powerful Prince Stays in Shadows as Houthi Attacks Escalate - WSJ",
-          "publisher": "WSJ",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNRWZyLUxuTXNlSUFjdXlxaXdPaDZ5Z0M5bm1IeGpGRkdXa2pBOUNaRmtOOTZXRE84N3BsaGlJNHhQYnloSnZ5NEFJWk5keVBxbG9SMVgyUXc1blVteGN3RlkwT2JRbEhJM2Zlc2c3RnZWSVZWRF9adWhtbm92RVE4TGFBcTVNZ1lpYklNakhfYjJmdlRteUMwa2FmNW55RENBSFJoSTFTSXhFNjhzLU1xMGhNVW0wREE2UEh4cQ?oc=5",
-          "published": "Thu, 10 Dec 2026 03:00:00 GMT"
+          "title": "Punch the monkey, who gained global fame for cuddling orangutan stuffie, dies at 1 - NBC News",
+          "publisher": "NBC News",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQOVJEemZWdkhNYmFUV2dKWVVFM2RQZ1Y1UmtJdjhpOV9JRVZMb3hPWHB6V2sxVHdDUFJUZnFseWt5ZExYTl8yNGh2Y0I5Mm9VSnJfOUcyc3hWenlKY3hydmRDY04xdjZZaDk4azFMS1NMbllRSi1OTkZtTE9OcS1uYTJkMVA2LXpnam9vRjRPNlQzRUlCM3o2T1VjVXlZQnQ2b3ltUWR1Yk9iUzV1UWNYN2Zn?oc=5",
+          "published": "Fri, 11 Dec 2026 09:48:51 GMT"
         },
         {
-          "title": "Israel: Eisenkot strikes deal with ultra-Orthodox party - DW.com",
-          "publisher": "DW.com",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNaVBTUzlHdjVuY3VuSGNkR1FqMTd1VHd3clhyaDFhNmx3LWhEeEhJSXN5anJxM1lwYk9nM21LcVFhN3pmVzFfcEd4WnlrLXV2VzVQcUR6THBPc0tnVjdoTklzNDVQSmkyZmN4WnQ3dFFXUUhCemQtVmFiODVqWnpwcEphRlozNWxDT1pJNllWTVHSAZABQVVfeXFMUDZkNWxsUlM0TG05LVQxRXBwZWVndmpuTjFqalQ5ZTlCYVM5MlhudlU2Rl9xX2syQzdkd2w0R1ludm5aVjhPZXdaRHlWcWR4czZxMm5hLWlzclNhUUk4WWRhXzQwUHNaX3B1ME81ZkdNLXRQRE9FVnJaeFJmcFpjTXJjWGhRRUgtWkNIN1R1dkZw?oc=5",
-          "published": "Thu, 10 Dec 2026 02:27:09 GMT"
-        },
-        {
-          "title": "Humanoid robot soldier wows China air show, but combat use may be years away - Reuters",
-          "publisher": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRnNleXp6SnNDUXhqQmVMaHVkMG00TjJwb2JtXzJ6YzRNTDJoakFNMlFnVDVCNmg2TElrU2doSDdEYjE3LTNXdW0tdU1CWUxvUWxGcGR3X19tcjRfN3B1RVQxX3FaNURPaXpxZHRMMEs5S3VZY1RKRzBYMWhzVzNpWGczenNYYTZEbHg2WDFLWHB6bmZvZ2VyeGYwQkRpWUVLZExtUGgzeHh4c0lxZ2x2amVpRnQ2SW5hLWdJ?oc=5",
-          "published": "Thu, 10 Dec 2026 01:57:19 GMT"
+          "title": "The EU’s year of chaos arrives a month early - POLITICO.eu",
+          "publisher": "POLITICO.eu",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbzJqQXdHbmhvWnkyQnJURTVJSUVMcDZleFZYU0JyMTYyN19ZZHY0Rm1VMkJHa2lTYXowTlc1T2dkNWYtaE5qRGM4MVhqTXhXdlp1RFdZc0YtME5WNjRfZy1TYl91WUc3VFN0YkpHakJWc1p2Rk5adDJjbUZ1cEtXb2xfT0Y0dlNhdUJvN0ZPc04zclAtWXBaU0ZIMzBjZDdqQ1JHSlBkVTdSeHJLNXNXdlY1TEJiVVFrTXRJ?oc=5",
+          "published": "Fri, 11 Dec 2026 02:37:00 GMT"
         }
       ]
     },
@@ -81,34 +50,34 @@
       "label": "Business & Economy",
       "items": [
         {
-          "title": "Huang to lead Nvidia for nominal $1 salary, loses $189 million in unvested equity - Reuters",
-          "publisher": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNRU1tVEpPUXRJdUV1NU1kc1d5WWN6dlozYUdXcnNxblJ5X2ozLTJ3R0xmbXJoWHdnWWJVNGVVR1gyNUtqQ01wWmhTd043Q2kwU3VFb3loa3dSYVUyVVphaW40WnpWRDQ3QmVjc3JOWGlxakNBTXY4TGZiSnNYUHZZanJITGItTWJyZWc?oc=5",
-          "published": "Thu, 10 Dec 2026 09:24:54 GMT"
+          "title": "Stock futures little changed after AI funding fears ripple through global markets: Live updates - CNBC",
+          "publisher": "CNBC",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9rcVV3aUZkT2lTMkxpU3p6Qzh3VFlKOURYeWpXOUR2aHFfNFdtWGZ3cWE4MlBVd2JOYkJrdGpMajJfNDhXbGZhSDJ6QUdSVU8tenBDWElSZFQzV1NocnZ0eXFtb0NUd2VwZDhJamd3cjdrcEpaYTBJ0gF8QVVfeXFMTnJYOWhaRlkwR0xuY0MxTWNKTGI5VnFQM1NiTjlJSWhtTHNwaVdMa2NQR0pNdDhOZFhxZC02b2wzOUFCOHlJR1VSNFppcllMZ1hsRHVld1AtNDdMMlQwelZlaGFhQ3NpVmxnRm1rZnlzM1lPTXVFVU53cEV2UQ?oc=5",
+          "published": "Fri, 11 Dec 2026 10:31:01 GMT"
         },
         {
-          "title": "US House passes Chinese car ban after lengthy negotiations - South China Morning Post",
-          "publisher": "South China Morning Post",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQbmFVMVdsaGM0Y2ZGYnVWd1VlVDZjNXFQaDJvRUFILWQ0eWJxcEgxNDlPOEE1dDFzcUFGQWRzNFNHeXFEVjI2b3lURTZTNzdTbWRyQmw5YUVwOXdvcmFvQ2NvdUJ4Z2pzLVkybmotRFRJcTNIcWFqczhoalhVY1Y3dC14ZDIxQzlldjZLZTVuQlVJN1dsNG0xR0szd1NsaGdvcmRXZEpISXJ1aU9tUTJwaFB0SWVCcFHSAbcBQVVfeXFMT0J5RTBXb3NIbE1yVGR0WGNVSlM5aHk2bENZaXl2dDZuam1obVUtSXk3dXlaZ3d5Q3VxMzM3SGZ2bUdHaTlxR0pXNkRFcWxsNzlIWnJERFhFcjZFenc3UlNZQy13RENEZnlQY1o2eEh3alROMXBVLUdNSDBXenYxRzBiZWlhOW9TcTJkR3h6eDNEYVlhS2R4RHdOU1ZxUmNDTk9BWmI4UmVXY1ptU1k3UVBkbV9FYlJB?oc=5",
-          "published": "Wed, 09 Dec 2026 23:15:17 GMT"
+          "title": "Jensen Huang unveils sweeping plan to combat Nvidia chip diversion - Axios",
+          "publisher": "Axios",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPaHEtUm95bzl1dDVzaTd1eEVsYjctdF9hcGo5bTdrLWlnWWt1VEwwOFNrWS1WR2lzdlUtM0Q3Q2JkLTk3MWdSWkFqUGFGXzIwekFMY2t2NFdPSTFyUzlDMHlFTS1aVlJzNHhaMXdLcFQ0SnR2T1FtUEdKNmpWNUcxWHVB?oc=5",
+          "published": "Fri, 11 Dec 2026 05:41:45 GMT"
         },
         {
-          "title": "Mamdani and City Council Reach Deal on Bill to Regulate Amazon - The New York Times",
-          "publisher": "The New York Times",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPOXdtZGw0dXVCU1JKelFMcHhOWWZOZkNkNTV4LTQ3WUpLaGpueW0xblBuQjdyZ2EzTHFST3oxeTN6MVRuaUtMaUdQVmcxVlluZnpQLVJ4SjFvanFZeThCc3ItdjRRcWxoWTVubG5ZR1hqUk1EZ3drZDlxSTlSMXY3UWtROGwxem1yWjh2c3VB?oc=5",
-          "published": "Thu, 10 Dec 2026 04:42:04 GMT"
+          "title": "Federal THC ban is a buzzkill for customers and businesses - NPR",
+          "publisher": "NPR",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOME13Z2Z6NzQwMkpqWC1UbXZMZWpxbUVqWFJUT2RPeVlhUXR0R3A5em93TE9aVGV1X0hWQ3M0SUdISUJzbm0tT3JZWkpsSzNHdVpfbGswRERiUjJjUmh5bzI3SVA2TjN4UDBRSHA4TWZ5ZTBKSHVNMzVnMkc1SFdScg?oc=5",
+          "published": "Fri, 11 Dec 2026 10:00:00 GMT"
         },
         {
-          "title": "Federal Reserve ignores Trump’s demands, votes unanimously to raise interest rates - NBC News",
-          "publisher": "NBC News",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQWUlya1BlYUFobjd1RUlZcWx4ZzFfR3ppV2lFeDg3SFdJdUstMFlDd2tvN1VmRnkxeW1Qc21pWFFORnU5UXBKM2w3NXc3bXFRQTNxWjVxTlh6dF9xeER4UE8tZm1tSUNrak9xYmZ2bHVKYTZJWEFJMXdhZTlLbEtERjdGVXk5Z1lqemsyQzlfZDRmTkJQ?oc=5",
-          "published": "Wed, 09 Dec 2026 21:36:13 GMT"
+          "title": "Could Investing $10,000 in Nvidia Stock in December Make You $100,000 Over the Next Decade? - The Motley Fool",
+          "publisher": "The Motley Fool",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPTDhhTGhOcS1oWG9DMHVsWmwwNm5jSHR3eWo5eThNUnBBRExnNE1kd2pEUDJ2ZmRwako2R21Kd0JqR21BNVNiNEQ5MmlDOXJiUHVXclBKclJYYTE3c0ZOQ3NjM1NSdXFwejlkbU5ucEt2bktJXzhfUVlENEUtVWhWd3lrNDZtOHlmZEtZSHp2Z0J5dXhvaktVQm91VjNoaUlUMkpGeUl6LTFBMks1ZjV5VFYwN2hUeEg4cWtmVFE1WWZDNGZuTmxYc0JFcw?oc=5",
+          "published": "Fri, 11 Dec 2026 06:07:02 GMT"
         },
         {
-          "title": "Exclusive | USDA Starts New Probe Into Two Brazilian Meatpackers - WSJ",
-          "publisher": "WSJ",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOWEIxYnNuS2FZSWpOeUFOOEluSzM1MWIzT2p3bWdvTUlFRnItZzJESnhwYjN5S1pCX21NM3JEdGRsX0RHbmpibXc2MFI5Z1BqemJ6NGttbVN1MW5kVl91bDBRcTE5VkIzQnA2NngzNjI4NmxreURUSmRkTnl1aDJXNzBxam83eEZmemgxUGdSVVUtSHB1?oc=5",
-          "published": "Thu, 10 Dec 2026 01:56:00 GMT"
+          "title": "‘Living on borrowed time’: Microsoft president Brad Smith says an AI accident could hit critical infrastructure within 60 days - Fortune",
+          "publisher": "Fortune",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPOWNHaFBMQ2FHbVlYcE1uZkFYeHd5bk0xTk1GbEZibk1KNEpfR2FWZUlfUEIwSDJVZXF4bWJUTWdZbjNFZnBnc1U1c0ZiQUQ3SVdkdjJzalU4TnY0NVB6ZmdGQXVuV3VnTmFIaEFkRTN6QlJvMjBxU05lcm1JTWlodEJwV0dFZlg4S3Joanl3RQ?oc=5",
+          "published": "Thu, 10 Dec 2026 20:29:00 GMT"
         }
       ]
     },
@@ -117,34 +86,34 @@
       "label": "Sport",
       "items": [
         {
-          "title": "MLB players united against salary cap, but lockout threatens to test union solidarity - CBS Sports",
-          "publisher": "CBS Sports",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVGwyY0NoUHVMdDM5NElnbFpKc3h5WU9aVVo3V0RDSWU0SkdOdHdhOUFKMW5jSGQwQnk3WmZNMXpSam1rQ0RyQkRicjMtTXRMTlY3ekExckhBek0tMk11bkhYYjhtd3NCTk9YRS1wM0MyWVpvLTZiVFdtbkNOb2hHenF0N0xQc3ltRGloelVQdXZ5ZFJa?oc=5",
-          "published": "Wed, 09 Dec 2026 15:30:19 GMT"
+          "title": "Mike Vrabel not happy with Patriots’ run game in loss to Vikings - NBC Sports",
+          "publisher": "NBC Sports",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNcmM3NGV3UjVSV1RYU1o4NnhxMUNHZWdNWFpzb3RuTU1nVXo4Z19ZakZBRnlLa0ZESVVNU0JkVG9lVkh3VnNuZFRnQ3BibDRzRXBZUk91X0tUTFQ3a2pwcVFWU0lqeHBrR05JcEhoWFRWOG1sSXVRUUZnc0t0OVBNaE15d3ZmUVBORjNsdXlueVVWMDk0emdEVVNqLXZ1VVZuQjlQeFNHSURkWXRET21ncnFYNEh0NHBWb0NmRXhWUHZwRHM?oc=5",
+          "published": "Fri, 11 Dec 2026 09:22:23 GMT"
         },
         {
-          "title": "Bedard's Breakdown: After flawless first half vs. Bills, DeVito's second half a concern vs. Vikings - Boston Sports Journal",
-          "publisher": "Boston Sports Journal",
-          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPbEMtdmt6QUhMVzlzaEpkWVRwdktxN2sxaTR1aE1RSGF0SDRKWlN1Nm5tY0JwX1VseEZ0aURZLTJMNjNjbzZrMW5ERWktMmtOWFNEMGZOLXJ6ejE0YUFhN0NBbmQ2cFk3QXNpbDZDRGdrMElFcl9DRG9UbmUxZXdURGpWU2xOLWhKWmlleW1talIzSENicGZYUVl2QW1zYS1hd1dOMmxUaFZabXVaTWN4b0xyOFFIYWN0eW44MVI3aHlSMVptd0lYdXZtNWhMUzJvZmU1QmZNSQ?oc=5",
-          "published": "Wed, 09 Dec 2026 22:36:54 GMT"
+          "title": "Michigan hiring Jake Dickert, who plans to coach Wake Forest in CFP before leaving: Sources - The Athletic - The New York Times",
+          "publisher": "The New York Times",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYWNSZEQ5WUhrNzZwTjV2UU9HMTJVOTNRelZkb2tITVAydzZLMVQ4Z2UyeDlnWkdNb3VzQi1OYnJGYXF3ZE1CSHFzX3dTMEowUGJvN1NEaFl3LXdQUHFpSjFjOXhQbVppRndrc0dCVFZWQ0tSdDFHNkFJSTNnY3ZneTV5UEVsWi1tYkRkc1NrV0ZzTXhYZGY4WFB6Y2VsT0ZGYnhhalI2VFFxdw?oc=5",
+          "published": "Fri, 11 Dec 2026 03:21:56 GMT"
         },
         {
-          "title": "Player Ratings: Arsenal 2–4 Real Madrid - Managing Madrid",
-          "publisher": "Managing Madrid",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNTGFPclBwdzBodHU2bTZCZGdqLXRPQnk5Mm02ejB0Ry1EcjRKVXpkT18wYjdTUW8yRVhGTDRxNHNiTklUbXlmYWxOeWp5ZWFrTTljUHl4RC1UNU9rYk1mUmotT0ZYS0p3UDg5MmVLcTJhc0JLRVVNUFVxbjVTSTNkcTNTUmc0dktkTUVzQ3JrNWJhbkZoTEVzY0RZdnNxeTV0QVRKS3J4VF8xM1VC?oc=5",
-          "published": "Thu, 10 Dec 2026 02:48:00 GMT"
+          "title": "College football betting: One bet to make for every bowl game - ESPN",
+          "publisher": "ESPN",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQekg0V2tpX0VSYkhrcU81RHA0d0wyRFU2a1dlN2pWNU5DX3p0MHBNZmY5NlpCY1RBdm1fNDZFNng0RnpFbXlpQ0pBMEVteXl0SzdjTWFlY25WYUFFb0Q2ZXl5bEFaX3hCMGptZ3cweXFQU0Y1UG1JRHBvZ1V2d1RwOXhBdVoyVnMydTBtZHJFLU5NTUNzUGhlbVBEZ0RPUlE?oc=5",
+          "published": "Thu, 10 Dec 2026 21:44:00 GMT"
         },
         {
-          "title": "ESPN reveals commentators for 2026-27 college football bowl games - FBSchedules.com",
-          "publisher": "FBSchedules.com",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVFVXRHltRFNvZERaUkZiY2RoMWo2bzBjRjVTVFdfWC1WWDM2X21tM0RLdVB0ejZVbHZjb05DcXZna1hVZk5IVDRCTHV6NmlQMDRWbUhkakJrbHJvby1kMzhON2Nna0JETnI5c1ZpS053SnNidERBX1NFYVlSUXp1QVJjQjA3UGtOdG53TURpSzFWc3RI0gGaAUFVX3lxTE8yU0RHNi1Jbkx6THYxY1dvdmswUlo1ZTQ2dVpoUmFvRU9LcUoyeTZqYkFQWWdTRmVXT3gxU3hsdnZ6TnNtaGc5cWo0RmVlUW4yTFd0WVRZRGpBNFpyUjRkd2VjaUVlV3NlamRVVXFkcTVuLVFYVDBIRXRDdkpWRXpZTVprVFRiaGFOTU94cldXdWJ5ZE1pb0Q2bGc?oc=5",
-          "published": "Wed, 09 Dec 2026 17:26:38 GMT"
+          "title": "House blocks Trump-backed legislation aiming to overhaul college sports - PBS",
+          "publisher": "PBS",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTVVwUmw3TThKaFh5SUU3bVdtZkdhb3QwR1ZVMTN6MnhZb1RWZ1lDSmhBTDFKQTNVcTd2OW5hRWJVcHVFZ1NaN0pqd1pPODZfTnBfenpaX25Wallzb3BrNExnXzJZc0tYNThzZGlpX1FtTlJablo4aXpoM1NMeC1KTVFhVlVGWmJpTXU5MWZLb2ppNEdjRmtLRlBRYU0tdnZGbnBWNHFaOXNPMmhXRnc?oc=5",
+          "published": "Thu, 10 Dec 2026 21:48:59 GMT"
         },
         {
-          "title": "Will 'Protect College Sports Act' bill pass House on Thursday? Odds remain dicey despite clearing first hurdle - Yahoo Sports",
-          "publisher": "Yahoo Sports",
-          "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPamFFS3dvVWdvTjA4dVNBaENWMEk5OWdXbFg1cDlYdkFpT2NtTVc4YXhoRFJFNDE2NTIzN25UM2ZwdExySzVCeFFoRDl0WV9ycUhkc2xrM21IdGNXb0tyU2VLWC16dzZJVXc1dDRJSHRrR2Z2eTY1aFdfc0h0TUdHMW5fcFB2Z0dONFdReW5xQllKdTVVRTVoVnBxeTAzejZQS0xHUlNVaTBVOWxaXzF3YzVJLVpGV1d4Tk1zNWlnQ2ZNcjJRQTEtcFJHVEJLNDE0ZURSdnBaUjl2NG5uemVJRlhOMk9TZ19xdjVpb3hIM0dDU0FJQXVmeTRDUjlHVVFqSFE?oc=5",
-          "published": "Wed, 09 Dec 2026 22:52:47 GMT"
+          "title": "Zaire Wade, son of NBA legend Dwyane Wade, indicted on attempted murder, animal cruelty charges in LA - CBS News",
+          "publisher": "CBS News",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQNmxNVDhWLW0zR2VJWDJfdGRtdmFJaFRkTE5BRDRiejZJSGJMWWxtM0lZN2NIb2hKcjljNEZmY0stVTBJNVdiX01WVTljSHlNeFVIRzlfR3ZNLUdheG00dzdYa2hxVUh4aWdVZ3BtaWpZOTZWR3NTRjl4Z0V1aUxyek51ako3czBLa0xaOThSZ1FPcU5ERW5VYUttc3Jhdkpy?oc=5",
+          "published": "Fri, 11 Dec 2026 02:25:00 GMT"
         }
       ]
     },
@@ -153,34 +122,34 @@
       "label": "Science & Technology",
       "items": [
         {
-          "title": "Baseus’ solar-powered dash cam watches your parked car for two weeks, inside and out - The Verge",
-          "publisher": "The Verge",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRHpiZ3kwMHc4eW9ReGFHcEprcnRKeUVBTnJLMjZaRzFZSDNHMUl2NTFzRmlDa2tTWXlSUUhyU2ViZ3M2RkRWTUVHX2RGYUloRVN1UnlhcmFucGNuaUFhdVoxNUFaN0dDUlVOc0JpdFFpY3hIZlFvUzZUeDRtWV85aHZNQnM3Q3VvVTdZQU9hSXd0c3B3Q0NubUl2TGxrcXNSN1cw?oc=5",
-          "published": "Thu, 10 Dec 2026 05:00:00 GMT"
+          "title": "From Springfield to Okinawa: New XBOX Announcements from The Game Awards 2026 - XBOX Wire",
+          "publisher": "XBOX Wire",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSW44MkV5bnFvOG5GcnB5ZnZ2REtjZU5wMFF1N0VfRkNyOUhjRk5tQ0N4VmNtOTlZUUItUWpoNVFZai1uOGliQkluLTFNVjNoTmNRWDlFUi1XX2g5ZXdXR2pNVldjeE5sWG1xR3J1S3JJWlJPa1BjcklhWVU1SW1CYUpXY0VYTVF3Vm41OTJlWmdQQdIBlwFBVV95cUxORVhCTEoxT2p0SVZEUDVCTDV5SWs5SEJGVzBoM1EtUGJUeGktYmlTV0xwb2RzWkRaRnJXSWRyV2dIY19yVHJyOVQzc3NQMWxaMGJzUndwX0pNcFNPMEVTdDhaY1NWZkpBUEdnWlppUWVGcFhlbUJ1TGQ1RUdSTEFlS0Jka004ZVFiSHJKQ2NpeHVHZTdMazlz?oc=5",
+          "published": "Fri, 11 Dec 2026 04:25:29 GMT"
         },
         {
-          "title": "The best games of 2026, picked by NPR's staff - NPR",
-          "publisher": "NPR",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5OZEFNRkVvU282by1ybUNFdHQtTm9MeWItSTAtalRIakZxMnl6X01WOGNEcm1ZcWMwR3dfREtjLW9iSVhsMDZMWUVQMF9rdDVabWdtUTAxeFhLT0JsekN0MXRCVHBXUVlWVFRiZV9nNEIzeFVOekJmTUt0SDR3VUE?oc=5",
-          "published": "Wed, 09 Dec 2026 10:00:00 GMT"
+          "title": "Samsung's Intelligent Eyewear glasses are available in the US and Korea again - GSMArena.com news - GSMArena.com",
+          "publisher": "GSMArena.com",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNT3ZZaGRER3hFbDVjT2ZLS3hFeTYzYXhCQjNxeVRNUjZLMmd4dXp5UVhPSTFBeXI1ZnNHQnBCeU9xdm1iR2puZFRvRl9USGNLNUM1WEpsWThYR01mbU14cXdOSVFYekYxX0ltZWJRbmdhY2VnczZYZDNyZVVhYnpmZ1kxQzdrcER5VEpIMUphQTRjcWlfVVl6WU9neWVNU3FJNU9pYkRoRzYyX1k2UDR4eC1adWh5MTTSAbMBQVVfeXFMUGlIb2ZwLWU2Z09oajBQQ1ZCRUZ5WUUyMlF4SWZydTVPaWNLLTFET3g4WVRhd1kyRWVOME05clprQnRHTkNYN3B0WjdQeGpaTUl1Tk1oY3NvOVJscTJkTFBFS2Z3Rm5TQ1RJQ2RjSXF4OVdQNjhWRzdwSTRTM0tlU3doWUN0TjZna2ItSEtuUjhIMkdEVTR5U0pocmQwcnJQQ1haQm5raHJheDVsOWNRTFVMWUU?oc=5",
+          "published": "Thu, 10 Dec 2026 17:51:02 GMT"
         },
         {
-          "title": "The iPhone Duo 2 should be nothing like the iPhone Duo, or the iPhone Duo 3 is dead on arrival - PhoneArena",
-          "publisher": "PhoneArena",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOeS11OWFBWUdWaHN4REZGNHRuU1NXTlAtVnd0ZDhnV2xmR3lib3VYQ0VoMktIa0xNR1RMdk1ueVctVGhSa1JteFc1X08xUGZIend3Rm1DajhuODg5Q01QZ2pwR25aXzMzaU9kX1lQTlZ6cVVIQlpIWHNZaTM0Rk5YZl9yRUFJaDRDTzUwOWhNTzZjV2x6SGhyTG1iY2Y?oc=5",
-          "published": "Wed, 09 Dec 2026 16:20:56 GMT"
+          "title": "Microsoft Responds to ‘Big Walk’ Developer’s Call for Xbox Boycott, ‘Free Palestine’ Comments in Game Awards Acceptance Speech: ‘We Take Human Rights Seriously’ - Variety",
+          "publisher": "Variety",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNY243aGhybVVJR2dHLXFEQ3lSbmZ0cjBlOHY3OEU1VkdCTUFYckpsS1RSRUZIMk5xSGFkNV9JXzI3WHk1c1ktcE5GREZWWDhSbUpBaUFIb3pUSFRwQmtYRXNFMlRuU0FrWjBYT0JzTmZxdjVsOWRNQjQ4QzNmd0ZIQ1MzaEhlcUE2T3FhdjBNcDZ0enV1OFE?oc=5",
+          "published": "Fri, 11 Dec 2026 05:53:00 GMT"
         },
         {
-          "title": "Microsoft finally addresses years of complaints about Windows Search - Ars Technica",
-          "publisher": "Ars Technica",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNUlualZKV2MtTjM3UF8zRS16cFdxZXJteUNHLWphcGctMW1HY252Z0hpRHoxVFZsOUNpd2lZRXcwQ2o2R19PYVlfYVdWTGF5eXc1T0hUUjd5MlVsMXdIUVkxQnlucDJhck9vNV9BenR6RExJQWVEcDQ4MmNOT001SHRNTUFLUjZBX2lSRmRiSzBjQXNCSkpyblJsQkVsQ2RPdmVwdGEzS0dzUEFIcXc?oc=5",
-          "published": "Wed, 09 Dec 2026 22:18:23 GMT"
+          "title": "Microsoft issues emergency fix for critical flaw under active attack - Reuters",
+          "publisher": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQTk5b2dVSXV3T0loa0xlSkdIQm44T2UwMXppQXVWVGFjdXhLaktUVHd2ekp6S0xvWkZKYmlEaXRmQ1pXbHFFT0J2UXJxMDhGMF8wQklWeC1JcFlLTUpFbktzbnFNLU5oUnQ5czh4Sm1wWDBHYVdSZm1zQ204aVVKSU10YVlKVnppQS1uenc1cEZUcE45MlBobUpsTUlYWVZTaXcyUVljY19vVFlqWnc?oc=5",
+          "published": "Fri, 11 Dec 2026 09:29:07 GMT"
         },
         {
-          "title": "New update for Galaxy S25 brings December 2026 security patch - SamMobile",
-          "publisher": "SamMobile",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQy02eEdkbnR2eklTOEk5UkItcmhzNjJ0VjVlWjhUbHNELS1wUEJLV3dGNDhsdmtOd0l1Smtoc1c0Nm9NWmxwNTZnNkRIS1JZQ0FEckQwUFlTUlpCSDROeHE0OHNob096R3EtemJtUnlRZG9hOTVQVGp4Z0pKWnNOSDFHMlpudEtTa21kb091UXVIOC1xWTZNUQ?oc=5",
-          "published": "Wed, 09 Dec 2026 11:29:00 GMT"
+          "title": "Supply chain report claims there will be four iPhone Pro models next year - 9to5Mac",
+          "publisher": "9to5Mac",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMUVqNktWRzk1U3ZicHg3VmNjTXhTcEhtRVl4T1hWd19BYkVwZ3dpMTY0UXRqNks4ODRwTU9aZDVNaE1xNnVwSjRlLTh0ZmEyMEZPTnE0UTVZR0FkUUoxOTdZcHVQZU0td29vdFlPNUlNaFFiV1o5S3UyekZCRG1tcWxVR0tYYm5HaVZNVHl2akk3OWNMMkU4Q1l4a1paa282UlBwaHVBTHI?oc=5",
+          "published": "Thu, 10 Dec 2026 13:06:00 GMT"
         }
       ]
     },
@@ -189,34 +158,34 @@
       "label": "Football (Global)",
       "items": [
         {
-          "title": "FIFPRO highlights glaring disparities in women’s soccer ahead of 2027 World Cup - The Japan Times",
-          "publisher": "The Japan Times",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPRlMycVhlalZzdzMtNzZFWkpVUmo4WEFvS1BlYWNSaU5vQTN4d1NJbHE3RVg3VWRudmo1djdwVC0tUVJPWGg4SmdLeXNUcVVYOTF3dk9nMUFwRk1ialpNMlZUTUtNT3labEdRTDVXUXByVlVRT005RTZNOHl6NUQxV25qdXo4dWM?oc=5",
-          "published": "Thu, 10 Dec 2026 04:18:00 GMT"
-        },
-        {
-          "title": "Brazil’s soccer-loving girls watch closely and dream big as Women’s World Cup draw approaches - ABC News - Breaking News, Latest News and Videos",
-          "publisher": "ABC News - Breaking News, Latest News and Videos",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNG9BamJpZm5qeFhhRWQyTTVRQUxtcllyOWpjUWNpV3BkQ25qbUVMblZQamhVQTVYMzdJNmpoNmRXVTVmRzI5YnZxeVVZa0t4U2V2bVFyZTJ2LW1qZHNNa2ZZQXFORDNxNGQ0aEV3ZVhDMmx6Z1dPUlhVVmRyaTAzWWNOQkpLaEhzdi1jLVJJZVRNMUF0MExjRnRUZS1USVlaYWJZaXBjVHnSAa4BQVVfeXFMT01DNlVRYnp1MGJuT0pfSnBRZ1Y0VkR4X04zZVJRWF9MRHhfSFNRZWF1OFFvNjlpRGlPbkVLTjRmSjV6RGhMQzhKb1JoYk5QOHJOXzZ5T193RklWRnFpS3YwMXVkb3FadmhSaF9ZVW5TTFhKTE9SZmxkbXhWa1pYVVNtcGpDZE5mTkZpYUJTdXNyNzJNb1pFT2c5NnZMLVNCc3BJaFdBaFlOVU04aWN3?oc=5",
-          "published": "Thu, 10 Dec 2026 07:37:35 GMT"
-        },
-        {
-          "title": "Women’s soccer players’ concerns over prize money and facilities laid bare in new global report - The Athletic - The New York Times",
+          "title": "Man Utd are heading to Vietnam: Will the world’s biggest football stadium be ready for them? - The New York Times",
           "publisher": "The New York Times",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQeE84SmFfS3h2WXluSnMtZm1xVVNfd3FJdmtPbXJDc3FEN3pRUm1kRnN0SHRtRC1pRGpaQ21FMnA3VERnd3JYTGg1anFZajc4QjVvcTBzVlRJc2pxZkFyd3pGd0VOMGFCZjNvUDA5R19hQWs4THVNYjE4VUJCMTNJeXpYcWZoN3FCaF9ncjdXVnhNN2UwWWRnRkR5SGs?oc=5",
-          "published": "Wed, 09 Dec 2026 14:14:38 GMT"
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNaDU3aWxyQnNxel9lVUZQUmVBNGRKZldpZzNyRmktVTJ0ZE1na2wxT3c5TUhtOGlzZnpFeEU3Um14b2FTaVJJYkM5UDRwc2RsaVhPdy1EdjdWdUhYNC1GbjZ4cmxMNlJ5aWVmWVdZamdDS3NxLXFSdnVFUndDaTdNT1BXQURtd2R6UXdlVWNma0VqZGxDeEJiN0JqOHhvTGFOLTg5RUg1a2JNWDRndWhn?oc=5",
+          "published": "Fri, 11 Dec 2026 07:57:18 GMT"
         },
         {
-          "title": "Hapoel Beer Sheva-Juve!, Matchday Stats - Yahoo Sports",
+          "title": "English football embarrassed in Champions League, UEL and Conference week - Yahoo Sports",
           "publisher": "Yahoo Sports",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMVd0b2pmOWxoU3dTeWFqdF9BcVNnNkQ3bDBYcFpONnI2NXZyd0lZYkttcUNMeFFzQWRRM3g2T3ZTNXMzaG9BTUVpOTRmMDlaZE44TXg1NUhDdExxYkNqd002eFI2djk0NFFaM0ROMG1FSzBmSGlLUzIzaWpiT1o1LW5VUVdhY1R0Z1pVWlVpblM?oc=5",
-          "published": "Thu, 10 Dec 2026 09:00:00 GMT"
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNYWVUMnhORFA5VEFXZTFxTDRDWEdac0ZrcnAxdlI0bmsySlA2WjRpZ04wZUpNUUd6WXJkRzNRMlhhWlp5c1dYMjhpMm9tS0U4WWdGcDJuYmVBR3N2V2plNU0tOWM5THpUS2tlX3BPUVEzS2JFOVdYVFUyci1HUEdMc0oyMFRvS0xUVHIwMlhTU3Z1ampXQWJWdUV3?oc=5",
+          "published": "Thu, 10 Dec 2026 23:22:00 GMT"
         },
         {
-          "title": "Fifa peace prize will not be awarded this year with future uncertain after Trump backlash - The Guardian",
-          "publisher": "The Guardian",
-          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPUHEtYS1FQ3FxNjJxb0dCVUhQdVNGX0dvanVIQTVxdncwNWhieElDRHJhekFmOTVHOTlVWE9IX0Y3RkFzMHptMHhlUHBWM3I3MUJ3bi1FMUREWHpPOWhsd1N1RThoelRpRk50SzRndlZtaTRhUkxHRnQ4a0JpYUY3UXV3eVppQk12Y1VheWhsQ0FoYXZmUDM2cnBSbVlMdjdqVl9LUEVmQ2FWZ1VvNGZZRl9WOTAxVkdkLS1mV21xeWN0enI3TDZuSGJQbWc2QUJaTFVpSQ?oc=5",
-          "published": "Thu, 10 Dec 2026 08:02:00 GMT"
+          "title": "SOCCER BUSINESS: FIFA names TikTok 1st preferred platform for 2027 Women's World Cup - Front Row Soccer",
+          "publisher": "Front Row Soccer",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQSWJzWHpSbk54LXVES0ZZS3dVcXdxR3dCcG1iWkluRkVRXzQxS0ZZN3FtN3ROYml3TU1tR2NUdzlNLVg1VmptbjVXZFg2ZFR5ZWY0LTF6NjZVakp1WGtiMjZGZmFPTDVJWmhzUENhamczaFBWQTZ2Z2NMQi1xUk1VWEJZOTJNdlJtUzItaFpZT1RYRWFUNDBxTFFuMC1MTWlrZVZwWllSZ0p6VTQ3WEMwczhyUG5RNGlxdkJqR3Rja1p3LVk?oc=5",
+          "published": "Thu, 10 Dec 2026 16:23:42 GMT"
+        },
+        {
+          "title": "Jeff Bezos has just invested in Liverpool FC—the highest-earning soccer club in the Premier League. Here’s how Hannah Pym plans to make the club even bigger - Fortune",
+          "publisher": "Fortune",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPRWdmR0RVcU9fYVROX1M4NlAzZXhfUWlYd2Fjc3Q3N1p6WGRiVl9zMUVDN18xLWYzc082cklQeUFETF9FZTlpcmVIQVk0eHJ6Qi1saGpKSTJYalZoYU1SN050UzhRUVRPX0VYMkp4dUVCNXhPQ3pNaXBHZzB3V2FkRHVTZ3VMZHo4M1p2X2xrX3FiMC1jQ0tvdFBJQzRob0c4ZWwzcXpMWG5SWW5wUXpacVVTNFJ6NTlVQmc?oc=5",
+          "published": "Thu, 10 Dec 2026 10:28:00 GMT"
+        },
+        {
+          "title": "Women's World Cup 2027: Teams, schedule, fixtures, matches and dates for Brazil tournament - Sky Sports",
+          "publisher": "Sky Sports",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOQ2l2RVAxQnJneWltTHZobXgtRGEyUC1lQXp0TURxSTEweVZNSXZBb0tQcmxpc3ZWU0J5NUNEb05OX2hLT0FZUC1xVzJjTnZENmpHYjRKakdpbFBLb1ViVmVSSmh1ZUYwNWhHSjdGbjVsY1JBbjh4QnZpMjJnV1Q3aEd4X0FJM19Oc3BCbm5tWmdJODkxWjZraVIxS3VoRVY1NlVPa3d4a0w0VTFUejR3d1FpZGRyN0pxMGVGMGNNVW1DZUpKM3dFbmd3SGU3dmc?oc=5",
+          "published": "Fri, 11 Dec 2026 09:00:35 GMT"
         }
       ]
     },
@@ -225,34 +194,34 @@
       "label": "Entertainment (Global)",
       "items": [
         {
-          "title": "Dune: Part Three review: The last film in the sci-fi trilogy is a 'shockingly bleak' but 'superficial' blockbuster ★★★☆☆ - BBC",
-          "publisher": "BBC",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8zbUJEWWE1RXllcEYyVjBueDJyUW54em8tZEQ1cWFPcGtqVDdIN3BIaHlYRlB3c3BWRWpyY0xFdFVaSU9rQ2xzNHBZcU1jVTJHa0dHNGw0S1o2eTVZanJrUVhRaEUtRHJVVVlHcGxkTm9KMFdEc1E?oc=5",
-          "published": "Wed, 09 Dec 2026 22:00:00 GMT"
+          "title": "Justin Timberlake Says He Was ‘Stunted’ by Britney Spears’ Cheating and Disputes Claims From Her Memoir: ‘Just Not the Way It Happened’ - Variety",
+          "publisher": "Variety",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWHJTQWZJcy16cEpIdEVxQ0ZQaGNXTnk1akR0MmdXbXFWUHBDaHJMRFJHLVdvUnJLc0NaWnFBZ0Vha1RVTUJ5ZnppV1p0bGFCd2Z5QlhNWVBhRnoxcFEtSTNHeDZlRkJyN01Zdi1nTUQtZ0ItNFJNSW5oU0thU21ZRUMycGQ2aHNGQWpBa0FXR3c0SHVkZEw4dWlRTUszS3RTenhha2c1cnE?oc=5",
+          "published": "Fri, 11 Dec 2026 03:45:00 GMT"
         },
         {
-          "title": "The Nicky Hilton lobster salad controversy perfectly sums up 2026 - The Washington Post",
-          "publisher": "The Washington Post",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQYmFjdnBnQ0tQTVFjd3RPR3J0TXBUdDY3R0h1WWdyaFdSQkd4cmIyVWZhS3c4Y0tSQVVJS2JxTXBtdWVCZ0duQU9EVWdybzhmM0lDU2hwVzlkTUpLT1BoTFo5NHRBTHBLQVJRalZKS2RuTjFiRXJaMm8zS1JiYWd0NW00bEQzdGFZVE8xcUN3RnNaWjJRd2pYT2FJWC1NQnN6VThUQ2lmckN5LU5HbUdR?oc=5",
-          "published": "Thu, 10 Dec 2026 03:51:52 GMT"
-        },
-        {
-          "title": "Horoscope for Thursday, December 10, 2026 - Chicago Sun-Times",
-          "publisher": "Chicago Sun-Times",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxONGJ5SzRJVTY4R0F3a0lTQTRQQWZqVVBiQm1UbGRZbW5HeFowQkFpZzVwRTl0SzdzckhnZElFME9aNTUxc0Jqa2RYRzJsSEpvNjZaQXpfVHF0ZnZDX04yazRfcFFiOHJ3SnZjMTFmYjdzRDltOE1xNW1DeF9BWXNrOFE3cVhCNktXZlAtdnlGRHFqakNaQ2FDVQ?oc=5",
-          "published": "Thu, 10 Dec 2026 06:01:00 GMT"
-        },
-        {
-          "title": "Taylor Sheridan Drops Out of Congressional Hearing on Federal Film and TV Tax Credit - The Hollywood Reporter",
+          "title": "Steve Carell, Jenna Fischer, John Krasinski and ‘The Office’ Cast Reunite at NBC Anniversary Event - The Hollywood Reporter",
           "publisher": "The Hollywood Reporter",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxON1JNT2l4NGhuUlVNZ0NwSDI1S1lFOGMwV2pnU2dCaWRSTGdERzRhMGNjT0R0V1dMNnFaU1R0c0dtVEZhMGJUY3RaQUw1UUczLVNSejB0eThBLWVpY3lXdjRVTTVMR1J1dnQwc2JSQU0xTTFVeEJFS0NTa2dDMkQwdnV4UXdQQ1pieFF4ZUo0S3R1bVlTZ0ZYTkFodUNVaVdvX05Vc3dpSlZFWXdaRVNMekxJNnltSUxQZElpeQ?oc=5",
-          "published": "Wed, 09 Dec 2026 22:02:16 GMT"
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQUGxGbFBmQzFiWnhYMFhKX3F5bDZSQUd3THg5Z3FoTmtlYnRUSl82NGFrMzFRTVJZcGp1enZ6d2RaY2U0MkdOa2RQN01OOC1uaHZVZ2dHVksyengwaGprUTFjV295NGlXWmJiTUVVR2hZSXRhUXV3RVpXQ0hveHo5bDh1NjFVUEVUR0NNM3BUYTNpaWppTE9Nb2pWRDRLYkRrRFh5Ylp5SlhPandmWEQzS3FZOVJoZzdM?oc=5",
+          "published": "Fri, 11 Dec 2026 03:26:20 GMT"
         },
         {
-          "title": "Princess Love Tells Ray J She Wants a Divorce on Live Stream - TMZ",
-          "publisher": "TMZ",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPUVYxX0ptMWgtNG1ZUllWWTY0Q3ItYjI2R3RmVExyU1BEUFN6d3FTOTlZa0xjdG14djdERWpuVEJiMHFZUmtwNVRULUd0U1FFSHVlNWNCd01Ldzh5Q1BORjJrTFVweWdEZ3pIbVV0NFdLalhXLU9LNF9YYnhmMEg3ZkV3?oc=5",
-          "published": "Thu, 10 Dec 2026 02:18:57 GMT"
+          "title": "Nick Cannon's Kids Moroccan and Monroe Reveal Mom Mariah Carey's Approach to His Other Kids' Moms - E! News",
+          "publisher": "E! News",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNEswTHF3djZ3aEg4dFZXeks1OHp5QnpON1FqTWFIS2FPQkJPejBPNUNydmQ2LW5vcXY1bGo5bmotVkZJcmNXdGF6cDFPWlhrWjE2UV9aUXZZQkd6S1A0eXU2RVA5WDBIbXZoWHB3TldrdVBvSE5TR3J0eGpQYzhUOTducXhKNHdnOWNNUGFNLW94SzJaZWc2RlRtOGhtSFBiWjdjenFFc25mNDR0U0E?oc=5",
+          "published": "Fri, 11 Dec 2026 03:58:00 GMT"
+        },
+        {
+          "title": "Don McLean, Singer-Songwriter Famed for ‘American Pie,’ Has Died - The New York Times",
+          "publisher": "The New York Times",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1vZGlWTjRrNWkyaUktN2xiU3REenZUWHpnR2VMUWZNeVQ2RmVfc3NpdkJjWDk4Q3hsTERPMWkyaWhmbTBDSkZPcGNnRVlfOUE0YzFNcHJpR3c3cG0wN0N1YVkxcWRzZERacTlXbENMZzVCTDFF?oc=5",
+          "published": "Fri, 11 Dec 2026 06:55:29 GMT"
+        },
+        {
+          "title": "15 books to put on your year-end reading list, according to our experts - PBS",
+          "publisher": "PBS",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZnl1R0d2Rzdzczg2WERvZmlrdFFnd2tYbmVWMU1nMkFCRjQ2TWhHeFhwVG5vNjlYTVlRNmVZUm5ZZ08xekdGUXNKLU51OVJWS1Q0YmNhTWY4b3owczhCazNJdV9YTnZjblBlMWhlYWRpbDV6R3JSNFV2a2N0U1BPUjByVVZzTHJ6R0RVZXNfeUZtbU0tU19RMm1UNlNLYXhpVkMtNVN5WQ?oc=5",
+          "published": "Thu, 10 Dec 2026 21:18:16 GMT"
         }
       ]
     }
