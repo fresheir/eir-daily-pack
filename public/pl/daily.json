@@ -1,47 +1,78 @@
 {
   "market": "PL",
-  "generatedAt": "2026-12-13T09:26:15.309470Z",
-  "validForDate": "2026-12-13",
+  "generatedAt": "2026-12-14T09:50:53.279186Z",
+  "validForDate": "2026-12-14",
   "source": "Google News RSS",
   "topics": [
     {
       "id": "local_national",
       "label": "Local & National News",
-      "items": []
+      "items": [
+        {
+          "title": "Radosław Sikorski reaguje na słowa Karola Nawrockiego o UE. \"Reprezentuje siebie\" - Wiadomości Onet",
+          "publisher": "Wiadomości Onet",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWHloUnRIdzc0ZUhFUXZGSjhTaVIyMTlUcnZ3ZnE2dHk5aUtpTHhrVVY2SEk0SGVad3N2OFlYeURrV0J4dW11VkhWa1lNMmU3YnRadHZ1ZlRPWGpNR0swem9qcU9hMFVRME1PbHdXOERObzVOdVJ3ZF9WTFhLSkQwOEN3NU52Y0RIbDJudU1KMTV0TndBZWJTeTgxZDFxRWoxbjVubVRfNHVyamhDbS1wUjdWSkZZcXB6Zmc?oc=5",
+          "published": "Mon, 14 Dec 2026 08:57:59 GMT"
+        },
+        {
+          "title": "Kaczyński chce po wyborach ścigać Tuska. Nowy szef MSZ Izraela o 'cierpieniu Gazy' [NA POCZĄTEK DNIA] - Gazeta",
+          "publisher": "Gazeta",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNSEFxNmFqbnZMRWpFYlJMc1lmVWN1d3hHNW1qY3FsMWI1RDFGVzhHNUdfanVucm5ieEdkM05oZzdwamFGczVBLUo1MHgzaXphMTVKYmJzQ2ZkVUpVMzVrZXAyMnlELXY3blV0Um13Q0JiZVhIRVpLY0RPOGZUREpJQ2I4aFp4UUFaUHJtUU5QeG9aQzFVZDVYVkFhX1lyZUZobmdrNjVlR2Q3aXhrNEZBcDIzZnp4Z1hGdkdmSA?oc=5",
+          "published": "Mon, 14 Dec 2026 04:45:00 GMT"
+        },
+        {
+          "title": "Michał Szczerba o kontaktach koalicji ze Sławomirem Mentzenem. \"To nie jest dobry kierunek\" - Wiadomości Onet",
+          "publisher": "Wiadomości Onet",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQeEpMOG1aQXZVd2dSMEFMcGxRU29iME1nZ2w0cm1FMlctX2Q2S2NVNWRKVUFaMDQ4VU1oc19nbHlFV0VCaTNCTVowNXpBSnhFcFNKOFJyZTBPODBta283N01GQnJtMnk2TTdvbXVxVzdBTGdzY0dCTHhMdE9kaHhndkN5LWpHTGdTeEFEUVJvRWR4em1ROFRzR3BSWFY4ai1tZVlxQl9YWWhiWkZMU1E?oc=5",
+          "published": "Mon, 14 Dec 2026 08:24:36 GMT"
+        },
+        {
+          "title": "Gang Ukraińców rozbity. Werbowali nastolatków - o2",
+          "publisher": "o2",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVmpIZEZidk5YRlI4dEtfVk82LWd5bkkzaFRCdV9paHFacE9ybnV6UllXNHItMHotaXVWVmVscWJLcTBKNS1hQ1JnVWF2cHFTOXZITDF1TmZHazUxMW5RaFBHYTJWOGx0MFRlUjhlRExmaTRyRGFGeFk5VXRaSHVwUXQzbjNENzk2U3RsdV9ESnNqY1BEdkE?oc=5",
+          "published": "Mon, 14 Dec 2026 07:19:31 GMT"
+        },
+        {
+          "title": "Andrzej Duda pomoże Rozwojowi Plus zdobyć głosy? Nowy sondaż - Wiadomości Onet",
+          "publisher": "Wiadomości Onet",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPaVpKanQ3bFU4Rnh2SWZHS2xMNFF4aElRSTJfUHVxY0Z1SUYxbExFMGdwdzg0N0czRG80b3o5LU1DamYzemxDeWtYOGt6NUNyOUtpN255SEFkd0R6bEJpbUVZRzF4TEpnMkh0MHh4NV9nc1Q2QkZ6NlZJYTdZTHdETmJTME1VekxLQjBDWHZwWXlEc19CRVVlMlZ3?oc=5",
+          "published": "Mon, 14 Dec 2026 07:18:59 GMT"
+        }
+      ]
     },
     {
       "id": "world",
       "label": "World News",
       "items": [
         {
-          "title": "\"Dopiero zaczęliśmy\". Netanjahu reaguje na zamieszki w Tel Awiwie - WP Wiadomości",
-          "publisher": "WP Wiadomości",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaWFjTHVqNGZRX0NIcks0UzNiSHdQdzhGUEg3RFp1ZWJmclp1ZDFnYjdPTnp5YmdQRjdoWEZrMkJTQmt2TUdvT2ZYbkZ4VDZUdnJrdnludTlCekkwdHFEUnM1TEhLcF9xS0hCS3Q1cHg2TjFNc0VZbVhYczhWRU9DXzZCUHROVkdmbEdFblA1RGJYQ0VMSkJpdHpSa1VKbDA3RTVpcGo1Ui0?oc=5",
-          "published": "Sun, 13 Dec 2026 07:34:19 GMT"
+          "title": "Earthquake in northwest China kills at least 61, damages thousands of houses - Reuters",
+          "publisher": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNX2c5MFV1QzhIektpejJhSUhwNEdXUjdfcDJqaDNLcHZvbkNKczR1Q3hzbWRyUGI3SFM3THpsczZiamt4QXdVUGJPbXBEeUVkclBZaHFLdUJjMFR0d3BSRlItdkdHNFVjUEtUZVdCajFCbm5IMnAzV3htRVEzLVVIVGRqTVFueF9xSksyc3BJeXJIWHFYcVNDYkRNeGg5MWdiSU9jMnNrSlNjWlZSdVdWZ2F3?oc=5",
+          "published": "Mon, 14 Dec 2026 08:45:16 GMT"
         },
         {
-          "title": "\"Propozycja Trumpa\". Pieskow potwierdza: Putin weźmie udział w szczycie G20 - Money.pl",
-          "publisher": "Money.pl",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNQ0wyWnFENmVGQ0g0ME51RE55Znp0eHpUSkZEb0MwSDNSUEM4R2JxeW0zVHE1cnFTX1JxT2tLUEhIX2dSY3VzaU9IYW5GUVJZNC1WVzN5cTNVZkRQOFEwWndqWjJ4QlAzZFVweW1zTWlLS0JOVFA1RzFoY2JKclk5a2pZVUd0LTU0V0pVVFk5aTNjRTRjbkRfOUhIaFBmR05zZE1DUEdaTEFWN2EwOXJVanRibjdjZkJOV1Zvcm5RbFRCZw?oc=5",
-          "published": "Sun, 13 Dec 2026 08:59:51 GMT"
+          "title": "Netanyahu vows to fight government ‘without violence,’ toning down rhetoric as protests go on - The Times of Israel",
+          "publisher": "The Times of Israel",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOdVhPUE43MzdZUzE4dG1mSFZiQ1FfUW9xRVp6Vml1dFJCWko2MXlTazVCYnQ0TVB1cHZWeWhhZl9INndoellMX0NrZG01T240NDh5UERiNEZESldnNkNobVhVQkN5THV4dld2SkdEd2xVVkpDOUxIS0lqSFM1U1Fib2Z4RDhuc0E1dzl0VDN2QmRVbzFNUF9BbGJPdWw1S01VVm1aMTlJNEFvc2JRZF90ZjJVZ000NklTRklGN1lR0gHDAUFVX3lxTE01NEg1NGlzX0R3MzN0clFnd3BtdXNSRTY4RDduVHM1M2NaemE3S0RpMUdUc2xyVDBTemdoNWtTLWtjVFMwalh1VzI2NGZQWW9vaFJXRng4VHFPTlNleWUzY21Ld3ppVVJ6SWJEanBveWJtb0NJdGtOQk03Y2FfSC1VbFoxSkZTVkI1eVptLUJtV0tsR3JkWWdVYXNETEluM3RJWWZCQjRxM1dnZmx4dUM2TEVCVm14dkpadU05TmtaazBCYw?oc=5",
+          "published": "Mon, 14 Dec 2026 01:59:29 GMT"
         },
         {
-          "title": "Niemcy. Strzelanina w Berlinie. Nie żyje mężczyzna, drugi jest ranny - PolsatNews.pl",
-          "publisher": "PolsatNews.pl",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOOVQ5R3hYYkJ1dWVJQUQ0V2ttbl8zX2FZV2Q2a2xEY3RwNHhlbm1YbjVENHFjQUN5V1NwaWh2QWxfaEtkSndYcDl1cEZLdE1qQXVXZ1JrTGdHQ0l4S0VmYmkzclNtOXBuTWxmNjhCSGFMVWU3aHZSd1JpeTNuMnNKVmJZWmV3cXI0ZWxHN3RVSDhEazIyeU5jc0NuUzdyNXQ1Tkh5dmdGeU5MTE0?oc=5",
-          "published": "Sun, 13 Dec 2026 08:12:00 GMT"
+          "title": "Elephants help capture escaped tiger in India - The Washington Post",
+          "publisher": "The Washington Post",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRVVGUXNHUmh5R2lRMGtKNUlYd2NOM0RZM2ViNGpoQlJGdklHUlNFalpod29rejR5NWJhb0psY0JGTmRzZkkzSEtWZGlqVDRRdzlCaWRqbUwyYVRZVzZpbWZpRzFoY2p6cndmTXZzNlZLODVTZEJ1WG91dGRVc3FEYzBVM19SR2JUUGhjaUJkYWJyQjRmdkE?oc=5",
+          "published": "Mon, 14 Dec 2026 07:00:00 GMT"
         },
         {
-          "title": "Karol Nawrocki jedzie do Miami. Chce spotkać się z Donaldem Trumpem - Interia Wydarzenia",
-          "publisher": "Interia Wydarzenia",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWHpSYTlWRThiTDc1aE80eEg1SUU3R3RRZWkwRVdzZTFRUTVHRHFLUkpyN3JkRXFMLWdKZVZoN2xfSlRDZHhmTTRORVcyTjdaSGVBN0gzcnQ0d0o1eVRVZk1wQ09PNm45X3FMUWdLQjdIS2hkNmFlcUlwUnZzdndXRXJmRWs5S3Vzd24yUy1laXVISzZrSGJzb1hvSW1KT3BudG5R?oc=5",
-          "published": "Sun, 13 Dec 2026 06:38:54 GMT"
+          "title": "UK says it's ‘almost certain’ Russia was behind energy cyberattack - CNBC",
+          "publisher": "CNBC",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9KTGE1MkNZMzczeFBKdGJ5dEhpRUFSWDBQOW1VWXZQSnJIdERqVDVJRTIyRWxVOEJVcGU1dmQ0SDVQUk1UUnJkdWNWMU5rNjF5TmJlQmhTTFI1Z3FsdUIxU2UtUmRvdlNPQ1dOOVVSclNuVHPSAXhBVV95cUxOZERkZ0ZsNVFFeFRpSWhvT0tUZ0RaVmQ0U0lQSjF1TVpEWGJ3WFRoVFJjZ0oya01BZndlNUlpb2VXRHRDZXdLOUM4VVVOZ1Y4ckR4S1J2WEdscXBXTDN3enJGTmlVa0VKNDlHYkFhbFRGajUwcjFtdE8?oc=5",
+          "published": "Mon, 14 Dec 2026 08:21:32 GMT"
         },
         {
-          "title": "Nowe informacje o rozmowie Trumpa z Zełenskim. Media o kulisach - TVN24",
-          "publisher": "TVN24",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbEtISjRac3lsYkloUVBWaS0zeHVFUGpBWWxqXzRVaXVqLVlhSHo3ZXJOcm5PUnh0YW5CbFFLajRLaEhBS3g4cTVqVXZGQjFmWk9TaVUyaTJJZEt2WFFiVGdtNGRoWFlxN0xZTVVjSUY4bDc0UDlzTFNuUEF2VkxpTnNmVlV4WW5KSEIxT1MxVU5RQ1hQVXZJdm1ESWlLZWpQbExpcFVXS1pRZWdGeUE?oc=5",
-          "published": "Sun, 13 Dec 2026 05:30:08 GMT"
+          "title": "Australia marks first Bondi attack anniversary as fear and trauma linger for Jews - AP News",
+          "publisher": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOX042NzQ1azdKRFp2MjhGcXc3Y2o3YTlVUHN5Yk9nd1NqTERsd1pCY1c4RTJSVUg4dkJwYnpISW1mZHhra0hFRHd3RWd2TXM2NFZHRGg4SVdhWjU1SE5JOWEyVXBITk5SNkM2LUUyc2tCRk83NGtubFdldUJyREFEbjRnODQ0WVlLOFRtRlRyQmNKMmZKZzJBVTRrSEw5dy1YNGpyRWFYbUdxWUwwS29NWDY2QQ?oc=5",
+          "published": "Mon, 14 Dec 2026 04:22:00 GMT"
         }
       ]
     },
@@ -50,34 +81,34 @@
       "label": "Business & Economy",
       "items": [
         {
-          "title": "Padły kwoty. Będą zmiany w 13. i 14. emeryturze - wnp.pl",
-          "publisher": "wnp.pl",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbTRfcGE1dXdNSFBkLW94elgwYkpPZHRwSlF0MF8xUUNlVWFMSzFNb2JiMGRnN1NHRTh2ZVpiVDR0ZjltbnNqNjBIUHRkXzh3YTl4Qm1IN3VqWTdDeGwtR2NmT29OZ2d5NkpwVVJISU12elJBQWFibFdHMzNqZ1NGQXlqZXRDQkx1bVE?oc=5",
-          "published": "Sat, 12 Dec 2026 09:02:00 GMT"
+          "title": "Globalna awaria Mety. Facebook, Instagram i WhatsApp przestały działać - Fakt",
+          "publisher": "Fakt",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOUkpXZEZwM3VlR1NBOGNIOWNnRG40TWpmbTFNM25BdWhSWXNvNTVSa3Z4NURrcWRJcWZ3NVNNSUV5bmhDOHJOdFZqZDdoeTNWQUcyRm5IOVU0dnppXzd3YXlWRDZvRzl4bk9ObjhkNUhnTzkzTFFyckZTM3VESTVfeWZseVF3UTJYYl8zc2FUUzUwMURER1dNSXIyaGg3Wng0OXV5S1JFOERlbDFiZzZaanVnR0lLanM?oc=5",
+          "published": "Mon, 14 Dec 2026 05:47:59 GMT"
         },
         {
-          "title": "Emerytura przed świętami. Kto otrzyma pieniądze wcześniej w grudniu? - Interia Biznes",
-          "publisher": "Interia Biznes",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPbzg4alk3eXNOeDN3ZHhSYWFHNFo4YkhaUWJzSlV0Y3MyaVpOZ2lmWE16QVlhLUV2dXM3UXFRRThQY3VfeHBoLVdtZ1c2Y0lOY3YtREhCeFJuRjc2UU1KSnNJQWN6WmxvdG9IeWQ5OHQtSnZGREVkSnBBNkRnZEhlMnA1WnNOVW9Pd3FGMXdFZmJvSi1uYlRUbm5VMEpRVkI0THVEdXhsY3Brc2pFbUI2MUE4Um8?oc=5",
-          "published": "Sun, 13 Dec 2026 05:40:02 GMT"
+          "title": "Orlen i Litwa dogadują się mimo groźby kryzysu. \"Zdrowy rozsądek wygrał\" - Business Insider Polska",
+          "publisher": "Business Insider Polska",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPaVhGMXh4bnY1ZGxpUmtDU3l6SnAyUHk0bno4X2VkczVMekdqNm5FWVBMT2JaYlcxQ0l1QmZ1Mk9vRXJZVVV4MnR0U1NaY3ZTbVJpaWQ5djlBT3FOdWoteExjWV9JQjgtSlBxMWRZek1XMW9xX3RidDlzQm5YS001eHNfRUJNdjcyVW1wb1JjeUN1YXBjNlAzWmo3Q1M0TDB1SmZQbzJPS1VMTkVVbWNFQkxTZ3J1ejQ?oc=5",
+          "published": "Mon, 14 Dec 2026 06:57:47 GMT"
         },
         {
-          "title": "Co z cenami paliw od 1 stycznia? Minister zdradził plany. \"Spodziewam się, że ceny będą...\" - Moto.pl",
-          "publisher": "Moto.pl",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWHROVlFLaVBoTUU0NmQyeGpOOHdYWDNEQjFLdHpYTmZHaUg4Q2FLMG01blg4VmRtWXRGYU8tN09RaTZfSzUzT2V5NWVqYWN6bHowUmNhNmViNk00MmVZR3Y3akFMdnMyV2dlN0NVeFJoMUpKNEtCUm40Qkxlb0J6M0ItcUVFajMwT0JHQWN3VzZzbG1MQmp5M29rMXJNWUtJYnkxcUwzeUhQZw?oc=5",
-          "published": "Sat, 12 Dec 2026 10:01:00 GMT"
+          "title": "Na OKI nie zawsze zapłacisz mniej niż poza nim. Wyliczenia pokazują to jasno - Business Insider Polska",
+          "publisher": "Business Insider Polska",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQc2lyQS1CLVlyLUxvX0FacnFJcjI0dzR5SGcySGNYTlB5Vnd6OFNhQmtyV2ZMVWRpQi0xTzJvU3ZVOElINWtqdEdUNWc1VXNQdmljRnA4blQ2aTJFNFRMWkg1N0g2SmluZU5oVnUxQlk5dFQ2UDJXbXBrLW9pd28zOFFhLTRZSWJocnUxdnEtY3ROLU1CbXg2cFl0dE5pZk0wWVpPbUlVM1kyRnpYdUxGOVIxdW1WVl9QUGxUMFA0VQ?oc=5",
+          "published": "Mon, 14 Dec 2026 04:55:00 GMT"
         },
         {
-          "title": "Upadł największy polski producent butów dla dzieci. Zakład na sprzedaż - WP Finanse",
-          "publisher": "WP Finanse",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSXhLQ0pCQ29Cbi1PMWw1SU1jbDFQRF9TdjlBR3Vib0cyX24tSUhSNVlXTm9KYmxPa2N0UldQM19hX2drU1gyTHFPMVlZa2JUTE0yclR1SHpRRDVPVkFFWEhsR2ExeUFKMV9NckRzWnIydFlta1J0NkQxUm9SWmhIXzhxUWFTZG1wVXdoWXVmR2Q3bUkyMlMzSDhHNW55WFNhRzVleG5GZ25BaUs1MVE?oc=5",
-          "published": "Sun, 13 Dec 2026 08:32:07 GMT"
+          "title": "Waloryzacja rent i emerytur w 2027. Zobacz - Strefa Biznesu",
+          "publisher": "Strefa Biznesu",
+          "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQMk1UTkJRRmk0S3d3Smo0YktzVTZSZkZURHpjSkljcUJOdW1BRjhpMGZNdG5qSXIyOFZjY3ZWcXdDb3hmTUZhT3VnNjZQeDEtRUowNXhqeTZOQmdKV3RNdTBVZzQ2Vl9jbktDOXMyaUVjRmZobEpWY2xNM2dQWjQtWTRJTWFTM3M0Vk1sT2Q4TkhWT05Sb0UwbmFkT0d2Q3ZQdDVUc0lXTFlHNmlpNWJCYXBVd0ZJenVQYVViYS1EN21iUVdfOTEtMFI3QXJPc0lZdjVFU1U4aGZ2akIzMjZWaWhYSDBqTmltYzJFUEJ6azFqRWxDSmEwTk1JeHZrcnRK?oc=5",
+          "published": "Sun, 13 Dec 2026 18:07:22 GMT"
         },
         {
-          "title": "Branża, której się nie widzi. Boją się Chin. \"Bez naszych produktów nie będzie przemysłu\" - Money.pl",
+          "title": "Tajwański gigant chce budować z Polską elektryki. Umowa już w środę - Money.pl",
           "publisher": "Money.pl",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQcWNOUkNVU2JZUHpiblM1SUdScURrQmVXdXZfWDJIbWowdF93UTJXS1AxNjE3b3lvMFJfTFotTV81WFRxTEFiREZtX3RuYWhFREkyOG1raV9Udkttd1h3ZlljNVVoUWlWREgyY1NTOW8weGNCVXoyUFhLZTd6YzdHY0hsQjc3X3dwUTQ1alQ4Q3JGVVZaZ0Eyclh4RUZOd1J0cVlCaGd1NC13NE9GdExvcExtVUk0bUpFZENjWjg5ZDdqWVdHdFpCMGdfWDBya2xkT1pORGpB?oc=5",
-          "published": "Fri, 11 Dec 2026 06:15:04 GMT"
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOaTItTE9qMzE4dzk5cXhBTmVGaFVySHBtN3N1UjRPQ2ZPT2pWeXRyQ2VMNFVuS2FKMWpDVnlGMFRZRVpzcktiZE9rVmlpN3oteV9ldjg3TGZOTGkwRVpHSjZmYkRtdk16cXZXSjd2RkFHUU5ZRW5ydTk0ZEZMUlVHSnRJNWFUM3MyTzFpVGlSZEhqNHhKaTJXRERfaDhJR0Jyb0hyLVpVR3NKeWI3MG9XeVVXaGRPWlAxNWQw?oc=5",
+          "published": "Mon, 14 Dec 2026 08:19:48 GMT"
         }
       ]
     },
@@ -86,34 +117,34 @@
       "label": "Sport",
       "items": [
         {
-          "title": "Media: Dwóch piłkarzy Widzewa odmówiło wyjazdu na mecz. To ich koniec w klubie - Sport.pl",
-          "publisher": "Sport.pl",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZW1DeHZVdGtNR3Fvb1BETkVQbWtXeUlKb2F6ak9Ob2Jvb2VhTjFxam9iTEdkZjYxTjdsVFRxLWdaSURDcVhfUHMzY3JQZ0FTYTY5dVhLYllNSS1iYzVXbjlGOUJidS1KYlBOZkNjcmZ1cE1EdVZyN2RwQk5JbGZXakNlUl9SbHV1YUM0Y2R1NFl3cDNHcDFFUUFyRVV3TERQdmZQQ0o4NmZ5T1p4RGc?oc=5",
-          "published": "Sat, 12 Dec 2026 20:38:00 GMT"
+          "title": "Nocny komunikat, PZPN odpiera atak. \"Stanowczo dementujemy\" - Interia Sport",
+          "publisher": "Interia Sport",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNNXFGQ2xxellSV0tndGFTdml5UVNqcnN0SFZob0I2OUtteTQ4Ml9oeWs5d25MVW80Tk5ZOUk1NWNfRmoyOTRMT2hVSWJuc2kxdzZ3bXZwNmRYWlVleTI4NHhZSl9fYnBMQ0pJZ0pBMDhMZ1pTMTJGWF9TbUI5RTNMOTlDSThQVVdrZ0k2MXNWaU1PcHkxQ3pXWVZoLXZJWU42czhsU3ZUUFFyNFB5dnVQX29aNmRReElLNlpUbzVGcDRYb2NjM3c?oc=5",
+          "published": "Mon, 14 Dec 2026 07:03:00 GMT"
         },
         {
-          "title": "Chorwacja – Polska [NA ŻYWO]. Oglądaj transmisję meczu ME w piłce ręcznej kobiet - sport.tvp.pl",
-          "publisher": "sport.tvp.pl",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNVmZoU1dXMHhVSnFISjRHZ0MwU3EwRGZ6ejViS0lpdklkYmgwMFZYSEt3QWhXaU41S0dSNjl2LXlqbkFFTDNLOExZemZacFhYUUk0eDFyWTgtNmo1Q2poamJPb1QxZGN0TU54bnBROElMcTJrZUNRbkNVaWMySndMZWUtZVdqSVB3NkIweXlUNHdPVFIzSHl5anluNHRkR2lJUGtPR29zYjhFMVhXbjhrLUFBWWwzVlo1ZnlQNlhUZ2pneENRU2M4cU4wYmxMdjhlY3Q0ekxR?oc=5",
-          "published": "Sat, 12 Dec 2026 13:44:04 GMT"
+          "title": "Ujawnili zarobki piłkarza Legii Warszawa. Kosmos - SportoweFakty",
+          "publisher": "SportoweFakty",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOcGVTZUZmRmdRNktmcFFWM2UydHdNMFdSTVVHTlNoTUwtQWkwbk1CdnNoTHdscHg5VXp6QVVQN09mckxiUGl2QW5iV1ZBUUZYN1BQeE9pbkUzR0dtb0dqVk9heDYzcm1HYU5Lb3g3ekFwMWEtRGxGOU5HaUpjNDN5RjlHMlpNanVVYkR1WTZnVEF1b0pGeGhLQm9vVQ?oc=5",
+          "published": "Mon, 14 Dec 2026 09:10:55 GMT"
         },
         {
-          "title": "Anthony Joshua trafił do szpitala po walce z Tysonem Furym. Alarmujące wieści - Przegląd Sportowy",
+          "title": "Tego nie ma nikt w Polsce. Sekret stadionu za 200 mln - Przegląd Sportowy",
           "publisher": "Przegląd Sportowy",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPVGtzakFQeEZmUFVhTk9ISmd6a1F5aXN2djJSTU5YNm9jamN4Mkp1UjR1bnFDc0tfTnB0Y3Y4NURQZVJ0ZHR1MUdXeFpBOE1URldmRmlPU2VQakJzNlB4RzlqMlZla1Bqd1d2VkJmSzB6Nnp3eEczSmlwNmtMckNBUTl0ck9sTVdadWs4TUotTlhWUjdtN2tBOXpLRk5xTDE5N1JEdE5CTWszemNTblY2QVkwRmJsUjlhemdoUGZOZw?oc=5",
-          "published": "Sat, 12 Dec 2026 17:33:37 GMT"
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOTG9aNUQwU3FsNkh5dDNUazZHUzlEclVWYmRfYUZGYVp2NjBqYktDbjUwNVZtUlNSa21ZR2s5X3lqOU5xM1cwZ3hBQU1iUVIwWFFQU0lSNFcyaWNXb2dab1dVYjNnek5rblBEd3ZvUzBNNzdaQUYxQnFBamN0R01YUGN1MDIzX3plVk54ZWxPRFNuQzF0dUZGR1lrR0kwaG5LSWY1NlFHcjZSM1pmemtTNnZBQ2RKSmZCUzNwXzJ2bi1FOUdZX1dJ?oc=5",
+          "published": "Mon, 14 Dec 2026 07:48:59 GMT"
         },
         {
-          "title": "Brutalny osąd otoczenia Viniciusa. Ujawniono, do czego go namawiają - Meczyki.pl",
-          "publisher": "Meczyki.pl",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPaFZVTjdIWXlqWFBGeFBRMEJXUlJVZnVjSjhud2J0akJEVGticF9ScExBamVYc3dyeDQwQmRINVlKazRRUjJtM0JDbnFUdW8za3p5TFBiSUZtNG1tNm5ublZCU1R0V3JwSXE3czJnM2tCYVpUTGQ0TldmMGJuVGZLb29hRnpqeTF0Um1tQ2NyNXVrWDMxdzFvenA0X2xHMnVuS2YtaUdPM1Y2U0FySEl0bmp4Yw?oc=5",
-          "published": "Sun, 13 Dec 2026 06:18:26 GMT"
+          "title": "Znana narciarka po operacji powieki. \"Pozbyłam się raka\" - Medonet",
+          "publisher": "Medonet",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNMGVOSGl2YlF0S1NwMGQ2QkpXaUlpRTUzWFlxWXpFbGtBbjBzTk1GZnhWdGFjdWtuaEREdVEtbDRuR0JkZkdxSWc1UkNnN2xrZERTSE9FZ1V1VTFtVE9nUk05LXBQVmlkT200d2dJU2xCZ1hRNGxLR3B0aWtMWFY1MGsxa1BpaWdfbDEycE94QVRzZklGTzFwSlZ0WDA5LTQtTFFXUlRnMWVMUTEtRlFHdWNteWZiNmRVSy0zOHNYX1E4cHJoNUlwUEFwVDdFc25PMXI3Ri1Sa2xJSWFDbHc?oc=5",
+          "published": "Mon, 14 Dec 2026 05:42:23 GMT"
         },
         {
-          "title": "Takiego skoczka jeszcze nie było. Mało brakowało, a świat by go nie poznał - Przegląd Sportowy",
+          "title": "Oto do czego doszliśmy w polskich skokach. Sam dałem się na to nabrać - Przegląd Sportowy",
           "publisher": "Przegląd Sportowy",
-          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPcTM0ZmVha0JqSDdHUVBQang5VTV2ZzZycFhWWi1mVGI1c3lxMEV5WVp2S3VBU1FqenpmNTF5bkZVVzBNendiYmNzb0RYdDBiWEk2end2cE5sTjBLV2hXbHZuREg0R0xuUmh6Q1dLQWhjTWo1THBWMHZ3RFBCRkREam1CUHZyTWhCOV9BRjRGaTVQRzd6TnB3cE1TNmVCeVlKeC1zUC1tVzdXU0ZhSk9heEk3OVdac28tdHV4aVJjS3RzLW4yUUtmeUthZzFXOC1ZanRNRDJTUENBcWUzd3c?oc=5",
-          "published": "Sun, 13 Dec 2026 06:00:00 GMT"
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQX0ZLZG5PSVRlNWpBbk1TYlhQdzE0RGk0YmhwcDhGZzNxNWtqS0pXeTM0MThvb1BzSkV2ZnJaNVZ5bkYwZGN6OVN0dGRIdFNyaW5fWlh5UWNDbC1VUHI3Vy1qX2lCNnRJNXZLdW1EajdCa0oxUzZwWW5EaG40RTdPWlFjVEN0Q25ZT05ieU9mM2RqdWxxd0EySDI0MzBybU16VWlMTExqUlhkdFJ3TUtEQm1ZTGd3aktuMmxoNktQMzB0dGZBV0xfczh3OHlMb2ZyWUtra3FITEg?oc=5",
+          "published": "Mon, 14 Dec 2026 05:00:00 GMT"
         }
       ]
     },
@@ -122,22 +153,22 @@
       "label": "Science & Technology",
       "items": [
         {
-          "title": "Czołowy programista AWS o pracy w IT w dobie AI. \"Pisanie kodu to za mało\" - Business Insider Polska",
-          "publisher": "Business Insider Polska",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPSkdBVkZsdDA0SXBVWDNPMFNmck4xblVaVXZjaTFuX2dCVmJscndzNFV0ZFdWZ0NJUEpFaDFFRDF3VzYycnBfNmthcUdYMG0zWjdwTjZpUVFkRkkteXdxMGhST3d2bjlwQUFtWEdDVk1OQUVPY2F2WGRYUzRYME9GSThQd0c1NEUtVjU3dHY1a2NpU0dZUEN4SGhJTUxLSXl3SUpaRU9RVXhSWkVfQVoxa3praHVSejlTbUxmdFpyOUpBaW5yeEN1N2o5RzRIUEktRmxRM1pR?oc=5",
-          "published": "Sat, 12 Dec 2026 15:39:43 GMT"
+          "title": "Seria eksplozji i potężny pożar. Ogień trawi strategiczny rosyjski zakład - Interia Wydarzenia",
+          "publisher": "Interia Wydarzenia",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQdm04SW16aGw2RlVhbUl4YWh0dS1IWWJFM3d2T1IwTVVUZ0psRjdBeXFMY3RfUmxjN1pGZG1ad2dlb3JGZ19YTmJreHBQTVZZUVVtN3g3REdFdXU0Wm1ucmVXOFhUWjZlUThQbnJIZW1PbDEzbmwxMVpUR1hPYm5zblVMQ0Q3cXo1NXRwX1g5eExXdzVxVGpEVEIzUGU1ckRHTTZ0QjRLZ3VZamN3TWUxbU9WOE9NQUtFaFg5MUdFbw?oc=5",
+          "published": "Sun, 13 Dec 2026 23:04:58 GMT"
         },
         {
-          "title": "Cyberatak na dostawcę LOT-u. Systemy wykryły zagrożenie - TVN24",
-          "publisher": "TVN24",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMHBUdWYyUklOSGkzdUtZNkpPem5VVzFzc1QzSll1a19FUmp6ZFlLcFRPVzFRQWR5RjlZZm9kSml0UVFob1RJcUtmMkJqZUdxT2VXYkI4Tld4NXk5eVlKNmhxV2JFNGpnLUxhWGhvUEE2aGdHREZnX0JVRDFwZGhFSmNNSjNSU2M1YWJxRGc2Ti1RUUhXZUQ4b0tuRVI?oc=5",
-          "published": "Sat, 12 Dec 2026 11:55:00 GMT"
+          "title": "Polska chce więcej \"Potworów z Tarnowa\". To będzie przełomowa decyzja - Next Gazeta.pl",
+          "publisher": "Next Gazeta.pl",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQN0hzaHN6LW12RkhyYXFzUkNLRUdYVU9UZnplU3JQbEJNU1dSNW5rbVR3aUdJeER1a1p2NEx1V29Lc0xUa1ZPYjNHUlU0aWw4NFZjMHFZM3hxQkdrWFNlUEdhWTYwazY5aVF6VG1EZkVORDc5cG5JeDhQd0dZOWQwQm92eFFTV0FfdE9xU1hLZmlJQUk1aXhvU01YYjdwX3QtbE5MTW92cUV2QzlxNFk1MHVB?oc=5",
+          "published": "Mon, 14 Dec 2026 09:20:09 GMT"
         },
         {
-          "title": "Miał lecieć do Ameryki Południowej. Revolut zablokował mu dostęp do konta - Podróże Onet",
-          "publisher": "Podróże Onet",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNeGdrWVRFQjhCY053anZXQ0lTOGZIMnRuTHpPZ0JoSGhOSVhtdDNHSUgxSzA1NkZKMHJKMWZNUXZUREhDY0FmMS1RdWh0VlJDNWtiWkZ4TDc0YWdWTTJKb3FRc2MtMWVaZDhDYnZCUW5XZFUzX0t5b3FBWFFhb01OWHBwZy01dlUxNk5fOC13ZUdfTS1HVzNYREdPc0VaSnFLNXBDTXhMZ1c4enZTVG9kX2phT0wxOFk?oc=5",
-          "published": "Sat, 12 Dec 2026 07:20:00 GMT"
+          "title": "Prof. Dragan: Ludzie nie będą mieli maszynom nic do zaoferowania - WP Wiadomości",
+          "publisher": "WP Wiadomości",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQS3Z3LTA1cDlZbUxOanh4aEp2eklUU2ExZjBycFNNNFI1R0lFbTZMTXFrbWFnd1F0bE9TQkxzS2xsbWpOZTZlOGFFTHRtSTRPci1MRk1jSE1OeGswdFl4c2FKSjhvV1dEZjZNNW4wTXg1ekthRnRyWTFwOVVpZVl6bUZiS0N5c2dFZ3poN0VfbFVvUWRLTXBJYm5iQVdoVWp3ZnpkdU5zdHk?oc=5",
+          "published": "Sun, 13 Dec 2026 19:07:41 GMT"
         },
         {
           "title": "Emerytki kontra 7-latka na osiedlowej siłowni. Wezwano patrol - o2",
@@ -146,10 +177,10 @@
           "published": "Sun, 13 Dec 2026 09:14:43 GMT"
         },
         {
-          "title": "Fotowoltaika miała obniżyć rachunki. Właściciel domu zarzuca błędy Tauronowi - Interia Biznes",
-          "publisher": "Interia Biznes",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPOHN4d2c4YXVRbDNpRVExclc5LVRVb1VsM2lnbkpnS2diTmJNZFlvUFZFLXhobDZLV2xQaFVXRnpBVVowZ0k4NWI2RmNYM05xNHl3Wm8xOWpoUHlINWhlZkJjUHFfaDNlMG1ZNlVqVGdtRUVGSWlaVGRsZkc3Wm80RjM5MjhoZGM5RnRLbzZ4MjdfV3pJd2lwYm1nRko1R2s3bGpxRUJzVXk2MHJtaEs0ODJ3?oc=5",
-          "published": "Fri, 11 Dec 2026 12:04:21 GMT"
+          "title": "Awaria Mety. Użytkownicy zgłaszali problemy z obsługą kont - Wiadomości Onet",
+          "publisher": "Wiadomości Onet",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZFQ4c2pRaUI0cFRZY2NjMjZZWS1OOXNaOUJXWXlJbU1WQmtoZVQwcW45bXIyS1h1emtCcDNkNlRJNTFRVGt5M3hqeDJITG9pZjhaYk1kb0JHV2VuR2tEOGtKRWVNYk9UeHVDdF9tcDREU2tvSl9UcEJTbDBJd19mMjVVeFliRFJUSVAyVlNwanZIRFJsN3ROZHZhQ0RlZGpydlpQNg?oc=5",
+          "published": "Mon, 14 Dec 2026 05:21:41 GMT"
         }
       ]
     },
@@ -158,34 +189,34 @@
       "label": "Football (Global)",
       "items": [
         {
-          "title": "Brazil’s passion for soccer sets stage for 2027 Women’s World Cup - The Japan Times",
-          "publisher": "The Japan Times",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNS2xUakR6TU1mUTNRaVI5c05WMTROZ1BxY3YtOHRLRVNyUHQ1SXlfUUhIUVd3WFVEWGFhVkxoVWpBOXhRUnUybUhPdjhnc3hYUmNkODk5dEdsTnFIUzFNRGVIam5PMlZtQU83dEY1QUtPejJpbHFpMzZxY2NBcFdTMTA4Vk9vbk1WQ0c4NlVJQ0ZWcXpEMV94bFpCSQ?oc=5",
-          "published": "Sun, 13 Dec 2026 01:54:00 GMT"
+          "title": "New dawn for Italian football after under-17 World Cup win - Al Jazeera",
+          "publisher": "Al Jazeera",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNd0VlaDhmWTdiUDZsWkVQWElXbWdjUDI0M1VxSUswTnNzWUktOWM4ampCbEtFWTRZTjRGU243ek1EcDVsSV9KaktPMXlhT1c4Sk12RmktZ3dOdnRUZU9HdEFxREgzUkZ3UlVwd085QkNtZ2p2amIxZEdfRTJMNkY1akJCc0hrRWJRTmg4WEVZQzV4bTh3NXRJclpGc0xRZ3hza3h1QlRjMGhSdk1uLUJB0gG0AUFVX3lxTFBFZWtibGNmRXkteXRncm9lTUg1RzJSR1NZX0lrWTl2Yi02UXBTRnNxaVZmNGd3OVVfTko3aG1iX0hGazdLSWRSQTJBall2M2NULWF3YWo5c1d1MjNPSUdybUdZWk0wZk5RaWpYckNxV29vRG5reFlleEJlb0xnemRxRGU4WmZxWV9wc0JJNldPZHA2c0xJUEF4OG9hTUNnbV9odGhzMEtzMndsMmVkYnlEdU94MQ?oc=5",
+          "published": "Mon, 14 Dec 2026 02:52:34 GMT"
         },
         {
-          "title": "Women’s World Cup 2027: A group-by-group guide to all 32 teams - The Athletic - The New York Times",
+          "title": "Netflix World Cup deal does not include Canadian broadcast rights, spokesperson says - Yahoo Sports",
+          "publisher": "Yahoo Sports",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOOXFJN01VSGlPRUhlM01veFdOWF9IZVQ0dDRlemlJY0l2UlJDQmhzMVR2NkMtV0paRVlhVHRFdEl2aEhJQ3phOEs0SE01bEZtck96OVNPb0d6UEtXVmNVRjF1V0hCeWVGLUs2eEVDNFhPU2IzNUVXcEVYb3FIV1lwN3RoT0RVd3QxcV9N?oc=5",
+          "published": "Sun, 13 Dec 2026 20:00:08 GMT"
+        },
+        {
+          "title": "Live Updates: All the Pots, Groups & Teams at the 2027 FIFA Women’s World Cup Final Draw - US Soccer",
+          "publisher": "US Soccer",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOamRKcW1RN2hsLVdrLTRkaXlpdlJMNmdIaEZOZFcyT0tocDU4TEExNXpYOTJpUXgtd0N4b1Z0b25CZzF5UW92YTR0aldkaElrSnAwcGdvbWdna2VibTlUMUp5YzViSDdVUzFmOXUwVWlqX3JYLTJ4NXM3S085U3REeWJsQ2t1SEVFYUFkMW9LZkllRnJqN1Vqb2FHS01JMjNC?oc=5",
+          "published": "Fri, 11 Dec 2026 16:22:43 GMT"
+        },
+        {
+          "title": "VAR review: Was USMNT's Tyler Adams unlucky to concede two penalties for Bournemouth? - ESPN",
+          "publisher": "ESPN",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNb2VzZEZ1SXFLS1ZVY0pvdHZjMGxpLXNPcG5nZDc5WGFjbXMxN0hfcncyb3JVUUhlYTdjWVp5OWZEUHpSUmdtbmN1RHNSZ051cVkzbEtoOUV2MDg5S0FFZE94RDYzY2N5MF91NjQtcENhVFpNVllTdFlON1p0dFFUVkJrdl9fMDRFWVBnWXlrcThrbFIxeENDazJJdFZvcXhNS3IxVXJHV190ekZzUDF3ZERLZFBHbEFjLWRDbw?oc=5",
+          "published": "Sun, 13 Dec 2026 16:36:00 GMT"
+        },
+        {
+          "title": "Once banned from soccer, Brazil’s women are chasing a historic home World Cup title - The New York Times",
           "publisher": "The New York Times",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSEdVWjN4UjBVRFdqUjR5SXdHWnhzV2ktNXRPVEJZaUREWEFQWklrMXFsc1VTWDhYUll0SXNkNTJhekdDU2lUaHJWRjJyVFdNTUpqR2pZM3VZQm9GY29KQ050aVVGdmV2Tlo3WW5wLW9vQmY5MGxQT2s2eVVCOG1zTEZKeFVBZ3FERnYtOWZBN1UwejVY?oc=5",
-          "published": "Sat, 12 Dec 2026 14:00:00 GMT"
-        },
-        {
-          "title": "Spain vs Italy football, FIFA U-17 World Cup 2026 final: Know where to watch ESP vs ITA live streaming and telecast in India - Olympics",
-          "publisher": "Olympics",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORzlGTlV2YS10dlU2Z041cE9oX0tJMjJHQjhLWFJ5ZDhGYmMyeFE5NHZFME9EMHZLRFJZZzNyWTgwanV2TnZyYjhVbVltZjZUcEQ3SnhQNG9TYjVyVWNEeWh2UVFMUS05NlU2bXZCX0NaMldsdWdrRUJKQXkwTmZkdzBPZXdFdnpZN0Qwd0xIUEZrM0Q5UTNFZWdkMURRQlBBaVBqLUZERGhydHc?oc=5",
-          "published": "Sat, 12 Dec 2026 16:21:00 GMT"
-        },
-        {
-          "title": "Soccer-Netflix’s reported World Cup deal latest test of sport’s love affair with streaming By Reuters - Investing.com",
-          "publisher": "Investing.com",
-          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQTUNyQmJkRkxxaHEzR3hXcEdISHRfeUdMc2ZLZldaaVpKaEtzcFZDWnlQNnQ4ZlpxRHhYOWZyN0pZWWVjakJsUzdoRC12T1RfeFV2TzY2elRQbnBQRXowR2RIS21DSzFkekdiV01mVnhSNkJXVVRxa1RBR2hQdjdWWFJ3U21KUWJ0TjF0WEN1X05iSjZ4b3ZlT1ZVdVRSZUZDVkRqam9waUZFQl9hYmFPOHVHMVR5aHNtVkNMd1pyLUQyOWdWVW0zdGFaZXBwLTVwNThwYVZhRmJrTzBz?oc=5",
-          "published": "Sun, 13 Dec 2026 00:16:47 GMT"
-        },
-        {
-          "title": "Bears Season Ticket Holder highlighted in Premier League's 'Discovering Football' feature - Chicago Bears",
-          "publisher": "Chicago Bears",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPQW1PSklyYXQ3cXJ2SG9VX2gwb2FkLUp1aW8yUG5KNU5CeXpIcmxodlBqTU9vOXJJZFR6MHVDM29FU09tOUNNdE5PNUo2OTBIOERjSk9EcGVvLUltZXpBZE1VY3NpOXFCb0hObGpEZHE5S0NqQ0FTYTJoZTUxdGpVWVRZSjJWWm1pWjY3Z3ZES21RcG5LTHJxUnNfSmEzN29wTWEzYXhvNlotRGhtcDdCWlp6ekpMNkxCWVlxMTJ3?oc=5",
-          "published": "Fri, 11 Dec 2026 16:35:45 GMT"
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNTFmOWZUN2lnc0JWejJLSHJFUmtWWGVWaGhFUjF2eFVFdnJMaHdBUnkzS2ZqUjNXTGdySFYyR3hiZWR2ZlRqUk1kZTBjNVQ1cHc3UTk3WnZ5UTMxcFhWSy1SdEtEWG02NWJ0dzZNMG9ZVDRoSXAxRVJNbEE0TlZkZ3BOQklNajJnbFZNUFRNTzFnWnhNR1FHODc2YUo?oc=5",
+          "published": "Fri, 11 Dec 2026 10:12:19 GMT"
         }
       ]
     },
@@ -194,34 +225,34 @@
       "label": "Entertainment (Global)",
       "items": [
         {
-          "title": "Robert De Niro Goes Method In 'Taxi Driver'-Coded 'SNL' Monologue - Deadline",
-          "publisher": "Deadline",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUmhjRjBNSHhxN20yWGxiWnVqMThkS0hkMlRZTXdTVG15aDhveUgzOWxyeFpCM1J6YkxVa0xHUDhNbkQxd3pQSEVmTG1VNVU3QTZwenhKZnN1Q05pbHI0TEFndW9KZk5yNkdfUk9QSjE3SnFNelhYZ09Sd2FUV1dnQWF2TlUtcC1xa0phby1KWGpZQThmMk5NQWFJYVpaUF9JU3d3?oc=5",
-          "published": "Sun, 13 Dec 2026 05:01:00 GMT"
+          "title": "Lee Majors, star of TV's 'The Six Million Dollar Man' and 'The Fall Guy,' dead at 87 - ABC News - Breaking News, Latest News and Videos",
+          "publisher": "ABC News - Breaking News, Latest News and Videos",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNalZ3bHJYenUwcUVvVFpyTkw1M0RkMnU2MWh4M2xRQUhJN25ObzMzNF9qNXZfYlZody1WNEFKOTNPWXlqck5IcFJmc0hPQU85dmFBSjN2NHBVSVNZUlFxYzJBb0N1UFR4SjFGZnJqa0s3UTJRLWNKN0ZQSDV3OVA4NFRqMk9HaHhoUFdIemxMN0ZwQ2ZCS1hLU3ln0gGfAUFVX3lxTE5lektOZ2ZZMkVHTVZkM3ZYSUNxZ3VaSGRUb0lsU1pzZk1rZXRpeFNUYWhYdjZQaXo3T2VncF9OdjE3RkR0QUF1QnM1dG15SWZEYTdlamdzTTVSRmlqZk1GOG5HMTQ4ekFKTl9PNHQtQXhkdzUtTzBoMjRvdEJsMWRKdkp3OGZXNTdLUXFXcEpHZGpSRnJXalhHZE5XM3RaSQ?oc=5",
+          "published": "Sun, 13 Dec 2026 21:16:59 GMT"
         },
         {
-          "title": "Wife of The Killers’ Dave Keuning leaps from window with baby during Brentwood break-in - Los Angeles Times",
-          "publisher": "Los Angeles Times",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQYjVjWTNkSDVvcFdHSEZzWThiTHRXZXk2T2drbFFsSjI2ckdqMmt5QUItVkpSNHdiNHNMVVFHb2lxU2F5X0tPWjktR2pRSVRHNUNSTHBfSl9tcDRVZDY3b21XYWIwamhscHdzd1hEYnZxSnVWYzNiWjdSTXBQQjltVGR0aVRhNk9yOFI4a19FcU1QOUxGVll2YndTa1JsSUtBUXRmcGQtMDg?oc=5",
-          "published": "Sat, 12 Dec 2026 23:44:07 GMT"
+          "title": "Deen Castronovo, Longtime Journey Drummer, Dies at 62 - The Hollywood Reporter",
+          "publisher": "The Hollywood Reporter",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVmRWdWRaTUVLVmZxM0twbF91Y3MwUjhHM3l6XzVuQUp5eGowNDZZc0tXbU9GNlltQUZJMDA2akVkTU1yYkphY2doNm12dHNNTmNudVBub2pxNTFRSzFaMFFqcHE0NFJRRmYzRWlmQjNWZ28zNjBhU21kSHFXR0RLZkYzX1BuMTk1bE5aTHF6aDBoNzZsRlNDcXpDeGFWSV84?oc=5",
+          "published": "Mon, 14 Dec 2026 00:14:25 GMT"
         },
         {
-          "title": "Lindsay Lohan Shuts Down Speculation She Shaded Nicky Hilton After Lobster Salad Drama - E! News",
-          "publisher": "E! News",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUmdXQW01M1R4Ui1rX3JYclAwa2kzeVcwdjJ1SnFzOTJUWnRRVFJQdWJ0NTJGQm45UTBUVVI1ckxOUlF1TGxIclhNenZ2YjAzMl8wY3pHVWhmWlZNdU4xekhXY2NzSC1zZVFra2Z2SUt4Y0lxMk9mTG85MHNwTmJmc1FPSEh0OUlYME5hWHU1WWd3bkF4QzdlZEFjazRMZVdka1ctSmRpSmR0SWxtMkE?oc=5",
-          "published": "Sat, 12 Dec 2026 15:28:00 GMT"
-        },
-        {
-          "title": "‘You Deserve Each Other’ author heartbroken by Amazon film adaptation - The Independent",
-          "publisher": "The Independent",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORFBYRUhNNDFRdVRHRUQzWGJjd2dCRUExUngweVpVVHdIcy1BMkhDcHdpVUt1NDRscWVCWUlCNXhYRHM4NERFeUNsdnhDeXNFY2NUbUZPdVBLa05leWpNajk4bEc0TXN2eDF3QjJ3cDFtZ3ZhaGVPMkh6eFpSeTFEdlhJQWJQRTVJUEhPdU5qTjhDTFAwTlV4bVNHNjd4T0xVaFJRbWJ2emNUV1Zt?oc=5",
-          "published": "Sat, 12 Dec 2026 14:38:00 GMT"
-        },
-        {
-          "title": "John Leguizamo and Jaafar Jackson Break Down the Most Grueling Challenges of ‘The Odyssey’ and ‘Michael,’ From Burnt Scalps to Throwing Real Puppies - Variety",
+          "title": "Jake Reiner Speaks Out on Deaths of Parents Rob and Michele One Year Later, Says ‘There Was No Argument’ With Brother Nick at Conan O’Brien Party - Variety",
           "publisher": "Variety",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSnl4S0VaMHduaF9hdmd6anV6SkxiU3NIYWpSdy1maGc1N2pGSndnMFhCYmFja0YwWXBENWxFckJsSTV3R1Q0NmgyeXgyS1oyZk52M2JlMkxmRkdHaUU1bFNKN0UzQ3ZRNGNaZEJkY2g5dzItRDNxaXBtOEVJYjlIQnJjZUNIeDdpbGk0a0FWUXMwTmU0S1dYWUpQdzY0UnpnWERFTS13M1pFZHM2eEtRWQ?oc=5",
-          "published": "Sat, 12 Dec 2026 14:00:00 GMT"
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOcHBWTUluUEZjM0Z5T25OWjZ1ak41bjBIc0pCb3NGT2FTdUhXTzhRNTB4VFNHNWZwSnNOTEdReVdLMmZXek1aSTZFX1FkcjFmVWxKRzExdUFhcUd6cUZ1a0lpWFNZa0UyYl9Od29wbThtRTlqMkJFeVYzLVBmc0hrYlVwNGFCUHcyVXJiSDdiNUlQbVF1RWR3Vjlsbw?oc=5",
+          "published": "Mon, 14 Dec 2026 02:30:00 GMT"
+        },
+        {
+          "title": "Taylor Swift Shows Off Golden Shoulder-Length Curls in Sweet Throwback Photo While Celebrating 37th Birthday - InStyle",
+          "publisher": "InStyle",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPRlkwUGotTHg2ZUZvMTRZdng1NlFXZTBnbElXWVVONURLWlNEOXlyN2lzYTF3eXl0a3pBRTFFVVp3bEw5RURfSDJpYVJnX3YySm9aQ0VoZ3Z6bGQ5OUVtYjViS2w2djhQbzBhckt3TDNDZEpqWjE1WTJRT2pxRXdYU3dTcEY4SlQ1VkpLTnRaamZNYnN5X0piR2o2OUM?oc=5",
+          "published": "Mon, 14 Dec 2026 01:02:38 GMT"
+        },
+        {
+          "title": "Azealia Banks’ NYC Concert “Postponed” Over Comments About Subway Attack Victim - Stereogum",
+          "publisher": "Stereogum",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNWdoRXZxYmxsRkdicHAyVHMtaUJGWU5ib3B1R2FiSmZOcEM1U3VoZ2x6T3FqUmV5LW80OUp5REExVHZCQ0tpLVRBbW5wbHhraU10WjZOeVc1dXNNdUdhZmNnNk1heHZlTW5OMTdvOWp6dkgxWHJaMHpDMnBha29nTDBlV2hVdlhWaGJma19QOVEzMTBhNllhak94WEtMakhyTHJfd1lBZXIyRkYyUjJjVg?oc=5",
+          "published": "Sun, 13 Dec 2026 22:46:00 GMT"
         }
       ]
     }
