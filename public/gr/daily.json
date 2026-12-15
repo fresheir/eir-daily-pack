@@ -1,47 +1,78 @@
 {
   "market": "GR",
-  "generatedAt": "2026-12-14T09:51:10.105740Z",
-  "validForDate": "2026-12-14",
+  "generatedAt": "2026-12-15T15:55:51.193578Z",
+  "validForDate": "2026-12-15",
   "source": "Google News RSS",
   "topics": [
     {
       "id": "local_national",
       "label": "Local & National News",
-      "items": []
+      "items": [
+        {
+          "title": "Γεωργιάδης για τις εικονικές συνταγογραφήσεις: Όλα ξεκίνησαν από τους ελέγχους μας, τίποτα δεν μπορεί πλέον να μείνει κρυφό - ProtoThema",
+          "publisher": "ProtoThema",
+          "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQQ3lSb20yd2N2RFdEYTh3RzZ6Skhkd1BKYnB5OTczbDk5UUxKdnBEcWtPQkh5bjVnRXY3WmFKd3NKbkszdUVaRGtFR1VROGZlNkdYZWg5SWJMZFg1bU9hTS1nc010N0U4d3gyNnpCdFhvVnI1UUhqenZmYTJicU9QRFMtSWd4d0twNlR5X2IzcmkwcEtjRi1SVTlFcmRGLTNFVEFCbVpORzZsTWdwdHBYdWFLMXBXRHNvcmNoVlVhV1R1SWhMS0JXTklBRUN5cDVicGdJUko2RVJINWtXZXVVWjRScmZPbzRxeC1jWEU0anFTbEhYZTJKSWZmdWhBWUJJ0gGGAkFVX3lxTE9ubUFUZ0FCUkt1NHU2WTdIT1gxRGw5RHBKWC1qWVhwWThXZWh2VDh4Rnh5Z2hlTjRPcldoZDlLYnRIRGNsb3NEN2V2N2VSQXNrSkJ0SnRSWjZuNWZxcDNlMC1QQ19nWHl5Q1ppX2ZaQUZRTTZTRDJ2aFVnTTNhSXZoeFpBQzV1dTc1dVU3Z21WcEc1Wk1qcVBIN00yRmN1YVlWYlNmRXBwN1JFeGttRGRRbmtYUGdPRjZLNXdLZW9XbGpvWGtLM05QcFBlMzdEelNzWk0yQ3VzRHpQYi1seVBsUlBuSE4zcFZ0RzFmeG5jTTcxTV90bjllc3VkMzcxOEN3bXg5NkE?oc=5",
+          "published": "Tue, 15 Dec 2026 09:27:41 GMT"
+        },
+        {
+          "title": "Υποκλοπές: Με σφυριά διέλυσαν το Predator – Η άγνωστη επιχείρηση εξαφάνισης κάθε ίχνους του παράνομου λογισμικού - In.gr",
+          "publisher": "In.gr",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQLVNQOURSdGhIRzdWU0hpdVJud3gwVDBwd0Fxemo5MnBvM2ZDN1h3WUxyV3pBNFA1TC10dlI1ZE1OT1RocEpJcWZTMnVXU0ppcmdpSHB2djJ1WVdZdjJwY0dNanlqV0d1clJUVzNrOUItaFJpZkRfNWxLZVViOE1PRGJTSjcwVmJJa3d2SVdMRmpieWphenV4LUc0anpvVzc2YnpId3VhdWtKeTJ5em1CTzB1VmoycUFVTm9CN202S0V1dTg2Y3lBOVpWQXM4TmxnLXYyWUN5aTQxYVExOW1VSkl30gHnAUFVX3lxTFAxVmdnd250a2VfdXNGZ2ZYSEQ3NUZzX1Y1VWRoTFd4Q1phdHdkdjhhVlBZWHlPakUxMlZIWTREVjYwQ1ZSRXc0R19ndXZOYVNOUkJEYWVyMmg5TnFxUzM2MmJTNEZnRkZMZm9iU3FtSnphbmlsckNUNTZmSWI0M2NURC1ScUdzY2UxWm1fT1J3anI2MWpCc3dqbGpFSnZWMHpqa1VNT2t2VURIZlhLTkdXUkpRUjFvRnFpZHRqNFI2OU01aDVMT2xoWS02M21TeHBkZ05xZG9NYzctTExxdlBXSC1hY0VENA?oc=5",
+          "published": "Tue, 15 Dec 2026 05:25:43 GMT"
+        },
+        {
+          "title": "Θεσσαλονίκη: Τροχαίο με νεκρούς 14χρονο και 15χρονο - Τραυματίας ο 15χρονος που οδηγούσε - Capital.gr",
+          "publisher": "Capital.gr",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOcmk0b1ZMU1pSTHg5aFF6WWZoUmE1ZWQ5aWtueWR6Y3NRVExfb0hJbFJpcEhrZU54MUpNN0FvZEFfZmFvRFJhRTgydUtmc2Y5cWtTMnpzNXc0eWdfWHJrblZWbGFGVllSMEpXQjNGYlBoM1VvckEyVTJfVE9xMEJPODV5OHF0dlhCNnBraHY1VHlMZVNrVVpQV2NfMWhSVXZHeUZ2TkdtZXR0WFNlQVJ5RTFCeE4ydl9VYnhKaEtQX1F0SlF2RDhOZUh1SQ?oc=5",
+          "published": "Mon, 14 Dec 2026 20:17:00 GMT"
+        },
+        {
+          "title": "Δίκη Τεμπών: Ξέσπασε σε κλάματα η σταθμάρχης Νέων Πόρων ακούγοντας τη συνομιλία της μετά τη σύγκρουση - ΤΟ ΒΗΜΑ",
+          "publisher": "ΤΟ ΒΗΜΑ",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNSmtrbFdyb0lnaWJtMVVBTWFUVFhJWUwwemZLZEd0Ykt0N0VhSWRXYUtLcHZyM3oyMUVHQnZGbXZZcjRkdU9wYUZlbXUycl9BQ3lVc1FwNWxjTzVWNGZxdklMNmFUbVQwVGpacnJzcDhucW9pNEY0X3h6Z2pSRWRhT2otVXFOYThQb0lzdG5hb2pLUlgwczFmZ2ZsZ25YTkVSekRLRGJxT05FTE9Ka0FkWFJBdTAxT1ZISkNGOUNkbGtqR1V0V2xjWkstVVJONWFRLVFOQ2xMYzd5NjZpcEh6Rg?oc=5",
+          "published": "Tue, 15 Dec 2026 11:12:00 GMT"
+        },
+        {
+          "title": "Δίκη Μουρτζούκου: «Λόγω της υπόθεσης Πισπιρίγκου κάναμε επιπλέον εξετάσεις» κατέθεσε η διευθύντρια του Καραμανδάνειου - ProtoThema",
+          "publisher": "ProtoThema",
+          "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNZFVHa0dUN0tINUE3Si1yZVlPQVVoVVFSaDAtWHRYbGhia1AtRFFXLXBhV0prSFV2V2xXNC1FemJvVlp4QjlZaFhCbmd0aTczREZNMlVpX2t5SWdQZnNwb2ZtTGxpdTZkRmc0akFYeFlzdXZlNmQxSF9NM3VuZjd1ODNIYlgwOURSaVRtUEVYdE5ETDFycWNkYWhRMDBneUZwbE55QnlwREFQQ0tGRG9ZcmFTbVlzdTdtVDkxdHYtRmtaVUNMT3JPNTZjU1BxOXlIZkZYX1I4RTZ2d1FLWjFvRzBfcnFyTG0zT2VMZXEyaWNEeG05aVYtdA?oc=5",
+          "published": "Tue, 15 Dec 2026 09:29:00 GMT"
+        }
+      ]
     },
     {
       "id": "world",
       "label": "World News",
       "items": [
         {
-          "title": "Earthquake in northwest China kills at least 61, damages thousands of houses - Reuters",
-          "publisher": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNX2c5MFV1QzhIektpejJhSUhwNEdXUjdfcDJqaDNLcHZvbkNKczR1Q3hzbWRyUGI3SFM3THpsczZiamt4QXdVUGJPbXBEeUVkclBZaHFLdUJjMFR0d3BSRlItdkdHNFVjUEtUZVdCajFCbm5IMnAzV3htRVEzLVVIVGRqTVFueF9xSksyc3BJeXJIWHFYcVNDYkRNeGg5MWdiSU9jMnNrSlNjWlZSdVdWZ2F3?oc=5",
-          "published": "Mon, 14 Dec 2026 08:45:16 GMT"
+          "title": "G20: Η επανεμφάνιση Πούτιν και οι αβρότητες Τραμπ – Σι δεν μπόρεσαν να καλύψουν τις διαιρέσεις των ηγετών - In.gr",
+          "publisher": "In.gr",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxON1ZLMVNqQjhDdkNnMjRLenVrV0x5eDY2MXpYZndXZGtUMnZTMFZvRmZEcHNrRlg0dTBWM093b1M4MzhVak5ORXB6S3ViNEozQ0dwUUJoT0JzY2lBdFhseXh3VkRETGd6b1FfUWF5eGNoYzhmNHlYdEthQ1hMWlNicDBybG9hQkpsNHJjXzhzUHpiOXktNEQzQTJLdU4wcjdDUm9KcDhjd3lUdVljM3ZKcml4NmFKQkxzVDJhUEdaQnJNSEtuVzg0ZjV6dzdPSTdZMVF0dThR0gHbAUFVX3lxTE50SUotRkNJNlBpakFXX2NRbk9mRHcwWjNPS2NmdnZpN01aNDRLMHlhdUFPWFVHbUswWndHeXcycUxodEFJUENSTXhDNV9mVkN3R1hJbDd3bFRhYlA3c1NPdFI2OUhHWWJ5Z3JXb2IyeGtzYzZLUUx2MWx3WUhCVm9aZDdpQ05jbjk4TkVMMnZteXlWLW1ZaDVfSUl3WG1Yb2hfNTRSSEVjS1UwLUtIU01iMmFicXR0WmpfY3pVbHVXbUJmXzJBelZUWFV0UkNxMFZyU0d0d193Y1pJZw?oc=5",
+          "published": "Tue, 15 Dec 2026 09:30:42 GMT"
         },
         {
-          "title": "Netanyahu vows to fight government ‘without violence,’ toning down rhetoric as protests go on - The Times of Israel",
-          "publisher": "The Times of Israel",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOdVhPUE43MzdZUzE4dG1mSFZiQ1FfUW9xRVp6Vml1dFJCWko2MXlTazVCYnQ0TVB1cHZWeWhhZl9INndoellMX0NrZG01T240NDh5UERiNEZESldnNkNobVhVQkN5THV4dld2SkdEd2xVVkpDOUxIS0lqSFM1U1Fib2Z4RDhuc0E1dzl0VDN2QmRVbzFNUF9BbGJPdWw1S01VVm1aMTlJNEFvc2JRZF90ZjJVZ000NklTRklGN1lR0gHDAUFVX3lxTE01NEg1NGlzX0R3MzN0clFnd3BtdXNSRTY4RDduVHM1M2NaemE3S0RpMUdUc2xyVDBTemdoNWtTLWtjVFMwalh1VzI2NGZQWW9vaFJXRng4VHFPTlNleWUzY21Ld3ppVVJ6SWJEanBveWJtb0NJdGtOQk03Y2FfSC1VbFoxSkZTVkI1eVptLUJtV0tsR3JkWWdVYXNETEluM3RJWWZCQjRxM1dnZmx4dUM2TEVCVm14dkpadU05TmtaazBCYw?oc=5",
-          "published": "Mon, 14 Dec 2026 01:59:29 GMT"
+          "title": "Τραμπ σε Ερντογάν: Τα F-35 και τα F-16 σας είναι έτοιμα, θα τα παραλάβετε σύντομα - ProtoThema",
+          "publisher": "ProtoThema",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQeXBjN1pyemE3d2pSUmZxWXgtaFd1V0NiRENHZkRjMW15MU5WSDNXcFJzV3RxemZfZmFESWV0ZFdHNmhVeGRlSDFHZFFjV3VlSVJqdlFoMEdKVVl4NVpIQXMySkpWOWRYQ04xb2haajlCQmhUU0tSQ0gtOGlIdzdlX1JNSWt0aFFfRU5xU1poOFk2LVlQRkh0UkROSnhnS3FTX0ZpMTdxcE4yRk9IcGY1LThkVkNTcy11QVVUMVZwRdIBxAFBVV95cUxPM1lfOHBjYmZGQ21CMDdycGYzc0dMMkVYVXpSRjRyWGJrTmUzMXZLeDNLdFdHM3Uwc2p4MGdyY2lud0xGMHpyWXZncmY5NDNqMXlYa1RTYU04RlFnWnd6RUotQUx1NW1ZdkRnd2NxbHBGSXYwWU44S1RPRXBueER5QS1lVTFYcGg3cVZKbEhfVDh1Q2ZnRTBHYnc1ekNZX2xvUFBpNGZoZnZRQWVfejVUbVZ4U0pHb2hnQWEwclBhYWY0N0I1?oc=5",
+          "published": "Tue, 15 Dec 2026 15:21:00 GMT"
         },
         {
-          "title": "Elephants help capture escaped tiger in India - The Washington Post",
-          "publisher": "The Washington Post",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRVVGUXNHUmh5R2lRMGtKNUlYd2NOM0RZM2ViNGpoQlJGdklHUlNFalpod29rejR5NWJhb0psY0JGTmRzZkkzSEtWZGlqVDRRdzlCaWRqbUwyYVRZVzZpbWZpRzFoY2p6cndmTXZzNlZLODVTZEJ1WG91dGRVc3FEYzBVM19SR2JUUGhjaUJkYWJyQjRmdkE?oc=5",
-          "published": "Mon, 14 Dec 2026 07:00:00 GMT"
+          "title": "Εκρήξεις στη Σερβία: «Αυτό το εκρηκτικό δεν μπορούσε να εκραγεί και να οδηγήσει σε ένα τέτοιο δυστύχημα - LiFO",
+          "publisher": "LiFO",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNWFJENDMwamtfS1Z3SHdlY1R4Zmtyejl6Q3RFeUZLSFBxdG9PY3JTWnFVT05HSnN4ZTFQZWxoanVMcVNqR2llbjNWdUVISGJIOU55dWJHdzM5VTJBclpVTjZCZHZNSkRiSkZ4RXlXOXZncFlVdHBmTXZxYnVUTnc3aXpzenJDd1lpTVRHcjNfNmRvNEI1U2pvMEZGaU94eGhqYWNvZ2EyT1dVblpSN2t0RjZZbm55M3o0WEE?oc=5",
+          "published": "Tue, 15 Dec 2026 12:25:03 GMT"
         },
         {
-          "title": "UK says it's ‘almost certain’ Russia was behind energy cyberattack - CNBC",
-          "publisher": "CNBC",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9KTGE1MkNZMzczeFBKdGJ5dEhpRUFSWDBQOW1VWXZQSnJIdERqVDVJRTIyRWxVOEJVcGU1dmQ0SDVQUk1UUnJkdWNWMU5rNjF5TmJlQmhTTFI1Z3FsdUIxU2UtUmRvdlNPQ1dOOVVSclNuVHPSAXhBVV95cUxOZERkZ0ZsNVFFeFRpSWhvT0tUZ0RaVmQ0U0lQSjF1TVpEWGJ3WFRoVFJjZ0oya01BZndlNUlpb2VXRHRDZXdLOUM4VVVOZ1Y4ckR4S1J2WEdscXBXTDN3enJGTmlVa0VKNDlHYkFhbFRGajUwcjFtdE8?oc=5",
-          "published": "Mon, 14 Dec 2026 08:21:32 GMT"
+          "title": "Λευκορωσία: Σε εξέλιξη η μεγαλύτερη ανταλλαγή αιχμαλώτων μεταξύ Ρωσίας και Ουκρανίας - In.gr",
+          "publisher": "In.gr",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQUFl1ZW5CYjdOTGtKQjdDZnJwdEItUXo4WlotajhHRGFiS1lWbW5fLUhYT1RkaW8xeEZia3BkSDZsYXhJWTBTU3J6SXQzc3RBaGYta0h6b2djcFBqbThtNFN2a1V0UzJTbUZaRU9HUF9xNFozWkw2SWZiNzVmY2ZKTmIxcHVISDBXbmNHcGVJUXFMT0VNX0xtWld5LThSQWxJbV9wYjFVLXBFdlFTal9HSTZTS3BiekFya2pCazlKRdIBxAFBVV95cUxNSmJMNWlvZmJjMG9mWGRTcERkekJEMXMyODIxejhpTUlFX3laWWpxUFpMaThhRVhIcnJLOUpLQ2pzekJnSmJmUExWU3dQX3o3RUtxUG9OMW9MQWRMa2RmQmJJZ09LQlhweGhROU5sZFdZSllMMmd4dWpibTJTZFJxUmlTeXpXYXhDS2V2T0gzbFNLLURhSjhoQ0dyclJzMjMwQXViNmNTX3FGX3p6UERhQ2FGSFlmdlB5cnNxR1dUUjhwemtm?oc=5",
+          "published": "Tue, 15 Dec 2026 10:32:06 GMT"
         },
         {
-          "title": "Australia marks first Bondi attack anniversary as fear and trauma linger for Jews - AP News",
-          "publisher": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOX042NzQ1azdKRFp2MjhGcXc3Y2o3YTlVUHN5Yk9nd1NqTERsd1pCY1c4RTJSVUg4dkJwYnpISW1mZHhra0hFRHd3RWd2TXM2NFZHRGg4SVdhWjU1SE5JOWEyVXBITk5SNkM2LUUyc2tCRk83NGtubFdldUJyREFEbjRnODQ0WVlLOFRtRlRyQmNKMmZKZzJBVTRrSEw5dy1YNGpyRWFYbUdxWUwwS29NWDY2QQ?oc=5",
-          "published": "Mon, 14 Dec 2026 04:22:00 GMT"
+          "title": "Το 12ωρο του τρόμου σε τάνκερ – Δέχθηκε δύο επιθέσεις στα Στενά του Ορμούζ - Kathimerini",
+          "publisher": "Kathimerini",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMldvSV90QU03WGhMU2YtT0ZTUjdPZmEybDJoRUNWUDl5YW1JZGN6OEpRdmtZMUc4M3dPcTJHRGFJbERfX3pYVkJjOEN5ajNaR2hreUhHRmdnYzhoMUplRlVFVEZ4R29sSmVWRXctWVMwbEF1NUs2bUR1R2g4LVJNVVkzTU5jdnlNd2xCOFBUZTA0Z0YxWHp6YlN3LUkzSGpaSU84aUI1Ti1JNGduMEpBQ1lNNWFMLVJiQndr?oc=5",
+          "published": "Tue, 15 Dec 2026 08:44:19 GMT"
         }
       ]
     },
@@ -50,34 +81,34 @@
       "label": "Business & Economy",
       "items": [
         {
-          "title": "Asia stocks rally into rate decisions, Nvidia test - Reuters",
-          "publisher": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOclhuUzRMVU9qQk41RV9OOFFBb3kzbGhtQnZ5UlA5RVR3ZUZrc2FGRmNRUkVLTVZheDAxSWczU19rUEdnYUtjQ1RjbmozZkhoM1BPY1QtX0lUTGgtT0xsaTJuY29mZUJUYWV6dEFBdF85VDRtVWlZQTdLZnJoUUlNT1lpRQ?oc=5",
-          "published": "Mon, 14 Dec 2026 04:45:20 GMT"
+          "title": "Νέες απώλειες για το Χρηματιστήριο Αθηνών στη σκιά της πολιτικής αβεβαιότητας - Liberal.gr",
+          "publisher": "Liberal.gr",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQaVBIaG00a1RLTl9uYTBmZEZVRWJybXV2cWhPa19MVTlHU1ZQMXNGUWJlbzVRMjAta1pPemlncGpKRzR4cTZYWDNlQU5QMmkyd0stYmx1R3Z6aGR0Wk51emhreWtLdlJTc1pSRzFhNG9qdm9UTks3cHozQ19PanRyQXUtU2Y4Q3NFX2tsVDFnSWdHYlg2MEtMSWVKZUltYmRHMGVsQjF6aGtmbUhZc2ZmNVJwZ19tVWpqdmhNadIBwgFBVV95cUxONzczRTRXTll4dG1BSEwzMjBtRTZKN1pPUVlLa1BVUDNxY0o3YXZDQWdUWlhWTkdpem8xdTNkcHpHSVZ6U2g3WkpvdHc4Q2FEclAweDVveVhoX2lOQUZiVlBtV3p3Q3Ixd0pzeEpBZTlRUElxeFNmek9yaVdfWTh4SkVNTFNmYzROejZ0US1GWHkxR3dhSkFRN1F3aF9JdGc3cngySy1lV1VfV19OMnNfUUNmMjdqdC1GM0FvN3Z6TWwwQQ?oc=5",
+          "published": "Tue, 15 Dec 2026 12:11:03 GMT"
         },
         {
-          "title": "Documents show Vietnamese authorities have approved plans for a $920 million Trump Tower in Hanoi - AP News",
-          "publisher": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWUFiZEpmVHFxVUx5cW5SY3NlMGdwYzNuaTBWX1lzanJwVzlyYjctdTB4b05hWWhycFZWejdWT083Sk9wcDU5S3pFb0RKcG15SjlJT1hkUVA3eHliaVMtajV0S3RvNk51T290Vnd6ZVZ6SU81WC1adEdIRFJtaVNvcDhFaGpQV3JvZjUxWDRB?oc=5",
-          "published": "Mon, 14 Dec 2026 06:51:00 GMT"
+          "title": "NBG Securities: 'Εκτοξεύει' τις τιμές-στόχους για τις ελληνικές τράπεζες - Άθικτο το story αξίας και ανάπτυξης του κλάδου - Capital.gr",
+          "publisher": "Capital.gr",
+          "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOcHJwSDhadi1USzdNRmphQV9wdFEzVjFsYkdYWXNFaEl6LWxfN1hTQjllbHN6TkxtdkVBSkxvaVpFX1h4M21EQ05rODBWMUZpOEg1ZUFjX3gxSGVITm94Q01ZZmNNZjh3cXFaWXp3Zm9BSjVTSlRkN2VQRUlJanQ4a0N3TnFaRDBpOXE4R3R0SE1KaDRLR3ZBWUM3VnBVVlhxTGYya2hTYUpVeG1ac1o2Q1B2WnhlNFRxWUp3aWN6M1FBN2FoM1FwVnRyemZXZml6UTFXckFHZE5RbG5yQmFDeEJlcmw2WlB1ZjJHUkh0SUN0ZnNkbzBFWA?oc=5",
+          "published": "Tue, 15 Dec 2026 08:39:00 GMT"
         },
         {
-          "title": "Asia Stocks Set for Tight Range as AI Fears Linger: Markets Wrap - Bloomberg.com",
-          "publisher": "Bloomberg.com",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSGJWaFlfSjlQMFEyUGNXM0tjTl9td1BVNUxaem1HUUN3dEt2QzVkbUEzUXRobFc0eUxTeWVYcVNydjdLSkRLWVFEX01NdjgwQXh1SHBqc21iOHlwOHRneWw5UEpfLTVBME15Tnd3dm1Ic1pqaUhmWGpqUU9lQkdiV2hoRWhFS0xVN3RkYjItTGpfamw4?oc=5",
-          "published": "Mon, 14 Dec 2026 08:38:24 GMT"
+          "title": "efood: Γιατί βάζει τέλος στο «πείραμα» των καταστημάτων γειτονιάς - newmoney",
+          "publisher": "newmoney",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMHdYNUZwYjhmWFRoaW56Mkk5YzlHNGxEZzJPbEswY2EzRExWZzFIQ3FzM0RvNld3QndKZE9lZnFIX0tGODdpNW5jbnlUODU4TGR0bGxUUkhMUmtGR3VhSFdPTFJuRkdPbTdRUUFVeVQxWEJyOWFtN2t0WmJlRGNrS3JuZFotdFFIdE94eWlWRWktcEpLS0pOR1NNT1NDWGxnbEVOS0hxVHA4UVhhUFBXX1JMMlpSa1JMUHM00gHAAUFVX3lxTE0tYUdGdUNHVHUxaHFZNTRYeDd2Mklld3ZYTG9GOFA1TDhXdjRUSzdzdDlTc3VWOVpfeEhqOHlkWjJxdThUYmIyVG1ZQkdmNE1hSXIyQV92Um1MVE5Xd05PdnhZTUhPaExjcHhOb2Zpc08tYkxUaDFUZk8yY085dEw1c3lLTXVGMHcxVEpuM3BLZ3RzMGFkRlZDbVhORHkxU2hDMDhLMTM4YW44MkZ5eHQ1MGVqRF9rbW9wVHVjVFQyNg?oc=5",
+          "published": "Tue, 15 Dec 2026 11:02:06 GMT"
         },
         {
-          "title": "Global regulators intensify scrutiny of hedge fund trading in government bonds - Financial Times",
-          "publisher": "Financial Times",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQRnJFdkMwVF9sb1N4djJsVUx6aExUMUZzakl0Q2U1aUxnbXlZandPWUExMm5JNDhnTE9uWTh5WkZwN3N5TUpwR2dkWmhOVmZUbzVlUEFDYU5FaHA2U3RMeGM3dkU0M05GbTZ0ZHF5VmVCOUlZbTJLQnFzaFZpX2JiV3BXMnI?oc=5",
-          "published": "Mon, 14 Dec 2026 06:00:10 GMT"
+          "title": "Τέλη κυκλοφορίας 2027: Αντίστροφη μέτρηση για την πληρωμή – Ποιοι απαλλάσσονται και ποια είναι τα κλιμακωτά πρόστιμα - ertnews.gr",
+          "publisher": "ertnews.gr",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNSzBsc2VlNF9ZZFFuc3U3cUtYb200aHczR05wLWJpZEZoemdhMlJkQzVma2MzQXBrYmRRb1BRcjdnMmxBU1FTbWFzeDF5WW56X0RYbHZJS3RUOEo3b1BHT0Y4VWNPd19hekNDRVg2dWxQVUFtWGFWUHFuaGpFUmpiaGRQa3E5SUFVM1hCQUhFamt6aTYyS0N4dVlsYUg1TmZGU2NDQzhqNUE0WUFuOUZCQlFVMmt0RzFuN3FETmhQUDJOX2Njd3NFdnNUSkQ5ekMtQmxCQmVaZGFjcVVtTlpn0gHkAUFVX3lxTE9QMFhmeHNEMW1oNmpHWEd5ekpNVndFeFhiYlRldjV5eU1hYnZpR04ycU94eVdYaWxCOXVnSjNtcGZrdmN1cUZqMkF0RWNjVnVPYUFrdWFIVkpSTGs3STFVeVJ2aGgycDY1bE92dzEwWGhOSFRZMENiNkxWczJ2NkFFV3ByWnFpWVBkcTJiX19VQ2hMb3BxQXFDQ2JNUDk2LXR2RzYzcDJ1N1g3Nlptd0dRNks1RzhiUDZZNDJCUHRUYzZtTzlDdTJtZ3BtN2xtNXR4aW1kRmIyMWxXdjZiOFYyRWZ1UQ?oc=5",
+          "published": "Tue, 15 Dec 2026 09:58:23 GMT"
         },
         {
-          "title": "Anthropic's Amodei on how AI can help study and potentially cure disease - CBS News",
-          "publisher": "CBS News",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNF9ZMExjZGpCUlFMNDN1cEdRUE5fNE8xNG9MNHg0SjliTWNBMkNXeDFaZm5wcHd1THVXakJkaWt0YWRXYk15dDZoOGJvRmYtRTlweF9kb3ZWRWVmdkJlVkpfblM3VjI5ZnJHeURTX0RjUXRxMVlQRF84RDlhdVJrZnJGYzJKZ3pfLUliQzVVOU9PSlVqQTZiUnZnckpuWmxRejFkbnhaaG9lby0xWWJOdmR3?oc=5",
-          "published": "Mon, 14 Dec 2026 00:27:21 GMT"
+          "title": "Φέτα: Μηδενικά τα αποθέματα στα ψυγεία των βιομηχανιών - Έρχεται ο πιο δύσκολος Ιανουάριος - CNN.gr",
+          "publisher": "CNN.gr",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOSjlZd3RMRktGaWxFXzhaVktMVWJKWnJOODM3OWpxektIUWdxV1VqeG5IQnhsRDJENWk1bEVKeU03NDNRbUpicHNTT21WaHZJdkxTTWVjRXBJTzZBME5ETW5SamVseURKS1ZYekVSSzl6Q29XelFLX1F2UkpvQlRwV2xuaG1abmY5Qk1WZDFQaTVCVEROZ0hjbk0tSkw3N0dESlpXaWpYQ1QxUVdtbVFuOWRkQnM3TFlILVBxblRDN1NtZ2dWSDAyTHYtRmFxamRkXzlZUzRMZHpGbkpp?oc=5",
+          "published": "Tue, 15 Dec 2026 05:54:48 GMT"
         }
       ]
     },
@@ -86,34 +117,34 @@
       "label": "Sport",
       "items": [
         {
-          "title": "The Bills’ game, and season, was in trouble. Then came Josh Allen’s comeback. - NBC News",
-          "publisher": "NBC News",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQdXFUMFMtRHVCeXdOYUV3MDJOMDdvVVhpUUJtS2hKSEZOQkVUT3liaUMybTZrUHVmVkRvN3d0SHlnSXQ1OW5Ea2Y5SkJTM2Z5dmNCdThRRXBkQnJzcFdPNDlDUjNodUVMVFlxanlWS1R5a0llRVpKYmhqaDYtYWhER19uc3owcmpsNEdhZ0NUT05rZlFlUGtDcHhid0x6eS1p?oc=5",
-          "published": "Mon, 14 Dec 2026 06:27:00 GMT"
+          "title": "Παρί – Ολυμπιακός: Να επιστρέψουν στις νίκες θέλουν οι «ερυθρόλευκοι» - In.gr",
+          "publisher": "In.gr",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNVFZFM2daSTREek54T1V5TmJnZFZsQnJKQXh4VWdOMjVlYWF4czBqZ1hjRzVoVzl5YmNEWWYtMTNuWVNFVFZlSHpFS1NoczE5NHl2eVk3a1hpRDYxbnhmTi1HeG0wazNKS1k5SHNxdVBJVVJXQlhfaFFObXROMUR4Yk9kdlFEbXB0bFpTZEpUSHZsdUc4NzJJSnZHZGN5UkVlaGFXbzhWcUJiSjVDZ1g5V00yenZ0UUZGVldGRHNhdzA4blI10gHKAUFVX3lxTE02eC1CeE9nSTNzS2ZPV2x5Q2FFRlZCLU9Tbk9aSGU2UGkzc0dVMEpoWmkxVzg5TlhuQ0lEejRLVGVJaUV1MXhIN3ZyX1JpeUhVRy0xeTBuYk5yRjZVRUw3NG1ETkdaQjQ4WmVyUWUtb2t0R2FHTlRvSV9acHdJbFVzRmxBZ2szWl9kTU1sR3ZGMG8zUTVITmk5d0hDNkExUWZDQVFsZ293X0liZVI5b3ZQbk9ycFNBbVFjWEZNWDhfd3BkOWxYTWR4cXc?oc=5",
+          "published": "Tue, 15 Dec 2026 06:45:15 GMT"
         },
         {
-          "title": "How meaningful was Bengals’ victory over Patrick Mahomes, Chiefs? Joe Burrow: ‘Everybody loves to be really dramatic’ - Yahoo Sports",
-          "publisher": "Yahoo Sports",
-          "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPcU1XMXFFYTlkZ2tabk1Nam1yRUtsNlluZTFBSnZ5bENBdlBudXNnV0NZY1VyaVNwREJuSkdVS3VOUGRoVGFsZzVGVXJCQnR3VUlDQ1VwMF9RR1BSLXAwQklLS1JiWVRTVEx2RnBRcjk4UkQyZDBPRUhyRktJUVZ2ZG8wcmNEZ044SDVpaDRWR0Qzb1NaTDZfamp1Q1ktTW1yMGN2aDhIckRmUTh6VjRxM2F1RGhSN0ZBcmVmdkRQSF9vQUdhQzJFSXZTNzF5a2VMOGV3WEswSGdCNm91UHROY2pRUktMeURtbUNZMWh2ZWhRX3BZUGc?oc=5",
-          "published": "Mon, 14 Dec 2026 02:52:00 GMT"
+          "title": "Η επετειακή φανέλα του Παναθηναϊκού για τα 30 χρόνια από την κατάκτηση της EuroLeague στο Παρίσι - ProtoThema",
+          "publisher": "ProtoThema",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQRENEMUs1SzQ5ZHA5WG9PcXA0Sm1BM3FFSHFUYnF4cEROUjU4UlBMSVZwOGpJUWhTN0JNSU5WWi1BRXRybjNoVVU2YTJESE03LWZQRi1raVdtR2pUb0w0eUVsbFZRcHZOZWk4YjhoaklKcUpaQjlLbktqWDVzRDVvRGk0N3BhYW1lcF9BVEJmb1BQRDlQY2xLUEpvVGdzLXNMVXlPdVVFaExwS3g1dy04dS1LUUFUODBBQ1ZzZFhkYTBlUmpSZmg1THRyYkl1OFNhS3ZIbjVhdGtiaDc2dURBTw?oc=5",
+          "published": "Tue, 15 Dec 2026 08:39:00 GMT"
         },
         {
-          "title": "Diego Lopes knocks out Charles Oliveira in 58 seconds to win the BMF title at UFC 335 - AP News",
-          "publisher": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdEI0R0FSbmhfcmF0ZjQ4UDFVNDNYSENrdE5ORXJZMUdLQ1c4SmtNdnVPdVJ3cktWbXBjWHl5ZGp0S21TcnRDamV3WGNQdEF4OHlHYWVHdDI4TS1fS3lNX3AwSXloNUZHUzVYRmhrU0RKTmp3RWEyaXQzOFZPQVhjYXpEQkQ3OVpQbGc?oc=5",
-          "published": "Sun, 13 Dec 2026 06:54:00 GMT"
+          "title": "Παναθηναϊκός: Το ευρωπαϊκό «θρίλερ» και τα σενάρια για οκτάδα - Skai.gr",
+          "publisher": "Skai.gr",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPY1JzcDhiNEYxdGpWOWd2TUpRNThqZHBnREtrY0NHRGlZd1h6UEZGNnNXYUZldUE0aENwWFpkekFnZjQ4Wmh6a293alFwakNKeTlpbWRIQ2N6dkNITUxfQVhDSl9lbGprU2tEZnVKUS03dTk3R2Z3dFFEMGRLU09xQS14bnZjeVhoS3F5WDRRQ3dGM21MSEFz0gGcAUFVX3lxTE1XYWFZcFc2STZNQjNGNmV4NTlxTi04b1p4NlpFdTBydFg5MFJxUTEtQ2FRRVdHT0FjeFZUZk02XzRWU3dRQkw1R045TDU5VWhHalgxRk1mVk5QNGdtZ1EweVdtUVNCQ2FTdjFYZHdxNmctWGZ0dlpDX21rSDN2c1FZZVFXVldVZzQzVTVSR25hLTVSVHBRMXZoSDg5Ng?oc=5",
+          "published": "Tue, 15 Dec 2026 06:56:32 GMT"
         },
         {
-          "title": "NFL Week 14 grades for every team: Giants fail in showdown with Seahawks, Browns earn 'A-' for big win - CBS Sports",
-          "publisher": "CBS Sports",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeWZXZEJpSGVsZnhzWGRwdWRLWk96UHpsdV9sU0s5MGtoQXRPNTVsR2FIWDdvamp2cmlKaTU0d3FiTHd5TFVfVzhCWG1Wdm94VURXN0t6VnlTb2dVbTF2Q3hrTWF1VHZBb2ZPTlhiT2kzVk04Zmt4bjlqdUZBTVBFeVJqLUhudDZyLVhXZm91dGxBUFU3eEd5Q2FlQkdmQ0RoNVQyWFVPQnhGRW13?oc=5",
-          "published": "Mon, 14 Dec 2026 05:07:00 GMT"
+          "title": "Παναθηναϊκός – Ερυθρός Αστέρας: Με φόρα και άμυνα οι πράσινοι - Sport24",
+          "publisher": "Sport24",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPWWhXaVM2eXptZzhjZ3k0UGJDRl9GQnFndktTeHVKVXoxMTVIaGgtbExaaHBGMjBUcV94S3V5LWJadUtWSXpubnhIVk4yaWlZeHZoOVRxTm9CQlh6WF83LWNMdU9hUDBlNXBSY1ZGS29RNmlzOUVBU25xUUliMVJ3WmpINVBDVkRERDVDYlU4MVlBM1VlM0HSAZsBQVVfeXFMTlRQdEFPam9uLTJvSmRmOW1ZQ3J1eUZVdzR5UkdhdjBiTHpFT3JfclFUSHJZeEUxY2ZlYmpUQkdueWRIX25Sckg5UFZWNVE3VHpicGN2cGtjTFg0STF0V3RkMHk3OHpUYkpPNjk3cnZuWUtQMFJPVkRSaXkzLVNvMjlhM19jR2JlQmFNbWRfRERtTWMtSllDZ2NGdms?oc=5",
+          "published": "Tue, 15 Dec 2026 11:04:00 GMT"
         },
         {
-          "title": "49ers clinch NFC West, earliest they've wrapped up division since 2011 - ESPN",
-          "publisher": "ESPN",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNX0xEcThxZmJGRUdNX3ZNNjJBZUNuRncxcGtIRHEwZXlvMXlDV21ybFZkQzM0dWZ4bHR3dWxjSEVWcTU4VFB1SGdOaHhzemtjb05sQVhaTmVKSTRRdEoxQnZQWDBDSEdRS0ZVY0I1WDhIa0xCajB3dzdsd3ZidmE0c2RCeEdnSWxMb0daTUtwNUxSdDQ?oc=5",
-          "published": "Mon, 14 Dec 2026 02:42:00 GMT"
+          "title": "Μπαρτζώκας: Επιβεβαίωσε για τον “αγαπητό” ΜακΚίσικ – Τι είπε για πόιντ γκαρντ - Eurohoops",
+          "publisher": "Eurohoops",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZE95eVJMQ2l6RF9PY3NIcnZwV3lIRmZ2QnJQUUxzbWdnWmRlXzRfTzFycENyVkNEVFJZLWF6VWVzbTFBUXFEVHJTZXNzRExKUFZVeWNYSEhJVmxZOEQ4ZWFSNVdrUkJta2FlVXlOOTU2N3NVX1BjZExIRlpLcUhEWHZ2TGhtYjhQOHl5LU5SazRMb3MxZHhDNkJuX09NSDNjWWxUcDFNQ3ZTdnhsWnExZUJZWGxUSElxOVJPLS05U3I?oc=5",
+          "published": "Mon, 14 Dec 2026 13:51:00 GMT"
         }
       ]
     },
@@ -122,34 +153,34 @@
       "label": "Science & Technology",
       "items": [
         {
-          "title": "Δυσλειτουργίες και προβλήματα σε Facebook, Instagram και WhatsApp - Zougla",
+          "title": "Μεγάλη κυβερνοεπίθεση μέσα στις επόμενες 60 ημέρες – Η προειδοποίηση του προέδρου της Microsoft: «Ζούμε με δανεικό χρόνο» - NewsIT",
+          "publisher": "NewsIT",
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQZzZoZktqZklZd3JHRnYzVFkxbko5aGlOTmd6dm1TNFZzNzBQRmYzVGNKdlE4bERPT1owbnRaZkVEUGUycElybGRoYmVGM19GV0QtSUwydFdpeWp6TGtKQXIyNElyZnBpTUR4TEJYUnhMRWdHT0U2VE9MRFJLRHhlRmt1YXktbFdBa3lncHF5dHh0Qjhwb29iOGwyYy0ycGhyZnZfZUliYThwSElZSUZYdUM3cWVYb3pJVUFvektzajVVZ3lPMW9vck5STmxfRmdoLWx3OWtFZVE5NW1jd2FSVnoxMlN5OUd1bzg40gHwAUFVX3lxTE5ZNG9acjBYZUZVVEFIOURYeUU4SmswNlZMWFpSQUlURWxxTXhDQ0FidV9lXzFCbDVUc3lyOFRLM2VYeTIzMXFLWjVGZWZ0UnI0QTJLejBvM1NKNndkQTBUY1M3WUNKaDl2aFltbjRxSVpYNWw2MlQ5NjdXcmV3XzlqX1NOZFZvY09ld2VKeTNydV9Mb2xlUjhuc0FKa0c2QzlvcXJ4Sko5RXEwRXJiVEoxeTZGWW5EY2JDcHlpX21JMnFkNWxHNUxrdXJqbWE3Z09QaWFYWUVWUVhJZDJfWjk5SU9UdHluVHNXY2N4bWhubg?oc=5",
+          "published": "Tue, 15 Dec 2026 10:54:37 GMT"
+        },
+        {
+          "title": "Σπείρα έπαιρνε μετρητά και κοσμήματα με... τα «drones του ΔΕΔΔΗΕ» - Zougla",
           "publisher": "Zougla",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQd0FyQzdoWDJKZzFDV3hsVjlVc3pKWHJ2dkRkWll0a2RPcTVmd0JDSHZMOGVQbjRsRVplbkxnaEtRaERsNjZzT3c2bktrWVNpbHBtblZ4MGxZQm1sUWVnUUtJVlF0RTd5TzJXOFBSZElrelp5VTdZVVNpNXhDUFlmUG5uVEo1b0J6YXg1cVJOZUZIOWNoTHZ5VHMxQkxpclHSAaQBQVVfeXFMT2daSUtmRVEyd005ZXN4d0I4Y0ZyRC1VZW1QMVZlai1CQndueXpFeUhHTmxxLTFoLTNXVkZxN2VCa1ctYTV5RVpxSkNRRkk3dHZ3dzNXQmlJOUZZMVZsQlpQMmxHaFYwWUJaa2c4eFM3MUpQeXMyY05mTEFxOUdSdVE3THpxYjZyamdXVkZSM3hwU1RHUzE0U0stLTJ1RlQ5bTd1Y1Y?oc=5",
-          "published": "Mon, 14 Dec 2026 09:32:24 GMT"
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPeVNDLWdVSWF5YThtV1BoNnlLUW84aFQyblNoSGp3MGotc21vVlN2VTR6b3gzTTBsWGlpQjBIZDhRSTNjZW5sOVNCNHQ2aHQyc05lWGpDRXQ1UFdDMzRZRlpoT2NIcTFoOVB4OXlTcXZkTHcxVlVNWndpcGdVLUxNdUxTSjkyeVR0Sk5tcnNnTjhoNUNB0gGaAUFVX3lxTE1pbEYyUGJyTGVJNHVtNXBKVUpPMWU4REZlWWQ1VnB4TEFqenh0QXRuaWpwU1lKRW1yRVpFTTBLVnpWNTk5b0VUMjg2ektpMkRfaGpTcDBlb3JRNFdEeDA3Z1p6VnA5QVN4MUJ1elZSTmlhaTZYR09McW9Gc0hlR3FBU0ZzSlIyQm1ha2wxTEdEZjNpemV0aEFicXc?oc=5",
+          "published": "Tue, 15 Dec 2026 06:00:01 GMT"
         },
         {
-          "title": "Προειδοποίηση... αίνιγμα από Μασκ: Βλέπει γεωπολιτικές εντάσεις με μια χώρα που αρχίζει από «Τ - CNN.gr",
-          "publisher": "CNN.gr",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNc19WVjlqOWFvVlU5TTRGSlJCb1RBZ0JhTVB6VGdndk9MZGp5UHhRcTh4Q0JUekdzLVgzVWhzSmdUOWluQjhCVWRrRU1WeGxwb2ZmZ3BsWjVxdS1lRDBpTWFQWFJLenR0T2gwdXJudFRTYzJ1cFlyeHk5ZVlubi1DeGw2eUstOVhCSXV3bHlqMVFzRENKdHZ3MnliV0NPcHhRM3NuTF9tcXFkWTQzdldSb2h5ZnJ5NGlQdTRuQkRUUTRhSUhHazM0?oc=5",
-          "published": "Sun, 13 Dec 2026 19:24:00 GMT"
+          "title": "Ισπανία: Κυβερνοεπίθεση στη μεγαλύτερη πλατφόρμα ηλεκτρονικών πληρωμών Redsys - Zougla",
+          "publisher": "Zougla",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUUlYXzhFWEo1Z1JrTDFmTFhmUkt3b3NoNGRHSUo2RmZEVmNMWVVEVEhaMWloc2loU293c1BLR3RINVlxRWxkWU9OeUIzcWVPWml0b2JGSGNYUVUxVzliX2ZPbUhXM25acGN5aWlKeWZPQXZfYjRDLUpVYi16RHJ2ZmFfWi0telVfWUtvUWI3RjVnVk1LUTVKdXNQNWlnYnpBbmE3eHBLUVZtOTTSAbABQVVfeXFMTmNTaGg1VnF0V3hKOWRRVDJGX0RzY1RFbGpfVlBoclZ5T0JUdUUyOWJia2JnN1RUZlZiSzF0akZmRkx1N0N2bTVmRExOUHZBckM0WVFmdUx5cWdmdzhwdHkwbFRPa19jODhsRHFxVmRQWG5ILVhYbW5kOWdVd1ZkUHpjTE0yUnVuMko0WHVSaHl2RVlveGpDdjdZTk1yRllJUDV0OVl0b0JiX2VLdm9MTTg?oc=5",
+          "published": "Tue, 15 Dec 2026 12:04:15 GMT"
         },
         {
-          "title": "Επικεφαλής Anthropic: “Δεν γνωρίζουμε πώς λειτουργούν τα μοντέλα τεχνητής νοημοσύνης” - News 24/7",
+          "title": "Project Vellum: Το μυστικό σχέδιο της Meta για να καταστρέψει βιβλία - News 24/7",
           "publisher": "News 24/7",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSVhlMHhhS3pFVXYtYml2YTFtSGxtQWhXUEVabTdXNG9xNnVwV09mSVRWbnl3VFlid1ZPLVYycy1haVl1dlk3UGdpeW5mSHUzbHRFby0xU2RCY1N5Y0FCZDF1X2FwckRXN2JEb3BjU2VKbTFPWU1BWHQ2bWNMcFVUNkJRaHFZbVRCZ3gwVnh4YXREOHBudVVWR2xHYWVuTGw3dzFJa0lIMFRfcWRBcnZSZE5nZUFzTjdX0gG-AUFVX3lxTFBYcHNVU1VubXNWdE1qWlBlN0JCWVAtYnJVbzB4Nk1Bek5OMXJPOXVjcjhra2liS2RHallLRE1ydUI2emxXc2FwcUNtNWZXMjB2Wk1QLTdpYlRiR2JwUVpNUjluRmUzMXJXTmg2dksxRW5ibkV4Vlh4aFZLZThNREE1TXhWUG5SRFdvVm1Ub2NGdGlvV3V4amFpcXZHNk9zX3B5YV8wcEp0eDBfWXp1X2xRajBCLUVIdXpLMnBmTXc?oc=5",
-          "published": "Mon, 14 Dec 2026 07:54:00 GMT"
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPX2JSc2RwSVEwcFdoTUFJZTY5ZndWRFBucEVDQU9aQ3ZlaTFQTGFyd3lDcXNtOHU4S1dPc0VDOWxucjBhdFZGcjBUSndQZjc1MHJBVllUMEZLWDdBcVRlcTBlc0EtcHNUU3hvcXd4dnFfNDFWbGNWazdGdFJrNEVxNDdxeVR2ZElEUy1RVXNrVnR2ZzJNamc0c0JpazdtdW9NQVFQTEZjRdIBrAFBVV95cUxPUXJuWThhMC1EbFo3M3pLaW1NT1RTN3Eta0Y0ejI4VGlmWE5QaW1EMkpOMzVUOWFQSndvRUFWb3FpaE1KVW5MellqTWNHQ0hEU05BWUplTDNncEtjN051YkdrdGZmQVJ5TFJmNF8yby1VM3JnLXBaUS16WkFKY293d3hZQ3VJN0Rla296cm9YdUxKMndEdG83ellFS1hOOVNrbm85dFFFUHM5anAt?oc=5",
+          "published": "Mon, 14 Dec 2026 16:10:00 GMT"
         },
         {
-          "title": "Honda ZR-V με την S+ Shift τεχνολογία από το Prelude - Autoblog.gr",
-          "publisher": "Autoblog.gr",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdkcyRlhHeDZGWTUzRzZoQXhMb3VaS2lYeDNTZ3hwYnI4dF9lekVjaUVsN19tbTUzYzEyS1YxQWhZa3JxWGhHZWxBZjlRaW52eGZaRy1POWZiZDBteVVEME1rRnJNdWFWUW9ibGlmVzlMQXpqZEZ2a0c5S2xHWDhtZFhSRzJmSUJqekhSTC0xUGo?oc=5",
-          "published": "Sun, 13 Dec 2026 14:24:30 GMT"
-        },
-        {
-          "title": "Έχασε 5,6 δισ. δολάρια στα χαρτιά. Τώρα ο Τραμπ ποντάρει σε μια νέα μεγάλη υπόσχεση - η ναυτεμπορικη",
-          "publisher": "η ναυτεμπορικη",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQRVhXNFR6bUZ3bU5wUjlydnBFV0dJRzliRTFrWGY3V1doWE1vTXdwdUd6WUpLSzVNVmVER1RUNVNsRDZOLVNDOTBtbEpIVnVDWmc5dmVHTE9GbHFEWTVhZ2xnVENvTTlIZ3hzUmlyc2RPTFJpUUNqWnFRQnZzZFFhNEkxWThadHJPWHIwZUgySFFrMU1UY29kM25KTEJrOWRzdkRYTkIxb0NtU3JuRTBXNEdPUE90TWZRaXFCcmZrcGp2ZUp5TEJhczRCVEtRTWc?oc=5",
-          "published": "Sun, 13 Dec 2026 18:49:59 GMT"
+          "title": "Το δείπνο Τραμπ στο Mar-a-Lago: Υποδέχθηκε με τη Μελάνια τους ηγέτες της G20 και μεγιστάνες της τεχνολογίας -Τραγούδησε ο Μποτσέλι, το μενού - iefimerida.gr",
+          "publisher": "iefimerida.gr",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5fUC1YYVdyWEQzcTlsczR1MTVxVlFtNzFSR1lfSzEtd2lsRHNzaXJNM0w4YnJ0NTY1emhsSVk2OFdWOTB4SExickhiaWRkZ2NIZnVpclNCSWZZLWNwWGI1X2ZmZ2pkTDBOWHc?oc=5",
+          "published": "Tue, 15 Dec 2026 06:24:10 GMT"
         }
       ]
     },
@@ -158,41 +189,72 @@
       "label": "Football (Global)",
       "items": [
         {
-          "title": "New dawn for Italian football after under-17 World Cup win - Al Jazeera",
-          "publisher": "Al Jazeera",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNd0VlaDhmWTdiUDZsWkVQWElXbWdjUDI0M1VxSUswTnNzWUktOWM4ampCbEtFWTRZTjRGU243ek1EcDVsSV9KaktPMXlhT1c4Sk12RmktZ3dOdnRUZU9HdEFxREgzUkZ3UlVwd085QkNtZ2p2amIxZEdfRTJMNkY1akJCc0hrRWJRTmg4WEVZQzV4bTh3NXRJclpGc0xRZ3hza3h1QlRjMGhSdk1uLUJB0gG0AUFVX3lxTFBFZWtibGNmRXkteXRncm9lTUg1RzJSR1NZX0lrWTl2Yi02UXBTRnNxaVZmNGd3OVVfTko3aG1iX0hGazdLSWRSQTJBall2M2NULWF3YWo5c1d1MjNPSUdybUdZWk0wZk5RaWpYckNxV29vRG5reFlleEJlb0xnemRxRGU4WmZxWV9wc0JJNldPZHA2c0xJUEF4OG9hTUNnbV9odGhzMEtzMndsMmVkYnlEdU94MQ?oc=5",
-          "published": "Mon, 14 Dec 2026 02:52:34 GMT"
+          "title": "European soccer to ask FIFA for minimum rest periods for players amid congested schedule - Newsday",
+          "publisher": "Newsday",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQcmV0bmFYbFFLZG5Eb1UycTY4aDVJbmszNkFZeTJtNWFmdlB4Q0hRb2NhN3JHalJkRl8tMVBGR3YyUHBuNENDOW4xbkVfWWgwbFhuSFc5YlF0NDBzYk43N0tqNTJ3TWhzeG5YZ3VhT1hHTHRYMld0V3dkQkxoRy0yYzN3?oc=5",
+          "published": "Tue, 15 Dec 2026 12:09:34 GMT"
         },
         {
-          "title": "Netflix World Cup deal does not include Canadian broadcast rights, spokesperson says - Yahoo Sports",
-          "publisher": "Yahoo Sports",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOOXFJN01VSGlPRUhlM01veFdOWF9IZVQ0dDRlemlJY0l2UlJDQmhzMVR2NkMtV0paRVlhVHRFdEl2aEhJQ3phOEs0SE01bEZtck96OVNPb0d6UEtXVmNVRjF1V0hCeWVGLUs2eEVDNFhPU2IzNUVXcEVYb3FIV1lwN3RoT0RVd3QxcV9N?oc=5",
-          "published": "Sun, 13 Dec 2026 20:00:08 GMT"
+          "title": "Football Daily | Hold the back page! The Fifa Intercontinental Cup final is upon us! - The Guardian",
+          "publisher": "The Guardian",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcnNJTjhIV3pYMU44RllzNTN4R2E5aEpmbnZ0N0xnR2lKSktDQW8zRHplRG9QZng5c1M5dktfWHlfNk8td3FpNWl4bTRiU1hLV1BKM1RmeWwzZVZYeDNCUTgxRHFkWFQxNkE1UERodV9CWm5XZ1V1Y1RGdkYxNG1ob0QyeVVlUTZCMkRRZXUwWHNvanZGX3NqZlM5R21CQktKTUVpdXhkV3dtdw?oc=5",
+          "published": "Tue, 15 Dec 2026 14:34:00 GMT"
         },
         {
-          "title": "Live Updates: All the Pots, Groups & Teams at the 2027 FIFA Women’s World Cup Final Draw - US Soccer",
-          "publisher": "US Soccer",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOamRKcW1RN2hsLVdrLTRkaXlpdlJMNmdIaEZOZFcyT0tocDU4TEExNXpYOTJpUXgtd0N4b1Z0b25CZzF5UW92YTR0aldkaElrSnAwcGdvbWdna2VibTlUMUp5YzViSDdVUzFmOXUwVWlqX3JYLTJ4NXM3S085U3REeWJsQ2t1SEVFYUFkMW9LZkllRnJqN1Vqb2FHS01JMjNC?oc=5",
-          "published": "Fri, 11 Dec 2026 16:22:43 GMT"
+          "title": "FIFPRO’s ambitious FIFA proposal could benefit 97% of soccer players worldwide - Diario AS",
+          "publisher": "Diario AS",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQUIxVUh1VzM0ZWI3b1d6NzU4YUZob0g3Y29HZmVTb25Ba3pvcmNZMEx5VzU0NmZqZGZKSW0xQ2tZcEItOXQ1Z3JzdkxoVHBBQjNNSFowakhKTUI0dDJLLTdreUVacGNpZklWNWxrUGFDbUg2WUFvcTFYXzRKUS13eWVzSk83WlBKa093UmJtRFNvUnJGaWNvanc1TDF3M1FXbFVPTENWVHY4RmJxc0FYb2NR0gHGAUFVX3lxTFBIRk9oVjZDTzY4M2lnWWM2TzR2SVZLaElSVXpxeDFxcWk1Ti10TkMzTy1wbnhyUHZaeEp4REFFX25RM0d2M0x6dV94R2ttSGZ1SFRuX1ZaRExINUFmME1wWlM1VDZRVGtYOWN3cFV0T0FELXZ2eUJVMEJ5VUhRako2VW8ydm1KRlpXOURoQlMwSTgzMENjaVpYanRmMTZLRFUwZG1iNDJJV1JaNTdNbnpaNm5WRFNCd0Y4eDZVOU5GVUVNcm5zQQ?oc=5",
+          "published": "Tue, 15 Dec 2026 12:36:10 GMT"
         },
         {
-          "title": "VAR review: Was USMNT's Tyler Adams unlucky to concede two penalties for Bournemouth? - ESPN",
-          "publisher": "ESPN",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNb2VzZEZ1SXFLS1ZVY0pvdHZjMGxpLXNPcG5nZDc5WGFjbXMxN0hfcncyb3JVUUhlYTdjWVp5OWZEUHpSUmdtbmN1RHNSZ051cVkzbEtoOUV2MDg5S0FFZE94RDYzY2N5MF91NjQtcENhVFpNVllTdFlON1p0dFFUVkJrdl9fMDRFWVBnWXlrcThrbFIxeENDazJJdFZvcXhNS3IxVXJHV190ekZzUDF3ZERLZFBHbEFjLWRDbw?oc=5",
-          "published": "Sun, 13 Dec 2026 16:36:00 GMT"
+          "title": "Scottish Women's Football reported to Uefa over handling of bullying claims at club - BBC",
+          "publisher": "BBC",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4zVGFmSk1DU1ZXcWdtSjVNZWptX0ZzVHBYTkdvc1J5Y29FVHlRS2J2NWV4bmY0UENDNU9ZWVRwN2tqUWlSZDRTUHZuSVVZWHpjUjNnRTBIQjBrbFE?oc=5",
+          "published": "Tue, 15 Dec 2026 14:37:37 GMT"
         },
         {
-          "title": "Once banned from soccer, Brazil’s women are chasing a historic home World Cup title - The New York Times",
-          "publisher": "The New York Times",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNTFmOWZUN2lnc0JWejJLSHJFUmtWWGVWaGhFUjF2eFVFdnJMaHdBUnkzS2ZqUjNXTGdySFYyR3hiZWR2ZlRqUk1kZTBjNVQ1cHc3UTk3WnZ5UTMxcFhWSy1SdEtEWG02NWJ0dzZNMG9ZVDRoSXAxRVJNbEE0TlZkZ3BOQklNajJnbFZNUFRNTzFnWnhNR1FHODc2YUo?oc=5",
-          "published": "Fri, 11 Dec 2026 10:12:19 GMT"
+          "title": "European football agrees common principles on player rest and recovery - UEFA.com",
+          "publisher": "UEFA.com",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPYktDX3drNkQ4Q0JjaGhWSWtDNC1hM1FNNFNfcUg5S2pSRVh1eDllRjVHS1dicjMtc25ocVJ6a1o4ZG1fc1RjTlFGY0hiVUlyaktLU3dvMnVIX0lJc3pSdVVRMTU0OUtFNmNKT2tfNDEyZUctcVN0Q0lDZ2s3UUp2NFlUcjhrNVNpOHdHeElrTzZnWmlOaGI3VnF4T25qNVd2QWRPMm9QRGpHUWJ0Y2NxM1hxTVdNNnJWd0ktQ2lQTFVVZ2cxdl94RDd1Q2VfU2JU?oc=5",
+          "published": "Tue, 15 Dec 2026 11:01:20 GMT"
         }
       ]
     },
     {
       "id": "entertainment",
       "label": "Entertainment (Global)",
-      "items": []
+      "items": [
+        {
+          "title": "'Avengers: Doomsday' First Reactions Judge Robert Downey's MCU Return - Variety",
+          "publisher": "Variety",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUE9CNS16R21qb3RXWU5LUUlPS3hPUVVvOTkwTkx6MFpiaXR5M25LZEpPWXhHNUxRcWRmT24wNHFuZ0d5bUZSeUYwekppaTU2UUdHUzRXbm1NbklVLTdFMFB5d1VxNXdyWUZKX3NaM0lYTzJ3aVMtdFh4VkpFZWFCUWYta241TGdpNXhCeHpxUWdvNUd6RGNnZUtJTVlUQQ?oc=5",
+          "published": "Tue, 15 Dec 2026 06:27:00 GMT"
+        },
+        {
+          "title": "Who Won ‘The Voice’ 2026? Season 30 Winner Spoilers Revealed for NBC Show! - IMDb",
+          "publisher": "IMDb",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAwRS1la0ZheWZBN0loSERCWklDMFpHaGMyMDB0ZERvUGZCcHJDUzVfT3VnUmJpMHF4NmpWbE1lSjNCNzFkVDdzRnkyLXF0RjMyNWNJLTdEXzAxR3VVV25rRmlR?oc=5",
+          "published": "Tue, 15 Dec 2026 08:25:24 GMT"
+        },
+        {
+          "title": "Legendary singer moved to ICU after hospitalization - AL.com",
+          "publisher": "AL.com",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSXU1cDZ6ZlBINE9scHZ4bG9UT2prRl9iU25VRjNVaW5pZlBzWEJaakZPc19tVTh1UVlBam1tSzNHSnNMWHItMDVsTVJBcXg1NUt4c0ZCVUhnbkw3Q1ktOHZlNnRiTV9GUzlLd3V5STdtRFRyejhfMUd4c0RYUkJlYlpwSjBqWkJNdG5HbHlVbEtsQQ?oc=5",
+          "published": "Tue, 15 Dec 2026 13:01:00 GMT"
+        },
+        {
+          "title": "'Narnia: The Magician's Nephew' Trailer Teases Aslan, Jadis & More - Deadline",
+          "publisher": "Deadline",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZVBEeWFzUzVVV0pVMVpFRXRhVkpZQVVzUXktcnpwLVdrVmhHU0ZOT01QWUo0enBGVFlIWjRKcG9hcDY1UDUwQmMycE9GQTlBMnpwdjE0b2ZWUzdQS3d4YnZsX3g0VzA0ZTJMbFRiOTFBOGwyb09nVDdzcGpzWmtpTVdNR19iNE0tQU5UYk9tTmtITHFqaVl1bUlJR1dkUQ?oc=5",
+          "published": "Tue, 15 Dec 2026 13:05:00 GMT"
+        },
+        {
+          "title": "Oscar Predictions via Feinberg Forecast: Scott’s Updated Picks Ahead of Christmas Break - The Hollywood Reporter",
+          "publisher": "The Hollywood Reporter",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPa1F1RzF2WWVPSUFTVU5oMFROejJaa1I1Y3c4YnpHUE1tLUFtZGZGOG90Q09JalBqeHZDeGRaTW43bWR6dElkZ3FlMlR2Z3dPM2t0Rmk4RFVhbkh0U084M3QzTjBiY2NFaDdHZVlKZmxiNk5SSmpZeklJNHFOUXNEeEZuaHUzUTVRbGdEYlhibG9zNHJsb2lTdGRQUjZKQQ?oc=5",
+          "published": "Tue, 15 Dec 2026 01:20:59 GMT"
+        }
+      ]
     }
   ]
 }
