@@ -1,47 +1,78 @@
 {
   "market": "NL",
-  "generatedAt": "2026-12-15T15:55:13.020515Z",
-  "validForDate": "2026-12-15",
+  "generatedAt": "2026-12-16T09:42:29.308927Z",
+  "validForDate": "2026-12-16",
   "source": "Google News RSS",
   "topics": [
     {
       "id": "local_national",
       "label": "Local & National News",
-      "items": []
+      "items": [
+        {
+          "title": "Omroep Ongehoord Nederland definitief uit publieke bestel gezet - NOS",
+          "publisher": "NOS",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdlRVM2x3MWJEaVFvNTdfSGZWRDlyT3FuUWNzYnpscFg4RXFEU2tPVTJKbGZ2Z0NNQ2dzWEVFZ2RJSUZTYklUOS1fVUk5bUUwQWs5N0JyS1g0aGU4WDdOOUtfc25JZ19PR0hFRFBWR1VocTh2ZVBfVlVRTWlDcDZxUWVkMjdWcXcwLUo0dGRNWVR4ZU1HM1hPcExB?oc=5",
+          "published": "Wed, 16 Dec 2026 08:15:57 GMT"
+        },
+        {
+          "title": "Goedkopere kinderopvang is stap dichterbij, maar belastingvoordeel sneuvelt - NU",
+          "publisher": "NU",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOc3dGaXVkQ1VmblZIa213YUpiYjdZSkRUd2gzclJXeEtiZDVtQjZ2dnFIME4tdkVLS2xXZWZfN2J0U3ZUN1JMWjNpZGZMRFFrOTNKQ1RlbmluNGZmUUlUd2ZwaDZyT05ocnZ0SmQ1TjdOTU9yX3pmYlNwbFg1R2lRUkZuVlVVQU8xaGJoRWx3NWJEMUZWcFktYzdmdHFHbW1vM1BpWGRPRUFOdXVXZk1LQVJETXg?oc=5",
+          "published": "Wed, 16 Dec 2026 04:06:41 GMT"
+        },
+        {
+          "title": "Slachtoffer steekpartij Dordrecht (17) was verdachte in dodelijk schietincident 2025 - Hart van Nederland",
+          "publisher": "Hart van Nederland",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPVE13OGI4eUNGNVFOdXFvQ2wxaVlVUlJ1bV9rYkFMWXppUThhbFViMURVODlSZ1ZJNFA1UGhxalBCTHpvMWVrZl92QkV1eVJEVzhNTk9vc2l0OF8wbE5wZG5OQWRYNW9oLVcwbjlfbFdGTmZkX0o4dG5JWGFzRG9PMEpHeTZTdHVINzYzcENtZjBMcmx3T3ZmS2hrZkZSQndHRnYwb2NkVFpGU2NOakREQ2pHSzRmUDFaUmc1eEFXNUYwT0N2bnc?oc=5",
+          "published": "Tue, 15 Dec 2026 15:22:14 GMT"
+        },
+        {
+          "title": "Nederlandse geheime dienst is actief in oorlog Oekraïne: zo zit dat - EenVandaag",
+          "publisher": "EenVandaag",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcmNXZWJhNzB4RFpVQzh2U2ZtV3lFV2trbkZId095dTR1OHpQWEw3QU5fTzBHblo3VWRZNWt4aHdlZ2tENzRrTUJnWHNUQ2JaVmtHNnR4azVZajBuWjdiaElBU3BweEpnMkpxcnJTZUhwTkUzbDk0VmdEdk9FZDJBckE4Nm91emkyZ3pQU2x5Y2lkd0FNbjc5T0JIMGdMUnhXX0wyNk10N0hQUmptWEoyazRlSGc?oc=5",
+          "published": "Tue, 15 Dec 2026 17:51:46 GMT"
+        },
+        {
+          "title": "Meeste aan Oekraïne gegeven F-16's vliegen niet door gebrek aan onderhoud - NOS",
+          "publisher": "NOS",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTkl0WlQ2UllGTzZjMUlDNzN2X3ZrS2lwVEU5dVFjNXhuVkJIQVdMU0xMbktsQnRkR191bWxxNUphclRVTHc3QmFBV19CeExvdzRyZTY3cTRvMzhHS052NEpPQU5zb1kwaEw0ek8xZUJzdDRFN2NublRXY0hPbUNueUtsMmVVTkV5d0VNTDZteWhFSEllRUJDOE9SR1FqTHI4TldaTGs0bw?oc=5",
+          "published": "Wed, 16 Dec 2026 05:55:42 GMT"
+        }
+      ]
     },
     {
       "id": "world",
       "label": "World News",
       "items": [
         {
-          "title": "AfD wil Duitse publieke omroep ‘op zijn grondvesten laten schudden’ - bnr.nl",
-          "publisher": "bnr.nl",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVzkyaHlxeGtIUS1WR0xMOVRLNTFHcWFwbnQzUzBtNFRTR3dZU25fVEx3a0pBalc1Z0Myd0VVRGZNdldFVUxWRXB4cmJod1hwZFdSbnFTXzE4MmJhM1ZKSU42SVdjbERHUEphU1RGeWdHaUpZS3VxMl92QkxfM0xIWWpLc1NPLXNFVXpfVmxUX0lFNEUzZHZ2akJzTnpoUFJOeWQ1OXBfMWpucTF0OFltZjV4U3htZw?oc=5",
-          "published": "Tue, 15 Dec 2026 10:09:00 GMT"
+          "title": "Trump kiest kant Poetin na slot G20: 'Hij wil deal sluiten, Zelensky niet' - NU",
+          "publisher": "NU",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWEpxTml6WEZtcElnQTEtRnVsMzNTTDJPaDBrTXZ3NWo4NkZjYWt6ZzBzR0Y0MmdVQnM2ZzhSOVZRcnY2ZGVHS0ZCUEFSNzdNVU5DVHRYUzNKQ2twN0Z2M2FSMHd2OHpNeWwwQ1EzU05tbG5VVEtxVGNKNUZqTU83S2k3ME05RlUwY1lOcEJUbHlHYjNUUFMyVUZRVFlmdm5rYlpFV1Y1b2hfYjNYT2JOT3ZR?oc=5",
+          "published": "Wed, 16 Dec 2026 08:48:35 GMT"
         },
         {
-          "title": "LIVE G20-top | Russische staatsmedia stellen optreden Poetin wel heel anders voor: ‘Kers op de taart voor Trump’ - AD.nl",
-          "publisher": "AD.nl",
-          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPQ2ZjWWNEU2ZxdE40amhFbHNRSUlmU1lQZFdPc0NjeGZybHprQTJoUDduOW5waDZLX0FYQktneUJnVzdIcEQ2Z29EbmdZQnV5Ui14SGs5aWtRVHpORUdBdzM2eHJKN21IdGpIMWRYaG5mR0NYc0tXVnotRnZfYUthS3FTQlgydlRLd0dPc0RHb2hGOHg4bXVxemdsVnFIOU95cmdUcEpacXBqejEyaC1ic2s3VDdyd0w2bnE2Q3RDUHUxQ1JzYXFyanowOGtEOGlxNXAzVEVmdURGMkh2Y1Zz?oc=5",
-          "published": "Tue, 15 Dec 2026 14:00:00 GMT"
-        },
-        {
-          "title": "Venezuela laat honderden politieke gevangenen vrij - NOS",
+          "title": "Meeste F-16's Oekraïne aan de grond door onderhoudsachterstand en intensieve inzet - NOS",
           "publisher": "NOS",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdUx3UkpHODMxc0haUVEyN0hiSm5nYm1hcVdpZVoySVlPR093RWlWdVVsYzgtUWtMLVZScnBOZEh1NVZ4bWpPQnZKX1hFTVpRdm1SWHlRb3NDU2tUSThGLVcxb1B5VE9XM1o2SlpNVXo5OGNwdE9qaEpyTWVZdUY1SEJDS2xPa09Z?oc=5",
-          "published": "Tue, 15 Dec 2026 12:30:49 GMT"
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMWdUVE1yc28zd3cyNnNTVlhkRFk2SkZrSzZHeGJOUDhqdzZOdy1xdVhLU2hFb2dTZjgtbktSVUc0RFJlckkzbjFJR0NZMU5oQmd6azdrY1Y4Wi1qcTcxMlY4NEZsaFBZR01VZVpfOWZaNHZGZVNKMi1XMFpnNlZkVU1NczBISFNaN2hZckdHQm40UVlCRjd3RU1IbWw2NTdndTZ0eF84NUV4VlBmSnVnNDF3Zw?oc=5",
+          "published": "Wed, 16 Dec 2026 05:55:42 GMT"
         },
         {
-          "title": "LIVE | Oekraïne en Rusland organiseren dinsdag en woensdag ’grootste gevangenenruil’ sinds start oorlog - De Telegraaf",
-          "publisher": "De Telegraaf",
-          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPNmxoUmtMSWJCNXlUVHYwZ2Z0clBwVEFIakxZMDBFeW1CX1R1NVZnRXF0c0ZTNGJWVHVtTHlyejNBdHRCOXFVeUVVZ3Bua1hpdHJZVWpWa2hkTW9KTUxNXzRlcjFHYW1pVVh0eENxRGVQY0NhUFZ2NmQ4cUUxcnBmRXVTTEtxMkpveEJoOERCWjJzUjRucmRSZTJGY3d0Z1M5OXlsNEt2X0psejV2ZGJTNUVEUUk3UjNYa0pqallsUFQ4VXgwNmZ0aWZlTWFEVW1iQmdfZjBVamFLYUlqdXVIWTRoUQ?oc=5",
-          "published": "Tue, 15 Dec 2026 09:44:00 GMT"
+          "title": "Dodental explosie Indiase kolenmijn loopt op naar achttien - NOS",
+          "publisher": "NOS",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxObldmaTNzYWlUeGZmOHFodVdHSGZBaUdFZktOcDFYY3dnTVBOcHBWZGVvX2dKLU1mNm5DVmVYM1FpSTZxMU9YeVA0MFVLanZKZ0UweDA2UWFNU2hBSzVfTkpxU2ZRdnphUEZOQmNnaVVBX1RiaXNsazdBLTFFaWhBanFBLWc1dWktWTZPVmFtelN1M2c?oc=5",
+          "published": "Wed, 16 Dec 2026 04:15:49 GMT"
         },
         {
-          "title": "Sneeuw en kou bemoeilijken reddingswerk na aardbeving in noorden van China - NRC - Nieuws, achtergronden en onderzoeksjournalistiek",
+          "title": "Voor Donald Trump zijn andere leiders figuranten in zijn G20-theater - NRC - Nieuws, achtergronden en onderzoeksjournalistiek",
           "publisher": "NRC - Nieuws, achtergronden en onderzoeksjournalistiek",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNDdRTkNtb0RSdFJ1dVlSbUY4YWF6eDYxdEJEMjFBVEFCdTBjSDV6UFdmaVF3V29BNFU3TTVLbUhELXJ5SDJ0ZHBPeC1ZcUozTC13VzBuRUpSb3FrQXd2VUtzYzJGRHZMNU9wemNfN3FfSXVOTGRGNTZDNkFkaDRkakZyMVZMMHNuSlZsMTdrN1J4VHVjMkVjOWtpajhNeXlUSTlzaTJfNUNfZjNxMnhORDRLNjNuYXBUYzJPVQ?oc=5",
-          "published": "Mon, 14 Dec 2026 15:59:27 GMT"
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNM1c4Q2lGdVRZWmMwbWZWQzBFWkF5cDd0MDRKY3FDRDRxQmN5Zkk4Wks2bkRzc3VEZ2VDYkE5Q1RDdVJfN3cxUThUWEFuRnd2M0hVU05sUWxsVFFEQXJGUjNXMTlJVHBoQzBraVdJQURYZUJzbk1yRUo2elNkbDFnQVJ4SWVuMmJQRldsWVJqMG9lLXR0cVJwdDlVcW5TekdqZi1QdmJUenM0Y00?oc=5",
+          "published": "Wed, 16 Dec 2026 03:35:53 GMT"
+        },
+        {
+          "title": "LIVE | Amerikaanse gezanten Witkoff en Kushner aanwezig bij ’grootste gevangenenruil sinds Russische invasie’ - De Telegraaf",
+          "publisher": "De Telegraaf",
+          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPSEFGMTgyNlg3UzF4ZDVPLXd0ellkc3Z3cFZIV0Q0U19LMlM4b0NrNFFacDJzZE1TR3pvNGxNaVRHbFdneDFaVjJVSnFqQWpQcHFsRGxGMDJYUUtIVUozRnRITUNQQkNZR1RWMmhwQ2VwczlHV0p5dlprT1lBTlZhaTBpVU5LeHRYeXVHSUd2RHlCcmFidXMwQnVpaDdCWV9nQWtjQU5KT3BiSnhlOGJsU0E0cnBYSU5uQTlhWXZSZGpmRTl6MjhrN3JkV3RZUnFQQ1FOZ3dxcS0tQ3hXQjJaTnhRMUpuTWdFTlBZaA?oc=5",
+          "published": "Wed, 16 Dec 2026 05:58:06 GMT"
         }
       ]
     },
@@ -50,34 +81,34 @@
       "label": "Business & Economy",
       "items": [
         {
-          "title": "Eerste Kamer stemt voor belastingplan, verrassing box 3 nog mogelijk - Het Financieele Dagblad",
-          "publisher": "Het Financieele Dagblad",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWlRMdXVyOUd3TUJ0bWh3MFd3bExKcU9aV29OQzJoN2VKRzdxaU45bmZ5SHE1OGhFem9jMEtYaTFvSlhSRzJLU19JSFB5elFtNW05NVZpaDJWcEdnbThqcThlbjBSNVNTelljWlRpVm9aU0JnSnBSRFZwUTdyV3B2cXU5TVhsc2dITy0xTHlMOUNubjJrTXZpQ1JFSzZESVU?oc=5",
-          "published": "Tue, 15 Dec 2026 13:11:02 GMT"
+          "title": "Minimumloon stijgt per 1 januari, 19-jarige krijgt straks 357 euro netto extra per maand - AD.nl",
+          "publisher": "AD.nl",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxONl9FeEh5bF9vdGhpa2wtVmZTZGRpSFJ6a1g0dlBWcm9NMG9MWDVJYWl4RFFlUHdXQUxRU1lOOGV5Vng2emxUSDdMR01KTTVRZ2hxNjlMZWg4Z2M1amJKS0JSX1FjNW82Q2JWQmt4LXV1ck8wa0w0S1lqQW0zN0VWU1dPMkdQYnpqNVIyXzFRTkw0c1JMbWNNb0dXWjJ4dkg5MWxxN3NTb0xxQ1FzelhNc2dIR1ZxajlSYjgtUw?oc=5",
+          "published": "Wed, 16 Dec 2026 08:00:00 GMT"
         },
         {
-          "title": "Enorme stijging van tarieven warmtenet bij Vattenfall en Ennatuurlijk - NU",
-          "publisher": "NU",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQblVmeXFTR1VzdlNNUUdZWmRjRXNXVmdwZkRIWklKU1JudVdzYm1RX0prMnVBMzdJM0R2VDMyeW5Pak5VVWlrWmc2RTlwNDVjNGYwZzFnamhpcGRzMERWTDAybG1oQmtsUHVlRHZIU21VSmI1cVZYeWxWbTlFUWhGZ0lTT3JGRlkzT0dIZm13YTdLcXU2SEJqOXk4dHdDTUVyU0UtdTg5Uy1uRHFNcHc?oc=5",
-          "published": "Tue, 15 Dec 2026 14:23:57 GMT"
-        },
-        {
-          "title": "Kopers huismerk zwaarder geraakt door suikertaks, kabinet wijst op 'gezonde keuze' - RTL.nl",
+          "title": "Amerikaanse regering belooft Jetten te kijken naar gevolgen ASML-wet - RTL.nl",
           "publisher": "RTL.nl",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOY2p3U01BejBFRkNSbXFwbU9nSV9taHV1el90WndHS3JUQ3ZpZFBDT0ttVVZCZ2tETHRvVWZZZmRvd2hNNlcwYV9QQmZyVGZFSS10NExjazdJMFlCandPYTJyMF8tbGNVbEdZT3hPamNGRFZUYlFEMW1HcFFfeUZXd0VMSmh2bUtQcW9nQVF3UFNiakFUY2hUWUlLVHE3U1Bwb1p1N2h2NXBBZw?oc=5",
-          "published": "Tue, 15 Dec 2026 14:33:24 GMT"
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxON2RJYWpIU1pYZ0RMZlhFTW1QS3FNcUxld1ZnejJXSWRKb3FydlNySWZYTlkxWlhEWDZJcTJyV3hRQ3ctRUJSX3kyb280cmh5c0s1VzdWb0JOZExMOFl3clBJb1lQOC1FZ0U4QVl1MENReExKa21mVzVadWNrMUZ4OThWbndfM2wtdVJiQ1ViaWVRSVBVMzlfSnE0U0NsZFBNdDIzWA?oc=5",
+          "published": "Wed, 16 Dec 2026 05:16:46 GMT"
         },
         {
-          "title": "Nederlandse topbestuurders vrezen lagere winsten door energiecrisis Midden-Oosten en kondigen besparingen aan - De Telegraaf",
+          "title": "Kabinet zet grote stap naar ’bijna gratis’ kinderopvang in 2029 - De Telegraaf",
           "publisher": "De Telegraaf",
-          "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQUkJZYWZNMFQwUEtOUF9yUlhjRVdtTlBDa0tlWTlfVDhFSlBFYTZzTmtqOWs5TlZ1LWVYNElVQktHaUdCc3VyczN2YVh0aTN4ZmpKeS0yOGdGNk1HZTJOdW1sdGtkVHdWbnZScE1Da0xBNDZSbzRVNHZfcDdXRUJKV000cXMzQnh6X3hIWUVxOGxqdlNvNU9FVm5fMnk1cFpMc3pFeW5GclFUdXZNaFRKQ0V1RWNDZkdzX0s1T001ZUFkSGpZMTdrQ0swTDBQbVFDeC0zY3NqejN0ZlFnU2JsVm92MjZBVFBYN2w5OFdiXzRxUkllMVNibzJYQQ?oc=5",
-          "published": "Tue, 15 Dec 2026 14:00:00 GMT"
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcXVTTzVTOVhPSkFxMEREa0pBczQwbUFacjVSOTZHVXMzeHRleFZ1emtxRlRpZlp5RGc3eFdOV0hiNlgyVzR4OEkwWG1ZNGNUZThvOVVJV2pLVmVVOHdrNmhtM1ZRMEZxM0JHWTNMbERXV1Z5RWhZWFNtVzJTRmJNWklRZEtsMGVlRlB5ZzVxYU1OYXJwU294ci1ZYTBXc2E1b0l3cDhHbm1HYng1WHVF?oc=5",
+          "published": "Wed, 16 Dec 2026 09:01:56 GMT"
         },
         {
-          "title": "Buffett laat miljoenen na aan naasten, en schenkt het meeste van zijn erfenis aan goede doelen – zoals beloofd - de Volkskrant",
-          "publisher": "de Volkskrant",
-          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOR20zRGkxR3dtekxkdTRPc1ZSbjl4bTNrTUVSZElNWndIejVMc1FtQWk5SklicjN1ZGtrTTdlVktEWnlGcElDeFNjdDM2djJHVmFwMXBnRTFCTGlia2plS1VmUTU4dFFWUGxNWVZPa1ZndzBLMW1GajJyMzRXRzlzYkdMNnhiOEczbVpqTDJsZDJQZ1BUSjBvaUNXLXlPWHRhUzZ4OWpqdXVzbXBjUVNjbEtLVUNLd09EWWVTRGhKWXJRUGxwOF9NQS1oWkY0UGJDM1Y3MU5Ma0FOVnNISFo3eXNZSjFqcE1ZZ1E?oc=5",
-          "published": "Tue, 15 Dec 2026 11:25:00 GMT"
+          "title": "‘Nvidia-ceo Huang had affaires met meer niet-Amerikaanse vrouwen’ - Het Financieele Dagblad",
+          "publisher": "Het Financieele Dagblad",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNd0NZZUxjR3R4d3lweEZzUjJIeUdIS243WUVydlZKTmRGMzRzZjF1Qk5ucEJuS0g2bG0xTlJ1VEhlM1luNE9FVDVGVnl0LTAwY3NvZ0NqREtTSjFrWV9jNDV2LXhZU25PaGRUb0xDWGFoTmZTZlBBMnR2ZnRKdWlfUk9DZmFhQUE1VDZwRkVYYVQybDB4MF8yVzBRc3RSd1RC?oc=5",
+          "published": "Wed, 16 Dec 2026 04:20:24 GMT"
+        },
+        {
+          "title": "Nederlandse bevolking groeit komende tien jaar met name door migratie - NU",
+          "publisher": "NU",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPYVRtRHoxSXU1amdlTzlKRnhrY00zV2ZZTS1oUGZTOUF6TkhTNkhfWDhCSXVPNE5ucWdENjF2SDQ0N0xtY09wYkV0OVhXbjE4cWE5cmVDTHNIdFhTVkFuT05ETFZDTk9QdmJ2dmsyak5EeFlMMFdWVVFwYVFWc1VfWUNTUXVZbVN5VGxYdmMxZlNmQkVBX1hhVFBsTlNPQ240Y0J0VU5SVk5jcG5ldXNBZQ?oc=5",
+          "published": "Wed, 16 Dec 2026 05:31:44 GMT"
         }
       ]
     },
@@ -86,34 +117,34 @@
       "label": "Sport",
       "items": [
         {
+          "title": "Veelbesproken Algerijnse boksster Imane Khelif wint eerste profduel na olympisch goud - De Telegraaf",
+          "publisher": "De Telegraaf",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOYXZDWS0xZUpnMUNualplNi0tOXpFVmJ1a0tzZVBSLWJEMmFGVG82aVk1al9uMmxlSWp2ZEF3R3JyRVBvZ3BZTUNJcU9NSEVGV29zMnVBdWJ4bUdUQ3NTQ0EweHJMM04xcFc5TFNObHlZUlNzS1hDN2dlVXVpbVdsX1QwUy1kR3lMRVZsMUh5R1JJUnNlQVduOHl6dmd6S1E0MnByWkFBbWpjcUdFR1FvWVVqWDhQNkdkRlA4OXlGeTF3NmVnMkdqajBpcw?oc=5",
+          "published": "Wed, 16 Dec 2026 09:32:51 GMT"
+        },
+        {
           "title": "Feyenoord-trainer Van Bronckhorst stapt per direct op - Hart van Nederland",
           "publisher": "Hart van Nederland",
           "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMENMQzdGQ19sTUo4OURST3dLN1ZObm9VaGFQTUNKSE5vS1JxZ1c4TGlHVEptNDJRTGczTU5uVjFUXzJRdzl2ckdtREtaWWhVOXlaeDBiVWhUblRXTkVRcnhmX3RDNVg3NTlfSzgtVlcydUUxSnJfb01WN1AtZWNQODRFM2tTZ0pGVUhMVEtHbTJhLXZHUUF4ZXRUUHVtU2lyd2tJaDdNZFVEVnZsdkE?oc=5",
-          "published": "Tue, 15 Dec 2026 13:41:27 GMT"
+          "published": "Tue, 15 Dec 2026 10:27:54 GMT"
         },
         {
-          "title": "Feyenoord pakt door na Groningen: Luciano Valente raakt band kwijt, meer sancties? - FCUpdate.nl",
-          "publisher": "FCUpdate.nl",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNdVVxNWxxanBFOGFTWms0OHpCb2pRcGU3TnpQT3NZb3c4OXhkV3E1WDFaY3F2a2pLLThrUnJQVUY2RXRuTTQ0UVVaQTJLXzNpb09pN2J6b0c2UzVla2ZkQjF6bmZjbjVBQzhGaUpjNllRUVZFcjdqc3JkQ0xCLS1vM2t5M0lpR195dDI4Mmk1cUlVNEppNmkzQnRtUmM2YmJQOUdBMnNRbXNZUFJtUUtsVWN2dk1MTEk?oc=5",
-          "published": "Tue, 15 Dec 2026 05:55:00 GMT"
+          "title": "Barça-verdediger krijgt direct rood na opvallend gebaar: ‘Hij heeft al sorry gezegd’ - AD.nl",
+          "publisher": "AD.nl",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQS0JFWWhSUnR3Q2pkbF9la2l3di1UWlJjMlBNSS1uay1lSXhnOXl4OUd0ZjBTdWphN0RRVmtraUxZQXR4QTdXdnBZOTBxd3FhMGhJTzhEZHhldXFqRG5NZGhrT293VDZWcTFoTHd1QjJZQUp0RjNRbllJT1p4eWx0cm5lTmVzb1MzMERtZzdsaExkS3ZLckoyVTY2eElja2VvYzZKaWJLeVBZQTRPYzMtTkYyek1fMjhxSHc?oc=5",
+          "published": "Wed, 16 Dec 2026 08:47:30 GMT"
         },
         {
-          "title": "WK darts | Alexander 'The Great' Merkx verliest met 3-0 van Schot Soutar - NU",
-          "publisher": "NU",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZWNCM0hoUXd1YkdPRzEzTVFseWQ5N0IwNk5WNldzdDdrVVM0Z2xKeW9wZS1Ib1diYkd4cTI1RmFfemVnNGYzVXVhMW9Cc0o2cGpNTEVrU2tYRkNtNnlTbFBtd1dwa3NmSnVWU2NESU9KcHBRSkkxU1k0OEpRRUhNdnl4aDhpVWxkVDJ5NExTbHhkdU1mOFYyUjVEOWZvZU9aeUFPWkhUZ0Y?oc=5",
-          "published": "Tue, 15 Dec 2026 15:38:15 GMT"
-        },
-        {
-          "title": "PSV-trainer Bosz gaat in op vertrek Van Bronckhorst en heeft nieuws over bekerkeeper - Eindhovens Dagblad",
+          "title": "De PSV-transfer van Kevin De Bruyne komt steeds dichterbij, maar hoe goed is hij eigenlijk nog? - Eindhovens Dagblad",
           "publisher": "Eindhovens Dagblad",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNUU1hRGJBdWdBTTNHaHlUVW1iemE4MEhzYjJWc2o5NFVIOVlfajFSakJ0VXkxTlFHZjFScld1Q2JNZS1pQjNINUVIWFNhaWRoU3lkS2pUaEVGM3VtOFdMbTc3OERXNWtHSE4yUGpDdFZnTzVQT1h1R3J1MFZQXzdWX0l1Y3U3RW10YVpYUVZzOFZpVkhxcEtwQkhwWTBIcnJEa2R4UXlmRElsSHBqV0ZSZi1xRkFxOHM?oc=5",
-          "published": "Tue, 15 Dec 2026 11:15:00 GMT"
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZjBuYk9qeUw0c2dUb1A2RjkwcHQyVHJEVHN5d2tsU3B2cV9PS3prSk5LdTljemRIZ1Zfc3YtZUlCbWFMbzRTcDB4R2R2UWFMUkI0Q041YzBBcTkxZ1p3RE9BYll0SXFjNHZmWndmX2w4RTRpenEyZVA4VndJWGFfdEZPWUZILVppS2J4QWw0aEExUU5CUTM0OWRmQVJvUzBZLVdVYnQwb0pOXzk4QmNOdjU5TF9Fb1VaY2lyS29GZWVvVGdL?oc=5",
+          "published": "Tue, 15 Dec 2026 18:20:00 GMT"
         },
         {
-          "title": "Jake Paul omarmt Nederland, van poffertjes in Laren tot hossen met Snollebollekes: ‘Nog nooit zoiets gezien’ - De Gelderlander",
-          "publisher": "De Gelderlander",
-          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOaFBabjNjRDBaOURYNjJLSVF4Qi1PbE02UEZyNUM2YlJ0NkR5NzhqazBONTVja05wcUFqeWFxemZTbUU0LU1uLThlWEtfNUhmSU1mT2xzNjl2Nm01aV9QRkI3U01NaEpKLTFHM1N1bjc0SGpKajdubzVuUHA4REdGUTViZFRqTFppU2MyS04xWkNTN0FYNlQxY1lNVmx4cW92SmFKa3g0VWFlRzlmdTdmQmIyaDM5ckYwR1o0V0dMSXQ5aU5qR3hTblNaZHhiMWw3Ti1DeHFVM2RxVDM0dzN1UjRxZTFvbGZv?oc=5",
-          "published": "Tue, 15 Dec 2026 09:00:00 GMT"
+          "title": "Uitbreiding Philips Stadion geeft hoop aan Arno en 18.499 andere PSV-fans - Omroep Brabant",
+          "publisher": "Omroep Brabant",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNX0phMTRVSzMzVUJqSU1yR19OcFBrUkpSdFk3enAxWjF2WERFNUctel9FZDRlZk0wdkpweHpKSVhfakd1LUtIQUk3V1lRUVRyQmRkQTVUekh5RVlNQXNLUTZGcjJWRm1KQzVnNHotNFl2NjF4ZlN6cks2SWQtR0Q3WmlPZ1o5UFl4YmR4U3JyU2hEc3JRVERTYlpkNk5ULXNRbTkzek42ODlLckstUnlhSVJhc0ZIQ1U?oc=5",
+          "published": "Wed, 16 Dec 2026 05:00:00 GMT"
         }
       ]
     },
@@ -122,34 +153,34 @@
       "label": "Science & Technology",
       "items": [
         {
-          "title": "Here’s what it looks like to take the ‘brutally honest’ health age test in iOS 27.3 - 9to5Mac",
-          "publisher": "9to5Mac",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMkptRnYyU3NRREFaSDFZT1pZdG01TEo1Q0pnbVBjb1hnQzRDR1dsVWE5dE1iM2hYUnVGVHE5NmQ0aFhuNzFxa1pwa2lNMlRYTVdBa1RORzNEMzUyQ2NDb3FMVktOaUNRaU1KRWtQRWg2SWVvNUFkU0ZGUV9TRGg4cDJ4bmNDbHJUU1pnQnVYZkw0Z1JIZXBkdEVRU2tEcXFtcnZjWkZVUmVId05vTGhXS2Z3?oc=5",
-          "published": "Tue, 15 Dec 2026 13:30:00 GMT"
+          "title": "Huiseigenaren met zonnepanelen maken amper gebruik van opgewekte stroom - NU",
+          "publisher": "NU",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQaURlUEExajluZDh6UFJOUFpvYTg5TlF2Y290OGtUSTlqMkZNZW43SldFVlZ4UnVZVkJvOWtiN1dUSnRELUs5d2ZQYXlrLWt4eVZWS0R0THRXUlhyRWQwX1pXeXJhcDc3RUd0NWZHbHlJRkxyOVFWSmtKVlBnTGNPOEZ4S25nNUVGVER3SHRaSHZtR0o1MVUxUkE1cklpeGpMVm9YalE2SjJkakZWdElhQQ?oc=5",
+          "published": "Tue, 15 Dec 2026 23:30:10 GMT"
         },
         {
-          "title": "AI-powered hackers hit NASA and dozens of US agencies, Reuters reports - The Next Web",
-          "publisher": "The Next Web",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9DUVM3NGROR0E4SVdpbzNGMENlSUVNM3lTcXJId01JbWd2VDZ3eHZRYU9UWHIwRWR2WGUyUjRFaDc4dWhoa1RZNGhYaHUxX1ZZNkROZXJ2VTdUQmZ6U2gwYzVkX1VLSlFVOTNKMzZsdWRfeHY4Y2c?oc=5",
-          "published": "Mon, 14 Dec 2026 22:25:26 GMT"
+          "title": "NVIDIA-topman Huang geeft meer affaires met buitenlandse vrouwen toe - NU",
+          "publisher": "NU",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMERQMDh1NlFtclFObkRfRjIxRGxDZHhuRU95Vndfdnc4cWdUMkVKUjZMeTVfVmNTaDVvc3NJWjFGdEU1S3FNWjZlSUVPZVBXbDhKdkNpLTZsR01pQ2ZMZm1aVVVMMTdnZGNFZjlla3U5eHFPa2RpQWw0Skx6cTlibWNXRkVOQ1NEYjg2MTRrWUYzYUNQWllkT0VZRUpDemFRZ1dKZWRrX0dvalYy?oc=5",
+          "published": "Wed, 16 Dec 2026 04:37:38 GMT"
         },
         {
-          "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use - TechCrunch",
-          "publisher": "TechCrunch",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPekV1LUdwTjgxWDdWUllhVGlQM1NZODliZE1heEw3RlFLakxPeUFuaTUyeUlaS2hIb2FiZ1VlN0xKQVJhT3NHakd4UDJxZnhFYkhSRDVrcHVQLVNOQ2tjbnNIYS1DSENtSHl5SzE1M2l2ZTZhVXYzcEVTZktvdE41OVRvNUdhVWpySVZHTTRubnRCaWpaeXlXWU41ckZva2c?oc=5",
-          "published": "Mon, 14 Dec 2026 19:38:11 GMT"
+          "title": "G20-top in achtertuin Trump legt verdeeldheid over Oekraïne, klimaat en AI bloot - NOS",
+          "publisher": "NOS",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOYmltcXdXaFAtX00taS12ajIyaXcwMEVZaVNFcGR2aXZCZm1iVXpOdTdwakhPMy1xdGVZTHVYRzFTbEIxWlRSalJURzh4ZUVXN2tZdzUwVlRoNzNYc1JwdlpncWlpSENzakZ2cWJ1NllPVEtReDJMMjBXUXliNWZicGs4ZlZHcmF0QmV3UGNGQlppVWwzTldDVEFmUjkxZEg0S1NXalhNRWhocmpVc1U0?oc=5",
+          "published": "Wed, 16 Dec 2026 01:51:20 GMT"
         },
         {
-          "title": "Even AI agents get distracted by video games, study finds - The Guardian",
-          "publisher": "The Guardian",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWGN6MGJmTk5WS0gxUFVzbF9nX0NSbExYQzJKMGtYbERTUWwycGEzYWpYQzRjaHAwN1gtYXJ3SkgtZ2kzcGhVdWpkZV9wV1g4eTZJSGlDdGlfamJfNFFKR0VjVDNqY2U5Z0pNd0RiT21zaFhXajVlRmE2a1VXcnRfTC1NWXJGUmdBRXowb2EyR0o4OVJEZEEwQzc0RGtwY2U3Y0I1dmxvQ0p3dFpsM1dNNjR0cFlIM3M?oc=5",
-          "published": "Tue, 15 Dec 2026 10:00:00 GMT"
+          "title": "Cybercriminelen kapen WhatsApp-accounts op iPhones: controleer direct of jij gevaar loopt - De Telegraaf",
+          "publisher": "De Telegraaf",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNS3pENURNa01sRl9xYmMtZjAybGpDU3BZSUNvbkNWNWVXclJKRGNDRV9EemVkNjZSVHMwNHNaWEZGa0UxTzNLRktGZ2VfVzRXLVhfUHNrNTdVNmdzQkZnMWZSVW02ZXlHMVpDYmNQeFhBdTNLT1dHSFlpWmtpVk52bVJ4Vk9weVRLZ19vQXBMbzZEbV9CT1Y5b0ROMzg4QUd3ZzBINUtFbGNhU1FZLXRIS0Fub2VuN25NRHU3RVViX1l2djdMVXRUeHQ4S050SlBqTnZncW1YOFNGMU0?oc=5",
+          "published": "Tue, 15 Dec 2026 15:40:45 GMT"
         },
         {
-          "title": "Insta360’s Toast is a pocket-sized color E Ink photo frame - The Verge",
-          "publisher": "The Verge",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQQXRKMUtwRnRyWUJJdGJ1bFZLR0F2ZklFaXhSeWc3RWlQMU9vMmdSYS1fbHV5SkRmdFhrclF3bFd6a0FhZjFoQlJ6cEwxV0N1UW8xalNxLThwMm16Z0J2TW54QThjLURscC1GT1F2UW1qZ2ZodlRVcUxoRnlwbUtaemlRNnBlelE3T2dPYldRS2hGMTRqbFpnNEVB?oc=5",
-          "published": "Tue, 15 Dec 2026 12:00:00 GMT"
+          "title": "Medische gegevens van tienduizenden epilepsiepatiënten gestolen - NOS",
+          "publisher": "NOS",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWGtwUkhXbk5mTUt1ZzJLd1A4UzhrSFVNX0lsY0Z1eU5RcmRCRU1kUHVaQXRjNklqUGlNNVMtQ0I0WTFyT2QyeHpHRnFPaElDOGFCS3NQRGhLaUxId0FrN1pSLVRlNVYwLVJkbnVHY3hlRnJLcWhVNHNqbXdJa2I1N19zVDktbHVIbHpzNk4zSjI0TU5iT0pFdFh3?oc=5",
+          "published": "Tue, 15 Dec 2026 12:31:02 GMT"
         }
       ]
     },
@@ -158,34 +189,34 @@
       "label": "Football (Global)",
       "items": [
         {
-          "title": "European soccer to ask FIFA for minimum rest periods for players amid congested schedule - Newsday",
-          "publisher": "Newsday",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQcmV0bmFYbFFLZG5Eb1UycTY4aDVJbmszNkFZeTJtNWFmdlB4Q0hRb2NhN3JHalJkRl8tMVBGR3YyUHBuNENDOW4xbkVfWWgwbFhuSFc5YlF0NDBzYk43N0tqNTJ3TWhzeG5YZ3VhT1hHTHRYMld0V3dkQkxoRy0yYzN3?oc=5",
-          "published": "Tue, 15 Dec 2026 12:09:34 GMT"
+          "title": "Prince William calls football financial rules ‘not fit for purpose’ and a ‘pain’ for clubs like Aston Villa - The Athletic - The New York Times",
+          "publisher": "The New York Times",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPdzhQZEJLZnd3UThnUzgyRGc4Z0JITE1XZ0E1THdXSTc4Q2UtN0I0Tmk5b3U3R3pKVE1mUkZWMTMzU2xkYnM0eE9XTVdYRmZXa2tQcjRzN1VhR0pvV0QxOU56aEp5YS1PUmdqaE1LLXNLY2VDUXFERHN3RE9WX3NGYWVHaWVvR1lSSjduLURCZ0VORmxBVjJMRXZvRHdZbmc?oc=5",
+          "published": "Tue, 15 Dec 2026 21:34:56 GMT"
         },
         {
-          "title": "Football Daily | Hold the back page! The Fifa Intercontinental Cup final is upon us! - The Guardian",
-          "publisher": "The Guardian",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcnNJTjhIV3pYMU44RllzNTN4R2E5aEpmbnZ0N0xnR2lKSktDQW8zRHplRG9QZng5c1M5dktfWHlfNk8td3FpNWl4bTRiU1hLV1BKM1RmeWwzZVZYeDNCUTgxRHFkWFQxNkE1UERodV9CWm5XZ1V1Y1RGdkYxNG1ob0QyeVVlUTZCMkRRZXUwWHNvanZGX3NqZlM5R21CQktKTUVpdXhkV3dtdw?oc=5",
-          "published": "Tue, 15 Dec 2026 14:34:00 GMT"
+          "title": "European football chiefs to ask FIFA to introduce minimum rest periods for players - ESPN",
+          "publisher": "ESPN",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNeE5GX2NHSC1DdGVwTzduenp3TzQ2WWw2NHVTazRRNzE0Q292bXNRNldqLXdXSXVtcDVQRjRaa2sxaEFPVUhFckVRU1I0QWNhUHZ1UGFUdl9rNmladlN2eWVIT0x0X29QY0hnWkN5dlIwRl9qSXNIZVFHTjJHZVI5WjBCeDhPZlJ6VEFCdkE4UWVEQlI4NUE?oc=5",
+          "published": "Tue, 15 Dec 2026 13:54:00 GMT"
         },
         {
-          "title": "FIFPRO’s ambitious FIFA proposal could benefit 97% of soccer players worldwide - Diario AS",
-          "publisher": "Diario AS",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQUIxVUh1VzM0ZWI3b1d6NzU4YUZob0g3Y29HZmVTb25Ba3pvcmNZMEx5VzU0NmZqZGZKSW0xQ2tZcEItOXQ1Z3JzdkxoVHBBQjNNSFowakhKTUI0dDJLLTdreUVacGNpZklWNWxrUGFDbUg2WUFvcTFYXzRKUS13eWVzSk83WlBKa093UmJtRFNvUnJGaWNvanc1TDF3M1FXbFVPTENWVHY4RmJxc0FYb2NR0gHGAUFVX3lxTFBIRk9oVjZDTzY4M2lnWWM2TzR2SVZLaElSVXpxeDFxcWk1Ti10TkMzTy1wbnhyUHZaeEp4REFFX25RM0d2M0x6dV94R2ttSGZ1SFRuX1ZaRExINUFmME1wWlM1VDZRVGtYOWN3cFV0T0FELXZ2eUJVMEJ5VUhRako2VW8ydm1KRlpXOURoQlMwSTgzMENjaVpYanRmMTZLRFUwZG1iNDJJV1JaNTdNbnpaNm5WRFNCd0Y4eDZVOU5GVUVNcm5zQQ?oc=5",
-          "published": "Tue, 15 Dec 2026 12:36:10 GMT"
+          "title": "Sports Beat | Soccer’s streaming shortsightedness after the World Cup - QNS.com",
+          "publisher": "QNS.com",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObDRaUVkzdWh4c1hVTUFGZTg0LUNZY2hkcHhpUDhHYTFwVVp5VHdySkNBb0o5NHhOV2V1OXUta0J0MUk0NHZXSDB3aTBsV25weVl5MlhSS20zajUwcDZxVExzR004Z2xYNEhoZ3g3X19mUm85ejZPZEtsTFdZd2dCdFE3YUd0dHJJbHlsdVBVNTlld1RQMVE?oc=5",
+          "published": "Tue, 15 Dec 2026 16:00:59 GMT"
         },
         {
-          "title": "Scottish Women's Football reported to Uefa over handling of bullying claims at club - BBC",
-          "publisher": "BBC",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4zVGFmSk1DU1ZXcWdtSjVNZWptX0ZzVHBYTkdvc1J5Y29FVHlRS2J2NWV4bmY0UENDNU9ZWVRwN2tqUWlSZDRTUHZuSVVZWHpjUjNnRTBIQjBrbFE?oc=5",
-          "published": "Tue, 15 Dec 2026 14:37:37 GMT"
+          "title": "All the Groups & Teams for 2027 FIFA Women’s World Cup, Results from the Final Draw - US Soccer",
+          "publisher": "US Soccer",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQR0wyQjJEVUYza0gyVm5jYVBOSllpQk9EQnV1RTZ6X0F1QTE3c25LamdMVkd5dnMyZ2NCRno1N2Nyb05IbHB0TGVBM25OZUpBRU8zaWQ5clpmUEJGOXpmMnYwTHJON2EzekdHd0FHY2tkQklFeURtLTBzWENUS2FyMEZHelhaOGFsUGh1VjRQYWJuSkNqUUN6c3Nhaw?oc=5",
+          "published": "Fri, 11 Dec 2026 15:19:02 GMT"
         },
         {
-          "title": "European football agrees common principles on player rest and recovery - UEFA.com",
-          "publisher": "UEFA.com",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPYktDX3drNkQ4Q0JjaGhWSWtDNC1hM1FNNFNfcUg5S2pSRVh1eDllRjVHS1dicjMtc25ocVJ6a1o4ZG1fc1RjTlFGY0hiVUlyaktLU3dvMnVIX0lJc3pSdVVRMTU0OUtFNmNKT2tfNDEyZUctcVN0Q0lDZ2s3UUp2NFlUcjhrNVNpOHdHeElrTzZnWmlOaGI3VnF4T25qNVd2QWRPMm9QRGpHUWJ0Y2NxM1hxTVdNNnJWd0ktQ2lQTFVVZ2cxdl94RDd1Q2VfU2JU?oc=5",
-          "published": "Tue, 15 Dec 2026 11:01:20 GMT"
+          "title": "Soccer superstar Lionel Messi from World Cup to MLS MVP award - The Palm Beach Post",
+          "publisher": "The Palm Beach Post",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVUtXZ1lfeHJSSGFZamxXNlBieTROdS1OcnAzMnNWLVFVVFBJODlReldxTC1jdl9fRndTNk5WTnhLMGNzWGxfTXUzdm42YldGdmFyRTNPQk5RbVBYOVBidGlyNmp0emJxT1RqX09zbWtuVDF2TVRvQV9OaFV5a1hGLUpTMV9xRnp6aUg1NWxvTUk2V2szUVZhaXhnNFhmeTlRelM4cUo3RVBicWFS?oc=5",
+          "published": "Tue, 15 Dec 2026 22:01:00 GMT"
         }
       ]
     },
@@ -194,34 +225,34 @@
       "label": "Entertainment (Global)",
       "items": [
         {
-          "title": "'Avengers: Doomsday' First Reactions Judge Robert Downey's MCU Return - Variety",
-          "publisher": "Variety",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUE9CNS16R21qb3RXWU5LUUlPS3hPUVVvOTkwTkx6MFpiaXR5M25LZEpPWXhHNUxRcWRmT24wNHFuZ0d5bUZSeUYwekppaTU2UUdHUzRXbm1NbklVLTdFMFB5d1VxNXdyWUZKX3NaM0lYTzJ3aVMtdFh4VkpFZWFCUWYta241TGdpNXhCeHpxUWdvNUd6RGNnZUtJTVlUQQ?oc=5",
-          "published": "Tue, 15 Dec 2026 06:27:00 GMT"
+          "title": "Thor, Mr. Fantastic and two Captain Americas can't save 'Avengers: Doomsday' - Houston Chronicle",
+          "publisher": "Houston Chronicle",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQajdiV0ZyNFY5Y2I2SXlWcVBHMnhBSUVyRTFhLU9EdXZvMUQzcmpQYThZYlc3OWVXUmUtM2d1d0ZxUWNiZzdLd0x4S20wR09HeFU0ZFBFWUhDNTEzc1lsMXVKTzlhczZTcl9RdjNHQXBWSkJoTzVqYzN6UkRyemk2Q0d3c0xpdm5lNzh2N1hUdnUzMy0wbkE3cjlMUmJvSlUzWjlIVA?oc=5",
+          "published": "Wed, 16 Dec 2026 02:56:30 GMT"
         },
         {
-          "title": "'Narnia: The Magician's Nephew' Trailer Teases Aslan, Jadis & More - Deadline",
-          "publisher": "Deadline",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZVBEeWFzUzVVV0pVMVpFRXRhVkpZQVVzUXktcnpwLVdrVmhHU0ZOT01QWUo0enBGVFlIWjRKcG9hcDY1UDUwQmMycE9GQTlBMnpwdjE0b2ZWUzdQS3d4YnZsX3g0VzA0ZTJMbFRiOTFBOGwyb09nVDdzcGpzWmtpTVdNR19iNE0tQU5UYk9tTmtITHFqaVl1bUlJR1dkUQ?oc=5",
-          "published": "Tue, 15 Dec 2026 13:05:00 GMT"
+          "title": "Child sexual abuse charges refiled against actor Timothy Busfield in New Mexico - CBS News",
+          "publisher": "CBS News",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSzhnNE1RRUE5dFc1aEUya0NSQkdHYmdiREFfUmVpQWNsMEwzUENyX0d1aVh0dkRkNy1vdE0zaWktcENWTWxyeEhiUVFOd2psSGJybDdJbDhNdlZOWkh5RU5vMGFuOFFIRVZKbU9vRTdfQkpCaGhFSE9oUlBLZDVyMGUxMUl2WFZhQVhNSWhqS2h2U3RGZ1J3?oc=5",
+          "published": "Wed, 16 Dec 2026 05:02:25 GMT"
         },
         {
-          "title": "Frankie Valli in ICU After Being Hospitalized - Rolling Stone",
+          "title": "Justin Timberlake Says Britney Spears’ Abortion Was a Decision They Made Together - Rolling Stone",
           "publisher": "Rolling Stone",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUVRzdkhhSjBiR0x5QVVpMHg0U19IQUdrUzNsdTZBU0ItS0o4U2xBbGFXZjZ6S1huN3ZkMzJYeV93RmhHQzBWemRSdWloUzBSeWM0Y1FuV1p5MWU5MW56alFPcWhjSkxxMmlZOEt4MUU2OE44c25CanVEd0E3cnhfZzlWVkgxWjdYMUhrSmJvSkpfdw?oc=5",
-          "published": "Tue, 15 Dec 2026 01:58:39 GMT"
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMExPTW4tdHBkNGQxTUR3TDhweE95TjRfZHUxRDYtLWY2TE5qZUxvM2puLWFYYzJTNG91TEtEclItdkczRTl2UmtKZWVfSWU0R3Z0ZVVoOEpGSXJkb0tjUlpRdHBrMkpjeHlTTThXeTExaHFkSGRkLVdrWGt5UWpuQkJMSUU0R0wxUE1OclBVX0xxTjY5MHJqZ1dISHktdkxl?oc=5",
+          "published": "Tue, 15 Dec 2026 21:24:23 GMT"
         },
         {
-          "title": "Oscar Predictions via Feinberg Forecast: Scott’s Updated Picks Ahead of Christmas Break - The Hollywood Reporter",
-          "publisher": "The Hollywood Reporter",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPa1F1RzF2WWVPSUFTVU5oMFROejJaa1I1Y3c4YnpHUE1tLUFtZGZGOG90Q09JalBqeHZDeGRaTW43bWR6dElkZ3FlMlR2Z3dPM2t0Rmk4RFVhbkh0U084M3QzTjBiY2NFaDdHZVlKZmxiNk5SSmpZeklJNHFOUXNEeEZuaHUzUTVRbGdEYlhibG9zNHJsb2lTdGRQUjZKQQ?oc=5",
-          "published": "Tue, 15 Dec 2026 01:20:59 GMT"
+          "title": "Billy Joel returns to the stage for the first time in 2 years following brain surgery - Page Six",
+          "publisher": "Page Six",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNN0FkUk5YSkstOEFQRURvRG9Fdno4blpoRVZicGs0VjliOHNacGxIYkNROGRvaVBFYl9LWWFHX1R3VVVBb2FUUVZSTEQ0UjVxLTJsOVd3dUtqRklVSmtaM0o5RXZGZ1phNC15azVSbHMwLUhzZVFSQlg3bGJYdXdUVmNsWjJvWFlsVUZ4bDNPcW15NjVLcm9tNk9weGtzUlU1RF9ObDhvMmhXaTRqRGRpNko0dnNNZGJJTXRKaXdfbHgyZnZQVXdkcW80Zw?oc=5",
+          "published": "Tue, 15 Dec 2026 21:02:00 GMT"
         },
         {
-          "title": "Who Won ‘The Voice’ 2026? Season 30 Winner Spoilers Revealed for NBC Show! - IMDb",
-          "publisher": "IMDb",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAwRS1la0ZheWZBN0loSERCWklDMFpHaGMyMDB0ZERvUGZCcHJDUzVfT3VnUmJpMHF4NmpWbE1lSjNCNzFkVDdzRnkyLXF0RjMyNWNJLTdEXzAxR3VVV25rRmlR?oc=5",
-          "published": "Tue, 15 Dec 2026 08:25:24 GMT"
+          "title": "Alanis Morissette Lawsuit Called ‘Ironic’ as Ex-Tour Manager Says Singer Owned Drugs in Gucci Bag - Billboard",
+          "publisher": "Billboard",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVS1oeE45T1JFNHlwTThZYTkxV1FBc2dBMHA4cGJJS3hyakxpazhjWTNsSVlMVThjRHlTVmx2bFA5ZDFYQjFQbkZDZ255Tm1mV0VjNVl5ekM1RXVUcGprMTU2bHhyZENpM2g5QzlwNXQ4UHBqVXFGUUpDY0hEQ1RudUJvVy0?oc=5",
+          "published": "Tue, 15 Dec 2026 20:26:44 GMT"
         }
       ]
     }

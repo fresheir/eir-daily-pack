@@ -1,47 +1,78 @@
 {
   "market": "AR",
-  "generatedAt": "2026-12-15T15:56:11.571674Z",
-  "validForDate": "2026-12-15",
+  "generatedAt": "2026-12-16T09:43:46.913327Z",
+  "validForDate": "2026-12-16",
   "source": "Google News RSS",
   "topics": [
     {
       "id": "local_national",
       "label": "Local & National News",
-      "items": []
+      "items": [
+        {
+          "title": "Javier Milei ante inversores en EEUU: \"No tenemos que salir a tomar deuda, necesitamos rollear\" - Ambito",
+          "publisher": "Ambito",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQVnA5Wm1Hb1hqdzZZTmN4VURNc2NrMng4bGRWOElrR1ItMEhQOVU4Sk5pdDljSXlLWDNxM0lER1BjcF9mN05rRjRHS1k0eFRYb0ZvS0Q4YURrcmpIMmZGYWVzRFV5M2lMUUludUZXajZIWGZrQ3FzeC1uRnpVTXZKOWgwWUdmUE9hSXVSNU9oOUVNQTdQenY5LUhuTlBiUlFSM3dXMEFUU2NCcFpqYjIzWlNOdGs3RGRLTmZKXy1PYmh5R2VQamZCYnlpNldwUzjSAdQBQVVfeXFMTmF0T1pQU0ZTRnIzQmprc08zX19udnROZkp2TkQ0dURFbng0UUxWZUp4Wnpackc5dzlvNjBwRGotQjV1ekp5aFlTZlUybDAzQjB4a0l1el9QR3RWTjRKbHVYTGtSUVk0dWhTcjF0ZkI1QU1fTXppbzA3ZFBTUnhKR05hY3MtLWtVdnE2QlNXYm5sR3JCaTIzdXh3ZVhCR3ZtVHBSVEJaUUFRbldLT1FTUnF3WENFV0lMbV9MNVpoWV9PeVRaekplUldBY2lBc2xkN2dhQ0w?oc=5",
+          "published": "Tue, 15 Dec 2026 23:24:00 GMT"
+        },
+        {
+          "title": "Diputados: con dudas sobre Malvinas, el Gobierno busca sancionar la suspensión de las PASO y la ley de biocombustibles - La Nación",
+          "publisher": "La Nación",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOdXZvN1RjRWN1TGd2Ny1pdzN0LUlLdDNWVjM1YlB3MjhvWk5pbGlFemQ1ZjRFRjdlRXdLNk1ZMEF0MHhMVW1ydDdsMmNDbmtiVE02RktzQmFQS2ItYVNRVWVZNEd2dUZfWVdzNTBUYlQ1cGRxbEx6SlFhSmtpLXpaRjlSZ0Z3N3ptMHQyT0IycURIRWxiMkV5VjVqajVpU1hWeEE5N3h0V0RWT1ZRbTJfQzdacmxHYWc2MUZyaEtRNXpacWVCUU5URWRJd0I3SHBjZ216dk1EYWkzR3lrLUZ0LVBqOTM?oc=5",
+          "published": "Wed, 16 Dec 2026 06:41:00 GMT"
+        },
+        {
+          "title": "Caputo confirmó que analiza una recompra de deuda y que busca el respaldo de Estados Unidos - La Nación",
+          "publisher": "La Nación",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxONWhPRUNzQlJ5ckxYcDM3YmRrYnNvdnRYS2Yya044SllTMjdPRmZBMlFyTkVJcVd6VkZtV2RscWlvdWFrQU9UNUhmVG5EblY0SzRyQ3RUcWFocEZtUGhRRWpzUnpieGYyaDhVSUZ0dEJCSm03VlJvbkN1aFhPT0F4czJWRlYxaXVLc3RIbnlSYUtUOU1ERXRBVXJZb2hDUEp2cUZzZlNDZEp5alNpUUc1eHhKVnJGc0ZKb3hwcnNHR3BGdWFSS0NRbFpNUGxIcmlLQ19mUUNld28?oc=5",
+          "published": "Wed, 16 Dec 2026 06:38:00 GMT"
+        },
+        {
+          "title": "Milei se limitó a mostrar su fervor por Trump - Página|12",
+          "publisher": "Página|12",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQSGx2M3ZoOFItS2luVnY0UmU2WWhBR3pxZ3EyVWZSSmFzcVFhYzlGS1lTbGlhU0wxZ1ItX28zTVZoV2luSEdEN3p6dFZ0cDJpUDZ4QmNwZkRFa09NUWFQYUpfb0xFc1RNaFg0ckdHT29zcFQyem0wQktnSGpMblhDcUhIcUhESVNTYXRNcElB?oc=5",
+          "published": "Wed, 16 Dec 2026 03:33:26 GMT"
+        },
+        {
+          "title": "Milei y Quirno se reunieron con Marco Rubio para firmar un memorándum sobre el espacio - Perfil",
+          "publisher": "Perfil",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOVmdrRVpHM3hJdFFrejNxVDVKRWdpMDhQRjVyV2dPVUxPLVF3RDItNGlOTFdaOGYxZW1ERDRnN2VSLWVlNU5QRF9YdndFbEJ1SFd3eW5mYlJPV2k3UUFoNWlNaU03UFRIUF9pdWFOVGFpZUlsX3R3WTBJR0RBWGVkWFFHVGoxMkt0VHUzeUtURGZrRmhVZmlkMkZURnZLWVpJa1NCd3dtZnJtanNuOV9SUW1uRzRKVWFNUndlaE52VkFWYzRXVXh5ZkF4SQ?oc=5",
+          "published": "Tue, 15 Dec 2026 20:27:20 GMT"
+        }
+      ]
     },
     {
       "id": "world",
       "label": "World News",
       "items": [
         {
-          "title": "Putin tells the G20 in a video address that Russia is open to peace with Ukraine - NPR",
-          "publisher": "NPR",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5LUUd2dEY5Y2VTR3lLN0FZMW84LUl0SzVDY1VYVE1kZF9YZEFoQUdkVHdabWhEUmtIR2JCYzVPZGwzaFNDaUFiVC1ub0RCejZwZ1dKR3JCcjVmNVZBUGZqTkYyNVRjSHlHbVBjYmxEMA?oc=5",
-          "published": "Tue, 15 Dec 2026 10:16:20 GMT"
+          "title": "Lula reprochó a Trump no haber reconocido su victoria en Brasil y calificó de “error político” dar asilo a sus adversarios - La Nación",
+          "publisher": "La Nación",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPVTBiUDN3RUpDb3FGOFV0dm5Ga2JiYklubEtHemxvMGhnWFpKbmV4ZW45aUcxNElUYndKQi1hNVBHRUt4ZVRMYVpFaDBhY2w0ZlpIUnpPQXlOb1BLT1FybDJ4bXJFdTRxT3pIVmVOLXZqRmQxSzQ0NHZXck5KRmlrYjVBX3NWdER6eXQ4Q0d0dG1NRmlBeFVaVE95bGgtTGdxT2R5YUxyZHY4cXQzX1ZPNUpLQWRjd1RfaVo2TXFZRVBadmlDU29XYVpMWlZNX3diV0NBTVJRaGhyRjdldVlB?oc=5",
+          "published": "Wed, 16 Dec 2026 06:05:00 GMT"
         },
         {
-          "title": "How Gadi Eisenkot Navigated Intrigue and Deception to Become Israel’s Prime Minister - The New York Times",
-          "publisher": "The New York Times",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSmRwbEh4b2NDZVc3a2NDMDdhbDlNRzZ3dDFXdlh3NTBJQUJGc1BlSDNKbVVFVGtjMzZxaXJjY0tUcWxQOUxUU3ZZblhEWGVWa1lBRnBZdDBWQ09QY1ktT1BYNDZzRENaMUN6ajl5bDNFNl80bUViWVhKR2lUNW12cFl6d3B1VDhEeTh4SEczbE4?oc=5",
-          "published": "Tue, 15 Dec 2026 10:02:24 GMT"
+          "title": "Donald Trump rechazó en el G20 un régimen global para regular la inteligencia artificial - Infobae",
+          "publisher": "Infobae",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPdlA3bEZYZEZoajFENjE5MDRhclJGbTdQNHp4Vm5xbGxBU0JtNHBua2s1X0FrUFd2Q2dsZ0tCUWdmZW8tUEkwTWtUTE9aNXBGdlpSTHVXWnh0S3FZVjAxY0c5RW00N084S0Q3eHc1bnhTY3pNOFZndV93U0JGN0l3cWpiYm1Qem5HNUVSLXJSVWRSRS1acGxYWjR4ZU9jc0xDT08yOHphdjdDMHc2QmRzcnJaWHdjUjY2TnFvbHdwUFF4aTI0elhycTVidzhrRXV1U2RwVU9B0gHwAUFVX3lxTE5odV9UcWx4S0JfZHpGZ1l1R1hpeW40MU5acHNLRVo0YzdTWnVRYWZJRXJ5VFJYSVNTN3huNE1hTFJoTGw5R1M1ZXphSTlfd0IwM0JxSnBRVmtHVlpDV1dnLUp6cERFbGVRSDJYU0ZOZEM4c29Gd0R1RFhrN2xUemtjNFdUa2NoakZOdXZ5X1lfQzctVzlZQlRZZkpxVV8zSXdFRUczVFFuaDVwRlh3NEt1SE1CNXJpY0lBVVVzSS14U3phUFRRZF9uX3hmU2c1R0pJZ3BfSnZweXdZQm9LU2VMZ0p3dkVhaHJxUDBpZk1ndw?oc=5",
+          "published": "Tue, 15 Dec 2026 17:34:00 GMT"
         },
         {
-          "title": "Ukraine, Russia swap 500 prisoners each in Belarus, Moscow says - Reuters",
-          "publisher": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQcjdaT0lIQjNYZUVweEVHWHlBMmU4aEdMNmU2RUFORUxfOUFpNHkxX2JfcDVFemNGSDlveGpEMkk0cjhtUS1MUFc3S05hNEpjdnNmMW5XQkF2eHlmUGp6Q0FNRmlaZXVkZlV2c1Z0NUF0RWVHWVNMaHdXanlUQWg4bjl4ZFQ0STJEWTRWNVlzNlFDY2pXd0M1RXRhdmZrbExETHhrekVfNjhTa1lBMm1XTFJSM1hkdkNVRXJ1cQ?oc=5",
-          "published": "Tue, 15 Dec 2026 15:25:52 GMT"
+          "title": "Cumbre del G20 en Florida: Brasil no firma la declaración final y omite la guerra en Ucrania - DW.com",
+          "publisher": "DW.com",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNjVDLXZCajh4djIyYUdQcV9iUlpVRHQxSnNhXzJvdkVEXzdSYU5NWDM3b3NFeXBzNURTQUZnTm9YTXQzWDE0Z2QzRHREZjJpQXdleEdfMUkzTzJzN0RENE5NSTlFeXVad1g1cFRrVHNtU1AzajBhcFRyWnZFMmhENkxKYU5NUi1YSXVIZmVCWVdVQXJUbFluZEV3WlJfZlRBMWRqcdIBpAFBVV95cUxPSjVoOFlXdUd4UDl4eVpmQ3lma1U2Vjl3Tm5KTEpPcnJHSXBhSmdZUWZkVndoOW4zVU9yU2xZVjFyY05na3RBUnpCNS1NUHZycXVBMl9QbmwtNHc0b2xmUmhZN1g1TGoweWF6MWpibjZfUUFSMWFXaE1ST3JJMlgwQmgyU1UyTEFoNGJLR3EzZDZKV3QtWDF5YlVoclpwWWJJeUV4Ug?oc=5",
+          "published": "Wed, 16 Dec 2026 05:39:56 GMT"
         },
         {
-          "title": "Teams race to rescue at least 50 trapped miners after India coalmine blast - The Guardian",
-          "publisher": "The Guardian",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPNlJlbl84V3BGallUOVloWjZvaEVYSEJCZW5qZXZWNzhORHptSUlHUkdjdVJjR185d0w1ZW9lbVFOWnZ5clNxNC1jcUZ3N21SN2YtWnR1RlVaVnJNNHA2RXZ3OGtHUjZyWGd1dHNzTE94Qll2T0JPZDBkNUEwSm5VMzRTcHlMSUV6aEtJQTdZNl9UZTJFUlZMTEVQYXhRUFJYcFE?oc=5",
-          "published": "Tue, 15 Dec 2026 13:22:00 GMT"
+          "title": "Abrazos, lágrimas y besos de madrugada: familiares y amigos recibieron a los presos políticos liberados en las plazas de Caracas - Clarin.com",
+          "publisher": "Clarin.com",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOU0NTbnFPUEZxZy05Rm5WNVBxSW9kRkRpWHBscWp3dHpBeGxnR3BSS082dmtEXzNoUmc2eEs0bnh2UHhHUVFBSlZKRmNsNkkwN1pueGxKREluWjN5MW9PME5nMWU3TVBwZmgwNElaYVA0RE1MWnlCUDYwZy1wV0ZnMWNBM3VMVDcwNC0tZjhRemkyNkdSMzJpVzAtSnl3MF9MWTFQTnhNMk9yLWdJcDI4cVI5UEYxTWpmY05POUdkelFyOEhjcVZmdkFsclZUZzFNVFIyMDNuamx4TGRLSWNTN3NTMC0?oc=5",
+          "published": "Tue, 15 Dec 2026 17:06:20 GMT"
         },
         {
-          "title": "Pope calls for ban on lethal autonomous weapons and binding global rules on AI - ABC News - Breaking News, Latest News and Videos",
-          "publisher": "ABC News - Breaking News, Latest News and Videos",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZ0swVGFqTnFmYzYyd3JhS181U2NuR3UxdkZzLWtzZFg1bUJ5MU5pb0tyek5fZm43MVJhRGh4eHhxN2NnZWRPQkVqX3R2VjQ0M1lyMDZ0U2UyM1lUSzQ0cXFvNUpvNnFFMlFENnhRV0dEblppRVNET1JaSjhOYjJIbnJFYVpoQmZvM25SWm9MbnU4THkycVphRGxycEJQQ0hTckVkbEc5T0dPd20tMWfSAbMBQVVfeXFMUHlGeG45eFg1bE5mNXRvWnJZR3BLZFhILVdCUlhjdVZGTXEzRFZhRzJjaE9rN1U0YU5FZHp2a21mclRBQmxuVDhfeDUtQlIydnVjSkNXbzlXbWdoMmVTaGdCQ1lXNVRhR1F6bTY0NlJHdXJUZEw1V3BCckxOaXVVYU1JbkxaRFlaWHVhTl9IUVVxckViQnIxeXBqN0xyaDRzRS1DUzdIbm1MN1hHVzBQVlg3cEE?oc=5",
-          "published": "Tue, 15 Dec 2026 11:37:56 GMT"
+          "title": "Kazajistán, Uzbekistán y Turquía se unieron a Estados Unidos, Armenia y Azerbaiyán en la Ruta Trump para la Paz - Infobae",
+          "publisher": "Infobae",
+          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPWGdQUGRQellWaEMwSjFxSkZDQThvcllsd0dmajdzSjNQdjVud0hobHQ2QWlmS0lUcTR2SzYzRTVmYkFEYmtUb0hKMlozQU9iZGRDajR5LS15SExrZm5ZaVBDQi1idFA5ZC1zNUdTTWJBUGpFTGNWMHk3VTA5aVVlX2Y4dFp2enRmWFBlT3hWc1kyRWYyNmhMaGJkazJVNC1meEVvRkMyTkpSXzFnNC1Bc0E2akE1TThsdVBTZ0RVa1BMODFjZmtwWlFJX0RGZmFpTnNPcVRsNGlDM0FGQUNuWExLeTJZRlNwNG51NtIBhwJBVV95cUxNcW1KS3FaSWxCb3pXQmFjbEc4TlN0VFNkZ242ak1KR2hTVTRUeUdrWHJsN3pIUXpROExweHpRbkwwRnR3dUt0RGNjei1JTlJ6alZVd0ppYWpYVHNZeVlnQmVYZ0wtZDliNnNOMThBMWl5QVIzS2J3LV83SlVKOEJYT1F2QUwtLXhhcHVxT1hTalhfcU9PRzF3RGw3Z3NCN25hUEtVdkRfeUszUjF2UHBiUmRudV8wa1o5Z2tUN285MFpmSUNyb1ZkdkZIb1dKMy1uMUM3TE5ETmtsOGpBQlZTZFRVY0prdDA3bE13VFpORmg0ZDM3d3YwVmdiQlQ0OHlfN19CVDI3OA?oc=5",
+          "published": "Tue, 15 Dec 2026 16:38:00 GMT"
         }
       ]
     },
@@ -50,34 +81,34 @@
       "label": "Business & Economy",
       "items": [
         {
-          "title": "Sturzenegger cuestionó a los bancos por las tasas de los plazos fijos UVA - La Nación",
+          "title": "Wall Street no encuentra piso: los temores por la inflación y la IA volvieron a golpear al mercado - Ambito",
+          "publisher": "Ambito",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOMVZTTzFjTEl0bDRLcVNHV1lOOGJkcXBLeUVKUmx5V3hFQVhPNFdYaGQ2LWJySnZWWGZDeGZRTl9Gc1VRU01sYmh5TVBfakNNSDdGdG5Ub2g4Q3ZpczdCVk1hRDFrU1BWZ3VpdGhOYmhKd00ya2JBaVM1TWpwVWNuNnN2MGQxMjRHem9vbkN5TWVIM0NZR3UwYlo5Qk9JczhSNnJDaHF2eHVRTV9qbkNwNzNNcWE2Sk5YSmFrZksxemtycTdHcElpMlJtbC1ZeVBn0gHWAUFVX3lxTFBCV2c3a25FRlI5bHR3azFHTVZsMXBHWUF2UFdDS3FCakhwZjFuenM1SElPcE9IZmhqSjREM25iX2RJUVF2LUlrRUVpLUNMb2RPeEJyTzdCT0Vpd2pGT0lackg4YXBZQnJERVl3SGNWbV9PUk5Nay13NzhsWklRU0hTNDc0S2ZRcTBxX3FPcU9wUzI5SXN5ZWU1SDRKTjNycmNnd3l2dE1NbnJWODhlY2xsc3JTU3doNmlsVmExQzFRY251RGZLRFEyRExLc2dtckdnM3I3MXc?oc=5",
+          "published": "Wed, 16 Dec 2026 03:20:07 GMT"
+        },
+        {
+          "title": "Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo este martes 15 de diciembre - La Nación",
           "publisher": "La Nación",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOS3daY1FvVEhwaUJsZlcxaDdtanU0amFkSS1nY0xCbnpWZHZ3TkpJbGJkNENxSGxqdWJqLVRSOTZRQ19pUVFjTm5TQkJwTFo1Yk1GaVpNOUZ5VXdqQ0JlNDJFWW5hc1FnVU9ZMXE2NGlsb2RLV2ZjNEhXSzRPcGZ4YWF1X2txLVJpRUNIRE9xalpUYXUwMnFITGF4WWxRUTVxQzd0WWc3bGJvUjhIdjh1X1ZONHFnalRUaDFvRXZkbko?oc=5",
-          "published": "Tue, 15 Dec 2026 14:47:00 GMT"
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPbG9qT1dtaTdYWU9XekdKc3YxUklUQ1pOVmNlajdYQ25HUkw3S2pXNGlUcmFzWEJlajBMN2VCbmw4Tl9XUldyNEhGNGx6Tk5ReWJYTG5QdHc3d1lWMUhsUm96elo2UFRDUWl2anoxX1c2WVgtXzk0WHZ6WjdHSGh3YWJDOXJHQm5IZ1pRUkdIbVZxNHNsaFRmdDJqeW5GdzlVSk9WWFlDMW5xTXNaWFBqWU9wWEZjbWg4dkZKNEdOemVJaDhoUTNjdnJKaUlSMXdMZ1ZxWlo4QzRXd3pMMXNlWGltNVhyUQ?oc=5",
+          "published": "Tue, 15 Dec 2026 20:37:00 GMT"
         },
         {
-          "title": "El riesgo país anota una leve baja y los bonos en dólares operan dispares a la espera de señales de EEUU - Ambito",
-          "publisher": "Ambito",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOc0tjUlNNMEVreUt6MWZGWmZ4b3Y1ZjFkdDRiMHdNV1IxTU1WMnhmY0NxNnEwVnFxZjdSNGpHdUd5QTVSVy1qTjFTbzZpa3ZzeWNuZUItWHdvMjBtT0luU3c5UUZNLUMxVWZJWmQzcmc2czhJOFRLRzd1TnZnN3pQWjBpRWpGd21lMjBhbUd4R0M2VExNa19oS1dTQzBoSUJpb1Mzc0Q5TWt4b181QVRtaVV3Y3Q0UUZK?oc=5",
-          "published": "Tue, 15 Dec 2026 14:37:30 GMT"
+          "title": "El testamento de Warren Buffett: cuánto le dejará a su familia y la sorpresa para sus empleados - Clarin.com",
+          "publisher": "Clarin.com",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbGRQdm9FVWplX2JmcXV0dG8zNnNXVDllU2hNUWpZZTEydWZjcFUwNGdjSW5rcGJvU28teGZFalU0YWhoem9sNzVQRzBjM1BLTnJXTDRpS3hlVWxneUJfVG5Qa2xhY2VLaFhrSl9WdW5VVExMM3N1QldDZ3llQ3JSUUtlNkNtM3pla1FrakVKd0VyQXRUQlVkaEo1Vi1WTkxKYk16TDZmWTcyQQ?oc=5",
+          "published": "Tue, 15 Dec 2026 13:49:28 GMT"
         },
         {
-          "title": "Dólares e inversiones: proyectan una mayor llegada de capitales a la Argentina en 2027, pero alertan por las urnas - Ambito",
+          "title": "El dólar mayorista anotó primera baja en seis jornadas y amplió la brecha con el techo de la banda - Ambito",
           "publisher": "Ambito",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOYWQzSnBxNEhOSC00NmJXTFpyR21SLXItMFhYUVd2OC02UEJpckl6a1FWSkRVMXc2eS00a2stcXR5OTNDQ2lJQ3ZLMUR0SUw0NU1ZcGx6MEQzcjdWeElpSk05S3luY212TmlfRlY3aHIwYnBoS0lYcU9rXzliUVRSRWtHak0zRkFyYXF1dURRSGZNZHkwdmFFWEl4V19kazJNZzdBNk1oWVhuZGo1cXfSAbMBQVVfeXFMTlpVb2N3SXJCMlZ0OF85RTNqbmdFMU1xd2lQZ0N4dDh6V0w3SE8xSzExVS1tZGN2TkNKQlNaZnJjeVEyM090d1NGX2dJZzViMTdSNGZhalNydm01YzBTVTd4NlRkUTAzRDN5ZVZUQmVadW9tZFFFdVN4dV9pWlpIVUd2elpLZS1WcUtrOG1pVXJpSjRHWVZ6MmFLWUd1dC13TnNVbGVVOWxOMUl5YWJuZ1N4UDQ?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNQkRUTVZZbDFId01xYk5XRlJpUUxrZFJ2emlMbVRRVGJ0VkJKTG4zLUpTUU9WWjhEdWJ5WTBmaWI0ZVpjUTM4dWt3RWF4OTdXZ0FjZzZULUtHSUdnSGw5TlpQNUNCblp6eWw4MGJDMmRzT2pDWkM2aG1wOTZXYm1nLW0tMlVFWVEzam13b1FjWTFGdkhIelhwRWtKak5oNHJzSnVaWlR1R3Zkb2p4ZEhCdmpXbkxHRUhxQndPMnNGQ1p2SHROVi1iTjlUN0ZMS0VfbmRoZVpoellsVlEwM3fSAeMBQVVfeXFMTVZ3Qk9LZnNOV2g3c0VsSzh1eF84b05lU1psR05mcTRZdXdOTUpJcVEzMjhjaENfeUhZTEZlU21NTV9haHJGS3hQVFdPeV9VOUhrVkpBZnJnZWtNR19iM2FobkNMQXRnU2FCN2xMRGN3NEZSS0Y0VTNjTTN1Q2Y4WnZLSEFyd2tLaTVjNllyTGswSTNOQVBfZTBOdG1DSVdzMVgwYTZXei1BRm8ycDhma0VucU9EYjVObjdtMEpudVVEUjJYTWtMMlk5TTUtVG1YT3NlWE5ESnBrZjZaVVlXVmRvb1U?oc=5",
+          "published": "Tue, 15 Dec 2026 23:13:40 GMT"
+        },
+        {
+          "title": "Caputo ahora puja por los pesos que necesitan las empresas - iProfesional",
+          "publisher": "iProfesional",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQME4yMjV3YVdFUEhQX09FdTRVQWQ1NEthRWhjTmxjQ0ZOMUlJX2JMb2h2SEZseXBEWVh1RXhSUDNuN1RwX3pDSXhfbWFhcF9SUTdaSkN4bktaZFZPdkNRMG9LcFgyaXhOb25UcHFDRFRnZDM5SnlyUkREanRpZ2lacWZfYi1WMWJJTnJGV3FmWnU1cTlRNzVrQVJBamk1Q0ZCZ0Vlbjd30gGrAUFVX3lxTE5paUFXMnF2a25MekRQaDQtZ2VJdVNvUzVRNS1QZUphNDluWmZlVjliYmJfVTA2cWZMZThrc0Yxd21sUnVuLWV6Yy1BcnNiQktrcGJfVDVlWF9OeHlEa0VEeGd5YVV3aGg1TVdvNnF4X29NMDZqcTVjU2JUa2pvbEhRTC00bEN6TXNRSEF1ekwwZEpsOGxSdEtXM3F3TE9vR0xWbjhZaTIzdkRlRQ?oc=5",
           "published": "Tue, 15 Dec 2026 10:00:00 GMT"
-        },
-        {
-          "title": "El Gobierno reforzó el poder de fuego del Banco Central para contener el dólar a diez meses de las elecciones - Infobae",
-          "publisher": "Infobae",
-          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPYUhteFlwMXA0anhyWDFyaFEzSmxUS2laSHcyQUtmcWxsYm92d1JwNFNnRVhIMWJQbXZXU2U2ek9pZ3BzQVJyWG1ZN2FZaGlWUmVKbWM3RXF1TjJfdjVJMkoxREplNTl6Qjd2SnVxekhTbXZBNU1sdXJPQkdmWmQ3ZUZGZm9tYVFUdHZHdXlxa0tNMXZOdFFMMWJnNXJyNjM1d1B2OHZ3d29pN3habHhhRXRPRmZNZm5pQ2xDVDRvVk9ENDJRLURZVU1KcnczRHVfTnZyMXBEMTFqRWFYVFV6ZGRLRGx5ZkV5aVHSAYQCQVVfeXFMUGNpTnFRUTd4eFo0c2s1dWdlOTgtRDRkTWdsZ29lclBhLWFEbHNpUExtWkVXWkpfR1BZSEJwMDU2Y1NSWHpBdEJpRkw3Rko0YnlOZkNoMHluUUxEbEs5MU9CTEpMb3pXY1ZLSHRhVG5SbWRVdXBsM2VMbmR4UC1fVzBUb1ZLdXVya2RUc3JIRGc3N2NBWk5rZERoSDBqMV9scHR1MmE4ZTJxaGp3a3Y5MG15Uzk2SkZKbTVOc04za0xneFFiVGdEeVJzajJQaFRaZWc0c2VtZDdVNkVtdDY2cERCdmtDdl9xdkNrdDFKX2QxeWFhM1p5RDFuU01ydVlfZ1ZGc2w?oc=5",
-          "published": "Tue, 15 Dec 2026 06:09:00 GMT"
-        },
-        {
-          "title": "Dos aviones chocaron en la pista del aeropuerto JFK de Nueva York y hay tres heridos - TN",
-          "publisher": "TN",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPakJ2QTBWakttUGlNNDB4eFdoUWx4S3ptLU1LZFR2bU5kYWJSc0J2ajNaamE5WTlWRHFINHF0LWJWTFcyOWRiTGVSanZzTV81TTZUSmNlLUY2ZDNsVkpoQmpHT3RzT0tpRjFRQzB0YloxWmRsS2F2XzJCWWJMa2pseVhfY19SUXB0VjNCandPYVdmUTJNWWRGbFZmSi1DdVlrRTB1MGQtUjFqZk1JOVJiNEpnc3BfYndkTkNWdDI0cnJ0VFZRel9F0gHbAUFVX3lxTFBJaVhYWjZpcnZ3OEN6Rlh4QW95ODlYdFN6bWNXRVRadUxOcmtWdEMycHBHb21IWEFlTmtnQTByS1VlRW8tNXJ5T21uTFBWZTI1SUFFT3FIRm5XMWx2ak5TemdCLVVhQlpnS05XZmRialpyTXV0T3JRSEpoN1RnVjc2eUk0QWpldXZOMnV5WGYtQjRESGxaVm5VUHF5S0g4b0Y4YW1DWUNzaWVfV3dTTFNQXzFVcHV3QlR3SmpWdHhWUE1QMGg3cTF3c1JUTDE5d0VfQzZfeVBBRzBUVQ?oc=5",
-          "published": "Tue, 15 Dec 2026 12:40:17 GMT"
         }
       ]
     },
@@ -86,34 +117,34 @@
       "label": "Sport",
       "items": [
         {
-          "title": "NFL Power Rankings: Stacking 32 teams for Week 15, plus most shocking stats - ESPN",
-          "publisher": "ESPN",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPcU1Cdmp4ZnY0YzI5LXp4ZndhTlZ6UmFIQlFSaUVBSGJQWVJEYkdiVGQ4N2lzclhYdEx6SkNuc1NsZ1VReDhLY2FjLWh3bXJwN0NBby05U2E4Y0hFWXExNUI3Wk5iSW54eGwwNEdCRTNGTXh0Tzc5bmxpa3hObEM4bllMUmx1cG13RjVCRjNhYjhuZTkwNW1nUXZXU1hyRHc1Vmc?oc=5",
-          "published": "Tue, 15 Dec 2026 11:20:00 GMT"
+          "title": "PSG vs. Mamelodi Sundowns, por la Copa Intercontinental: formaciones, horario y dónde ver en vivo - TyC Sports",
+          "publisher": "TyC Sports",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNcldOOVowVUJDRGtvZ014My02S1ItRkxBb2o1bWNleWJKb2tWb3RmT2QteXBIWVFiR1JYTHVSVEg2TFBPeUd0OU9la0ZjUjNSbml1VG9EOFRPMkp4Ynl3YXBWNERESzNYQXE5NXo5S29aNWJZcnh1blByTFpXb0xGTV9ZVVpkc3IzTzF6d3hQZnNHb3RDR2lUV2ExV2FLeFF4ZF9ZeEx1aEJIUzF3VnRIQWRFLW5kVG4tMmxKby1QVVlzQWk1bmpnVmdwc29HaHZzcGRZNnlpZHJZaXJadVZ0NA?oc=5",
+          "published": "Wed, 16 Dec 2026 08:00:06 GMT"
         },
         {
-          "title": "Trevor Lawrence enters the concussion protocol after Monday night’s win - NBC Sports",
-          "publisher": "NBC Sports",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPRjNZaUVkZ1duR09JajRjYkEtYk0xeWtwX0xIWUNMMmhUd3dvX1lwdDNhczBqdlh2bE9sR1pGOWk4NEltcW9ld1dyVndkTE9aQW03SHVaZjIwaExfMDJxR1ZDLWhIY0M4U0xKcWVVMmVLRk1fazJlbFBmV05ILWcyZjNuQ1lsVXdvSndMdldfUENCMWxBZmRhZ0w0cl9KVkgycUpXc1pQcVhIZ29ocmtUb1NpOWJ1M3VJSjA2V3dTZTJZZEFULXZKWGNvQk4?oc=5",
-          "published": "Tue, 15 Dec 2026 12:08:45 GMT"
+          "title": "Ferrari: el detrás de escena y el papel de Lewis Hamilton en la renuncia del jefe Fred Vasseur - La Nación",
+          "publisher": "La Nación",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNMGZOcTVfd1BvRkludGVaaEpGZ0xyenctS3NZSHRZRGNyTjl2M19sTHRyY3pCWFY0Q1JwT1FtbGFMaVowUWU1b3NCdXhDdmNjR2hkVEE3NFE5bGhHOUpjNXp0MTZ0Y182eWx1Q0s5RFBLZ19GNUMxQkZNQTRFU3daYWt4N0FhV29FQW9aN01POU56amRkU3BnSzBJbVBBS25yWFZta19uRGNHNGREWXZoX2hibGktU18wUEZYajc4Uk5LR2pYT0lmMm1fM0N4Z2VIUGJ1RE1ua09ncGRxRGkyMzZR?oc=5",
+          "published": "Wed, 16 Dec 2026 05:51:00 GMT"
         },
         {
-          "title": "Messi sends 'big hug and thank you' after winning 3rd straight MVP award - ESPN",
-          "publisher": "ESPN",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQN2huOTVSTUJSaXNvei0zWGQwZER0ellQalFfSGRyUnhkMlZhYS1YMDh0SlJWM0tZNjQwVjFyeU5MZlRzWG5iRVpsb0gwNW90VGtldlZiOE9ISllEOWp4NzByZGktNkM3ZGVGM0g3NlpkSWNHdnNfN1pabk9IaGhmRkhJRlNZZVE?oc=5",
-          "published": "Tue, 15 Dec 2026 15:00:00 GMT"
+          "title": "Árbitro y VAR para la final del Trofeo de Campeones entre Belgrano y River - Olé",
+          "publisher": "Olé",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZnE4WWhsNGM5TVl0aUJTeUlBX2szR3dvOTl1YW9yQTZXZTNqMlE1TzFzeVpvaUJpX05WR21zYmxyTks1ZE1uUUpNYTVMR2VyTjZxZTV0LVNuSGlzZjFOSjFvUDJtRmNnUFlxUUZmeFVXZXNfOXJ2UzczcnhEUV83OG1SSDNPanhsMmlaUHYyQ3otaHdKd2pFREgyOUpiOUQ3dV9SVk5NX2d1MmNu0gGyAUFVX3lxTFBCWGJKX0xsTTA1QWNRVEJTU3drRVdBeFhsWjNqbGNHS0VHUW5QLXJJR3lZb2lldEJQaTVEekRYSmFfcjQzM3I5UFdTWmFlOS1wR0RtY3dTa2RJdm9JWHM5ckhnRG13MUpuS2h0X0RJZTRDQWNMU0xNbmdfcGxteUxPYU5FMkVUSGhLZ2hiUkZPRnlpZjJPYU9VTWg5dlV0N2NGN1pRcXptMUNHTWZrM0ZMaGc?oc=5",
+          "published": "Tue, 15 Dec 2026 18:45:41 GMT"
         },
         {
-          "title": "Eagles chief medical officer Arsh Dhanota has taken leave from the team amid the Jalen Hurts blood clot matter - Inquirer.com",
-          "publisher": "Inquirer.com",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUXlnR1BLdTR6UXd3QS1WOGE1M0REaENUZi1kYmZIdUZhWlI5S0tTa1ZLYVVtUF80NjAzWlJXRFBZSE93YkgzUlVrdW1ITHRuczR0aUx6d0NvdU5KQjRtS3F6VU1vU3NaUUQ1NHY5ZTVRWkdJcVhNWFZoTF9hLXVNMHhSMURLN3UtLTMxRnU5VjZUbENoUUFGQklBYy0?oc=5",
-          "published": "Mon, 14 Dec 2026 20:00:06 GMT"
+          "title": "Racing campeón: venció por penales a Talleres y se quedó con el Trofeo de Campeones del Torneo Proyección - ESPN Argentina",
+          "publisher": "ESPN Argentina",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQlEyMEMtMEw0NE5iUVIwSVJYZ2p1Z0cyZW5EeEdoWmVzQXhjazQ2NURPOExTa01nbzFSOXNKWUUwTHBsdmxsQTZGS0VBZUZNS0FJZ2ZqNkRQRVBvbUJHR3FKci1GNmtqNkZfcGRqTVVDbHZSN1NWdEs5cHhSZjFFcW55R0xuc01Rdl9OdmRKXzRkY0NvRzNrUUd3cmtPNlVoMjl3bEI4VWJhLWRsaGpHZFVyT1NlR3Q4Y3ZHaVdR?oc=5",
+          "published": "Wed, 16 Dec 2026 00:49:00 GMT"
         },
         {
-          "title": "The Ball Knower’s Notebook: The Best Plays and Biggest Busts of Week 14 - The Ringer",
-          "publisher": "The Ringer",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNaDhBN0JMckJ0UU9XSjRZUDh1VGJ0dzR5OFctN2JKM1ZNZERfc3I0c2N2SVpfQzFTdm9uSFFoSU1Cb29oV2JnTFhLdWpZS0ZzNVdSN0tuV1NNRTdfRGFuZ19hQjliU3hZZGRyNEp3TUV1SjNiSWJCa2E4OTBXU21PTVBEWjBVMU8ya2FoYzVFVnpRVC1OWUpNaFZHMC1PUkczaHFYR2hCMkxHYnM2NjBLWWhHTmw5OE5YVnppQ1hzcVhiM04tLVhPc25mdU8?oc=5",
-          "published": "Tue, 15 Dec 2026 12:15:04 GMT"
+          "title": "Riquelme le respondió a River por el debate de los títulos y apuntó a la Copa Libertadores 2027: \"Es un sueño volver a ganarla\" - Clarin.com",
+          "publisher": "Clarin.com",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOWWZzdHhpX1hMUkhTU2RVXzZEYmJWSXh6cWpKMVZVczR4b1g4aGhjdWJQeE0ta2IyNGpJT0VZLTFHd09ZU2RwbVhHdl9mZWNTUXhka29wVUFSUVR1OHNocDVtckh3YzdDdFJwSFFwUXdpRmJQcVJpc203N0UyWk5CRWlKbkJOaXg1NXJKSWF0OXBWUU11QldJYlZKaTY2WEJ1MmJYZXVyN2twZ3VISVhpdDhoeXhRaGZwS3dYTUlmVWZWdFpQdmlGTURLdHpLdG5rTzgzdFRRRQ?oc=5",
+          "published": "Wed, 16 Dec 2026 00:31:31 GMT"
         }
       ]
     },
@@ -122,34 +153,34 @@
       "label": "Science & Technology",
       "items": [
         {
-          "title": "Rebote bitcoin: BTC sube 2,5 % y corta nueve semanas de caídas - Informate Salta",
-          "publisher": "Informate Salta",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNc0l5NS1uZU1GNFQ5aGtpOV9jNENOZFdyNUZ1WENjN2RrSC1abGVVUlRrUW5jc1NMaWhkRlUyOGtMckg2NkJXTXNMREVjeHdBdDVibl9MT1JEYXpYTzF3Yi00QVdXcnEwRjV5QlE1dVFRMko0cFkyaHc0alB3ZXBCbnkzWUplYU9xMllVLUZhMm1IdDNrVDVWWXhWQURZNm4wZWRsUV9KZGtCaHdGMGZJVWVRSDZVWk0yanZYTk16NGE5bGRxTWfSAdQBQVVfeXFMUHB0X190MmwtOUthLTJqZDBZQ2psNkh0R3J1ZGNqMFRfbTNmMXBRRU9DYWVBQi10em53M09kRENhNzZTeG5RZzNjY0VsRzRuVTJrallVcWEzMGdjdUZ2TWVUZWs0ZHhNckd2MWFjMmd5eTNqc3BvVVZfV0ZzZDY1OGdrQjNrOFpPMXY3Ujd0b0JOd2dpQmREblpUUWh6OXQ0WERONzVPb0lPT3pvUlU3a2I4ek5rRkZCUVE5Zi00WHB2S2t4M3pBYmJGZ3dWWmdNZFMxcUI?oc=5",
-          "published": "Mon, 14 Dec 2026 12:28:16 GMT"
-        },
-        {
-          "title": "Estados Unidos anunció un acuerdo de cooperación tecnológica con Argentina: IA, energía nuclear y exploración espacial - Infobae",
-          "publisher": "Infobae",
-          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNeHh6bXJxcWg4ZndPZWEwMTk1TVFnWjFad0dFdlNDUUZ5VHBUNkZuZGdOR3JaUjRxb1EzQkJKdnY1RGVNazRYcVZSWXpsZzdONVlSdW1UdVdSUlh5aG9QcGtYT2pyV3h1WWFUVzczcmZST1c1dGd4ZC02WXZxOUVxTVFKQ0tsRWdCRThEbm9VdHd3ekpERnI0Wm9ieEQtSTdaOWtMNmJxdlVaWlQzZXNwZjV4QjBZLWJ0djltbGp5dmtENXFkYy13NnJ1SjhXeWRwa3pWR2stTmc4OEczREtlaDJUbS11T3o3el9URjMxV1gwaXPSAY4CQVVfeXFMTkpiTGR5Wlo4LXZwY21fa0xXWTF4S2tjMWFaT2hINVhVeE5fY2YzcjZlWTNrb0tUYW0tSUtQcW8taWhuM2dMazNwVHVJcXVjTjJXYW8yRGJZNnFzQUQ5b0FYUy1GNTc5Qm5GUE9UaFlRaW53ekIwbTlkSDFxY1Q1Mk8zcWRoWVJZNFdqa2ZmLUhBWlhuZllTMHA2UWNHUklPeEtKZjBOVWNOVF9jVzNSaUt2STlYVGkwQVRnazlGcmg2bGMxbUlxNDU2WVY2M0MwZ0JCMFFwS0FGSGZ1UUdHeEFLWVNEbThDMmdsZ3hCeXBWYndVSzBWalRucDF1YjR4ekdPQXk4TzJ2MmVZYzNn?oc=5",
-          "published": "Tue, 15 Dec 2026 00:40:58 GMT"
-        },
-        {
-          "title": "Nuestro futuro fantasma: cómo me gradué sin aprender una sola cosa - Infobae",
-          "publisher": "Infobae",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPTEZXaTlaZVVPcTRTNzU4cFJMeHdPVEZBWW51bFRWNXFLQ2VmQmgzSzZPR0h4UkY1cFVabi04RGhNcUpvQjZabG1TQzBQT0Y3QVZKc0luMWVUM3lfZm13NkZmSEhTN0pjbjNPNjhUdU1SbjVpcHQxd25xN2kxcDVlVFBSMzJ0R3daMFQ2WkdVR0RTN21UVDE4T05wSVhxc3VUODl2MDZ4UTJvMkVfbE5hRzJkUVRZNjVCVFF1b3M3d3o3VXJZd1dj0gHiAUFVX3lxTE95dk02OVVPY1kxQlpRS1NaN2ZleGF1NURKQ3lxODMwNVJQR0YzVUxkYmkyRElUbldFNGZMVTU0M2M1VDRic3RXRFVYWHF5Zm1keV9KR1hBNVdQUUFYNEZKeEhYTlZ0Um1wUTU3WVJTeEVsOEh3TmZQYnBrMDRvNVZEZjFabGxjRXZHdHFzOHo4bWpIc1NfOE9ra2xhb1ZBQ3Flem5haTVjN2dJUlJBb0Y5SjcxU282Ymc0MjlIS2JHVVNZVzdpLUZ6ckoyQmVodmdSOHhuWjJpd2J4Q0ZYcnR0cFE?oc=5",
-          "published": "Mon, 14 Dec 2026 12:59:00 GMT"
-        },
-        {
-          "title": "Javier Milei cerrará su participación en el G20 y apoyará a Trump en la crisis energética y la evolución de la IA - Infobae",
-          "publisher": "Infobae",
-          "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOTjNFMmhyQmt2dFVWZmtXNi1LMHkzUm1WMktJYUViUFMxMlFReGxzVTZYRHhfanRFX2JUTy1EdFk0cEVxMVpWdGhCN1RGZTI3SlBFU25ibjU4RDhJM0hVNExDNzl3eER0WXUybWdxaDRKc2VvLXl2LVJrQUJVbFItdGx0TEJVeFRkSmphX2tIWm9tUXpKcVpoRmZ0ZTRNTHNXbTg0RU4zemM3SDdjY2llSldSaFhBakhrMzB1OVdPbENuRVQwdWxGWC15ZmRwcFJpaTNUcFNiLU93ZzZFakhwaHBXcTlmZGhIeHZpaVlKQXlHeGh5V3FfYmZCZjNXYVdUWkE0ZzFCWjJoaFRqb25TVmNmWDZKLXM?oc=5",
-          "published": "Tue, 15 Dec 2026 09:23:00 GMT"
-        },
-        {
           "title": "Intentaron estafar a Georgina Barbarossa: el sofisticado método con IA que casi la hace caer - Infobae",
           "publisher": "Infobae",
           "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxObHdvTElsODJ2ZkZKOVQ0SU5OVWx3UnlvejFSYk85aUE0TVl0LUpGcU93TFBmN3lUZDZXWE02dXk3MzRtMXZVaS01amUwdzJOenpObGpzMnVzbngyMkQxclBzdE1QbDhMRThXazdMbi1IcE5lU3hNUmJpZEFVZ3EtNWprRm1DdmZUR24yZHQ2VVV6S1VBc1RxUWs3ZU11Y0FpUjVoNmtWUjZKRW5SUThwNl8tWWVpRW83Q2pOeUVxd2g5NVhyUy01cHg4RFJ4Yk5Ia2fSAewBQVVfeXFMTjZsYXVvd2w2TEJtZE4tVG1obEdxT1F6VU40czd0U1A0RkRGQnBNSm5XZWhMemJoZUV3cFNIcjRpTC10d0lreHdmYVdpeDBkcGxLaUJ2cnBGalhfQ0VQT3lTY2tXSHdMa1UyZHpxQ0pJcTFtUFZ1YnVWUC05TTNRWFNZS2pvOXY2N0ZGazBsLVZDWUtld0w4RzBkZnVJMjlNb0xIZFFTVEdXQnRKa2Z6bGJwaVJpRkMwSkxTWGhZSGliNlBWNi10Q2djUEo2cGRqVXdvNDNvcktLSXRWcFdrRUZUXzV3M2dWSWlqX3c?oc=5",
           "published": "Tue, 15 Dec 2026 14:12:00 GMT"
+        },
+        {
+          "title": "\"Nelly\", la viuda negra de 74 años que hizo caer a un hombre: \"¿Querés que llame a una amiga y hacemos un trío?\" - Clarin.com",
+          "publisher": "Clarin.com",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNa1pSeHA1cDRsOThpcW5HdzNVSFdlandwRXh1ZzVYa19wWHMtNTRkZFBzeGUxMHk3NHBDdl9kemV0Wm1TZUNQVDJlTllCamU5eHI5bmcxRHRVOFJmbDlKN2pPb3EyXzdXUWtpQXRYMVZnTXhRLTJSbU1NY2NqeGdSQU9oQkpsSU0wSkRxdi1pMWNnclQwbkJvYzBIMFlHblktVThKc1dLQlQ4bUZ5ancxN0JfU0xMTGw2OWRmNlJ0dXBONEJo0gHKAUFVX3lxTE5PeFI1aldFbGFPcmJSSFhiU0JueWZjUDNHSGlNZW15Uk9aZmhBby00ZHNhVmMtdEdTNmc5N3ItaWRpLWRiS3o5RENqOGl1dURDSzA1bVhzcnBFSkltWTdXd1NOeHJ3ZzRhdkhpeVBoRDNyN3RFQndIWF9kWHg4MTc1THRIc1VMaHk5OU1Pc3M2NlpyTEIyUHVra1ktTnNoZkhpSkRQdEp4RFpMUmpmbnpjUmlYeVdnM1QxMGNyVTlRbVlTSXRsM3ZMelE?oc=5",
+          "published": "Tue, 15 Dec 2026 11:55:31 GMT"
+        },
+        {
+          "title": "Javier Milei habló en el G20: \"No vamos a regular la inteligencia artificial de manera preventiva\" - Infobae",
+          "publisher": "Infobae",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQaUJxX2dtYU9FUXlJa2dZdHF6WnVzNXpnb0l4RGYxUFRWaVZJczRtLXRKa21GU18xZHhucmJNZjRZcE45VHVVLVFPdkxWbXVoVWdGZ3ZRWVVnZzVVR2xFMEQ0UlJFRmxFQWluTWxvTFRIMmVjSldXNW1LS2RTYU1XVm42UTE3cFhBdGZvTnVPLUVyYzkxYkpiYnpfMGZsRHVFS2FydzNsNFdIdktlZy1HdHVSY05uWmNpb2N5ZE52Mmw2ZTdyNGp5ZWdKNEpPVnJoUnZrdHdLSdIB8gFBVV95cUxPVEE3akE5bXpBbmhhRFpHYjJqVVVRLXhxdUYyblE2XzR6YlhSbUFnVEgzQmZGMi1LaVNQYlBHR0pVa2UtdjlhcFptY0xnTUlhdWhFbmxMbDAwVUdNQnczaVV5dWE2ZDRmRWRmVXJBeGJTYjVDYlpDeW9rWFpDdEtHUm9mRTZBak16TjV3bjVBNmpGVXItQ2xmNFF6Z2VZbElLYmtmcDlCVm56XzdLeFp5ZDdPNTZOV1hJaTQ0R3pvSzVGRjllY3BvOUNrT3NONTQ5ZnJ6STc5QkRGVEVOMlY4MVRiTmdBU0dlbXhpZWZLVU1WQQ?oc=5",
+          "published": "Tue, 15 Dec 2026 19:10:00 GMT"
+        },
+        {
+          "title": "Operó desde Buenos Aires a un paciente en Córdoba: así fue la primera telecirugía robótica urológica del país - La Nación",
+          "publisher": "La Nación",
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOTk15MXlEbEVlWkh5UTFpSjNBOWRWTDRBOElIYjgzNEpFeDZRSnd0TUFlbTFKUGVhOFcxTDUwSGlzdEpnNkNQYnFibUJEaGZtZ3JRRTVJN0p5M3BMeFpBWU1nbkpndVBfdDYtU25qRkozTDdETF9YeEZqTE44cUdYNGFuRURRVlFXVDB1SzVzWkNsTVpiSXhmdGE2TDExb243TkhWWE82RnJYMzNBcUEyNFNta1pCQWM5OExGSlRrSDc4aHoyMmRDWktLWDFKRTNZTjlSdE1mQmY0WHhCbDl0bFBlRQ?oc=5",
+          "published": "Wed, 16 Dec 2026 04:40:18 GMT"
+        },
+        {
+          "title": "Van a usar drones para detectar banquineros y a los que manejen tomando mate en la Ruta 2 - Clarin.com",
+          "publisher": "Clarin.com",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPS2d2SlJSX2x2YU5iZmw5T3NhTDdjaGtNNUpvZTk1Nk50SUd5MndmZTljMnRYRTlZUC1iWTlUU0FOemkyYWhSeTlJb3NOblI1alJwcXdsMUJ4MkZIcGpFMDJkbDV2cEJLOUVQZzZoUzlMeFd6Sl9VemtJcUpJTTRaN3dKNnk2dGJKeUJBcW9OVlNXeWZyU2VmSUlSN0JFeDI0MC05bVo2RWVSdU1faVVEYWJVU24?oc=5",
+          "published": "Tue, 15 Dec 2026 09:00:49 GMT"
         }
       ]
     },
@@ -158,34 +189,34 @@
       "label": "Football (Global)",
       "items": [
         {
-          "title": "European soccer to ask FIFA for minimum rest periods for players amid congested schedule - Newsday",
-          "publisher": "Newsday",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQcmV0bmFYbFFLZG5Eb1UycTY4aDVJbmszNkFZeTJtNWFmdlB4Q0hRb2NhN3JHalJkRl8tMVBGR3YyUHBuNENDOW4xbkVfWWgwbFhuSFc5YlF0NDBzYk43N0tqNTJ3TWhzeG5YZ3VhT1hHTHRYMld0V3dkQkxoRy0yYzN3?oc=5",
-          "published": "Tue, 15 Dec 2026 12:09:34 GMT"
+          "title": "Prince William calls football financial rules ‘not fit for purpose’ and a ‘pain’ for clubs like Aston Villa - The Athletic - The New York Times",
+          "publisher": "The New York Times",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPdzhQZEJLZnd3UThnUzgyRGc4Z0JITE1XZ0E1THdXSTc4Q2UtN0I0Tmk5b3U3R3pKVE1mUkZWMTMzU2xkYnM0eE9XTVdYRmZXa2tQcjRzN1VhR0pvV0QxOU56aEp5YS1PUmdqaE1LLXNLY2VDUXFERHN3RE9WX3NGYWVHaWVvR1lSSjduLURCZ0VORmxBVjJMRXZvRHdZbmc?oc=5",
+          "published": "Tue, 15 Dec 2026 21:34:56 GMT"
         },
         {
-          "title": "Football Daily | Hold the back page! The Fifa Intercontinental Cup final is upon us! - The Guardian",
-          "publisher": "The Guardian",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcnNJTjhIV3pYMU44RllzNTN4R2E5aEpmbnZ0N0xnR2lKSktDQW8zRHplRG9QZng5c1M5dktfWHlfNk8td3FpNWl4bTRiU1hLV1BKM1RmeWwzZVZYeDNCUTgxRHFkWFQxNkE1UERodV9CWm5XZ1V1Y1RGdkYxNG1ob0QyeVVlUTZCMkRRZXUwWHNvanZGX3NqZlM5R21CQktKTUVpdXhkV3dtdw?oc=5",
-          "published": "Tue, 15 Dec 2026 14:34:00 GMT"
+          "title": "European football chiefs to ask FIFA to introduce minimum rest periods for players - ESPN",
+          "publisher": "ESPN",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNeE5GX2NHSC1DdGVwTzduenp3TzQ2WWw2NHVTazRRNzE0Q292bXNRNldqLXdXSXVtcDVQRjRaa2sxaEFPVUhFckVRU1I0QWNhUHZ1UGFUdl9rNmladlN2eWVIT0x0X29QY0hnWkN5dlIwRl9qSXNIZVFHTjJHZVI5WjBCeDhPZlJ6VEFCdkE4UWVEQlI4NUE?oc=5",
+          "published": "Tue, 15 Dec 2026 13:54:00 GMT"
         },
         {
-          "title": "FIFPRO’s ambitious FIFA proposal could benefit 97% of soccer players worldwide - Diario AS",
-          "publisher": "Diario AS",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQUIxVUh1VzM0ZWI3b1d6NzU4YUZob0g3Y29HZmVTb25Ba3pvcmNZMEx5VzU0NmZqZGZKSW0xQ2tZcEItOXQ1Z3JzdkxoVHBBQjNNSFowakhKTUI0dDJLLTdreUVacGNpZklWNWxrUGFDbUg2WUFvcTFYXzRKUS13eWVzSk83WlBKa093UmJtRFNvUnJGaWNvanc1TDF3M1FXbFVPTENWVHY4RmJxc0FYb2NR0gHGAUFVX3lxTFBIRk9oVjZDTzY4M2lnWWM2TzR2SVZLaElSVXpxeDFxcWk1Ti10TkMzTy1wbnhyUHZaeEp4REFFX25RM0d2M0x6dV94R2ttSGZ1SFRuX1ZaRExINUFmME1wWlM1VDZRVGtYOWN3cFV0T0FELXZ2eUJVMEJ5VUhRako2VW8ydm1KRlpXOURoQlMwSTgzMENjaVpYanRmMTZLRFUwZG1iNDJJV1JaNTdNbnpaNm5WRFNCd0Y4eDZVOU5GVUVNcm5zQQ?oc=5",
-          "published": "Tue, 15 Dec 2026 12:36:10 GMT"
+          "title": "Sports Beat | Soccer’s streaming shortsightedness after the World Cup - QNS.com",
+          "publisher": "QNS.com",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObDRaUVkzdWh4c1hVTUFGZTg0LUNZY2hkcHhpUDhHYTFwVVp5VHdySkNBb0o5NHhOV2V1OXUta0J0MUk0NHZXSDB3aTBsV25weVl5MlhSS20zajUwcDZxVExzR004Z2xYNEhoZ3g3X19mUm85ejZPZEtsTFdZd2dCdFE3YUd0dHJJbHlsdVBVNTlld1RQMVE?oc=5",
+          "published": "Tue, 15 Dec 2026 16:00:59 GMT"
         },
         {
-          "title": "Scottish Women's Football reported to Uefa over handling of bullying claims at club - BBC",
-          "publisher": "BBC",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4zVGFmSk1DU1ZXcWdtSjVNZWptX0ZzVHBYTkdvc1J5Y29FVHlRS2J2NWV4bmY0UENDNU9ZWVRwN2tqUWlSZDRTUHZuSVVZWHpjUjNnRTBIQjBrbFE?oc=5",
-          "published": "Tue, 15 Dec 2026 14:37:37 GMT"
+          "title": "All the Groups & Teams for 2027 FIFA Women’s World Cup, Results from the Final Draw - US Soccer",
+          "publisher": "US Soccer",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQR0wyQjJEVUYza0gyVm5jYVBOSllpQk9EQnV1RTZ6X0F1QTE3c25LamdMVkd5dnMyZ2NCRno1N2Nyb05IbHB0TGVBM25OZUpBRU8zaWQ5clpmUEJGOXpmMnYwTHJON2EzekdHd0FHY2tkQklFeURtLTBzWENUS2FyMEZHelhaOGFsUGh1VjRQYWJuSkNqUUN6c3Nhaw?oc=5",
+          "published": "Fri, 11 Dec 2026 15:19:02 GMT"
         },
         {
-          "title": "European football agrees common principles on player rest and recovery - UEFA.com",
-          "publisher": "UEFA.com",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPYktDX3drNkQ4Q0JjaGhWSWtDNC1hM1FNNFNfcUg5S2pSRVh1eDllRjVHS1dicjMtc25ocVJ6a1o4ZG1fc1RjTlFGY0hiVUlyaktLU3dvMnVIX0lJc3pSdVVRMTU0OUtFNmNKT2tfNDEyZUctcVN0Q0lDZ2s3UUp2NFlUcjhrNVNpOHdHeElrTzZnWmlOaGI3VnF4T25qNVd2QWRPMm9QRGpHUWJ0Y2NxM1hxTVdNNnJWd0ktQ2lQTFVVZ2cxdl94RDd1Q2VfU2JU?oc=5",
-          "published": "Tue, 15 Dec 2026 11:01:20 GMT"
+          "title": "Soccer superstar Lionel Messi from World Cup to MLS MVP award - The Palm Beach Post",
+          "publisher": "The Palm Beach Post",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVUtXZ1lfeHJSSGFZamxXNlBieTROdS1OcnAzMnNWLVFVVFBJODlReldxTC1jdl9fRndTNk5WTnhLMGNzWGxfTXUzdm42YldGdmFyRTNPQk5RbVBYOVBidGlyNmp0emJxT1RqX09zbWtuVDF2TVRvQV9OaFV5a1hGLUpTMV9xRnp6aUg1NWxvTUk2V2szUVZhaXhnNFhmeTlRelM4cUo3RVBicWFS?oc=5",
+          "published": "Tue, 15 Dec 2026 22:01:00 GMT"
         }
       ]
     },
@@ -194,34 +225,34 @@
       "label": "Entertainment (Global)",
       "items": [
         {
-          "title": "'Avengers: Doomsday' First Reactions Judge Robert Downey's MCU Return - Variety",
-          "publisher": "Variety",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUE9CNS16R21qb3RXWU5LUUlPS3hPUVVvOTkwTkx6MFpiaXR5M25LZEpPWXhHNUxRcWRmT24wNHFuZ0d5bUZSeUYwekppaTU2UUdHUzRXbm1NbklVLTdFMFB5d1VxNXdyWUZKX3NaM0lYTzJ3aVMtdFh4VkpFZWFCUWYta241TGdpNXhCeHpxUWdvNUd6RGNnZUtJTVlUQQ?oc=5",
-          "published": "Tue, 15 Dec 2026 06:27:00 GMT"
+          "title": "Thor, Mr. Fantastic and two Captain Americas can't save 'Avengers: Doomsday' - Houston Chronicle",
+          "publisher": "Houston Chronicle",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQajdiV0ZyNFY5Y2I2SXlWcVBHMnhBSUVyRTFhLU9EdXZvMUQzcmpQYThZYlc3OWVXUmUtM2d1d0ZxUWNiZzdLd0x4S20wR09HeFU0ZFBFWUhDNTEzc1lsMXVKTzlhczZTcl9RdjNHQXBWSkJoTzVqYzN6UkRyemk2Q0d3c0xpdm5lNzh2N1hUdnUzMy0wbkE3cjlMUmJvSlUzWjlIVA?oc=5",
+          "published": "Wed, 16 Dec 2026 02:56:30 GMT"
         },
         {
-          "title": "Who Won ‘The Voice’ 2026? Season 30 Winner Spoilers Revealed for NBC Show! - IMDb",
-          "publisher": "IMDb",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAwRS1la0ZheWZBN0loSERCWklDMFpHaGMyMDB0ZERvUGZCcHJDUzVfT3VnUmJpMHF4NmpWbE1lSjNCNzFkVDdzRnkyLXF0RjMyNWNJLTdEXzAxR3VVV25rRmlR?oc=5",
-          "published": "Tue, 15 Dec 2026 08:25:24 GMT"
+          "title": "Child sexual abuse charges refiled against actor Timothy Busfield in New Mexico - CBS News",
+          "publisher": "CBS News",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSzhnNE1RRUE5dFc1aEUya0NSQkdHYmdiREFfUmVpQWNsMEwzUENyX0d1aVh0dkRkNy1vdE0zaWktcENWTWxyeEhiUVFOd2psSGJybDdJbDhNdlZOWkh5RU5vMGFuOFFIRVZKbU9vRTdfQkpCaGhFSE9oUlBLZDVyMGUxMUl2WFZhQVhNSWhqS2h2U3RGZ1J3?oc=5",
+          "published": "Wed, 16 Dec 2026 05:02:25 GMT"
         },
         {
-          "title": "Legendary singer moved to ICU after hospitalization - AL.com",
-          "publisher": "AL.com",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSXU1cDZ6ZlBINE9scHZ4bG9UT2prRl9iU25VRjNVaW5pZlBzWEJaakZPc19tVTh1UVlBam1tSzNHSnNMWHItMDVsTVJBcXg1NUt4c0ZCVUhnbkw3Q1ktOHZlNnRiTV9GUzlLd3V5STdtRFRyejhfMUd4c0RYUkJlYlpwSjBqWkJNdG5HbHlVbEtsQQ?oc=5",
-          "published": "Tue, 15 Dec 2026 13:01:00 GMT"
+          "title": "Justin Timberlake Says Britney Spears’ Abortion Was a Decision They Made Together - Rolling Stone",
+          "publisher": "Rolling Stone",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMExPTW4tdHBkNGQxTUR3TDhweE95TjRfZHUxRDYtLWY2TE5qZUxvM2puLWFYYzJTNG91TEtEclItdkczRTl2UmtKZWVfSWU0R3Z0ZVVoOEpGSXJkb0tjUlpRdHBrMkpjeHlTTThXeTExaHFkSGRkLVdrWGt5UWpuQkJMSUU0R0wxUE1OclBVX0xxTjY5MHJqZ1dISHktdkxl?oc=5",
+          "published": "Tue, 15 Dec 2026 21:24:23 GMT"
         },
         {
-          "title": "'Narnia: The Magician's Nephew' Trailer Teases Aslan, Jadis & More - Deadline",
-          "publisher": "Deadline",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZVBEeWFzUzVVV0pVMVpFRXRhVkpZQVVzUXktcnpwLVdrVmhHU0ZOT01QWUo0enBGVFlIWjRKcG9hcDY1UDUwQmMycE9GQTlBMnpwdjE0b2ZWUzdQS3d4YnZsX3g0VzA0ZTJMbFRiOTFBOGwyb09nVDdzcGpzWmtpTVdNR19iNE0tQU5UYk9tTmtITHFqaVl1bUlJR1dkUQ?oc=5",
-          "published": "Tue, 15 Dec 2026 13:05:00 GMT"
+          "title": "Billy Joel returns to the stage for the first time in 2 years following brain surgery - Page Six",
+          "publisher": "Page Six",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNN0FkUk5YSkstOEFQRURvRG9Fdno4blpoRVZicGs0VjliOHNacGxIYkNROGRvaVBFYl9LWWFHX1R3VVVBb2FUUVZSTEQ0UjVxLTJsOVd3dUtqRklVSmtaM0o5RXZGZ1phNC15azVSbHMwLUhzZVFSQlg3bGJYdXdUVmNsWjJvWFlsVUZ4bDNPcW15NjVLcm9tNk9weGtzUlU1RF9ObDhvMmhXaTRqRGRpNko0dnNNZGJJTXRKaXdfbHgyZnZQVXdkcW80Zw?oc=5",
+          "published": "Tue, 15 Dec 2026 21:02:00 GMT"
         },
         {
-          "title": "Oscar Predictions via Feinberg Forecast: Scott’s Updated Picks Ahead of Christmas Break - The Hollywood Reporter",
-          "publisher": "The Hollywood Reporter",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPa1F1RzF2WWVPSUFTVU5oMFROejJaa1I1Y3c4YnpHUE1tLUFtZGZGOG90Q09JalBqeHZDeGRaTW43bWR6dElkZ3FlMlR2Z3dPM2t0Rmk4RFVhbkh0U084M3QzTjBiY2NFaDdHZVlKZmxiNk5SSmpZeklJNHFOUXNEeEZuaHUzUTVRbGdEYlhibG9zNHJsb2lTdGRQUjZKQQ?oc=5",
-          "published": "Tue, 15 Dec 2026 01:20:59 GMT"
+          "title": "Alanis Morissette Lawsuit Called ‘Ironic’ as Ex-Tour Manager Says Singer Owned Drugs in Gucci Bag - Billboard",
+          "publisher": "Billboard",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVS1oeE45T1JFNHlwTThZYTkxV1FBc2dBMHA4cGJJS3hyakxpazhjWTNsSVlMVThjRHlTVmx2bFA5ZDFYQjFQbkZDZ255Tm1mV0VjNVl5ekM1RXVUcGprMTU2bHhyZENpM2g5QzlwNXQ4UHBqVXFGUUpDY0hEQ1RudUJvVy0?oc=5",
+          "published": "Tue, 15 Dec 2026 20:26:44 GMT"
         }
       ]
     }
