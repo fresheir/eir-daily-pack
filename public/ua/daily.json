@@ -1,54 +1,35 @@
 {
   "market": "UA",
-  "generatedAt": "2026-12-18T01:13:14.420499Z",
-  "validForDate": "2026-12-18",
+  "generatedAt": "2026-12-19T01:01:14.107880Z",
+  "validForDate": "2026-12-19",
   "source": "Google News RSS",
   "topics": [
     {
       "id": "local_national",
       "label": "Local & National News",
-      "items": [
-        {
-          "title": "Уряд змінив умови бронювання для IT-компаній - Економічна правда",
-          "publisher": "Економічна правда",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTlA0SFVOU25GZjllQXVTZ2JHSGw4ZGZCbDZTWFIyUEw0aERKUlhVUHRFOVAyMnR2MDhkYjRNS1hITFBKeWhCNnpYWmRaYU9BVTJzSWgyTFcwLWZKNUFXbE1vNzZFeGpiODBjbFdMblFaU2lkRVNLcEFOdng1WmxRX3BNMFl2ZHQzTF8xa2d4ekNyckxn0gGgAUFVX3lxTFBlNzNyLXduVkNDZUhPdTdIcVRneEpyZnU3RllVTXNkaEdDenpDdlpFeEhfbGVhX2JiS245cFZORDlLSEJNNjl2Vll6dGc3ODZMUEZzUm93bG1YLTVzdUlkcXZrMFpKSU13c2pKaWN0ZENjSkxJYnNjNkc1TkFaS3ZXRWFrY0w2Mkx6RGxhTDd6RFU3M1hNSHREbmdTb3FJeHU?oc=5",
-          "published": "Thu, 17 Dec 2026 18:43:00 GMT"
-        },
-        {
-          "title": "Під санкції ЄС потрапив близький до Путіна бізнесмен Кремльов, який фінансував весілля сина Трампа - Бабель",
-          "publisher": "Бабель",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNRjZncE9ZYXVTYm53NVBiNHFBV0d6aXIwaU1WeG9PbWlYbktUWVZzM2p0QmxJQ3diMUMzQlc4azd4LTFPSUV1RnRNSW1qQXUtUXgwQ0tmLWVJNEIzSVJKOElEdEJlc1RQaTdqOUw5dnltcUdmSFJpVDFVNENfVHlkUTJuaHE0WjU4STZ0SGxLTjlGbXFIWnFXYkM5X1NORWoyaEtfcXlXNW8wMld6LXZNM1pqcjAzdEZDS3l0TFFWNktwQzB0bk1v0gHMAUFVX3lxTE5nRnkxaEJjdVI0RUE4cFRMMUdKNV9CazlTRG1LLWJkaTFtX3JDY3FaN2EtWXpnY1BiUnY0YzN3VDZFa0lRNVE1OWstWEtyRjBNNDl4S3FaRnVmeGt1OWpxc0Iyb0hOM05YTW9UVlFfWU5fQWM5MnJOREJmVVNOMS01eU8zZTJra3VkSkZnb2xvSU1CMkxqeVk4RktOQTdneThoRVBBZDNkcnF2aC1ONWxDU0FlMjVtaHNrYnNOaER2UGRGdXBWc09EM2ZqRQ?oc=5",
-          "published": "Thu, 17 Dec 2026 17:32:54 GMT"
-        },
-        {
-          "title": "Обстріл енергооб’єктів: у яких областях українці сидять без світла (оновлені графіки) - ТСН",
-          "publisher": "ТСН",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNVjJZaVIwUkx3V1hPVnVkOWRNbmtYVHF4NXg1Tnh6S3dxTXVXMkZiWjZ5dFZ6ZkQ2QVlrSnUzQTBFRl9OWWVidkN5YzhxTDZMYmREWFM0SksyNEJDTzJFOE1Sc1NkSjV3a1ZiLV82ekQxT0ZXVklTOEtLRE80aWg0RU9kRmw3V0JRLVFjWFRMbUNUNExpZHo3ZThSQXVxZDR1R2VoN2pRNm1OaDNfaDlSTEtWazA3SElhRndJSkFFTFN2aTAwZ0F30gHMAUFVX3lxTE40eGlicW1DS2gzb09QSndYSEtLM3gzdWg5SlZtbVdFYjFNZDdSUmxOeE5wemNVUnFvRko5SF9ZUDVMXzFGVGJfWlRXdEdRN3BrZGxoUVJVY2wwenhHZlVWM1JVQTItbGRGNi05RmRPZ0Y2NkczYVh1MWJPQlFZNE0yb0xabUNOcmU1V25waDBWNHlYVEN0YVNCWTEyMXU4ZHR3ajhETDJla2Ztc1pTZWJnVWpNNzhGS2dQd25IaWc4OEtRZXZoMWwtcThTVg?oc=5",
-          "published": "Thu, 17 Dec 2026 18:15:45 GMT"
-        },
-        {
-          "title": "У 2027 році може запрацювати антибалістична система FREYJA: Зеленський розкрив деталі - 24 Канал",
-          "publisher": "24 Канал",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTzlxNFg5RW9ibWZucXREbHRZcmNmRHdCVGlibERHQVJtSVJfb2JTSkgyLTgxWS03NVFVN1Exbzd1X1ZOMWVvQkJzM1BheGN4U1FiVXFZM1hYMTMwZG1OR2tmY0dCczVzNmpMWXNtdDlaTFRiZWZYTHltLXNDTGFQNF9RSkRKc0o5bVZKeUdHVXRJY29iaDJSLUpJeGJYY282aGpXOXBNWdIBrAFBVV95cUxOWVZ6a3dmYjNJUWs2TFJHRDFZRGxCU3FCQ3JwZEhsRmZ4NGM1UUFwajh3LWVDRjVVTC1JeVNBVHlNV2xIOVBCNWNBNEFpSmJJYlJaNjJ3cGZwYzkzejIyYzZwR0JlbS1HVHgyX3hYLXBXVXlHZC1zTGVxTjFqTXA1REZvTGZQZlNWNmpWX3FuTktCbDM5WXU0ZEc5M1JBOVk2N0FKR1R5RUdxdnQ2?oc=5",
-          "published": "Thu, 17 Dec 2026 17:53:00 GMT"
-        },
-        {
-          "title": "Ворог атакував центр Дніпра: палають автомобілі, пошкоджені храм, адмінбудівля та будинки - informator.ua",
-          "publisher": "informator.ua",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPdXpHN3F3NEpsc3ZOX25sMEdwWUpMV3J5UUktT3ZxWGVSV3dlWnhtMDFIQ0JhY09LY1EtMkxCcjUxMXIzcndNYnJqQ3dpdmJrbnc1cmxKUEVYOEE1X294cmh6WkdMLV93UTRaWjVheXRGUFF0NW5LeU02YUZzQlM3dkhDMVZOM3V2R3Z6Nng2SHoxX3MzYzBqNUI2QW05eGprZEhOa3hyNEFQU1BJemk1VVJ1Y0dVNWl1?oc=5",
-          "published": "Thu, 17 Dec 2026 20:10:30 GMT"
-        }
-      ]
+      "items": []
     },
     {
       "id": "world",
       "label": "World News",
       "items": [
         {
-          "title": "Кібератаки на енергетичні компанії Польщі: під ударом Tauron - Korrespondent.net",
+          "title": "У Польщі за листопад зафіксували більше кібератак, ніж за два попередні роки - Європейська правда",
+          "publisher": "Європейська правда",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBVcFRZSE9KMlhmaVFKYTc2M0xDbm55bGJMQ19NZi10YzViaEp5bmh3VU1XbHloU29tanh4UmZWc21Ydm9WTDZJY2V2SjBWTmZuLWxFcS1JOFpEb1J2eVNIM2MtU1N5Tm91SHdF?oc=5",
+          "published": "Fri, 18 Dec 2026 15:30:46 GMT"
+        },
+        {
+          "title": "Аналітики підрахували, що буде з найбільшим російським СПГ-проєктом після ембарго ЄС - Економічна правда",
+          "publisher": "Економічна правда",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPU0k0VG1qOG10MXBwRVN2encwbDVPRmtFSF81TDFZWEVWYWJxSWZJQnItMmFFQXlyMXFLQnZScFNEQXB5aVh0ZnRQYXloeXdSSEltZ1FGd1BzY2lLSW9RelBGTTJsbHZLcmMzOHk5S0RhU0FJRTY3UV83YTZLbjRyVUxJTGd0eWd0bDBlS0VXRzVPcmRnUWtfR2V30gGmAUFVX3lxTE53WjJpTVN6YnE2UFpkVTdYbHhPR2dYaGVDRG8xUy1jaVBfOEl2Ukk1QVl2TzJhVkswQTc1ZnBVNlBqTFZaaWxJSzRtbTdQZnUwUThTd2JTWlBDOURkOXJLdEppMldENkdXWkh2RGZDT0twZ2FCTXUtbG1sZXZTeklSWUJtWFUteGxVTmE3SzBFeTZVamxTU3pfTmtOdW5MSEhqTlJPV1E?oc=5",
+          "published": "Fri, 18 Dec 2026 15:05:00 GMT"
+        },
+        {
+          "title": "Бундесрат підтримав розгляд підстав заборони AfD - Korrespondent.net",
           "publisher": "Korrespondent.net",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOeWN6ZldOTTlPRWMxYUhYUld1VTUtazBMMU1zLXpZR0JhaDlaU0dsV3FYRFhmcjl5N3hERUV6cVRNUGNQVWdRSEstRlBlUVlLVU5TTXp1VVVNcFA3akY5bFVUUjF1TFNaSDBrdTJiODdJRlZEOXQtVmVISU9lWHNPLUFCVjVuaU9KY3ZZR3VCTUJnTEh0RnRfeDJEZWZUVTlLNjZqWXZKd2NOMVdhR0xsM2hMNlpTdnBF0gGkAUFVX3lxTFB0RDNnWUxpS29aRVBsdXM2akZhZjhGeVlHNjZHUUZjaEt3UTBVRUw2aG92T0FTYTQ1ZjBZTmtPQkZOX3pHSFhoWjhhVVdXNFVzOG5DcVBTVHU3TDhWenJaZFN6eUFGQmJnWlVkMTBYanJRUlhiSllvNkNLR0Y1ZXRPUUdmTHd6XzF3eHpqTUJHbnlMeEFfaTlxb2FfN21wdkx3RU5B?oc=5",
-          "published": "Thu, 17 Dec 2026 19:29:00 GMT"
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNVzN6VHdkbGVHTkRVa3V4WFZON183b3VwbWcwWEFNMGNvb3lETV92Y09EYmVkanNEcWxFUzZPNGpRZlJmYUw5TldsbHY5SmpBZVZwaHVWLTlpUE9FQmVJVGRnaW1fa1A1YTNRTjdoelVmTmxjYzBBUXV5em5md3QxYUhZX0RiQzNFb0xvSUkzeWgzc0F3RjFCc9IBlgFBVV95cUxPQVNyOUhaNmZVcWJDSmhYY0ozUkhab1J0a3BKbEN1eWY1UVZVcDEtU3E4SVdrLXZ4OHdsM3RCUWl4ZjFyNmtZeFNvbzJKOFNDbmM2ckRobHZCcVpsNzFKYzNueVZuWFZVYXdVZjhfU2RHNWVIVHZZU29uLTFSOXYxR21YbHpHb0tmNnI5MzE4U29mbDhmZlE?oc=5",
+          "published": "Fri, 18 Dec 2026 13:08:00 GMT"
         },
         {
           "title": "«2023-й став початком гніву». Чим невдоволені польські фермери та як українським із ними ужитися — розмова з Едвіном Бендиком - NV",
@@ -57,22 +38,10 @@
           "published": "Thu, 17 Dec 2026 03:53:00 GMT"
         },
         {
-          "title": "Зеленський провів першу розмову з новим прем’єром Ізраїлю та запросив його в Україну - Українська правда",
+          "title": "Естонія побудувала захисну інфраструктуру на кордоні з РФ - Українська правда",
           "publisher": "Українська правда",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBhOWc0dWZVbWRnOU9iUU4xcUFHN2g1Yk5JQWNDcWpGV0NfOE5CSEo2N29pbjVJUHZTeUFwUEU2MUR1eWJuTkZwQUZaSlpIT0dncWRLajlld3k0cHl5V0NJ0gFrQVVfeXFMTXQ4OEJfZExsTm1BOEpHWU5aVkd2V2phVmFqclBfb3Fjekp4X1dGMWNOb2JyWnhCMXhhMUN5QTV2aGVDUVpaZkRDeUJzWk5nQ3dWb2QyUkswY09OakJSV0dscTc4NjQ3VHZBa28?oc=5",
-          "published": "Thu, 17 Dec 2026 18:40:00 GMT"
-        },
-        {
-          "title": "Прем’єр Британії представив план заміни Палати лордів - Європейська правда",
-          "publisher": "Європейська правда",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5NdzlaQVo4d3FrZWU4akpWQ2dzamtHTWNUY0dzLW4yZ3lNUWhBWEd0S2liUWplSm1oQkNQazVPR3NfOHJlaVdFTlN0dHlOUzRvR01IMHhXQWFaVG1WVno2Y3VyU2tZeEtSYWtj?oc=5",
-          "published": "Thu, 17 Dec 2026 13:28:07 GMT"
-        },
-        {
-          "title": "ЄС та Індія підписали угоду про вільну торгівлю - Korrespondent.net",
-          "publisher": "Korrespondent.net",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcmcxX3QzZXdvOEpaZHV1WEdaWVc0a29LdXN6SzM4VnVwNU1nQkUwRTllc2VZYWlXY3RIcDBzZXo4aE5qUm1tZGI0bG9hZU11R1oydFZjV3NlbkNhT3dsMG8tV3hObk9rV1Q5eEFrdnBGVGVqMHdUSlVQU2RTUDZkOUlvbmVTV3hxMjZ2TUZ5LVZzVEtIb2RRUkdmVGlsQzhMNGtDVFpZeTXSAZQBQVVfeXFMUElfM3NYaUVnV2VpS3ZnZGx1NFhwZ3NNcERmdFRJRmY1MFhLV3dwX2xsc3VGN0FGaVQ5MmhnVjFFN2Q4MHZFeWFMeFpPOGFpTi1TcVpJSnpWSVVmVnlOSFlXdjgzdTJFRFp4ZWlNX3JaYUx2Z2w3WThBX3dCLUtJVlFsbTM0S1BZQXZpZHphUmRqOFN4Nw?oc=5",
-          "published": "Wed, 16 Dec 2026 18:19:00 GMT"
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5Ib1BjbUx2OElVbmV6RHllWnpDMHlGMVBXM2tON1ltT0I5RkFNSVhETVg2bnlxMm5CYUNUbk9jaVU4cWx6SUI1ME11b3lhVmttQVdIQk5lcHlETVNPbUs40gFrQVVfeXFMTmVuY09TQ0hjcG1UbTlwTThKaHBBNTk2WHE0ZkpVeEZzM1RISHE3VnpZVXRmTzBjLVJtN1ZvZnJCdkNZTE5QVU9wbnpESDU3SEw1a1BfdG05eTg1cVV3eTd3dkFTZm1RQXN0R0U?oc=5",
+          "published": "Fri, 18 Dec 2026 17:08:00 GMT"
         }
       ]
     },
@@ -81,34 +50,34 @@
       "label": "Business & Economy",
       "items": [
         {
-          "title": "New York City approves safety bill regulating Amazon package deliveries - Reuters",
-          "publisher": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPTjA1ZE8xVjNOR252czJueE91Sk42WWdsVzlHNWQteGdQaXdHNXAyaC1jWmpfd2ZpOUNfRzNyRFducmY1MTlwTjlHVDZ3SXRkd1VrUng4LXIyb2VxeGs0bU9hai1DeGNZNk5hMGJzNXFvMnBvXzQxNURwb01rMVVEdmxHeFplYmhxNXh1UkRWN3lNNDhyYnZPR0l2ZmFSdlRxdHJhNTdFQ29zcHNFLXJHTW9CR296czlVV0pZUGt5UUZhQQ?oc=5",
-          "published": "Thu, 17 Dec 2026 22:23:25 GMT"
+          "title": "What to know about Elizabeth Holmes and her fight to get her fraud conviction thrown out - AP News",
+          "publisher": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOM2hmT3dlNW5yUkhvd1dIY1NCUWh5S1d6dVJ3TlNDRVQwTGhTV1Qxdi1OYU5uQ1ZaOGI1WEJMOVh4V2FoSlN5ckFBeDJrQ1d3Wkkzc1plSlBCdk5LTkpjUWpBSjdoNzhuZTBwWlZ1SDRtMTdNUkdfOVVaa3dEc20tLVpxdGw3NjZkdy1FbGpzaWM3aHFtLWowZVk0ZHVOa1E1VWxTeUZqMkNUTW5i?oc=5",
+          "published": "Fri, 18 Dec 2026 21:26:00 GMT"
         },
         {
-          "title": "Micron Revenue Growth Soars, Buyback Authorization Boosted by $36 Billion - WSJ",
-          "publisher": "WSJ",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxORlhBV1J2bUxsOE91QlNNNXZfWGU1Yi13WV9XOU4yTmV1anpQeUNFVjlLU2NCckhwY3BRTTR2a3B6WU1JcnZCNk91bWVDZGtqSDQta2o1MXMwTnBnZXdqTlQ0QUlNVnJ1X25iSDl1UG0xcG5uZ3pPeUVlNUlvSzZLVF92QUlsNUlrVmFmWF9QNFBhYVNWaFF4R3c0b3NzcjNEbEcxYTQxS1FKNzZyQU1iSlB5andaQQ?oc=5",
-          "published": "Thu, 17 Dec 2026 21:34:00 GMT"
+          "title": "Nvidia’s Board Tells Congress It Had to Bring Jensen Huang Back - The New York Times",
+          "publisher": "The New York Times",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQV25fVnVib3kwRXpDYmFKSXlsNVJ6UklxdE56aXpWdDFrU1dRWS1PRVZmQmlQaklpaUppWEU3Yk8xMVhQM0R6VGw0dGtXdTVxMjJYdFlxLTNYeWM1X3NCNGxhMUU3QWhkWEludUtjRU05S0FGc0ZJUkI2R3JOMkE1d2V5TlBGTzVPTlV1LTB2VnotX2swVXhj?oc=5",
+          "published": "Fri, 18 Dec 2026 20:11:03 GMT"
         },
         {
-          "title": "TikTok hit with record €1.9bn EU fine over impact of ‘slot machine-like’ app - The Guardian",
-          "publisher": "The Guardian",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNYmRYb3hHVUpKNDRzczI4di1uZ2JxNHdSTldpc0l3QUFmMmVHb2lZYndxcFJ6VktDNUZ5dzhPdkh3N1VoNVplajdMS2g3R0FZNHFpSElRSlNVMTdzcUZWVVRzZC12VkpGOEtWRGhtTGdKRmZtZWlDU1JhZXF2WkdQSm9UQnRWa05sM3oyVEZoNnB2UHYwR0piQm5nekR4NU92X1RoRnR4d1dEeVlfTmVFYndwZk9vZ2s?oc=5",
-          "published": "Thu, 17 Dec 2026 21:41:00 GMT"
+          "title": "Nvidia Stock’s 12% Lutnick Rally Looks Like Desperation - Barron's",
+          "publisher": "Barron's",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBQYW55cDU3Q0N6N0VoOEUyXy1wTTRHWEl0dXExemp1RHNNNXdqbnlLeFFyQlhKVUNFek9UMnBfd1J1WTd2ZzJNS1Y1bFhlMmRKV051eTRXX3laSGFqWnQxOGprNlJRUmVNajZWY09WSW9icmRuVXJOMXhWRQ?oc=5",
+          "published": "Fri, 18 Dec 2026 17:51:00 GMT"
         },
         {
-          "title": "US lawmakers vote to ban Chinese vehicle sales until 2042 - BBC",
-          "publisher": "BBC",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBCSDVBZUVzaVE0VFM3R1AxNHFoRXNQcmQ2WTJpazRkVmVnN3hySVp5anpRVlBDSjc1V3VsbnBSNGxkQ2pwMm9TLTh1bnpfMDBmMktGZVR0OWxiZ0E?oc=5",
-          "published": "Thu, 17 Dec 2026 16:30:26 GMT"
+          "title": "Dow gains 600 points, Nasdaq rises almost 2% to cap three-day rebound - CNBC",
+          "publisher": "CNBC",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB4SmlPYVdCTWJ5WHN3RWdPcFNlOTdUTVlCNUp4RnQzc3M3eF9LbVJSWEYwYk94Und2SlZnSHdVMFlwVXVMWkVUeDViYmx0LXdTTDgwMjNBOXctOGtOYjl1eWRXUkx2TXltRUNpVDlZT3BsbVpYRzhZ0gF8QVVfeXFMT0U0U0FlRkZWZEtLNHB5REJpdG9fdnpzN1AtTUJ0N0VpY1pRZnV4ajh6NkJJakgxaThLMWdwcE05UFBUSUtYanVRMlBKb2g1bUdvZmRJdlVrb1VUTjNWQmN2TU9hUXYyV0VKZW5BX0hYUUY2ak5BZjd4cDQwNg?oc=5",
+          "published": "Fri, 18 Dec 2026 21:39:00 GMT"
         },
         {
-          "title": "Cash App owner Block pays nearly $1bn to settle US money laundering probe - Financial Times",
-          "publisher": "Financial Times",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNTlpaZ0k0cXpMYnZKYVB4aUVNSjBwMG9fNnBtek42RGR2VHpJMFpFVTBYaTFzc3NncFdFc0g1WlNlaWQ1WWxzYXgyV0l6eDhLX205MGlvZGhFYmxSbFZQdzA1dVdXYU5VTk9LUmd4a2tET21HcFdwamhIOVpWdnRpc2lNR00?oc=5",
-          "published": "Thu, 17 Dec 2026 20:47:51 GMT"
+          "title": "Anthropic market cap tops $2 trillion as stock soars to record high - Yahoo Finance",
+          "publisher": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNkM0M1ZsQUVVanRybHpXR2ZHckMyOEtRVDVfZFBxRGFQY0pMMnVjUUh0OVZMMldhQU95QU5fXzVNMUxzdTJRcEhpaVUtbElqUjdWLTRkS3ZqUHBIWkJIbEhTSjBrV09WZFozQkkxRUNXRm9oN0RwM2t0MVZ4YTRWSU1NdHdlcm1yb2trTU1iZkZxcld1alhBY2VqTERPUk9Qdmd6YS1MV0FPWHpFa05yY0E1bjNEVGRYcWM4UzQtTUE?oc=5",
+          "published": "Fri, 18 Dec 2026 22:10:09 GMT"
         }
       ]
     },
@@ -117,34 +86,34 @@
       "label": "Sport",
       "items": [
         {
-          "title": "Олександра Меркушина — дев'ята у спринті Кубка IBU в Обертілліаху, три українки — у топ-20 - Суспільне | Новини",
-          "publisher": "Суспільне | Новини",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQOUFYTWZxd09RNUktX2lUN3pTYlpTTDc4Q1VfSW12MDZvZGxxUW1YQWxDTVkxMm11SWxWOUY4N0owMC1zZDNoUEFYY3FjaW4zcXVBUG53alNBdUR3ci1Rd2FScW1VYTJLS3lDMmMzUXQ0NVYweVRJUGNqSE1vVkZ0c3c2Q1o5ZV9idzY2YVFwYV9pUUNwbHhydHVVYS00bHVfUHpkeHZwZUpPdTZMRGJ5QkNHM0V4WXE4aF9PbtIBwgFBVV95cUxOTnIzQ3dobUtWeTBkUTRfVTh0ck5RSWl1WFl6STkwZ3R3WThUbUhMb3o1bHJ1SWVDQkQ5NkJQYkVmS0VoMFVMSk9SQlkwRmJQSldYNW5wWmNXZ0x2dDBydW53VnNuZVdYdldmeHJuTUFsM2J0U1FYcE1OaDByT1VDSm85cGl6U2Q2bnc4bFFENE53OEZ6TDQzN0oyRnJEZTJ6dE1jTUgtQndONUNwSldoWTdkeV9lcEFqaUlCdnhHaUdKQQ?oc=5",
-          "published": "Thu, 17 Dec 2026 14:44:29 GMT"
+          "title": "First impressions of field for BYU-Indiana CFP game at LaVell Edwards Stadium - KSL Sports",
+          "publisher": "KSL Sports",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5mc251U2d1eVgzYjl1Y3N4Ql9NZnM3QUllSE1DZVhtNnFfVE5SUTRoOV9XRGhwVWdFRTE4aHRkUHFGS21yUm1xMl9LVzgwMWRDREJTUmVVd19EN0hmbFdIbExad1pYNW9oU3dmQnozclc5dm5HMWNKOA?oc=5",
+          "published": "Fri, 18 Dec 2026 20:53:24 GMT"
         },
         {
-          "title": "Кубок Іспанії: Лунін вийде захищати ворота мадридського Реала - Korrespondent.net",
-          "publisher": "Korrespondent.net",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSW9HRGpKdzdwOWoxYUNpQjF0cjlWa3Zva3FMX3B1MTZrUWg2WHZkQnVZU2VabHh3bFhXeDYtdXE5NlVyOVpLeWF5cUtPWTNfSkZjQmJ5NVJEeTB5Y0pBV1V6YjZDTVRoTXNFbkxkSlBFUTRvU3JZUk1peENzaV93M2QwMTRaSG9ENlhlaUNMd0xvaDdvWXJxOVRQM1JvLTIyTGNpRk4zR2VRaFdzWjdYRWtLR3DSAaYBQVVfeXFMUG9mVWdpRkZJM3pwUmFaM0ZFSF83V3BiMDBuaTNkbGJDRERacVZFc2xac2g4VVVheVp5OEZ1LUNDUjJxVUNHejNDNVVaSHdlRUU3bS1Fb252Q3otSGY4RlFidEtYNTZSNG5TWDZJcEJGU0REdXVVQ0E4N1Q3S3ZfSk85MlMyVnlKVTFOaEx4ZVJUdlZqSHp4RkZtSGEzZGpOMkJxR1N3Zw?oc=5",
-          "published": "Thu, 17 Dec 2026 19:39:00 GMT"
+          "title": "College Football Playoff predictions: The Athletic’s staff and readers fill out brackets - The New York Times",
+          "publisher": "The New York Times",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMjNDdk4wNDFFMXlBS3lsNmF4RklqM0hZdVBHdnplUTd4c0tEb3pyNzhwX2RuYXBENTBsdWFoTmNnRjY4TERpaG1oTkpBaDdocXJVU1I4YndIMzIwMDRVV0dQX2pEYTl2bDhsUVFwb1hhd0RabXd1emUxYjdJOTdrckI3dGpvTEIwMWczSDJoZDRFLVg3dnV6WVo0ZjZQYmpNLURoQXdwY0Q?oc=5",
+          "published": "Fri, 18 Dec 2026 22:05:06 GMT"
         },
         {
-          "title": "Динамо відреагувало на обстріл росіянами футбольної інфраструктури: заява клубу - UA-Football",
-          "publisher": "UA-Football",
-          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQOE1jMlN6S3pfNUloZzNwdFY3Mld6WFkyN1UxVkd1SnJvUktaMUxabW5HN2MzRVFsODdKQlFZZ3kwelhMWU1oVXhMS1I1WXlwQTlQeTF3dFkyWTUyQjB3bGNpTVdjUGtoZFcxOXp3V1RVSm9HQkl5dTZ0aXNxRl9wNzF1MUNVWW1WNmNqdC1pNnNQSVVYc28zTlVuR2RTcU5odTRTdXZhUmhISktuZmpNNUFiV1Jzb0lRZXNEZDgxQjBrX0xPb2lnMDJQdDd1ZGF2RjFwVEZqMkdTd9IB3wFBVV95cUxPUHNuN1Fta0RjbUpPQlJLTHB5VUpkeVFPWktSVzFxdlpyTFRJWWZCNVl5ZEV4NEdpTTZOUVpXNmRTcDRlMUV4MUdjTjJoM0huaU5oTlFYLXlkYlhHNFVuX0JXR0hJZkVlY21DdFVSb0JPZ3dqWUpCeGR3QXI1XzU4alljMmN0dEVSbUlrSTZabEJUWVVwQndTbTgtYkMwWFcxdkJYeEt1SXFlc2Y5NTAtZ1lXbkpfaVoyUlpfb0czbFM5Nm9iQU9mU2REbTlxYU9XeHJfTDFNUDJ2OEhaZFlr?oc=5",
-          "published": "Thu, 17 Dec 2026 17:36:20 GMT"
+          "title": "NFL Week 15 bold predictions: Patrick Mahomes makes unwanted history, Giants silence Shedeur Sanders - CBS Sports",
+          "publisher": "CBS Sports",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTG9lcXozai1NdEJ5T1NIczZua3FQOUZoei1zbXhZMHk3eGNubDdXcnNqYXc0SUtsMnN2MlpZR1hDSU9DWEhEMDR6VU9CTHRnZ3FwTHhZY3Y3V0FCbnhzWkRBak1mczNQdnBPenZNSkFjbzJrUXhaU3JZbWphTkFUUEV4VHpMd2xHZ2VoQmVoOWR5dGhVbllfZ1B1Ylo?oc=5",
+          "published": "Fri, 18 Dec 2026 14:29:59 GMT"
         },
         {
-          "title": "Збірна України з футболу пропустила 9 голів та зазнала однієї з найбільших поразок в історії - Спорт 24",
-          "publisher": "Спорт 24",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOeFk0MVVhaE8ycTk3X2pvYktXX0l1TkttRWNMRWl0S0YzS3Z2MDNHWnRSLUVZdzl1dEVaclhlWDA2VC1aNGMxdzJyVmR0Q0d3cHJZME0ycWN2M19hSjFkRTZrWUV0dVVzZjdmODZXM290UndVYm5CeWMxRDljSXpSaXIwTUFHM081Ymw2UUJUQXFURG9hTzJpMENYc3VZMTdnNkFzOW9DM0dsUGlZOFNwTEkxRE92cEF5ZmRadjZfRXlFa1kyNGdwdDVrQmNZYjlBbHB5VDV30gHbAUFVX3lxTE9FOF9UbGZsNjNCZVNxcGo0SW9uWS1uZHFNRVpiM1RiX3BmenA2UVJGaGlKMFBvTkpINVQtZWYwdVJQM0dXQjVWQVlZMXljZUFwNHl4WE5yMC1JYU9NMHU0Mkc4eDdteWZsVnV1ODhXQk9hc1J5ekdWQmJ3Q1B6WUFCbzZ6MHpNOVdsd1RzeWI5SFhTZlMyUHo1VU00SVd4OHAtMjJ6NkpNa09nNmVGTzZoS0YtWW5MX25sRWxyR1ZFTFNzcDdXb0t1S1FrZ29KaC1nTW9NYjgyZHduVQ?oc=5",
-          "published": "Thu, 17 Dec 2026 18:16:31 GMT"
+          "title": "Bucs rule RB Bucky Irving out with his 'safety and well-being' a priority - ESPN",
+          "publisher": "ESPN",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOc05sOFpFcDc5YmlKMUcyWGNZV3lNRjBrMGt4TmZrelJJZnlXejZKNnYyTDBqY0pYWmo3TFNnZnFXMmhWRURqaTZRcWZiNnRyQndHbGNQV2t5cm9hSFYwZENCQUJaWnp2MHgtcElfTzltdmNWYVk2NU5pTldGYzZ1MGtPRE03bEFXemhCOURibw?oc=5",
+          "published": "Fri, 18 Dec 2026 16:53:00 GMT"
         },
         {
-          "title": "МОК зробив офіційну заяву щодо Росії, відреагувавши на нові санкції Євросоюзу - OBOZ.UA",
-          "publisher": "OBOZ.UA",
-          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNOW1BWXJRWGtBTmhUMTBPQmFIZS1NeDNhMUdTRV8zdi1VOHhpejRjODZTMU8tRW56NkNyejlLNXhDc0Rma0c3SEtpeWd2WlI5SktPcnBJNHJ1X2VpUWVrV0hxcHVSbGJQZFVfbm9wWG1pRnlpQjMyU0VCb0R0Q1l3V1l5WkItZ2JGSUp2YkswRGhJTEMwa3ZwN3k4UDRNVjhRemNYM1NnRVJwREN4cmYyeGpMOUxhQVRpT0x1OXdDSExYN2ZRNzVrNFlzOHZPQkF1MFJIZ3dBTUV0VkxuaU0yeWxQb0pqelFEbVJfN2hIa2rSAfQBQVVfeXFMUC15TnVGdlMyVmJQUGJxOWtXZzJNbG1qWEpRVjZlRHVnV1d5Yl8zLXVzc182czRiWnJsSUVVMm0yaFdNNzlQTEx6MFhVeWJwZ1Z1UXpOd2VLeEFCdExVV3FMOGxTcXBSelhaLTdBU1h6djBtZHFFSjk4akEwUUw4aTA5WkpFZ3ByUjEwcVZnTHV2aERKWWViUDUzSGo4T2paMGhYRy15NkowZUZvalNvTzdJTXZxOGdUNUNMWC1QLW1ZTW9RaGFEZXJXRHVhdjFoSnVnNWMtZGRYQ3MzLUJJWDh0MmVaQ0lDQlBJNFRNQ3ByQ0lnbA?oc=5",
-          "published": "Thu, 17 Dec 2026 17:57:52 GMT"
+          "title": "USMNT in final stages of hiring Roberto Martínez as next coach - The Guardian",
+          "publisher": "The Guardian",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQczRTdXM0ZFRxOHJESUtLb2N2Y19ZbUdOYlppcVpyVmYzeXNrd21oOHRVR2ZvakhmLWdiSDgxMWszMkxUdVZaSklQbjI0R1hCN0gwbzgwSUdSX3dmTkFLY3hXaTM4bWpGeFUzZmtudG5GcFBVejNycjYwRDI5ajQ3eloweWRMcWpWOWpqQQ?oc=5",
+          "published": "Fri, 18 Dec 2026 20:32:00 GMT"
         }
       ]
     },
@@ -153,106 +122,75 @@
       "label": "Science & Technology",
       "items": [
         {
-          "title": "Рязань атакували БПЛА, повідомляється про удар по об'єкту залізничної інфраструктури - NV",
-          "publisher": "NV",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNMlFSOUduU0lKNWJ2NmZId3hUalU4TjJxOGRPM2w2cDJxUkM1NnFMTUJSNTk2VWlzYW13TFRORmh6a3lTa2VYcTJCSEpYRkRha3NwbkR1SE11MVZ4Ukc2T0F6VE5tMTVYZnhEVUFnY2s0X0ZCVV9wa2VZLXl3U2swSmp3Z2tvc3FuU2xNWXJtSDlWbGFGQ2h4c05wLUIwLUtkYmRkWnFQNTZzV2VUZFIxZW1YeXh2ZVdxSDNIcUVwSDJGdDNYNjQ0eHdLOHd1Z9IBvgFBVV95cUxPWEo3bU9vV2NQaDBnQVhxQVJDdjFDYTB4eVVRSWw5aXhNdGZ3RWRuRk0xaDJaQVdtUHlhdnFESm9UMm8zdklyMUlMMEFXU25rRWFFLUx5QVZveU5yNWpfZWFQdXBrd0tON0FtNWVRVHY4OGpmbE5FS1pBQjV5ODZlN1lYRmRDTFJiVEFaQmI2RWdXbWlCVWdDRmxIc20wVk1NTGpXdi1iaFQ0ZXZrTnc4dFIzbWJ1SXFRa2I3ZkNn?oc=5",
-          "published": "Thu, 17 Dec 2026 04:17:00 GMT"
+          "title": "Sam Altman Says Skydive Is the Next iPhone. I Tried It, and It's More Like the iPhone Duo - PCMag",
+          "publisher": "PCMag",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSW81WXA5WklUeDd2V3dRa0EySTJROVZIU25VYTE1NjRNMk5ETmhSeV9zY3ZkT1lSam5wcEIySUl5XzgxSWRqRHMtMERGSW1hOVhndWw4WkdOTUNwSUx6dG9XTWtDMjBmMTBHc3hmcEdEcmtncm1fTnVMdnhldlF2eGg1NTQ0RkloNlRJcWhvS21weVFkZktzX1dSUk5kTlE?oc=5",
+          "published": "Fri, 18 Dec 2026 13:00:30 GMT"
         },
         {
-          "title": "\"Флеш\" попередив про нові \"тихі\" дрони, якими РФ била по Запоріжжю (відео) - РБК-Україна",
-          "publisher": "РБК-Україна",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOaFBoZER6YUNsX2ZQejBSbDRXZzluUGd2Y0pFbDlfVW5hdEVkcXF3cjVobHViNE1ZUWxuSTJweHFxTlRZME5pcEgwMUJreWFCU0hGeVJ1UTJLWDBrZzI0RTFheFNpWGtlWWdsN045QmctTnJvR3hCdVJaVmhUWW1pN3lISUtQYjgyM1dMTUpyMlFpQdIBlwFBVV95cUxQMVl1TU5Da0JVMGN0bUNfTThGTnZ0b3B1ZHBuRU5leEh6Sk1Ucm1RcGVxTHM3bVU5NnAtUGttZUdvNERqdFY4N0VtMVl1S2xqbXVuaFBVV3pYaWdLSXZvUVBtdGg1VmVwejdEVmNUUV9EU284NTVnMEc5Rm9PbDlGeVYyTXlzLThsNkxfaExWRHFhR2tOSFpB?oc=5",
-          "published": "Thu, 17 Dec 2026 17:31:56 GMT"
+          "title": "ChatGPT Voice on iPhone gets full-duplex video - 9to5Mac",
+          "publisher": "9to5Mac",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPVGxfajZpclozQ2J4djFVbEQtcmRwMmM2eEo2d01ZT3NEa0xldDdHWE1FREtEU3NFY250RWhtVlJscFl0MnJfUnVTVy1hZ3lGbWJfS2NBWU9vemw3WGVuMHhoWk5hQks5SzljUVR5cERudVhTZGFBOEZRZkxuSXgwRlFXWmo5OG01M1E?oc=5",
+          "published": "Fri, 18 Dec 2026 16:15:00 GMT"
         },
         {
-          "title": "На Тернопільщині російський дрон влучив на територію дитсадка, пошкоджені 10 будинків - Українська правда",
-          "publisher": "Українська правда",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8tbTVINTY0bTVXTXZKT3I1TnJzTEpJTURvU0dnaGxtVWk1Y21Dc1EzVGxaaEY4UG9IOG1YZ0dVNjBxTWlwcWYxdUZPbV9JalVxcUJqUnF3aDRRRmhMSWs40gFrQVVfeXFMT0lMU25yYUROR2VDQzZhM2hkODJGMkRoc3VONXE4T0VvSHZ6bldDRXVfMVA4TGZ1QUdERDVkSC1zX3BOSFBveUhqb1ZwWDh3NVgzUUowQjdqQUhlQUpmTGpSVUtwRGRoN3NfVms?oc=5",
-          "published": "Thu, 17 Dec 2026 10:33:00 GMT"
+          "title": "Smartphones have been two-handed devices for years—wide foldables make it official - Ars Technica",
+          "publisher": "Ars Technica",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOcXI0QzBueVJ6NXJJal9mc0s4WUUxME1XUzlaY3FhRlZvcnFpaHFYeUotMW1nV3QtbERrVVdfMElQbnM2a082czdCY2JzYnl0Xy0xX0Q3aVJRd2lWczlWWnFsY2FON3lGZ3JGc3paZ3NFMnFKMW4zLV9mNUExM3F3WDBvd0JwUDBDMVloQnAycGNaNGpGZGwzUkJITXoydlRXQWpodF9xQzA4Y0R5Q3pILXQzeDBMdlV1RlJLREtHZ3k?oc=5",
+          "published": "Fri, 18 Dec 2026 15:47:52 GMT"
         },
         {
-          "title": "Нобелівська премія з обчислень: китайський супер-ПК менш як за 2 години вирішив завдання рівня квантового - ITC.ua",
-          "publisher": "ITC.ua",
-          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNUVdvajFBZ21MU2F0bjFVeFo5Vm51OHY1TnA1V21VZ0h4STVsNTFUYURQaVZxTUg3MnZCQ0VSUlFXY3VKbXNPOGx4eThnLUotRUJqcm5nNXAxUUQxMWxXLXBQWWE4aE5fMVhPVS04NlZHQjVNekJSSFRoYTZYX1d6cC1sZTA0bHd4UThEaVBmeDg0d213UnRQREl5bFZGNzlkdTdBel8taUVSOW1iWG84eTUxNFZ4OHhTZEZVMXdveGp4QXBVVE9kRFFpcTk4YnVQMlZWWXlaTFk3TkViQktR0gHkAUFVX3lxTE5OczRkYjY5RWk1Ul8wRjkzMHM2Mm5fVmhxSTBlVUJBbnJxOUJVanVfOHJBVFZmd3ZHNzlOc1hMRmhJQXc2bk9CZGRtSC1TNW9JRUZJWVRCMVVXd2RBWXhCLThKWV9NaUZfcjdFWnh2b0tMNHQtZTc4OGxQQlBKUS1Pc2h0c2xGMTVxUnRKRW5IZkdCRTVydThrTU1pTTd5LS1YX19FeFhOV1J0aHF3NUNiUTNVYm5HM3ZRMUVkdUhiekVaVTZSNFN3MUVqczF4Q0llMnJMRFlhUWZ2RzZnODJIZUxFMA?oc=5",
-          "published": "Wed, 16 Dec 2026 11:30:33 GMT"
+          "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension - TechCrunch",
+          "publisher": "TechCrunch",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPakVkMFJuX2ZncU40OTRMVzJ3Uy04aW1zTmthd21sRXkwUzVPU1RyWUV5OGRIU3B1V05MUXJxaVVVMkg4akh0NldHRW1LWWNDN1pfUFh4SW5rNE5GZ2t0Njd5UGstcHpkSjlzaERrNjh1Nk1SQWFFMEhuZmY4cnhpLWxGVGJ3V3puRnJsTnVSSFpoTTJIN2VQRUdJLUJjMkFLaTB0YWhFbXF1ZW5pY1lvYThqTXhITDl0STZINGxtektGbWNO?oc=5",
+          "published": "Fri, 18 Dec 2026 22:19:44 GMT"
         },
         {
-          "title": "MEGOGO скорочує команду. Що кажуть у компанії - Спільнота програмістів",
-          "publisher": "Спільнота програмістів",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE92ZGhPOEpPa2ppWGlLMFdlNGYwTW0wbjVydHBPSlNjUnJTQUdBUWY1d3AwMmRPS0wzZDIwSjQydjFRMkdkVG9xRDFDUjlPWlZGUE5z?oc=5",
-          "published": "Thu, 17 Dec 2026 14:08:32 GMT"
+          "title": "Leaked specs reveal a better processor and battery life for the Google Pixel 11a - The Verge",
+          "publisher": "The Verge",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPOGRFVW9XMFJyeWV2TDhQXzFLcDBLaklQbWhxbGhEOHZzcjJ3blh6a20yVEVtaHk5TWtHbmRwQUxnTnVua3o1Rkk3c25YVkRtX2VxbUhxR2RVX1FhdF8zUHlEeHVwNHpfUXN4bEk1OHBfRGlhSjh0LWZITWx4Sm9EZ0FuSW5Cb2JIQzRhblRvczNyVER5ejl3?oc=5",
+          "published": "Fri, 18 Dec 2026 14:18:28 GMT"
         }
       ]
     },
     {
       "id": "football",
       "label": "Football (Global)",
-      "items": [
-        {
-          "title": "Netherlands Europa Conference League Soccer - Idaho State Journal",
-          "publisher": "Idaho State Journal",
-          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQZ2F4WW1XRklLTlpJYnRNZTBHaGVZUkpwY0tmYXJRMXZhSTUtX3RxSURfenFYU3pPQmlPVi1RMlc1cWktQ0ZMSDVmZ1VZdURhSkVEUTNEbnFyX1lmRFhpZmZPLURuZDJva2dZSkdkWmxrTkczWF94Slg3WlpWRkpsV25sOUdmaC1nU2xkbW8ybXZKR1NKYVd3LU5NX3B2YmM3WmNFU0I5WFhiWkJ1MDljb2VfaldBYV9ldC1MbnNkWHpYazYzemF4TDRLR29CN0ozMTJsRTZHUno?oc=5",
-          "published": "Thu, 17 Dec 2026 21:59:00 GMT"
-        },
-        {
-          "title": "Greece Conference League Soccer - dailyrecordnews.com",
-          "publisher": "dailyrecordnews.com",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPR25JQTZyYjI4ZmxnNUZ5UG9sT21wdXZKVjRQNFVtTFBOTmw4R3MzNHA2OGJpNFR5Q085WmFfT0FKVDkwQ0MzUEJZQklCM3FoRGQ5bGFndmxPYk9rMEphNUpPLVo1SUFqajVXVlBqZ1BVY3lpYndFZWNtYXlIVlpRbkIxNHpqOHV5QWUxTzZaX3BqZGEzalVKTlllbVNMN0VOMnBnV011NEY4QTFGN0hlSW5WN1JHb1p2WHFycmJENTlrZWFF?oc=5",
-          "published": "Thu, 17 Dec 2026 22:55:36 GMT"
-        },
-        {
-          "title": "Ranking the 50 best players in the Premier League this season – and still none from Man United - The Athletic - The New York Times",
-          "publisher": "The New York Times",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVXV3VmxnaDFFQmJwRl80YWwxYjlnT3NFM0t6M0Y2UXpYV1ZvM3RUaURZMU1YNE9kd2xCbUFlQXM1c3JqaV9JMGFWWXlMT2E2N2lOUkRNZlhvc1JFTzc1ekJBMHROdTFQWEVGNlF2R1ZRNDFPS093Ri1iR29QcUdwVFNZSllhRUdfV1lwblBfNnU?oc=5",
-          "published": "Thu, 17 Dec 2026 10:34:50 GMT"
-        },
-        {
-          "title": "El Salvador to host 2027 FIFA Beach Soccer World Cup - AzerNews",
-          "publisher": "AzerNews",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE92clBUbC1kd2hURlZ2U3ZOUzhiTjFybnhkcTdwUEVzODc1X0FscDhmWjJlNXZvVTBoSzBOZzJNeXdBc1pzRDA1NWx3RG1mX3k3Uk11cw?oc=5",
-          "published": "Thu, 17 Dec 2026 18:13:00 GMT"
-        },
-        {
-          "title": "Premier League: 10 things to look out for this weekend - The Guardian",
-          "publisher": "The Guardian",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVjFQUnUyZkNqMUZITDBOYXVHZWlZVXk5blFfZG5pWXVubC03aDBYSjFlMUl5UWNuNXNqNUtaYkE5ZlJDRnAyRThveE5RVFNiU0hIdE9YdjRXTGpwNElVV2FTZVRKZ2stRl91YjlZVnRzRjBUWEFxczRISk81V0FPVlJVMFJxWWI5UDZ5Y0xkUmVzc0NfeEhURnVsTUY5a0UyQmVsVQ?oc=5",
-          "published": "Fri, 18 Dec 2026 00:03:00 GMT"
-        }
-      ]
+      "items": []
     },
     {
       "id": "entertainment",
       "label": "Entertainment (Global)",
       "items": [
         {
-          "title": "‘Frisco King’ Review: Samuel L. Jackson Lifts Paramount+’s ‘Tulsa King’ Spinoff Above Familiar Taylor Sheridan Flaws - The Hollywood Reporter",
-          "publisher": "The Hollywood Reporter",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZWczT0VKbkJpeW1XRUh2Q2RjYVllQkdtWlVCLXBmLUNONzYwdUNuTmhkTjZyNXRTbW5kejBvUVduZlZrZC1mcDNHOVduQVdzQW13bzlSU0FlNlNvUkFFWjRaMU92ZENYLV9zS1ZKSFJsYnB0dVRZc2R3c0RuRTlHYlhvMEJxN01iVS12VFU5NUtRTjNpMFBBN1pGbG85QjZHNnFaRUZvdUk?oc=5",
-          "published": "Thu, 17 Dec 2026 19:44:26 GMT"
+          "title": "Justin Timberlake reveals childhood sexual abuse - KTLA",
+          "publisher": "KTLA",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNOUdGblhFVmpybzNPNUNMcjNqVG0xS2FVNGRyUmt4WjNFOXMxN2VYeFU1bkQtQm1XdEloNDBGQkhON1hhWXFkdDQ1UkpEUmdSMVNmZVBrbHZCSlNiOGlrTDJMMnZUNWM0UHBSeWlWXzUxUEpjd2R0U25hSHE2RUx3OWtxS185SVnSAYwBQVVfeXFMUGwyMEVtOEVWbmliZ0VoUFUxM2NkTkJ6Nl9SMnFoeHRqVHJUTmJ2RVQ5Wm0wTUtydUVFTGFPd2Zua2htQ1Z0OXFYdHhnWk1jSy1ET1lBMjlDdnp1em85S1BRSmtrb2NLczlLVVZFbWczYWhCX1ZBYVZSbDh5OGxENkZqM0o2b3kyemlPMFk?oc=5",
+          "published": "Fri, 18 Dec 2026 21:50:34 GMT"
         },
         {
-          "title": "Jimmy Kimmel’s New Deal Won’t Keep Late Night From Facing Twilight Years - Variety",
+          "title": "Justin Timberlake Was ‘Hurt’ by Britney Spears Writing About Her Abortion: ‘We Both Agreed We’d Never Talk About It’ and Then It Got ‘Weaponized Against Me’ - Variety",
           "publisher": "Variety",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPUlhsMXhUNDRYb01ZY21zdVh4RGNiZ1p3ZDFkTEF0cWhwMnA5ZlNqamdtTktFVmdxR3Y0ZDRYS3Z0UmhrSHh1a1VYaWdpT3BtbVFyZnJLVlJBdHB2SDdYWi1vUnFMUDRyaEhld21DZ2NEV25zX3BFWmtUdXZ0OF8yUUV2ZHJMSXd0bVlIcVNGanFrQQ?oc=5",
-          "published": "Thu, 17 Dec 2026 19:20:00 GMT"
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQUlVFVjlLeTc4NVNWcWlWMnpuM1VhT0dXTG04Q2pGa01lem1qdEZQc0NJRjh5NmdQRmxUWG90Nmc4Q1dYVTJJdS0xNDN1OXRkU1JrQ2xNLXE2OWpUMXAtSElER3pnM2s1a2JJMGFhMVhkMGRjQ1dqcW9XbEpHb1FzMGFNejF3WFBXdWZsWWN3NUx3ajQ0cHd1YXQ1bTdDd1FtTUd3?oc=5",
+          "published": "Fri, 18 Dec 2026 03:45:00 GMT"
         },
         {
-          "title": "In HBO's new \"Harry Potter\" series, a new generation of stars and a magical world rebuilt - CBS News",
-          "publisher": "CBS News",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPaE9NQVlMTGVndmhLOUZkcE9VUzdnS3IxN2Npa3pnYnRsVFNCZVZoNkdRYndNa3dxNmpHNzByemRUeTJ4X2RhSTZKRzZtMnNVZ2haSmxSZWJsY3h5UWtObzBRanlVUWtqTlNhcTNOMDFXNHFTWUFOUkZhT2txN1ZOWVNUYmc2YVN3YU9VOUVIN0hGSnVRX2c0cVVlWUJaQXlXMWc?oc=5",
-          "published": "Thu, 17 Dec 2026 15:40:00 GMT"
+          "title": "AVENGERS: DOOMSDAY Stays on Pace for Historic Opening Weekend After Setting Domestic Preview Record - Boxoffice Pro",
+          "publisher": "Boxoffice Pro",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQVE5kQV80WTl2NkxrdUZSLVUwdm8tbUlZZXdEaXJMdVNEM1V5YkZ5UnJWSjk5d3pUQXV1R3JSY2w0cFdQTHY1ZnkwY20zS3hnR3A5S2N1cWFLQ1lNSnNPa2lHTFR6X0ZtTzVBWUo4QVhMdVJiOGJtVzIyMllOWTM4MlI0VG1vMG5rOTNhcU9tSXktRG14OGEybmo2WGNMaDZfUXFubWs3dXE1YUVmNXNMZW4xa2Y5T21fVVZKV3lYV3VIRjRPRU00?oc=5",
+          "published": "Fri, 18 Dec 2026 21:26:24 GMT"
         },
         {
-          "title": "Heidi Klum’s former nanny shades Nicky Hilton over LobsterGate, says model was ‘incredibly generous’ - Entertainment Weekly",
-          "publisher": "Entertainment Weekly",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQLUN0bzVVLUY5ay02TlB1ODYtTzBNVklWeWkzMlBrZ1JfS0FuMjVBNXRwRmJLUGRCc0haSVJ5aUFvOFUxdkZZOEpENHFYa0oweW5BOF9ZNEljdE9jcjdLUl9XS1E3WUhBVzlCd3NPVm9IM2pLeVk2eDFvV1dsTEw4WjhUeWxPU1l3dmc?oc=5",
-          "published": "Thu, 17 Dec 2026 17:56:33 GMT"
+          "title": "‘Leanne’ Eyeing Move To CBS As Netflix Cancels Leanne Morgan Sitcom After 2 Seasons - Deadline",
+          "publisher": "Deadline",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdDdWSWpOMjVmR1Y1ZkF2eDc2Znozcm1OZmRtcXpPQjllV1lVTXZhS3llS0dGWC0tMGlpR0lZXzB1UXA4SXkxTXpScDFmNGpvWDcweFpVTldxb3pMWGstWW5idXBTV1JtYzJ1eENaYUdtVnRwNW1HZ2ZibGNwX2stZUMzMVduMEV6c0wwVkZEdDJpUkdxajFQbnlCS2hvWV9T?oc=5",
+          "published": "Fri, 18 Dec 2026 17:00:00 GMT"
         },
         {
-          "title": "Chris Noth reacts to ex-Harvard student alleging affair months into marriage - USA Today",
-          "publisher": "USA Today",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQdGRJS2tIMWU1VVJOb0tpNndvYWhGMV9EN29QdnJDdmdLUVdsQzlHVW45SFoyTW9ieEVwS2Rqa3NJN2FFOUdpTmZsQm90Q1JyLXZJcVE3YXFGRjJMMk5TaE9NbDE2YnhrZ08ySmJPNGZoRzlpZDlrSXM0M1VHaFVZbmt0UkZ0TXBaUG5rZUhxSmVqcFRhTnhSZ25ydEpHaldNc1NjOG1yczVzcHJQMnBTdFhnVzJFMjQwaUVpalcwUHFJRVZvVmhMNktR?oc=5",
-          "published": "Thu, 17 Dec 2026 21:18:00 GMT"
+          "title": "Kendrick Lamar & Dave Free’s pgLang, Park County Part Ways On Matt Stone And Trey Parker Film As Project Continues To Move Forward At Paramount - Deadline",
+          "publisher": "Deadline",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPR0JyWllWU1dnWDk4dEI2RTg5dGtELTVPelA0Nm1YUkJwQ0FER0xfSmxQbmE1VHRwOUNoaTVacGVzMk5iQ3NCb2tvdjBfM2NmU1Yxdm1XMHpac3d5Z1F6a2pUN3dhN0ZXc0pOYnh4S0swRFhqZUFrTWNKbTYwdnMzZ0QzYkdrLUJnbnI4aUQ4cUpvd2hRQjlLVzU5WTVFZDJnNkE?oc=5",
+          "published": "Fri, 18 Dec 2026 20:00:00 GMT"
         }
       ]
     }
