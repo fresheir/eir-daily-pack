@@ -1,47 +1,78 @@
 {
   "market": "LV",
-  "generatedAt": "2026-12-19T01:01:24.457195Z",
-  "validForDate": "2026-12-19",
+  "generatedAt": "2026-12-20T00:29:49.149894Z",
+  "validForDate": "2026-12-20",
   "source": "Google News RSS",
   "topics": [
     {
       "id": "local_national",
       "label": "Local & National News",
-      "items": []
+      "items": [
+        {
+          "title": "Uzņēmumu reģistrs atsakās reģistrēt Pūķa atbrīvošanu no LMT valdes; uzņēmuma vadību pārņem Janevics - Apollo.lv",
+          "publisher": "Apollo.lv",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPX2tRSlVvV25LREtNS1BBemhWX1JxUDJEYk5oUjRfc09tUmF3aVJteVlydUE5Y21sLXRwRE4xMlhjdEUxNFlITC1uV2o4Tk05VzBOaXFodTRLcFpNaWIzaEtiaDBHUDRRSzBmZ21LZTRYbnU2dFFJYU1PNTNxeExwTjFiTGF2WWlGdWY3TkdYOElQSTBlMXcwMmc3dzROLXNmQnJoUlRzNmc3a0JOUkFDQlNRZFZYM1o0c1o3TlRWOWhZLW9fcUxR?oc=5",
+          "published": "Sat, 19 Dec 2026 19:13:32 GMT"
+        },
+        {
+          "title": "Labdarības maratonā \"Dod pieci!\" kopumā saziedoti 602 379 eiro - ReKurZeme.lv",
+          "publisher": "ReKurZeme.lv",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOcksyb1B0MTNyQmRpcXlJSGxtNzVOTGxqY3o2TVZFcXk4U1F0a2szbEJtdGFpQ2lMZzRhS0VOMDNYYksySVFfSTJBcTEtRzZaYnFfY0o5UE1kVG4xVU1GX0V0Z1dkLXhmUmY0cE5oNE1zU2poV3hkSzNMT3FrX0UyYWloQURZaDg0YTJjMW5wV3lTVXZEQ3RFNnVlQXc?oc=5",
+          "published": "Sat, 19 Dec 2026 16:38:25 GMT"
+        },
+        {
+          "title": "Foto: Brīvdabas muzejā svin Ziemassvētkus - NRA",
+          "publisher": "NRA",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1pUktSSGJSa3NHaWFnbUI4UzZ3alNYS1FFSS1LQWJ6MjQwb3ItM3FCdkxydl8yUlhPVVB3QmthRjJBb3NvYjQ2M3hEYXZ1WWthQUhteEpnUHJsUFhtQ1FVRTNkaUNtZDRPRFVjNkhHYjdDNENJVDJNOGVB?oc=5",
+          "published": "Sat, 19 Dec 2026 11:38:30 GMT"
+        },
+        {
+          "title": "Siliņas vietā par apvienības «Jaunā Vienotība» vadītāju ievēlēts Rīgas vicemērs Ķirsis / Raksts - LSM",
+          "publisher": "LSM",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOcEtSaGQzN3RNTVdsNVEwb2x5T0trSGZKbjFOYTY0Sl92Uk02a3pMaDJ5eVJFSGNXaW5uOHhndWF1SFBEMUJ0OEZmcXZjSUdlcEVsNmZwZWhrWlFrZ3Ayc3NEVk1uY0hyUFF4X0JDdF9BWTRwQUVTRlpIU2xVSFRUWnc0VEZ1VXhqQ3NpeF9CVDNCRmlYVEJ1WGo1YXJzVFNieXNNenl4T0FycGNWSjM1c2RmNWdsZWJVSjBZSUJSc2doTW1LRWJIcFVtQWc4Q0lRTzY5THdWdHpYSE1x?oc=5",
+          "published": "Sat, 19 Dec 2026 10:08:51 GMT"
+        },
+        {
+          "title": "Klajā nākusi grāmata «Meidropa protokoli» par LTV darba aizkulisēm / Raksts - LSM",
+          "publisher": "LSM",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNYlhMSUJLV21ONWV2UXpvTVk5dERlY0Y2NG9MSE1nNDVqY0ktaDR1X2VsUG9sQXpScmxzSnJpZG0xcmdhdDVZandyM3UyWW8yZ2cxZS1JY2NTZ05sOVBFQ2M1NEt2dExCYkJ0VWdsUHRxVWhCR1c2bXM4aVpSOWxTZy1xMnlOQjhtMXhNam53Z2ppR2Z6QWlPN1Z5cmpnbzFBTk93R1Q1b3ptejVLNUhCY0VQUkRwUHBmdHdNSW5NY2p3bE4wOHNrM3JB?oc=5",
+          "published": "Sat, 19 Dec 2026 21:01:30 GMT"
+        }
+      ]
     },
     {
       "id": "world",
       "label": "World News",
       "items": [
         {
-          "title": "Sprādzienos Serbijas rūpnīcā bojāgājušo skaits sasniedzis 16 - 1188.lv",
-          "publisher": "1188.lv",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQjBab2Z6QWdITmllUmVXR3VhdXhCSi0xMVZCMTMzaGpsNlowNmNFMzdRSm9YM2pPVE83bjhjQk9mMWlxWUt0aVo4M0pVamNYdU9FTkU1RmpCS1FWbUh1ZXk1UWNFTFFhUnJQS2hIdlBqVHJlUF9nMDVtYVg1WmpDZi1hLUVxcnF0Yk9HVk0zbVpSS3lJbTQ0?oc=5",
-          "published": "Fri, 18 Dec 2026 18:52:14 GMT"
+          "title": "ASV izlūkdienests brīdinājis Eiropu par Krievijas iespējamu iebrukumu vienā no NATO valstīm - Jauns.lv",
+          "publisher": "Jauns.lv",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPM25vbDhuSkh6SWJnQ3pUd1ZUYXZTUTRFeUVmbzBsSEtZVjV3RXJfYUhEQnVSZEN0ZElPWEY2N3JXNTZ4YWtUVzhZeW54alNPRXE5aDBFNUs3SXYwck01SmF6a0xSa1hzdl9HSU5tLXg5SEI1RHl6TTVNWkxIRERaNUsya2JSNjNxNi00czNPOTY2UDlJejZtcTVZbjlDM1g4bXR3Q1h0OFpEQnN6cTJVT2I1dXZJVWJ6Z3hyVFhqQjEzWGJVYWRJU1Rn?oc=5",
+          "published": "Sat, 19 Dec 2026 22:59:05 GMT"
         },
         {
-          "title": "Izraēlā protesti pret jauno valdību pāraug vardarbībā, 10 cilvēki aizturēti - liepajniekiem.lv",
+          "title": "Rumānija vaino Krieviju dronu uzbrukumos tirdzniecības kuģiem Melnajā jūrā / Raksts - LSM",
+          "publisher": "LSM",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPUU55WU12NDFJZEw0YkdlRGExaHRaakM5UXFEeERGQWZmcjA4UHg2MkFxWWpzNkl1cFFLVGYtcFVpcndjRHdlaDZfMkptZklpSFNNREN0NlJyV0VScDc1M2tpbXlGSUx1ZnJyZVg5c21ZZUVGVHNwS3lzaDBXaVlvM2FFelN0eThxSk1lTDRua1R2VlJra2JQMm14YTM0S2xRVEhWcXhhYjlnRXZ4ZzBNczhoQ3R6YlNXOUNlSi03aVp6NDkzVXN0SGVTbHBnTE0?oc=5",
+          "published": "Sat, 19 Dec 2026 14:30:17 GMT"
+        },
+        {
+          "title": "G20 samits Maiami: par ko vienojās pasaules lielvaras un kas palika noklusēts - Jēkabpils Laiks",
+          "publisher": "Jēkabpils Laiks",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOU2JRcnk2T0g0dVRvcXdwcnhPeV9WdS04RnZmMlJsdjgtNWd3YnExNl92em8xaFhKZTE1Yi1yRTFVV3hOTTNzOFVUZEpWd3lkakNNcXN2T09xQndfNXFtUS14Qjc2T0QwNm9UMWNGNGpJTmI5Y3FrdlZNWEwyVHV1VGIzYlM0SmItUDRoNWt5RU1EZm9faW1IcnlhLW9DaDN2RllvTzR1anozQWJ2TExvMEExMmgtRUE?oc=5",
+          "published": "Sat, 19 Dec 2026 10:00:00 GMT"
+        },
+        {
+          "title": "Ukraina: Krievijas dzīvā spēka zaudējumi sasniedz 1 694 757 - liepajniekiem.lv",
           "publisher": "liepajniekiem.lv",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPcFY2SlhoSE1PdGFBM0xDUHBqYlo1eDM3d3pndk8tU0QwWUs0T3BuR0Y1UjBiWHM0a3hGb1A1WDhDZEw2ZnFzM1IxX1RQY3ZLeks2SkVqVkhWbVNQYjFpZTdNRzFiaHdjVDBzd3picE45enZ5cVRtbGJsUmxVdERTRmQ3a3hYMXh6ekdJMlVYZlQxNjhuUHZaOUtZd05FZzRSSUctQTQ4X3JHT1Zlc0JLYmt1cklDSDdiVG54aEpUWkMzeDdaTzF1ag?oc=5",
-          "published": "Fri, 18 Dec 2026 07:47:05 GMT"
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNREVvRkM4cWtLcVZncHhjWG1uVzBCeERSSmMycnJKeWwxdDgzSWJGMmxlTEtQNWoxUXZJbEo4eE5Gd2dDTXA3bWl4Zzh3eHJXV0tXekdtRFpEdzJSNDdVbUY1QVJGeVpwZm1kVWJVRDJkSWpKbjhKX1NuYkV5OVV5OGRMaVdJLUZmWi0wSzBDRWlDdGl5MjVndDBhVm1UT2otdTdQWEVPbGY5VkhTVzQ0UXVTUQ?oc=5",
+          "published": "Sat, 19 Dec 2026 08:45:45 GMT"
         },
         {
-          "title": "ES sankciju dēļ tiek atceltas turnīra atlikušās spēles pret agresorvalsti – Peldēšana - Sportacentrs.com",
-          "publisher": "Sportacentrs.com",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWGstaFduRTl0OW14WXhuN3VhTnZuUHBKS0M1cEp3cmV6RWJuWTdZX3FSM3VhOWdfeGpXMjVra2NMQmszNVNSVnNfU1U0b3lMNEMyNkV4UGU5V0M0ZUhIbU1MVXpHSGJqQU55bzRlWTBHTUVpT2dTbGxUcUhmUWR4MGNjWmd1V2d6OTY5QzN3?oc=5",
-          "published": "Fri, 18 Dec 2026 21:55:00 GMT"
-        },
-        {
-          "title": "ES līderi Briselē pauž atbalstu Zelenskim pēc Trampa pārmetumiem G20 samitā - Diena",
-          "publisher": "Diena",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZ2EtTThuT0pad0RxM0hvTkY4MG1MR2VyamYzUFFTWFRXS2NjbHBRWDBfbTg1WXVSRTY1RHRGSlRvZkZnWHVvMy0yeUxXUkR5VUtSR290NXdxMXJvZkNfR1RxLXoweEtHbjZJS3dMZGc0V0RnTWdSOGZnVFV5OTYxYjcySC1DTk5KbEZERlVmVkFVNUh5bkQ3bzgzaDRNYzI4MXgySWVaQ0pEVkxkMEVYVTA4Q2c?oc=5",
-          "published": "Fri, 18 Dec 2026 06:08:13 GMT"
-        },
-        {
-          "title": "Putins devis rīkojumu paplašināt militāro infrastruktūru gar NATO robežām - BauskasDzive.lv",
-          "publisher": "BauskasDzive.lv",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQYjQ3UGZfNlF1TmpYZFBIWlhPa0J6OW9sYS1WbXMzcUFac21xT1VKejFWWEhIMWluMU5HODlrREwtcEFvMUgxbFp3Mnh4a0RERkFWajdXVDNQd0x1ZFZNYWJlRWNJVC1qdUNybnJxNHozTUJ1TEltQXFMV0RrbXZXeGphYjIwQW1jRm5GM1ZfS0hyd1dVWThLdl84YlpYVFJCR1hua3lFWFdHMVdqdXdZYjlNMlNob1JV?oc=5",
-          "published": "Fri, 18 Dec 2026 06:17:52 GMT"
+          "title": "Japāna veic izmaiņas aizsardzības stratēģijā / Raksts - LSM",
+          "publisher": "LSM",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPd0RmX3hkeTQ4Y0w2N2pOa0NzWWRzeV9FV2NVRXdjbmlZSFJOdHVCcTZGenc4dkJ1NTBURDVfLXZEU3VYRExKekNDZUlNUjBfSlRvUmEyU3NRaERTVVZyRmhzZFRYN01iVTF5T2pWUEYzeHBLWHZHMzBTaF81VXNVN3o0QldJMjhweWl0ekRZekNWQ2Q3NVhJeEE5ejFVZ2VDSjNwNFhjdw?oc=5",
+          "published": "Fri, 18 Dec 2026 18:40:57 GMT"
         }
       ]
     },
@@ -50,34 +81,34 @@
       "label": "Business & Economy",
       "items": [
         {
-          "title": "What to know about Elizabeth Holmes and her fight to get her fraud conviction thrown out - AP News",
-          "publisher": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOM2hmT3dlNW5yUkhvd1dIY1NCUWh5S1d6dVJ3TlNDRVQwTGhTV1Qxdi1OYU5uQ1ZaOGI1WEJMOVh4V2FoSlN5ckFBeDJrQ1d3Wkkzc1plSlBCdk5LTkpjUWpBSjdoNzhuZTBwWlZ1SDRtMTdNUkdfOVVaa3dEc20tLVpxdGw3NjZkdy1FbGpzaWM3aHFtLWowZVk0ZHVOa1E1VWxTeUZqMkNUTW5i?oc=5",
-          "published": "Fri, 18 Dec 2026 21:26:00 GMT"
+          "title": "Volstrīta turpina kāpumu, investoru ticība mākslīgajam intelektam saglabājas - Investoru Klubs",
+          "publisher": "Investoru Klubs",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOTTNMWl9vYmd5M2p1U3g5UE5aQ0gweWtEdDNFOGJlVDZUdG1JbGliMHJ6M1lMVEpvelhMN3ZTTHlEOWFuWDdnZTVCa2JxclVkWFBrUUczTVVlbktGd3phSHVzcUh0aEx5R3JpUjhyczBtYW9aMnNwM1doVnlDa3dncUN2YmpRclpkRU5wTU82ODFJUi1veVRjYjQ0c3FaS3FMWkRZcGxvU3Vzc29NOGdTOS1DRWFDbzRwLXBrMld1eXk?oc=5",
+          "published": "Sat, 19 Dec 2026 01:01:06 GMT"
         },
         {
-          "title": "Nvidia’s Board Tells Congress It Had to Bring Jensen Huang Back - The New York Times",
-          "publisher": "The New York Times",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQV25fVnVib3kwRXpDYmFKSXlsNVJ6UklxdE56aXpWdDFrU1dRWS1PRVZmQmlQaklpaUppWEU3Yk8xMVhQM0R6VGw0dGtXdTVxMjJYdFlxLTNYeWM1X3NCNGxhMUU3QWhkWEludUtjRU05S0FGc0ZJUkI2R3JOMkE1d2V5TlBGTzVPTlV1LTB2VnotX2swVXhj?oc=5",
-          "published": "Fri, 18 Dec 2026 20:11:03 GMT"
+          "title": "Nvidia akcijas kāpums palīdz ASV biržām sākt dienu pārsvarā ar pieaugumu - Investoru Klubs",
+          "publisher": "Investoru Klubs",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPQVdhQWFrXzNNXzl5dGRUSVlnUGRSU3hqQ0U2eHMxYjRLbjZtOTdOWFBOXzN3dkE0NFlGMUVmMVJGbmdVa09PcjZzai1WOEExanVzWUJ0aHNVbnJ6U3BCVFNScWdLWnllZ0FJWFREMkJRc29JSmV6SEJJM1A0X1RoTjhyWkttMV8wNkdKRF81T3V2RHgwWE1DbmZJMEtWRTRlNUVyNFhLaEdPZHpqNDBsUWFQWmNUVThoQ2NySEZB?oc=5",
+          "published": "Wed, 16 Dec 2026 14:38:59 GMT"
         },
         {
-          "title": "Nvidia Stock’s 12% Lutnick Rally Looks Like Desperation - Barron's",
-          "publisher": "Barron's",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBQYW55cDU3Q0N6N0VoOEUyXy1wTTRHWEl0dXExemp1RHNNNXdqbnlLeFFyQlhKVUNFek9UMnBfd1J1WTd2ZzJNS1Y1bFhlMmRKV051eTRXX3laSGFqWnQxOGprNlJRUmVNajZWY09WSW9icmRuVXJOMXhWRQ?oc=5",
-          "published": "Fri, 18 Dec 2026 17:51:00 GMT"
+          "title": "Anthropic plāno iegādāties Nvidia mikroshēmas par 17 miljardiem dolāru - Investoru Klubs",
+          "publisher": "Investoru Klubs",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbTVzWmNwTFplT3dHWWdjMFJkdV9Od3VrUlMwODhHbjREOWc4bWxZVXZ4eGdsdzNXb3pvazNMVXdEOUR5WmhxR1Z4Q2lFMklYdEtvekhZUFUxVDRuYlhXV0pra0NmTGlyeHJyMWgxem1Ic01XVXV2VkVrNkt1SXNIbWFnQk9QUk1MRzhKcUlCR3JxeGNpU0hqYXh2dkFyTjh3czdwdTRJNC05dk0tdV9zSkNWUVZuaFdm?oc=5",
+          "published": "Wed, 16 Dec 2026 18:19:07 GMT"
         },
         {
-          "title": "Dow gains 600 points, Nasdaq rises almost 2% to cap three-day rebound - CNBC",
-          "publisher": "CNBC",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB4SmlPYVdCTWJ5WHN3RWdPcFNlOTdUTVlCNUp4RnQzc3M3eF9LbVJSWEYwYk94Und2SlZnSHdVMFlwVXVMWkVUeDViYmx0LXdTTDgwMjNBOXctOGtOYjl1eWRXUkx2TXltRUNpVDlZT3BsbVpYRzhZ0gF8QVVfeXFMT0U0U0FlRkZWZEtLNHB5REJpdG9fdnpzN1AtTUJ0N0VpY1pRZnV4ajh6NkJJakgxaThLMWdwcE05UFBUSUtYanVRMlBKb2g1bUdvZmRJdlVrb1VUTjNWQmN2TU9hUXYyV0VKZW5BX0hYUUY2ak5BZjd4cDQwNg?oc=5",
-          "published": "Fri, 18 Dec 2026 21:39:00 GMT"
+          "title": "ECB, visticamāk, turpinās paaugstināt procentu likmes arī nākamgad - Dienas Bizness",
+          "publisher": "Dienas Bizness",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNVFBod2JoMW5acE9INy1INGtDU3BUUVFuUEF3ZnNCVWd0WTJ2Yy15UFQ3OWJjY1J6OUxVRFRnbFBGalJHbDFkOW9RaXlNYlQ1M1hkRlA0YWMxU05namc2NWFCcWxGUndDci1qODFxc0ZzcmRob2Iyb0p6Xzd5THlONVhxSlhuZVA4WDYzcw?oc=5",
+          "published": "Fri, 18 Dec 2026 11:25:50 GMT"
         },
         {
-          "title": "Anthropic market cap tops $2 trillion as stock soars to record high - Yahoo Finance",
-          "publisher": "Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNkM0M1ZsQUVVanRybHpXR2ZHckMyOEtRVDVfZFBxRGFQY0pMMnVjUUh0OVZMMldhQU95QU5fXzVNMUxzdTJRcEhpaVUtbElqUjdWLTRkS3ZqUHBIWkJIbEhTSjBrV09WZFozQkkxRUNXRm9oN0RwM2t0MVZ4YTRWSU1NdHdlcm1yb2trTU1iZkZxcld1alhBY2VqTERPUk9Qdmd6YS1MV0FPWHpFa05yY0E1bjNEVGRYcWM4UzQtTUE?oc=5",
-          "published": "Fri, 18 Dec 2026 22:10:09 GMT"
+          "title": "ASV piesaista, Eiropa zaudē pievilcību: pasaules bagātāko cilvēku ieguldījumu plāni 2027. gadam - Investoru Klubs",
+          "publisher": "Investoru Klubs",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPNVBLeGtUYlhRT2Z3QnlXeE92QWVDaXFoVTlpcFJ1aXRpLVdzbHFpZVh3Z0tnMExLVGlEVWppNlhjYVJxVkdjNy04end3LVJYb2pvR2hWemhIN2JNeXhmdnF1ZzQ3N3JkNkJaMVFOeFdDZi1PaF94UUZ0cmotb044TFhlRklpemVnN0VqNEtjV25pU0dpV3VqWS1wQ3Zqd096U2d2SmxWaE5zX1E3cVVLcUxuRWVZeFRGaVFQWXp6R1dfXzlKaG1GeTdaWGFmN21jTXNnQjB3?oc=5",
+          "published": "Sat, 19 Dec 2026 09:57:09 GMT"
         }
       ]
     },
@@ -86,34 +117,34 @@
       "label": "Sport",
       "items": [
         {
-          "title": "Ricardo Juncos Steps Away as Team Transitions to Hollinger Motorsport for 2027 - INDYCAR.com",
-          "publisher": "INDYCAR.com",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBDbzV5NURwYXV3TExpUGNKU3pJN3Q0cTBpTTBzVG5FZzVFZDlOVXdFdUtueHJYaFhWY2JWVzlUWnVTNkFjYzRhOF9sV2pobUpCTU4yWThsVEpRU2hCTDgxeA?oc=5",
-          "published": "Fri, 18 Dec 2026 21:29:56 GMT"
+          "title": "Aparjode izcīna trešo vietu Pasaules kausa posmā Ķīnā - TVNET Sports",
+          "publisher": "TVNET Sports",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOa1Y5NUdQWDhHWDBVUWNkZDVYMVlfRFM1cHIwVG1pRC1JR3dLRFZtYU5tSDV2WTFnZ2dkUUR2bllDTFNzYkRRQjhldnJHRDJlTVpmZzRDRkN6WUNteUpaLUdwaTNIOTFhRmtlZkpBUnYxWm1DYndQU1RYTG8yS0ViSWthLTZqelU2ZllOeEFn?oc=5",
+          "published": "Sat, 19 Dec 2026 15:54:49 GMT"
         },
         {
-          "title": "Sainz says Ferrari contract discussions were ‘super straightforward’ ahead of Imola weekend - Formula 1",
-          "publisher": "Formula 1",
-          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQakZQLXB6RzhNbVZ6V01rRDNOR2RheEM5NFNYYUZySGJwM0sxT3pVUmpucjg3WjIxVUJhVlV1NEx2MHFieXlJVDBqZjRzeVd4X0F6SFJfdm1Kd1VNdGRDd2dhVTdzMmJ4eXJlaUtuNUlfMHMwMkcxSGx3ZFFGMjZRWjFuZjV6Wk1kajhQUHZieG15WnNIdFVSWlozd0RiUGFHMC1MYnBUS1hfeF9kQi1qemlpbkJDaE0yenRsQm9WQVBRNzBOUVJDaENvcG9rQVFwU3B6MnBtMEZXUW5h?oc=5",
-          "published": "Fri, 18 Dec 2026 22:38:15 GMT"
+          "title": "Vilmanis iesaistās asumos, Balinskim septiņi spēka paņēmieni – Hokejs - Sportacentrs.com",
+          "publisher": "Sportacentrs.com",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNZnRYbFA4c0Zyc2NkSXoxNmQ1dGtEWDRhYnB5Mk1OVGVWUTY3Q3UwMHZiOUR1OUhuLU1Cel9JVkJVMEdVRjdfNFFpQS1uQk93MXViYmdYV2IzUVlDNzFtXzJyZGJ6dnVVTVNvZlhwcXpwOGMwWXVlT05ZQVp3T0pUWg?oc=5",
+          "published": "Sat, 19 Dec 2026 20:56:00 GMT"
         },
         {
-          "title": "International Golf Federation confident golf will be part of Olympic program for 2032 Brisbane Games - Yahoo Sports",
-          "publisher": "Yahoo Sports",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNaUNMNDFZTjdMNVpaX1M3XzNCZlAxaFU1bzhFcXRsQ1ZDS0JDSm51eFVtRzlxM2lfdG1oaEd2dHFaSFFpMHdzMnN4TS1OWHhPNWpPR3pGZl9FY09VZHVDQmRNYjdrVFVlaWw2V1lFbHVIWkJETnhDLVVGMlNKY3ZLRXFoUUJoQXJuNUJGWkFSZE5tNUY2R1JHU3VmX2tDaFk?oc=5",
-          "published": "Fri, 18 Dec 2026 22:30:56 GMT"
+          "title": "Sīrsam sezonas punktu rekords apvienotajā līgā, \"VEF Rīga\" droši uzvar Igaunijā – Basketbols - Sportacentrs.com",
+          "publisher": "Sportacentrs.com",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNM2d5cEZKeG50eDlWUlpCU19Od0JFcXJtNDdvS0kySzNIYkRIRWg0RUVWaTJ6STR1Y2ZJZUUzYXEwb1F2cXgwTEZKb3pyTXFUNDhqTmV5SDhyMktfWTRfb0tRUGtDc3hCLXVNTDVCbnVEU3BndDVidzZSVUVmY1hkdw?oc=5",
+          "published": "Sat, 19 Dec 2026 17:48:00 GMT"
         },
         {
-          "title": "Predicted XI: The AFCB Team To BEAT Coventry City Tomorrow Afternoon - Yahoo Sports",
-          "publisher": "Yahoo Sports",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPcEZtMFlwODJKcmNZa2lzdjhEUFFNckxrZENMTWJXRmNIOGJZcnpzZTBWWW5UeWF5bnY3WUlKQ1dBS0NtLWVnTFZoOGNhQ0E3ZHlfcWZnXy13eU5qLUx3RXBVWVhHTWNsaGNpQzB0Uy1ONlFGcFc4X2t2OWgzbWJoR2RPWkVnZHF2ZUFn?oc=5",
-          "published": "Fri, 18 Dec 2026 22:09:53 GMT"
+          "title": "''Ventspils'' zaudē ''Valmiera Glass VIA'' - Ventas Balss",
+          "publisher": "Ventas Balss",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPNkZTWVFhNlRPaFJIUDVveEpjOXluWnIwNGZUdllfQjVvcm5Cd0VQcXJnSEs2b29XdnYxYWVaSHNrOHVqeUpMV3JteWFkTHdfSnF5M21DM2hyTjVpOEo1NkhwT1RTVFl3bkptOWZ6ZktDUzRtcy05WHBNeVJmNFJMbVoyWE9zRzg?oc=5",
+          "published": "Sat, 19 Dec 2026 17:43:43 GMT"
         },
         {
-          "title": "Exclusive: Gianluigi Donnarumma Fully-Committed to Manchester City Amid Recent Transfer Reports - Yahoo Sports",
-          "publisher": "Yahoo Sports",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOemtfaHF4RUlpdjR4bTZQc2ltUVQtRHQwUzUtdGV2LVVyYVg5b1M4cWJJSk42WllLSFI2MTVJU0VSWUpEQk4wZmtZei1wNFpERUh0OFh5aXJrQkV1bmNCTXFzVkYxdzQ0SGxDcGYtNGtHcnZ0Z2Z4ZS1ZdWw4b2dHVktpYUdPTUUwdTJpZ3BfUEltWVRBbmNTd2FiM3JrUUZmVHI5bw?oc=5",
-          "published": "Fri, 18 Dec 2026 21:31:00 GMT"
+          "title": "“Kurši” pēdējā periodā tiek galā ar SĀC un nostiprinās labāko kvartetā - liepajniekiem.lv",
+          "publisher": "liepajniekiem.lv",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPLWJLLWFVX3Bna2xqeXpHdXNFQ3Z0MFBKeWtMQlhOMzZiX0NPc2VZWnJkRERESHlzNEJDRS1vMDFCeDR4LUI3NVZYaVpZMzhfVWN6VE9oNzRuYk95MC00aWl6VldCY2NpYmlGRzVkN2Exc0hTVWJpRS1DdzQ0dWNwcGZoYmtzbzM2SVZLSE1zdklKU084RUVIME9QVVY5eTMxOTk5dFl2RUNwM0JGZmM5MURXOFY?oc=5",
+          "published": "Sat, 19 Dec 2026 17:46:40 GMT"
         }
       ]
     },
@@ -122,34 +153,34 @@
       "label": "Science & Technology",
       "items": [
         {
+          "title": "“Warmly” tīmekļa vietne tavu “iPhone” pārvērtīs par roku sildītāju - Kursors.lv",
+          "publisher": "Kursors.lv",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMUQ1RGMydlJfS0tra3JrNlpDa0ZtQXhiZkNyWnZRQ0xNUFR4NW83RmIzdV9VRzdvVmo0U29xVGJTYkRFRHFhTzQxOXJ5ZXpPMzZSd2FyMTh5aFliUFdlaDhiNk1oLUpWdEl0bnptb1N4MmdGSHhrbHoweXJTTXVPOGRxMWJJdzR0TlJaNklJRE1iYnd3V2JYdnRJMzNYSnJyNFE?oc=5",
+          "published": "Sat, 19 Dec 2026 11:00:00 GMT"
+        },
+        {
+          "title": "Īlona Maska “Grok” atkal ierauts skandālā – čatbots sniedzis padomus pašnāvības izdarīšanā - Kursors.lv",
+          "publisher": "Kursors.lv",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOT1FaQmNqZXRJZzVueGgtMlk5YzU4WGNabm1EXzVWUGlHQldWUHlsbjFyX1dyZllTM1YzbG56TzRNUVY2dTJNMVpmS1FmVmUyeWs5YlY3VmNOdUNPa2wxbmlwaWswTEprTFFIOUhBU1NsZmtldFc2cHUwYTFDQ0RCek1JbXZEb2taNVVRT2dCbHJHM0lrN2EzcG1jaUJyTVJWZnVhWFhWVnk2cUVVNUQxQ0dHTDFwaXJq?oc=5",
+          "published": "Sat, 19 Dec 2026 10:00:00 GMT"
+        },
+        {
+          "title": "“Google” prezentē “Gemini Helium” – ātru un efektīvu MI modeli liela apjoma darba slodzēm - Kursors.lv",
+          "publisher": "Kursors.lv",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTWVtVDF0bzJfLXpCOU1LRGFmOVJQenVPVWdPZDc5TThHYzNaX0NfUk1RMndjS1lPLWtNaGZmb05NVHJNakhHOFFvbE1Xc0h3Uk1HWDIyeENhY2xZVC02djhfUUJmLU1QNGU3cTd4clFRMWJIWXZfbGRoZ2FCYjNHc1pLUG1RUFJ3bmE0V0MwQmFQUGF3anFSb0VrZlhvWEpIY1RXeVBzeUhXQTR3SFRabnRHbXo?oc=5",
+          "published": "Sat, 19 Dec 2026 08:30:00 GMT"
+        },
+        {
           "title": "GTA VI: spēle atkal aizkavēta... Skatiet jauno treileri! - Sortir à Paris",
           "publisher": "Sortir à Paris",
           "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPQWZQNjNxZ1lBeXdhN09XRlJzZTlpWlQzZDlsZnRfTWZvVWRGcFp1eFNWa2xvMGRhQUVIZkczLUhHTU15UHM3WHFoRURkc01HeC1aeFFkN05oeFJTMHp4YnIzSFhZanlKMDlTWFd0dzJQSS1ZcHExbkhwZTBETmM2WU9LSVcxTUZ1UXJmOWlfNHpXNExxRkNrWjd0U3JKSFVJdVRRMHU4d1hMMUUxN2JVVkFscGZDTHRHSDNtS3JqS2d1c0x6c09Ud2lVMDdQbGN4eU44aDJIUUZmLVdOZDhoQjNGYXZVdw?oc=5",
           "published": "Fri, 18 Dec 2026 19:29:17 GMT"
         },
         {
-          "title": "“Apple” paziņo, ka “iPhone Duo” tagad ir pielāgotas vairāk nekā 500 000 lietotnes - Kursors.lv",
-          "publisher": "Kursors.lv",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPclRJb2dhX0JJWXpqSFF6VFdxak1oOEVSaTlqd25vRjlOVF9DUWVrTm1JcHA5U056NkpsempKS1V0TWxQYVVud3VQZ3hhS0FqMlQ3NWxqd1hCRVFLM0VHOHpRWVY2SzJ1SmxLcHB5ODgtdDdibkpFcnNHTXZwb1B2NV9Ha2JFSFo1TVZWSEhhal9GNC14NU4zU0FWUG5VRGkwRk9VVWI1ckF1TTQ?oc=5",
-          "published": "Thu, 17 Dec 2026 08:15:00 GMT"
-        },
-        {
-          "title": "“LG” televizori, iespējams, apskatos krāpušies ar attēla plūdenumu - Kursors.lv",
-          "publisher": "Kursors.lv",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcVV6aFIyRWJwNjZ0dWJLMkZTdFVubW9YVnRRLWFLMTRDU0dlUEh4aUVYVlFtMEFsVkFzdnp5LUVXR3h2a3hERnAwTUxpbTBoS1lQdFVZUk00Y1IxUnBRWTc2OEdGN3NUelYzTERKempQQTZwSUk4V3JFSlU0Xy1pVk1FeWRGWWt2S0Y0UnFRdE81dlFqN2NvbA?oc=5",
-          "published": "Fri, 18 Dec 2026 10:00:00 GMT"
-        },
-        {
-          "title": "Pētījumā noskaidrots, ka MI sejas izteiksmju analīze var atklāt problēmas laulībā - Kursors.lv",
-          "publisher": "Kursors.lv",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUjN5UUVlc1VsOGthWFU5bU9kVjU4cV96bFh4VE8yVnA1QUo0ZS1Hc3E2Slhkb0xkUGpGUGNVekthdHNSWFhSaUd6bG9TWUZnaWNNcUJjNFIwM1RwaXNPSTloc0NHRWhDQy1USDJBcS01N1dLelR5TjROREE0bUtCR2lCT0hnZGFfdmswMlB4d2lmcDBTRG9xMm9xanJ6WnZTX2tTbUJpMHRDREFtdVM0cQ?oc=5",
-          "published": "Fri, 18 Dec 2026 10:30:00 GMT"
-        },
-        {
-          "title": "“Apple Mac mini (M5 Pro)” datora apskats – minidators ar divējādu pielietojumu - Kursors.lv",
-          "publisher": "Kursors.lv",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNR0Z2RzFrZlpPa1NkRXI4eFdLaWY4VGJROWhiQUlLc1NoNmwtSnNMbEhrQ0MwZlV4dDNURTJiQ1NjenlDZzRWTHdFV1hEeHlHbzhlbkt3NnZ1SmpyaEdfSWFlYnlpcjYxU3JIMURYeTZaRXN6ekc4d3VGVGNsdE16aWltTUNzb0lzQ1g4aVl2clBDVUJlXzFKb1pLV0pNbXdPdTNCS2hB?oc=5",
-          "published": "Tue, 15 Dec 2026 11:30:00 GMT"
+          "title": "Apple jau ir sācis testēšanu iOS 27.3.1, varētu ierasties pēc dažām dienām - Letem světem Applem",
+          "publisher": "Letem světem Applem",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRll4aGdUU2xDRHROLTdnYm5EbHo0TmItVnJHQ0F2MDV0THQxQm5RdG9PMUs1SzUxcjM1X2hwWkZUNmxJbTdVeU9ZbDdxT1NaV3FYWlp2ZkdrYjM3LWpoYmx4dkswTW9DT3htd0JHQ3BLek52RHR3Y0MyOFBIQmx6Y0Q5Y2tCYWpXRGdaYlpJOUE0c1BNNkduTTlPM3JGbzF5TUNSaExkeUVjMkFCQ20w?oc=5",
+          "published": "Fri, 18 Dec 2026 12:04:30 GMT"
         }
       ]
     },
@@ -158,34 +189,34 @@
       "label": "Football (Global)",
       "items": [
         {
+          "title": "Premier League Soccer: Stream Liverpool vs. Tottenham Live From Anywhere - CNET",
+          "publisher": "CNET",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPaUR4YzNFUVRLUGdDVFg2TERldEgweHpMcmlMQmxjVzk4Z3lWajhrZUtwSTFiRTlDYmZGQ3VPT3VXSUdCTld6X2VMbGdFS2xfUWVfQWhsa0tnb1kwcExPcTBLVXpLcUUzYTcyeFhVMlVWWXh2TWM0dGFYV1hUUjFNbjBvX25xYW1KS1hKWXZLemRPUDI0dFZxZk9nZ1hWYVFs?oc=5",
+          "published": "Sat, 19 Dec 2026 14:30:15 GMT"
+        },
+        {
+          "title": "UEFA’s new hospitality partner BEYOND: ‘We are against dynamic pricing… that is trading on your customers’ - The New York Times",
+          "publisher": "The New York Times",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNeVZlbVI5WmgxTnRWT3FFNlFObUh5QU1VXzNwM201UURyeW1YU2ktS2N2bW12eUV6WEVzWEV3ZS1Id25QWUdpcURNVVdZdFBhS05oeTUycXFRT1lxWkpqb2J4eGpNTTdIRTIzRWU0WTlMQVd2UGdNalozeUNKYVhEUGswSHhRQVJBSkF4eWYtd3pYS0ZUVW5IWDFNOUpOaElVcFhvQW5aclp6Rm8?oc=5",
+          "published": "Sat, 19 Dec 2026 08:33:50 GMT"
+        },
+        {
+          "title": "Britain Premier League Soccer - Idaho State Journal",
+          "publisher": "Idaho State Journal",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxObGlhSU90Ry1NVjlGWnZ0TzUyYnI3TFlKdlRPZVU2bmZleGtiSS1ZS2k1ZW9MYlltVk1yRGdLcHZGVHhVT0h6aFV2U21KTV9CWDFYUDdJalYxdlNkMFl6R0JNVENHUU93UU1IallKeU96SGV1V0xmUkF5N2xYX3p4VEJISER2TS01ZzZnWUtIdHZfazQ3MW5HUl9QWkRneHpzWXpZRGNqcktRQmx2NDl6eWlTRUhVVGwyeERYcnZWNDJ0V1F6Nmc?oc=5",
+          "published": "Sat, 19 Dec 2026 18:48:22 GMT"
+        },
+        {
           "title": "Soccer-US Lawmakers Press FIFA for Details on Netflix World Cup Deal - U.S. News & World Report",
           "publisher": "U.S. News & World Report",
           "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNRVRKcnFmVXFkM0xmX2JRSUxKWVZWS1pRR2lKQk4yZjRGWTFyVDF5TmdIM3RxVktQeW54NC1zYzJVSDc2VVozTm9DUk9HRGUxUEtLMktHbm9YbzhYVEtCYWkxX3FldVV5UDJwaVdQN2ZCSVNNZTNQVEcyLXJibmR0Uk1PbGFqV1pUeUtoZlpMUDk0YWtNaUItWXRhVTVhM3dwcUtvdjJDT04zazA1Q0pUUEVhT1lVaVh3V2djYURoVUdUVTQ?oc=5",
           "published": "Fri, 18 Dec 2026 19:54:00 GMT"
         },
         {
-          "title": "Could Netflix US World Cup deal change sports rights landscape? - BBC",
-          "publisher": "BBC",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1tdTdvckIySVdKNUJxM1gyWE9pRzBYTDF0XzdPcWtCdHo1WHd6S1pGbGxiNk43RWYyM202VDVwQ3ZzTnhoQ1A1UFNDWVh1YXpOY0dzRjNSYzFxWlA1dVJsSHZwTXh0RE5i?oc=5",
-          "published": "Fri, 18 Dec 2026 18:24:59 GMT"
-        },
-        {
-          "title": "Marseille to play Europa League home games in empty stadium as UEFA punishment for fan violence - Newsday",
-          "publisher": "Newsday",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOSU5iYlFsMW1NZHo1WUVUd3NSdEV1R01Fc3lTV1o0TG0xV3BEeFQtUGN5YWp1azRlR1NDZkc5bEFDd01PZFBrRDR1R2NaR2Z5a3BaLXZha00wVWQyeHN0cVRuUTB1YUY3LS1VcnAyXy12LUpsa3phTmlkSUpwa19BQWVJZ3hkeG8?oc=5",
-          "published": "Fri, 18 Dec 2026 15:18:39 GMT"
-        },
-        {
-          "title": "Frank calls on Premier League to sort 'very congested' schedule - Yahoo Sports",
-          "publisher": "Yahoo Sports",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdm9sZllKQzVWMFdQamc2bHFrM3RfX3VHNlQ3WXlrdmVScWh0S0xKclc2MThEU2VVa0Q1OXN4WTRIYkFqc1dGUEdJc3hUbVJ6SDVHN3NOTzZzbWZxN1EzVWg4M1Q0UVZXVVhOTHNkZzMwZVBYMEwxR0J4eGh2NGo0MFB1emtMWjhvTW5XZGN5U3c?oc=5",
-          "published": "Fri, 18 Dec 2026 15:42:27 GMT"
-        },
-        {
-          "title": "Report: Roberto Martinez set to be next USMNT coach - NBC Sports",
-          "publisher": "NBC Sports",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTW5vS1Q4ZHU0c3BMMzY0SFk0RjFQQk1nMDc1YUlkajBlYUl1ajRRbG8xMlg4UWhIWGFKSFZHMXo4Z2ZBb2tuU1BhQ0g4TG9wRERDTVpHcG9PWXV0RGowZ1R1WmVmR2NXMVV4MTZIeWcyUVZGbEtVUnptSl93aHhVc3FSdTNPOEFhNEdjV1QtMXFGUQ?oc=5",
-          "published": "Fri, 18 Dec 2026 16:51:21 GMT"
+          "title": "Britain Premier League Soccer - Dayton Daily News",
+          "publisher": "Dayton Daily News",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPbno2azdWU0ZKd1pjcHpucFdJSnVzRHNKQXd4N1Z4RVI2VVg1QTY2Wk5JeG9XT3pvNTBLUXNHOG9pdTNvejlkbkxPaG1tYzBpejFaaHJiOEREWWNjZzF2cFpyTGlTSjBNR2ZOUkNJX2V6QTNYV0xobS1kbkR6QmlVbzk1RUM0NG9ySHM2UTRGWFV3LUVKVTFyZTk5WXJxcW9iTUVvbHZoX2hOV3o5LWdoaXd0dWZyVUFhcGVyUHlfSQ?oc=5",
+          "published": "Sat, 19 Dec 2026 16:52:17 GMT"
         }
       ]
     },
@@ -194,34 +225,34 @@
       "label": "Entertainment (Global)",
       "items": [
         {
-          "title": "Justin Timberlake reveals childhood sexual abuse - KTLA",
-          "publisher": "KTLA",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNOUdGblhFVmpybzNPNUNMcjNqVG0xS2FVNGRyUmt4WjNFOXMxN2VYeFU1bkQtQm1XdEloNDBGQkhON1hhWXFkdDQ1UkpEUmdSMVNmZVBrbHZCSlNiOGlrTDJMMnZUNWM0UHBSeWlWXzUxUEpjd2R0U25hSHE2RUx3OWtxS185SVnSAYwBQVVfeXFMUGwyMEVtOEVWbmliZ0VoUFUxM2NkTkJ6Nl9SMnFoeHRqVHJUTmJ2RVQ5Wm0wTUtydUVFTGFPd2Zua2htQ1Z0OXFYdHhnWk1jSy1ET1lBMjlDdnp1em85S1BRSmtrb2NLczlLVVZFbWczYWhCX1ZBYVZSbDh5OGxENkZqM0o2b3kyemlPMFk?oc=5",
-          "published": "Fri, 18 Dec 2026 21:50:34 GMT"
+          "title": "‘Dunesday’ Brings Marvel and Dune Fans to Sold-Out Screenings - The New York Times",
+          "publisher": "The New York Times",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQdXhpbW5NUERMTHg4TnlPb2VXcEtLZ0RiVW9zMHRjWmFvckZpaDVKb2lCSEVvYjI1N0JGbEVGN1g1bDNXRUM0ZTVaUlNWOExjdlp4bnk3alNPUDhrc3RMSVdxTmxkOU9RbDVSTnVzVk01NDg0ekM2aDZTc1dvNnIwUlY4Ym9nX0NiVmY1dy1CODFmNWZHazBsVy13?oc=5",
+          "published": "Sat, 19 Dec 2026 10:02:02 GMT"
         },
         {
-          "title": "Justin Timberlake Was ‘Hurt’ by Britney Spears Writing About Her Abortion: ‘We Both Agreed We’d Never Talk About It’ and Then It Got ‘Weaponized Against Me’ - Variety",
+          "title": "China scraps ‘Dune’ premiere amid Dalai Lama-inspired costume controversy - Al Jazeera",
+          "publisher": "Al Jazeera",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWTBkRkZtaFBoS2tqRUp3QWZqVDNpemFiblhYcXlNMFdWVXRsMHdXMDdSQUtjemU4SWhtSGFVOU9yRWFjMnVEZzRvMUlZQlNhRzFfZFROQUJ6NldSSmdJeVJvM3pVRVlXMzJjdDVFMUtCc25QaGxuUTFkRnZ4VlJWNFZibl9HejBMUGtBWVd0amFaVjR4M3U3TUVhUUQ5c1ZxTzRHZUMwNzl5QVM3aVZkVFNqSdIBuAFBVV95cUxNa3NJdGl6N0EtZzVKQzhYS19WZ2NuUHVBc1NwdFBpcWVBelFPSVhsRGdRRDF3MVREdWI4Vkw2U3R5UzJ2MDFqcUZpZjRiWjNOOXNFcnRVMlV6YUt5VXRxNC14N0VKcnNoenBwN2xNMENNUmtZR1M1eEJTQUF3MGNKSXlxSkQ0cE93d0prZUtkU1Q2QmltemFOZ0FqN3gxVDZORDhqVWU4M0NGV21iZ3NmWDQxMFhHSXow?oc=5",
+          "published": "Sat, 19 Dec 2026 19:51:04 GMT"
+        },
+        {
+          "title": "'Avengers: Doomsday' Breaks Opening Day Record with $180 Million - Variety",
           "publisher": "Variety",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQUlVFVjlLeTc4NVNWcWlWMnpuM1VhT0dXTG04Q2pGa01lem1qdEZQc0NJRjh5NmdQRmxUWG90Nmc4Q1dYVTJJdS0xNDN1OXRkU1JrQ2xNLXE2OWpUMXAtSElER3pnM2s1a2JJMGFhMVhkMGRjQ1dqcW9XbEpHb1FzMGFNejF3WFBXdWZsWWN3NUx3ajQ0cHd1YXQ1bTdDd1FtTUd3?oc=5",
-          "published": "Fri, 18 Dec 2026 03:45:00 GMT"
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbnhjQ0c2LVpvMXFHQlJVbDljczRtR1Z3R2s4MmJ1TFJOSm9xZnRFWGhGTGNjT2stT0pDZXJNRDY0ZkhmRXN4b2U3a0VRVTQ3Y2ZhQVNESzVIblNBWjA3WmhxLU81VlhNVG5KRGxLQ0lDNzZFTElCeHZiNVJkdmdNWEhWUkhpMDBuV2R2aVZZQy1CcGM3aThJMEE0MUEyaDFRNDk4d0lhSng0UzQ?oc=5",
+          "published": "Sat, 19 Dec 2026 16:39:00 GMT"
         },
         {
-          "title": "AVENGERS: DOOMSDAY Stays on Pace for Historic Opening Weekend After Setting Domestic Preview Record - Boxoffice Pro",
-          "publisher": "Boxoffice Pro",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQVE5kQV80WTl2NkxrdUZSLVUwdm8tbUlZZXdEaXJMdVNEM1V5YkZ5UnJWSjk5d3pUQXV1R3JSY2w0cFdQTHY1ZnkwY20zS3hnR3A5S2N1cWFLQ1lNSnNPa2lHTFR6X0ZtTzVBWUo4QVhMdVJiOGJtVzIyMllOWTM4MlI0VG1vMG5rOTNhcU9tSXktRG14OGEybmo2WGNMaDZfUXFubWs3dXE1YUVmNXNMZW4xa2Y5T21fVVZKV3lYV3VIRjRPRU00?oc=5",
-          "published": "Fri, 18 Dec 2026 21:26:24 GMT"
+          "title": "15 Best TV Shows Of 2026, Ranked - TVLine",
+          "publisher": "TVLine",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBSTmhPNTZsa25nU2NGYnFoaHVBMTg2UEtOMTQ4NS1RVXViUk1sajJrbnotd09mVG9hZ0ROWW9OMHI5dnMtU0pQZU5jQU14R2tVZ1lkOXNvN0ppa3MwcHAxX0FvVDR5M3IzWmlISg?oc=5",
+          "published": "Sat, 19 Dec 2026 18:02:00 GMT"
         },
         {
-          "title": "‘Leanne’ Eyeing Move To CBS As Netflix Cancels Leanne Morgan Sitcom After 2 Seasons - Deadline",
-          "publisher": "Deadline",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdDdWSWpOMjVmR1Y1ZkF2eDc2Znozcm1OZmRtcXpPQjllV1lVTXZhS3llS0dGWC0tMGlpR0lZXzB1UXA4SXkxTXpScDFmNGpvWDcweFpVTldxb3pMWGstWW5idXBTV1JtYzJ1eENaYUdtVnRwNW1HZ2ZibGNwX2stZUMzMVduMEV6c0wwVkZEdDJpUkdxajFQbnlCS2hvWV9T?oc=5",
-          "published": "Fri, 18 Dec 2026 17:00:00 GMT"
-        },
-        {
-          "title": "Kendrick Lamar & Dave Free’s pgLang, Park County Part Ways On Matt Stone And Trey Parker Film As Project Continues To Move Forward At Paramount - Deadline",
-          "publisher": "Deadline",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPR0JyWllWU1dnWDk4dEI2RTg5dGtELTVPelA0Nm1YUkJwQ0FER0xfSmxQbmE1VHRwOUNoaTVacGVzMk5iQ3NCb2tvdjBfM2NmU1Yxdm1XMHpac3d5Z1F6a2pUN3dhN0ZXc0pOYnh4S0swRFhqZUFrTWNKbTYwdnMzZ0QzYkdrLUJnbnI4aUQ4cUpvd2hRQjlLVzU5WTVFZDJnNkE?oc=5",
-          "published": "Fri, 18 Dec 2026 20:00:00 GMT"
+          "title": "Kim Kardashian Mixes Leather and Fur for an Edgy Holiday Party Outfit - InStyle",
+          "publisher": "InStyle",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNbUxxRTAweExsT1ppVlg2TGotM0dzbW9aUkFELXNRNEplNHd2X2lESjFUdU9LQWhmejBRU1lpZG1XUENoM05kMFRtRlJjdWM2SEdlQXAybUczVktyUkRyakR0bGd2Z2lnN3dNLWFSTVRxOVVyLXVmSnFHbmFYYmRWZDR6MkdGLXFrOXdVeEotSnJqQlNoSmxVa1VmWkY?oc=5",
+          "published": "Sat, 19 Dec 2026 22:01:57 GMT"
         }
       ]
     }
