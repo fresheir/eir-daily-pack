@@ -1,78 +1,47 @@
 {
   "market": "AT",
-  "generatedAt": "2026-12-20T00:29:15.240273Z",
-  "validForDate": "2026-12-20",
+  "generatedAt": "2026-12-21T00:54:54.333304Z",
+  "validForDate": "2026-12-21",
   "source": "Google News RSS",
   "topics": [
     {
       "id": "local_national",
       "label": "Local & National News",
-      "items": [
-        {
-          "title": "Wiener Einkaufsstraßen im Weihnachtsendspurt - ORF",
-          "publisher": "ORF",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB5SUtSSkhlRVh1VV9pcGRGaUVrT01Ua1ZMU2NfYmxnb01RTk1fVzdoQUJ6UzhqcEpXcVJOSFhwREZ6LXJ4cHZYS19Wc0NzbkpGZzIxOEo1bmcyR00?oc=5",
-          "published": "Sat, 19 Dec 2026 21:38:49 GMT"
-        },
-        {
-          "title": "Öffi-Baustellen 2027 – Schon wieder U3-Sperre – gleich drei Ferien betroffen - Heute",
-          "publisher": "Heute",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQYVdmZ3JNRm9QMFhmMUJnZ1JMWDQtYnhVd04wazhJVXQwTkt5V2o2djVpSXczMnRLcG5JMlJyMXdBQWNNXzZMMlN0d21rR3owdnNDVDRhNEU4TndBX1FEMkZ3eC12RnZJWE9ZZ2xlMUtDWlkxN19XRkh3US03UmxmWkQyOVZsYVV2WnYzVg?oc=5",
-          "published": "Sat, 19 Dec 2026 11:11:00 GMT"
-        },
-        {
-          "title": "Bund legt in Vorarlberg Rindertuberkulose-Seuchengebiet fest - Der Standard",
-          "publisher": "Der Standard",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPd2wyRXVtLWpfNWZyYWxDZGFqV1gtN3E1dzNyNGY1bUZvcVB0Nk1ubUgxVWJnMXF4SVFMOU1jS1pZdzdMT2pSUHI1aVJKM1V0SkIweTlSMnUzc2RvWG96TUNvYXRZbUlBR1VqcGJma3lvaUdMblhRT0VHU2hNc2JKd0t5XzZySmlFVkRtWUIxa09oMGpSa0E0REFyRzNNZnFYS0JMZTFzd3pUN3M?oc=5",
-          "published": "Sat, 19 Dec 2026 06:44:06 GMT"
-        },
-        {
-          "title": "Christina Stürmer sagte Auftritt in Steyr kurzfristig ab - Oberösterreichische Nachrichten",
-          "publisher": "Oberösterreichische Nachrichten",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOQVdaOU91b3M2LUJWZnNONVdEdlBMaDk5UnNjZzZzaTVEMWFySlpmZVJhTHJwZmJRbldxZXBsanh0STNHcURGM0lSTmM2dmx0dHhrYng2LVdBLUgtWm1hS0tKcE5oMVRDdjFfR3hzVXpITS1YbFhqZXFqbDJNZWRjRlJGUWJVQVdyTU1PRXlzbGlfY01nd0lFMU5DTTVYbmduaGk3TlV4bk12TEpQLWoxcWdmbw?oc=5",
-          "published": "Sat, 19 Dec 2026 15:35:00 GMT"
-        },
-        {
-          "title": "Illegale Vapes und Potenzmittel auf Ständen am Wiener Brunnenmarkt - Kurier",
-          "publisher": "Kurier",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSFd2QnZUTHpoSHNEMlRJdExRejVzdUNuazM0VnpuTVNHejhKODVYcGdaWkYzOTA4VWtjN202ZzcydnFGNVVwYzJncFVadTRocm5XaUtzX3ZxdEJBbVBjTjhkSkpNM3JYTXBBWWJYYVF6TFBQRWxhRUY0bGVQczJMSHo2SFBCYm9KSzU3MW9B?oc=5",
-          "published": "Fri, 18 Dec 2026 10:29:00 GMT"
-        }
-      ]
+      "items": []
     },
     {
       "id": "world",
       "label": "World News",
       "items": [
         {
-          "title": "Explosion in Serbien: US-Geheimdienste verdächtigen Moskau - ORF",
+          "title": "Verkehr lahmgelegt: Kiew behält Krim-Brücke im Visier - ORF",
           "publisher": "ORF",
-          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1DQjEtcDhmRUVGTEZVc21rbkFQOUF6cTRaN1RyU3NjY1B0THpYR0x6VDJqdlBYN3duNE81Smd6a2tUOGlUeWc?oc=5",
-          "published": "Sat, 19 Dec 2026 22:18:11 GMT"
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5neHMyb1pnZEhHYTJmUWp0cDJEN01FQlhNbEEtY0M3Y0p3OVZKUlpFbDZxYzJCTTFKOEtvTUtVbDJDVWlGT2c?oc=5",
+          "published": "Sun, 20 Dec 2026 20:16:52 GMT"
         },
         {
-          "title": "Rechte Opposition protestiert gegen israelische Regierung - Salzburger Nachrichten",
-          "publisher": "Salzburger Nachrichten",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPaGZGQlo0d3kwNkN1dWgyMlJ4NHhZWUtNTmdPS3YwZnR5V2VtUV9FMXg5RWFYRl92MzVqM0drOENvYmxZOXhvWlpoWmRsYWxCajYxQzJfTnVNajJnYTE3enJYVUJRbVdBYXdVX09zT055R1lMSTI4ZUg0ckVtcDBuelp0eHJ0bXFTbFowZEpPd0hFYTk2akcxODJBWUxXbVJGNHFtbEFVRUxVQQ?oc=5",
-          "published": "Sat, 19 Dec 2026 19:44:00 GMT"
-        },
-        {
-          "title": "Heftiges Tauziehen zum AfD-Verbotsverfahren geht in Berlin weiter - Kurier",
-          "publisher": "Kurier",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZmJUQjJUcC1vNE1RWENqd3lsSHZZcjdEeUV6WUhWNTZFN29uYi0tZnVtVUg4Z2FMUFJVUlhRQ0hlUXFCc3dQN21fazlfTUdYTUkxaG1janl1MFBfZ2dYMlFHS0IzbDN5TmljaTE2cVNXZEN1aEJ1NS1nWXI5QTZ0ZThvQUFVY05fQWhR?oc=5",
-          "published": "Sat, 19 Dec 2026 14:30:00 GMT"
-        },
-        {
-          "title": "Mord in New York: Mangione zu 35 Jahren Haft verurteilt - ORF",
-          "publisher": "ORF",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1UN2FiSWlOejlId3EzZ0tLTW5sS1pmYjE2TjJxdEQzNk1kZk5rRVY5OG0ydXQtNHdvaHVIa2t4UDhMcTVJTV9WQnh2MEJfSEtJenVPM3A5TDFjWGc?oc=5",
-          "published": "Sat, 19 Dec 2026 12:15:46 GMT"
-        },
-        {
-          "title": "US-Demokraten kündigen Untersuchung zu Trumps Iran-Krieg an - Der Standard",
+          "title": "Explosion in Barič: Zog doch Russlands \"hybrider Krieg\" seine Spur nach Serbien? - Der Standard",
           "publisher": "Der Standard",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTm9vT1lWTEdoUF85Rkx1T2FPNzFYT3RxdEdVUE1pUDlzVWQ3WE5MTjRQQ0RkSHNHbHJ3REJiMVQ0cTdva1JzNk5Ja0M0YWxxLS0wNG9mX0JCbE5ucmJhVkg0NWI3cXlkZHBhMGR5WWxleVFrbnRGaExuSEJTWDJiNXpib0s2d2xwal9wWklFTDFDM3ZJNWxtMDV2RFUzS1ZJY0pGTGp4SUloSFk?oc=5",
-          "published": "Sat, 19 Dec 2026 12:54:00 GMT"
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNSVJnaGNwOEZQdk9Dcnh3OXgwaXFTVE5ZZzg4cVV2QWVoNFJRVXY3UjBxdEVrcDVBRVV4M2tkdzJfNFFSNkV0WEJJNTU3dVlHeXJvTmpERURYWS1hazlBYmk4RTdpT3ppUE4zMXBqSklVb0dHcGFvdm9NVjBTb3lJM2p4QUtTcVVSeC1sVEQ4c2xUejRQVVJBV1QxcHNOS3BiMnBoaG1hS3ctV3pZVEJQQklHZUctSGRFNU4zWElNTk0?oc=5",
+          "published": "Sun, 20 Dec 2026 14:40:00 GMT"
+        },
+        {
+          "title": "Proteste der Rechten in Israel eskalieren: „Netanjahu flirtet mit dem Bürgerkrieg“ - Tiroler Tageszeitung",
+          "publisher": "Tiroler Tageszeitung",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQR2tQYm04WlVyU2l0RXVLOFFHSS1fQzBSRi1jaF9TYWY5RzZIUjZvUW9PdXhHanI5dzBTZlktOU0yZ2NuRzVyaWxYRTlWWkxjaGNUZ0pIZFoxcmhnZHpVTWg2anItSHpnOG4wcDRrSkR6bjNySVRuSks0ZnlfTEJzQTNJam9kcE9NdXdXU0NWTUx3UXNsSm9IVGNWOG11XzVBTVE1VDlDOWR2SDJ0a0F1UkYybTVvRkk?oc=5",
+          "published": "Sun, 20 Dec 2026 13:30:33 GMT"
+        },
+        {
+          "title": "Kundgebung in Beirut - Hisbollah-Demo eskaliert: Ein Toter nach Schüssen - Kronen Zeitung",
+          "publisher": "Kronen Zeitung",
+          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE8xV1Z4MGFPdHhBaEVpTldGdDFaMTV2YVFQYzZpM2tyU3pJazFST3ljb1djY2pxRDR1OUZTOFVQd2ZBdw?oc=5",
+          "published": "Sun, 20 Dec 2026 15:40:00 GMT"
+        },
+        {
+          "title": "Iran schließt wegen Energieengpässen Behörden und Schulen - Salzburger Nachrichten",
+          "publisher": "Salzburger Nachrichten",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxObW9tQnY3Wms0S3VXWU9YZ012czA1XzdNcTRtUFl5RHpiSXZ1VnY5RUdSVWtHejBsOTFPS0FISEJNU0RsNTM5UVFEclNqbjd2WVh3OWZOak03aGpyalFxV1ZSZ3pLRm1qSk5yVEJycm1MTklhRFZaU2p1MlpnT2d6azZyUUZmdHk0ZllqNVkycWRqbDFIdWxMbXpoSy1aSWJxZ0hHbUhQRzZ1ZXMzZVE?oc=5",
+          "published": "Sun, 20 Dec 2026 21:08:00 GMT"
         }
       ]
     },
@@ -81,34 +50,34 @@
       "label": "Business & Economy",
       "items": [
         {
-          "title": "Ex-Wienerberger-Chef Heimo Scheuch gestorben - kaernten.ORF.at",
-          "publisher": "kaernten.ORF.at",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBKRXJhNVV5NUNpek00YkE2djhDLV9RTkY3aV9OU0J5U1E1WmoyaGFRRmlWZFgzaWpFbnhBaU96UEUyWG5YS3FLeDdaYzB3MDgyUHc?oc=5",
-          "published": "Sat, 19 Dec 2026 16:53:32 GMT"
+          "title": "Wiener Börse (Nachmittag) - ATX nach EZB-Zinsentscheid weiter fest - finanzen.at",
+          "publisher": "finanzen.at",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOX2h3Y2hMekNMbExHeFdQdGtIT184aXBWNHBuZDA5WDdJR0RjNzhQcTBVRGlkYmJZSFJBTW5NQVRLUnc0OWluczdEbjA3SDVpVHFPeXI3dWQ1dk5NWkJEV0dEZS1aVnNBVnRUT0ZNNDk4czVwallrUFJpLXNvT3k3eXY2YXlMYUhkYTdKOUJ6X3RYdnFJVVJlUTVTcDlDTkR1VzdvWVNOMDFqRUpDSFQxQ084Z2lUc0dr?oc=5",
+          "published": "Thu, 17 Dec 2026 14:57:41 GMT"
         },
         {
-          "title": "Pluszeichen in Wien: ATX Prime verbucht zum Handelsende Gewinne - Finanzen.net",
-          "publisher": "Finanzen.net",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMGhZcXBERzR4VFBJU1FyR1JLN0d0WjN4WUJPVHpHQVc2cTFqbnp5VE9CbEU0cEJ5ZnpTVTVuaTJua2lGYmdzTzl4OGZDN1FYSTNoRTFMVUs2TVJmUGhQSkhtUi1IN1pWYWJLajNCRlFCWlJiQTc0N3BERi14M0g0eFI2ZlFBNTZacjU1QlBQeWZ0Mlc2NXo4bFB2b2MtbHA3dGVId05zczVoN2U3WmlqQ2lwYw?oc=5",
-          "published": "Fri, 18 Dec 2026 16:58:21 GMT"
+          "title": "Langzeit-Wienerberger-Chef Scheuch 60-jährig gestorben - Salzburger Nachrichten",
+          "publisher": "Salzburger Nachrichten",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOYjhoVUhuOFp3NDZkVWtZLXRPMmx0YnRwTmotcjR1bC1rblhTaHJLOExBOHNRTEx4dlZDMzdMemxaZWNHUTktd2pYZVR6TVh4YmxISHEzTnozOW04RG5jcHhYTE9nWUp6Wm5heEZlX2FwVXVkSDZQUFpIa2RWZGhNWEVXblpQNENqWVdnQzNqcXZJaDRnTXdlcEd3M05KbGYxTlN5bUlXUmVVd0E?oc=5",
+          "published": "Sat, 19 Dec 2026 18:16:00 GMT"
         },
         {
-          "title": "IT-Panne bei Jö hält an: Funktionen weiterhin offline - Kurier",
-          "publisher": "Kurier",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBnTHZ6NGFnYllfbE90YkJnSVhsSE9Cem5rNk5JY29NRTBaUkF4NjA0d1FsbEEtNVozQ1BGUjBzVGR0bERlTTVIV3RfbnFDVmJnS0pYZGxrSTdFeDE1M01YblRRZ2RZS19HTHl1TUJxdUFGVHVtYVFzdjBFZjFZZw?oc=5",
-          "published": "Sat, 19 Dec 2026 15:48:00 GMT"
+          "title": "RBI-Aktie fällt: Kasachischer Konzern erwägt Kauf des Russlandgeschäfts - finanzen.at",
+          "publisher": "finanzen.at",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPWVlrZHBJM3U5ZEp1SHVYdHh3VUtseG0yRUNCbFZmNlJCbjgxU1ZoSmRKbFJLX2R3dzlTMTh1Rk9FU2QxSC0yVlpOZTFfQXNULW1ucEotbXhxMW41Nk43T1gwQVRRVjM3XzZKNjh6Ml9mSmh4b3VHS01qRXhxNnN5eFRKaS16bVhmZVN6dVZGWmpwNUtSX21JVEt6SElwUFl1N09QSjJFXzFmbGJRaG9zR0Y0c0FPQmpSajlPclNtNWx6Zw?oc=5",
+          "published": "Fri, 18 Dec 2026 09:11:00 GMT"
         },
         {
-          "title": "Österreichs Pflegewunsch: Zuhause bleiben - ORF",
-          "publisher": "ORF",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBzVHdqUHJGTkQ2cTdWUHc0UkNWa0JGOHlUTHRyNXhyVGU2WElsMHlGaEJXVjgxNXI2dFIxbXF1R3FJRklPSDNoeFhmaUZ6THVoLTl6XzY4WUpjOTA?oc=5",
-          "published": "Sat, 19 Dec 2026 21:38:52 GMT"
+          "title": "Wunder über den Wolken - Geburt an Bord: Baby bekommt großzügiges Geschenk - Kronen Zeitung",
+          "publisher": "Kronen Zeitung",
+          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5IZjVkZGtlZ1RIYmQ4eEJNNlJSSnUxbk16Y2RQcW80em93eEtyQjhSNDRHcU5UWmJEUnNWQ3NDTjNLZw?oc=5",
+          "published": "Sun, 20 Dec 2026 15:37:00 GMT"
         },
         {
-          "title": "Übernahme: US-Drohnenbauer Red Cat sichert sich Mehrheit an Steyr Motors - Handelsblatt",
-          "publisher": "Handelsblatt",
-          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQbTR0V05UVTlaSHJTNW1mVTZxZG1ucm82MUlCendXcFQ5VXhScU9aalpUcFFvSmVvOUtHaGx0c0d3c3ZXN1M0b3AxSWNmald0LW4wZ1ZiWTBNTmkxeDVqTWdWMFJSaUxNcllXZzdoYk9IWHBNQVo4dHhqV0FwZ1JQS1JsUmlqTkh3NkhsLXBHcWQzNG5NVHFEclJDWVZLbTRLdFBscmphYzRxVWhWQnk1S2xZM1ZRcFRXTlQ0dmVDUzBuaVowMi0weUNjd0dEV1lUVU1fUw?oc=5",
-          "published": "Sat, 19 Dec 2026 10:16:31 GMT"
+          "title": "IT-Panne bei Jö-App: Bis alles wieder online ist, dauert es noch - Oberösterreichische Nachrichten",
+          "publisher": "Oberösterreichische Nachrichten",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPaGY2N01CdTdJdGlRSWlmZFRlclhNUlhDQmh2cU85WmVjcGtZekFzajI5U0o0cVJMemdzUXFfN3VUdWNDMWhMdWVRc1M1MklrUVZjSGpqZ0pXbjZ0aUpGbFJhUm9yZDVCOFFzSWdxLUE2UTF1RTg1YzZDUWFLVTNNVVBIZFVtN3JWVm9fLWZnVEpLZmQ0YVQxNEIzSG03dnJtU1lEd2xvc1k0eThYemNhNzZhQXBRQQ?oc=5",
+          "published": "Sun, 20 Dec 2026 16:07:00 GMT"
         }
       ]
     },
@@ -117,34 +86,34 @@
       "label": "Sport",
       "items": [
         {
-          "title": "„Ein Megawochenende“: Doppelsieg für Stefan Rettenegger in Ramsau - Oberösterreichische Nachrichten",
+          "title": "Trainerentscheidung bei Sturm Graz wohl gefallen - LAOLA1",
+          "publisher": "LAOLA1",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOakVEZGhQQy00MV93VXBGd3hIMXlkQU5FVEc1b214OHBVREhKMDhHc1F1NTJNMjRpSGdmSUo3bjIxekktYURQdGNDdW5KOVZfVE42dExNTFU1b01zTmMxMVJNV3RsbXZ3c2V0dzZncHhvZlkyYTJITFFnMVJQamVuS0hyVDk0TEE1WlB3TERlandoZGxMSmZ6TEw4X0phQ0k?oc=5",
+          "published": "Sun, 20 Dec 2026 18:14:00 GMT"
+        },
+        {
+          "title": "Saison-Aus für Lukas Feurstein nach Sturz in Alta Badia - Oberösterreichische Nachrichten",
           "publisher": "Oberösterreichische Nachrichten",
-          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOV2NlVUM1WWllVXp2U19IOW1ZYVpqSWVrTXRHczVfWXVGYmpORncxcDM2ODRTUjVTNGlNdEo4TUw5NmtaVk1NclJnZ2psZ2Ntel9yaUNDU0NLa0JTVUtnZVNWTTNVOVVHa014ZTRXN0RVT25uUkNuTGwwdEgtdmNwS2h6U2JlM0lWTUtYMll3NmpxemtBMnNrcEt0ZGQ1TnFBUEZ6bUx4bld3Q3JvUktCc25jSFJZd25SSkhFQ1V3N0dOQzdNTnhUNXV6OVpFaXhnZ0FDRU8yaUxWTlU?oc=5",
-          "published": "Sat, 19 Dec 2026 14:20:00 GMT"
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNQ1pPWi1OVE1xOFZPYXAyaDNoQTZNY1RRbGZxUTg4WWhUbG5wcFB1QUxmYlpkMlNWUDJseEE1M1FLTVFndDQ4RElBbGxWOEduZEhFQVJ5X0lPM0tLYzdzNk01Mjh3QmNxTEdZSkRSaVNuY19NYlJCVGRmUkduYXhnY2hqNmx1V09rNUVEMGNLU2VUc2ZITmV5NFNzdkdVMXNtRDgxVlVrdjhjUURCUWRTVjhzREoxN0paZEFMZ2plMjRQbzk2WDFMa2FRYm8taEY5bERBNHRpYkk?oc=5",
+          "published": "Sun, 20 Dec 2026 18:10:00 GMT"
         },
         {
-          "title": "Handball Liga Austria - Ferlach ringt Bregenz nieder, Hard gewinnt Krimi - Kronen Zeitung",
-          "publisher": "Kronen Zeitung",
-          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5KaWdJVzBNYUoyZ2JpUFRJZVlzVWNtS1QtdTJ3T0dId24xa2dyZG9sSlgxTmNYT0I4ZENtUXExMThndw?oc=5",
-          "published": "Sat, 19 Dec 2026 21:02:00 GMT"
+          "title": "Österreichs Skispringer zurück auf dem Podest - sport.ORF.at",
+          "publisher": "sport.ORF.at",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5QMHZPOTQyR2JGOURXaXQyR21ncmJwNnY2R2RRQ3NVZHdNNmJaNzV4VFgtRldnYUFUS0Zya2czS0dhRDFtMFNYV2Q3dEVHNTJvTXVScG8tdVVscXF4Zm1LRFVpaw?oc=5",
+          "published": "Sun, 20 Dec 2026 19:20:33 GMT"
         },
         {
-          "title": "Nebel verhinderte Abfahrtsklassiker in Gröden - Zweiter Super-G in St. Moritz abgesagt - Oberösterreichische Nachrichten",
-          "publisher": "Oberösterreichische Nachrichten",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQWlRhLXVFOG1fRUFTUGQ2Qko3MTdZbHdET1ZpMXJZMVRodnlNRUVQYUx5QWp2THp3dkVtSmF3d2lpdDlRZ1I1UWx6QVN5eXVySU5JQS1namlZSGtHdmFwOHlCLVR3Z3NKNDVkcTFDR2d3ekc0RlA0T1licktiSllmNXZPQ1Rxem45dGhXOVZFZVd3Tmk2WVdUa1ZuYUNrZmVqNjZwZGwzbk5LN3VRUWNtVXY4d2Q?oc=5",
-          "published": "Sat, 19 Dec 2026 12:25:00 GMT"
+          "title": "Riesenslalom: Deutsche Ski-Asse bei Regenchaos in Alta Badia abgeschlagen - DIE ZEIT",
+          "publisher": "DIE ZEIT",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWHNleU1hQWJNblBHQXcyTnNkY2VybFF1dDhlSUxvdkgwaEFVN1ZTME1PbzNBc0tMek5MdGIydEpqUk1yYVhHVFZSNHlHUEtJT0FRT3VtaV9VaWtCSzI3WjBqLXM2TXpiTlRFWkxJalpQVzZfNlpmRGpGdjA1Nm9wZkNqOVFTUG9LSHN0ejlqaWRDenNFN1ljbzNpWQ?oc=5",
+          "published": "Sun, 20 Dec 2026 13:59:37 GMT"
         },
         {
-          "title": "Viele Gerüchte, viele Namen: Auch ein Ex-Austrianer soll Trainer-Kandidat bei Sturm sein - Kurier",
-          "publisher": "Kurier",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSDNDT3lXNjVfN2w4WEQ2STNEODVhX05HM2w5M3Jfa1MwRnpsMHZ2SzdGdzkxZEphYTVUR1pfOEhwR25HM0FoOVhzdzR5cVFYR0M4bERnMmtOdWp5aFFiZ2JhaXVsWTF6Yk8ya2VXZXhsa0tkN1pOS0J2ODA3ajRZS0ZqZ0txQ0F6NlJpaGhyZGt5dUhSWHpaTFp6S2ZZQQ?oc=5",
-          "published": "Sat, 19 Dec 2026 17:53:00 GMT"
-        },
-        {
-          "title": "Leverkusen profitiert – RB Leipzig holt BVB mit 2:0-Sieg von der Tabellenspitze - Heute",
-          "publisher": "Heute",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTTFob3otWDEyek1hRTExOE1UaXpEanhGU29NUEI3VlpjcmlveGF2a3dDb2I0b0MyZ1BENVFidGRCbUJHa0ZaRElxeWcteW5jNlhxRWE0eWF4TjBIY2pLM3lwUm94X2U1dEV0NmRkdlRFOFhkYm92UmdMVGlWLXdGLXBRTGw0VTcxV0FFSmMtRWE?oc=5",
-          "published": "Sat, 19 Dec 2026 19:23:00 GMT"
+          "title": "Eishockey: Linz wendet Heimniederlage ab - sport.ORF.at",
+          "publisher": "sport.ORF.at",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBSVWREOUFSUVljb0FISUZCbmJuZnhNdGdrOXlLNkUyTmp5NXplX2ZjZExFVmwxanNRRF9NeXdxVGJYbnplclItbnZmc3lVZw?oc=5",
+          "published": "Sun, 20 Dec 2026 20:00:24 GMT"
         }
       ]
     },
@@ -152,12 +121,6 @@
       "id": "science_tech",
       "label": "Science & Technology",
       "items": [
-        {
-          "title": "Künstliche Intelligenz - Google erklärt Wiener für tot – und bleibt dabei - Kronen Zeitung",
-          "publisher": "Kronen Zeitung",
-          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5DZVdidzBpZ2p0Si1feGxONE1yUGI5TVJwYkRuVk9HQVlrVnhCOGlvQ3B3Y1cxc1dSbjBPX3BYSVhiUQ?oc=5",
-          "published": "Fri, 18 Dec 2026 18:00:00 GMT"
-        },
         {
           "title": "Comeback einer Legende: Warum Tester vom neuen Amiga „THE A1200“ so begeistert sind - Der Standard",
           "publisher": "Der Standard",
@@ -171,16 +134,22 @@
           "published": "Sat, 19 Dec 2026 10:41:11 GMT"
         },
         {
+          "title": "Was Kunden wissen müssen – Hofer baut Filialen um! Das ändert sich an der Kassa - Heute",
+          "publisher": "Heute",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVE9YZHJmMXVPSFJNeVB6bjdYVnhYRnd1VnQzbWNhVWNwSXNjSUh2b1haX1JXWTk2bXdxcC02U3VGV2htc21zVlFwU2dQZkl0cmJmT2RRUDhuZnpkN1pXUjVSZFVncXZROURVNDZ6em9iSHBLZ1RTSXkyWDA5b3JaM1pSalVCUmVkS1pMampn?oc=5",
+          "published": "Sun, 20 Dec 2026 08:00:00 GMT"
+        },
+        {
+          "title": "Das Smart Home: Gefangen in der KI-Hölle - Der Standard",
+          "publisher": "Der Standard",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxONFYzM0E3VU14VWJtci1LV28zekhHZVhMeXlqMC1xZXdZM1R2azJkWUZXeXNucjNPUzhFaDl0NG9fVXgtWXZhQXpCMV9EMkhuS3Iyd0VmWGtLTDVUV3JYWVdkR0F5WEU4M2xPV3BIRlFHMnN2T2xRY3RCS0VJQlpZcm9DbFNzdmQzYTR0Mkp6aWw?oc=5",
+          "published": "Sun, 20 Dec 2026 15:04:00 GMT"
+        },
+        {
           "title": "Große Vorsicht geboten - Datenleck bei verbreiteter Reservierungsplattform - Kronen Zeitung",
           "publisher": "Kronen Zeitung",
           "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9mWWpYay1nOXZQaUxPeTdnUUVGWHcyOWZucURzTUFyall1czFWWnV3MlRjV0pfdHp3Q1NOMUtRTVZfZw?oc=5",
           "published": "Fri, 18 Dec 2026 15:00:00 GMT"
-        },
-        {
-          "title": "Fall in Innsbruck - Handy-Diebstahl in Geschäft mit kurioser Wendung - Kronen Zeitung",
-          "publisher": "Kronen Zeitung",
-          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5KUVVWeVp6SVc5ZzNHMnVCMXZSeDd6S085QlVaazZkT2hOSHhtZXpXdXA2WlhzV3M5ZmNBOVFIX29lUQ?oc=5",
-          "published": "Fri, 18 Dec 2026 20:02:00 GMT"
         }
       ]
     },
@@ -189,34 +158,34 @@
       "label": "Football (Global)",
       "items": [
         {
-          "title": "Premier League Soccer: Stream Liverpool vs. Tottenham Live From Anywhere - CNET",
+          "title": "2026 Panini Flawless FIFA World Cup Soccer: Premium World Cup Chases - Sports Illustrated",
+          "publisher": "Sports Illustrated",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPYUhqa3F1Y3ZZem5YQWM1TUpTSExqd2ljMVBDZnhFcF91LVduZC14a3JtZHRMYWxGVnVNckZVUWJNN21VNjhIOXFYTnhmUmg4WEYyNGc3OHEtTmh4UmwzZjN5TXBCMmNKRWtvM09XWVpsTW5yRzV4cHF0Vlk3RzhUblhfRHBrY1dIa3R6OGpHRUIxSUd3aTBWNU5VeWhEdkI2?oc=5",
+          "published": "Sun, 20 Dec 2026 16:15:00 GMT"
+        },
+        {
+          "title": "Premier League Soccer: Stream Arsenal vs. Man United Live From Anywhere - CNET",
           "publisher": "CNET",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPaUR4YzNFUVRLUGdDVFg2TERldEgweHpMcmlMQmxjVzk4Z3lWajhrZUtwSTFiRTlDYmZGQ3VPT3VXSUdCTld6X2VMbGdFS2xfUWVfQWhsa0tnb1kwcExPcTBLVXpLcUUzYTcyeFhVMlVWWXh2TWM0dGFYV1hUUjFNbjBvX25xYW1KS1hKWXZLemRPUDI0dFZxZk9nZ1hWYVFs?oc=5",
-          "published": "Sat, 19 Dec 2026 14:30:15 GMT"
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZFN2ZExFUjhDS21Tdld2ejc4bEFrbkU5bmJzMUx2YUpscEVWMkE5blhUYWNtc1pvR1c2OEtlYXJjX05fVXZFN0dhc3pmZ3NEU0JiQVhwSFpTb3ZxMU93TzJXcmsyVW5lWmJ6RXJSTkZXSE9SX2lBRnhMQm84OUxHNWlqMzF0MWwwQXZpUUJySFpkQUI3SHQ4RzhMUno?oc=5",
+          "published": "Sun, 20 Dec 2026 13:30:01 GMT"
         },
         {
-          "title": "UEFA’s new hospitality partner BEYOND: ‘We are against dynamic pricing… that is trading on your customers’ - The New York Times",
+          "title": "Does being bottom of the Premier League at Christmas doom a team to relegation? - The New York Times",
           "publisher": "The New York Times",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNeVZlbVI5WmgxTnRWT3FFNlFObUh5QU1VXzNwM201UURyeW1YU2ktS2N2bW12eUV6WEVzWEV3ZS1Id25QWUdpcURNVVdZdFBhS05oeTUycXFRT1lxWkpqb2J4eGpNTTdIRTIzRWU0WTlMQVd2UGdNalozeUNKYVhEUGswSHhRQVJBSkF4eWYtd3pYS0ZUVW5IWDFNOUpOaElVcFhvQW5aclp6Rm8?oc=5",
-          "published": "Sat, 19 Dec 2026 08:33:50 GMT"
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTXp4U2kyc0JDWlNuSTdIajRpcVpab1pteC1XUXZkSFg1MmxfRi15WkxrUUpYNVNnamtITVFqcUdRRS1jX1NacmpfelF1TlN1LWhYZ0pFTm5ROTJQV0dSRTROOW1WbnA3MUFMN04xdGhJSWNLdVE0aG5wTGFsY3JTcG9rS2VaZm9KVEhncDBETXhEaTZzZzBMdk9IWEo2YUR2X3hCR09R?oc=5",
+          "published": "Sun, 20 Dec 2026 05:10:00 GMT"
         },
         {
-          "title": "Britain Premier League Soccer - Idaho State Journal",
-          "publisher": "Idaho State Journal",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxObGlhSU90Ry1NVjlGWnZ0TzUyYnI3TFlKdlRPZVU2bmZleGtiSS1ZS2k1ZW9MYlltVk1yRGdLcHZGVHhVT0h6aFV2U21KTV9CWDFYUDdJalYxdlNkMFl6R0JNVENHUU93UU1IallKeU96SGV1V0xmUkF5N2xYX3p4VEJISER2TS01ZzZnWUtIdHZfazQ3MW5HUl9QWkRneHpzWXpZRGNqcktRQmx2NDl6eWlTRUhVVGwyeERYcnZWNDJ0V1F6Nmc?oc=5",
-          "published": "Sat, 19 Dec 2026 18:48:22 GMT"
+          "title": "Sunday football open thread - Yahoo Sports",
+          "publisher": "Yahoo Sports",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPU2VMNjhUTEVfTFY3c1c0dllyMEQyY1FtVDU5NG9ab1dFMG8zSTJpT1F3Wml2RDlYc1NJZjVBVmZGOWJrTFJpVHdZeFhZNTlKM21CaUtJSWVRc0l5UEx1V2ZveGY0SG04MDVZV2l2c0JaVDJlcmZRS0xzczFlWmhEcV9yckxSQ1NDMW5V?oc=5",
+          "published": "Sun, 20 Dec 2026 12:00:00 GMT"
         },
         {
-          "title": "Soccer-US Lawmakers Press FIFA for Details on Netflix World Cup Deal - U.S. News & World Report",
-          "publisher": "U.S. News & World Report",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNRVRKcnFmVXFkM0xmX2JRSUxKWVZWS1pRR2lKQk4yZjRGWTFyVDF5TmdIM3RxVktQeW54NC1zYzJVSDc2VVozTm9DUk9HRGUxUEtLMktHbm9YbzhYVEtCYWkxX3FldVV5UDJwaVdQN2ZCSVNNZTNQVEcyLXJibmR0Uk1PbGFqV1pUeUtoZlpMUDk0YWtNaUItWXRhVTVhM3dwcUtvdjJDT04zazA1Q0pUUEVhT1lVaVh3V2djYURoVUdUVTQ?oc=5",
-          "published": "Fri, 18 Dec 2026 19:54:00 GMT"
-        },
-        {
-          "title": "Britain Premier League Soccer - Dayton Daily News",
-          "publisher": "Dayton Daily News",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPbno2azdWU0ZKd1pjcHpucFdJSnVzRHNKQXd4N1Z4RVI2VVg1QTY2Wk5JeG9XT3pvNTBLUXNHOG9pdTNvejlkbkxPaG1tYzBpejFaaHJiOEREWWNjZzF2cFpyTGlTSjBNR2ZOUkNJX2V6QTNYV0xobS1kbkR6QmlVbzk1RUM0NG9ySHM2UTRGWFV3LUVKVTFyZTk5WXJxcW9iTUVvbHZoX2hOV3o5LWdoaXd0dWZyVUFhcGVyUHlfSQ?oc=5",
-          "published": "Sat, 19 Dec 2026 16:52:17 GMT"
+          "title": "Britain Premier League Soccer - Corsicana Daily Sun",
+          "publisher": "Corsicana Daily Sun",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNdGJCMW5Oalk2MWR0dDBaSVd4V19uWVo4OTRmZmEzMGZmbmF1Y2c2VlRvRk5RQVJtTkp0ZlFJU08wVXdQanV0alVIMlVaTjJVc3hOY2JOUVJ1U1hhVHdMWnoxT3NDXzdoZlBrUlRnOUFHN0E5YUx0dkpKaWxoUWQ2a3IwdmxUQUVmcnRoZFU0MHRzaUUwLVUzZWw2V0FqU1dNRjljTlRrMzFIdmoyMjF2aFhQQjF2eGtpS2ZIbTFBWUlKZlZtQWpabjhWZFlZQzg?oc=5",
+          "published": "Sun, 20 Dec 2026 17:49:36 GMT"
         }
       ]
     },
@@ -225,34 +194,34 @@
       "label": "Entertainment (Global)",
       "items": [
         {
-          "title": "‘Dunesday’ Brings Marvel and Dune Fans to Sold-Out Screenings - The New York Times",
-          "publisher": "The New York Times",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQdXhpbW5NUERMTHg4TnlPb2VXcEtLZ0RiVW9zMHRjWmFvckZpaDVKb2lCSEVvYjI1N0JGbEVGN1g1bDNXRUM0ZTVaUlNWOExjdlp4bnk3alNPUDhrc3RMSVdxTmxkOU9RbDVSTnVzVk01NDg0ekM2aDZTc1dvNnIwUlY4Ym9nX0NiVmY1dy1CODFmNWZHazBsVy13?oc=5",
-          "published": "Sat, 19 Dec 2026 10:02:02 GMT"
+          "title": "‘Avengers: Doomsday’: All The Box Office Records Broken & Milestones - Deadline",
+          "publisher": "Deadline",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPQVRUWGx6ZjhVd0E2SUZISzF3Tl9uS2RpQUM0TzVTMk5NbVd1aXE4VnNpZFRwR2JMX2pwSjBKYzlUQkh2Y1hrS0tPWnN5Q0U3dUVFT29pSlJXMEhqX0czSEpDdndpaEQtYkdTa0Q3b3RfTGZxUFJRbDJBcDk4anhsQ3RiYw?oc=5",
+          "published": "Sun, 20 Dec 2026 22:00:00 GMT"
         },
         {
-          "title": "China scraps ‘Dune’ premiere amid Dalai Lama-inspired costume controversy - Al Jazeera",
-          "publisher": "Al Jazeera",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWTBkRkZtaFBoS2tqRUp3QWZqVDNpemFiblhYcXlNMFdWVXRsMHdXMDdSQUtjemU4SWhtSGFVOU9yRWFjMnVEZzRvMUlZQlNhRzFfZFROQUJ6NldSSmdJeVJvM3pVRVlXMzJjdDVFMUtCc25QaGxuUTFkRnZ4VlJWNFZibl9HejBMUGtBWVd0amFaVjR4M3U3TUVhUUQ5c1ZxTzRHZUMwNzl5QVM3aVZkVFNqSdIBuAFBVV95cUxNa3NJdGl6N0EtZzVKQzhYS19WZ2NuUHVBc1NwdFBpcWVBelFPSVhsRGdRRDF3MVREdWI4Vkw2U3R5UzJ2MDFqcUZpZjRiWjNOOXNFcnRVMlV6YUt5VXRxNC14N0VKcnNoenBwN2xNMENNUmtZR1M1eEJTQUF3MGNKSXlxSkQ0cE93d0prZUtkU1Q2QmltemFOZ0FqN3gxVDZORDhqVWU4M0NGV21iZ3NmWDQxMFhHSXow?oc=5",
-          "published": "Sat, 19 Dec 2026 19:51:04 GMT"
+          "title": "‘Real Housewives of Beverly Hills’ star suffers three-story fall during honeymoon - NBC News",
+          "publisher": "NBC News",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdlJlSkNVM3Q2N1VYbE5wWGtESkdwOWY5Qy1abENyWUQtUmgwdE9jS1ZvRm5EUlQzNUZ1azJaaVg5eEl6bmJEYVdWR2p4R0dYczBVOFZGZTZ4ekxWVXpVWWs0OTh2VHJEWTJSdDFlbEFndlVjdDFaWTdzWGlZUEZrZGhPMGowVmladE9Dd092b0tHUlVsMkZiTHF2T2VmV1JUUTdfY3RLVjFMektlbWU1SzRxMXY2VTdUelFOdEtn?oc=5",
+          "published": "Sun, 20 Dec 2026 21:36:59 GMT"
         },
         {
-          "title": "'Avengers: Doomsday' Breaks Opening Day Record with $180 Million - Variety",
+          "title": "Timothée Chalamet's 'SNL' AI Speech Praised by Politicans - Variety",
           "publisher": "Variety",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbnhjQ0c2LVpvMXFHQlJVbDljczRtR1Z3R2s4MmJ1TFJOSm9xZnRFWGhGTGNjT2stT0pDZXJNRDY0ZkhmRXN4b2U3a0VRVTQ3Y2ZhQVNESzVIblNBWjA3WmhxLU81VlhNVG5KRGxLQ0lDNzZFTElCeHZiNVJkdmdNWEhWUkhpMDBuV2R2aVZZQy1CcGM3aThJMEE0MUEyaDFRNDk4d0lhSng0UzQ?oc=5",
-          "published": "Sat, 19 Dec 2026 16:39:00 GMT"
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNdDhua3dSczdQWWNFYVk5bzQyVkVla2ZFOVQxcEFYV3VvRTY1djFUNUV4T2RabkVPS2xicFY2bXRKX2pyNUNUR04zOTBFc2pXUVJBbTgtT25lRzA2aFBwT3VYUXJ3Z3Myem9pQVJydjMtWHZCWldrcGM5U1FFUzFjUWl6VXB6QVhqTnNtTXNRb3BXSVNhclJNT3Z0TUJURzdIYkJFcQ?oc=5",
+          "published": "Sun, 20 Dec 2026 20:17:00 GMT"
         },
         {
-          "title": "15 Best TV Shows Of 2026, Ranked - TVLine",
-          "publisher": "TVLine",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBSTmhPNTZsa25nU2NGYnFoaHVBMTg2UEtOMTQ4NS1RVXViUk1sajJrbnotd09mVG9hZ0ROWW9OMHI5dnMtU0pQZU5jQU14R2tVZ1lkOXNvN0ppa3MwcHAxX0FvVDR5M3IzWmlISg?oc=5",
-          "published": "Sat, 19 Dec 2026 18:02:00 GMT"
+          "title": "Is ‘Doomsday’ a big enough hit to save Disney’s ageing Avengers? - Financial Times",
+          "publisher": "Financial Times",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQZnB1UG4wdGExTUR1d0tGQUhoSnd3d0RHMDh4cDVMMEcwYnREeXJaMDFHWEY0YkpOeldqTVhvTDcwVVFiLTNoUjB2VDRzUUVmSmU5d2owSGtBRS1WUHI3NklpcVI1dGh6amxHVDdfekFCaEl0TnBCWnp5cnl4MHp4bkdFU1E?oc=5",
+          "published": "Sun, 20 Dec 2026 20:30:37 GMT"
         },
         {
-          "title": "Kim Kardashian Mixes Leather and Fur for an Edgy Holiday Party Outfit - InStyle",
-          "publisher": "InStyle",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNbUxxRTAweExsT1ppVlg2TGotM0dzbW9aUkFELXNRNEplNHd2X2lESjFUdU9LQWhmejBRU1lpZG1XUENoM05kMFRtRlJjdWM2SEdlQXAybUczVktyUkRyakR0bGd2Z2lnN3dNLWFSTVRxOVVyLXVmSnFHbmFYYmRWZDR6MkdGLXFrOXdVeEotSnJqQlNoSmxVa1VmWkY?oc=5",
-          "published": "Sat, 19 Dec 2026 22:01:57 GMT"
+          "title": "SNL brings in a ringer to lampoon Lutnick’s Senate testimony - The Washington Post",
+          "publisher": "The Washington Post",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNa0hOMnNqR1UyUjlKTWI4dXBCWGNZbUtUeHBKSHVJSHVtTzdzUzFZelEyV0ttdmpRRGUtTGQ4VWNrZWtjMWZhQkQzYmpIcXFOOUVIWXEtSEdyb05GdGxZR1FfbDBxUnFNQWxYdDZYVGVRZTNRT2VtdFJNdzlmVlRwakxmYUg0Y0F2UGlVbDhkdWhRSnM1Ti1sdGdtMXEtYWZxZXpxUUJ0Z1VsSmtiN0dxVURnVmJtTFhsR1hN?oc=5",
+          "published": "Sun, 20 Dec 2026 21:46:10 GMT"
         }
       ]
     }
