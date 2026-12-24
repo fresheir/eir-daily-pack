@@ -1,7 +1,7 @@
 {
   "market": "DK",
-  "generatedAt": "2026-12-23T01:57:44.558839Z",
-  "validForDate": "2026-12-23",
+  "generatedAt": "2026-12-24T02:15:53.361518Z",
+  "validForDate": "2026-12-24",
   "source": "Google News RSS",
   "topics": [
     {
@@ -14,34 +14,34 @@
       "label": "World News",
       "items": [
         {
-          "title": "Trump: Ingen umiddelbar plan om nye angrep mot Iran - VG",
+          "title": "Ukraina: Russisk angrep har rammet Røde Kors-hovedkvarter i Kyiv - Aftenposten",
+          "publisher": "Aftenposten",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQN3JZM2hoYUMxSHlqNzZnQ0FwcXdTRTFQS2UwTWdPcGMzSnBjaGxXNWpHZVE3M1pnejlPd0o4a2hmRnVTSTNXb0ZWb0lrUEsydGo2OVZObFhSNVQxMlExSkxzTXk1V3ptSmcyVlh0YVlBNGlaVHhPZDZKZ0ZmNXVNUC02WTNCZFZmc1N6YzJtSFlQZWduT0lCNG1DN09Vbm9RV1V6ZHZBaHFRb28?oc=5",
+          "published": "Wed, 23 Dec 2026 17:52:22 GMT"
+        },
+        {
+          "title": "Trump forventer at begge parter overholder våpenhvilen mellom Ukraina og Russland - VG",
           "publisher": "VG",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1HYTFYOGlsS1A4M2ZmSnp2VnFaM0M4S2J5dXYzdVgtS1luRlUzbGVnMXcwSmY5Wm5YX29ZbHRhZHBQUUl4ZzBHSWZVWFduNXBfNnVuVFlGaHlUeDNmV09HOGREblVpejFDOC1VcVBaMlJiYkY0?oc=5",
-          "published": "Wed, 23 Dec 2026 00:38:05 GMT"
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQM1JVOHc5Y0ZXX3BGdkp6bW5vRUJpaFlDYTl2TUhMUjR2MjN2RmVkRzBGSFI1TzdqVkRWM2lfY2VtYzU1a0RJc1BXTldOeFBIUWR5ZExKcEgxMFBSWXVQOF9keTJfSTdrcWUtd0JEbnVJZGFMNUJWVm5YYUJlS2tGV1o0TVRBUTMwaHRVWUUyTWNQZG9IVkxReGNRREFiUGlxeHFZamNKRHZsejNEWWpfU0p2eFZjS0JZ?oc=5",
+          "published": "Thu, 24 Dec 2026 01:10:30 GMT"
         },
         {
-          "title": "USA med store militærøvelser nær Cuba - NRK",
+          "title": "Økonomiprofessor kan bli Serbias nye statsminister - ABC Nyheter",
+          "publisher": "ABC Nyheter",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdGIxUXRKMFBIYzJTbExXdlo0NC1FUmhCeXVoXzgzbmxVWmRzdHZlbEdFVHlLT1VkTjBxU0ZPR1pBOWhwc2QzLVdzNUVHMXdLTU8wdURydG44TmtmWjdmdHItcjVRRGhqNWZvWjgzU29jQTBQdUFuclJBdWk0cE50b0ZycFVWZG0xZThzMlFRT3hTVmRfcEpV?oc=5",
+          "published": "Wed, 23 Dec 2026 09:25:24 GMT"
+        },
+        {
+          "title": "Drone eller missil skutt ned over Finland - NRK",
           "publisher": "NRK",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9fSFRENy1YclFfdkRyekw5T2dzWFhMdnNmMktQaXNwSTI2OHlZOEhYcm1DYkZoLW4yanBod2N2VnJMOXFZLTI3S1NheGdjZXBYbHZMMzFQUGNySnJhZXkzOWk4Y082NEw2eVY4eEFIMTFhOU1KZHVCQW9wYTdLQQ?oc=5",
-          "published": "Tue, 22 Dec 2026 20:34:25 GMT"
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxON0RiNHpMRkFNSExJMzFLTW9XRngzQ0l3S25GbkRHMjRRM2FpQ1hnNUNDWUZnY3BQWENodlZ3Zzd1NVRFR2h0dF82a1Y4aS1MdUptY082dkVyS01uNml3aGtiV0JGWWNKaHJ0XzJDT1FXNGJIOUszWm5zSEs1c3lEalpnVQ?oc=5",
+          "published": "Wed, 23 Dec 2026 17:24:47 GMT"
         },
         {
-          "title": "Zelenskyj snakket med Trump – venter mer luftvern - ABC Nyheter",
-          "publisher": "ABC Nyheter",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNV1h5bmxTNkZ2OWkxdHJoVnVhYngzU1FxcHlVcWhMQUpHRmIxNTRxN1JFR1VWZ0FWUHFVbXl2Rm1ZOWZlSFotZG1ma3Fod05uek9nQVYyRXlGY29CaGtRMjFkbGFrbkp1N0RfVVhibW1HbDFOZVFFSTJUMkpZNEpHbUdXaXY2NVVIMjI1QmNzM2dCTVE?oc=5",
-          "published": "Tue, 22 Dec 2026 18:42:02 GMT"
-        },
-        {
-          "title": "Personopplysningene til 35.000 journalister i Frankrike stjålet - ABC Nyheter",
-          "publisher": "ABC Nyheter",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbndubWZGbHJxSDl5NE5KN0dRNm53cnVjbU80aU5OTktveHEwbUdIUmxKYlBjdFYxenQtSGRtUUR4a29CMUZEeEpqOEdId1preUJEY3laMGlrYmtWbXBzSG5YYy1aaE5fck5QX2hUSzBjX1NMSEFpb1RnbE45aUI2UmMzbG1DSlA1OVhCQk1LNHBScWpGNElBU1FDOThJaFJPSXN6cHVKVQ?oc=5",
-          "published": "Tue, 22 Dec 2026 21:22:12 GMT"
-        },
-        {
-          "title": "Merz avviser AfD-utredning – får kritikk - Nettavisen",
+          "title": "Trump etter Eisenkot-møte: Ingen umiddelbar plan om nye Iran-angrep - Nettavisen",
           "publisher": "Nettavisen",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMEp5R0N4VmpWODZsYUVaZ3Q1ZDJWVTlBVzJfR0xEMGY4UXlWQUxoY1ZlZXNvRHRUYVdFNEpnb21qUHliS0txNkN2N3BxTVkzOHVUdXZMRXJGNk15cnl1SGNnZjVJejFKUEtCbldCUUVRbW9zQmpMX2tfWDM3dFVncV9vQU1JRUdjUURBa0U3ZjdTeDVJbGpySURRVXlLeFRwSDhMNVIyQWpYUUt0Q2dFMl9MUXQ?oc=5",
-          "published": "Tue, 22 Dec 2026 15:39:01 GMT"
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNTGRWeGJCZ01OMG01NG16SDJTZGZ2SnBTSnJJeUI0TElOcDRyVmFtT2hvR1RQSjh0a3JVU0dYUFY2SDZzNWFFSHVzUE84REdXTmVjT3Y1cHJ1UXM1MC1mY3hfSEpjN1lXdENsQnlzRkRfSmtqV3N1SEF6dTlKdWpybFdn?oc=5",
+          "published": "Wed, 23 Dec 2026 00:23:42 GMT"
         }
       ]
     },
@@ -50,34 +50,34 @@
       "label": "Business & Economy",
       "items": [
         {
-          "title": "AI-nedtur på Wall Street: –⁠ Kan være slutten på julerallyet - E24",
-          "publisher": "E24",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE15M2xGU1RXRWFDWDNpbFdqRzFEOXNTOVlHbU5zbUo3U1RFWk5RZ1FtMG1mUFhrdFNRbjNQMWhCMjVoSjlDaWc2MkhvX1drQ3BuOHpESkFEY0pTMy1UeHFqblcteEdJdXhIaWdMYURHMWNEbk0?oc=5",
-          "published": "Tue, 22 Dec 2026 14:34:20 GMT"
-        },
-        {
-          "title": "Nscale-datasenter: Utslippene kan bli nær en fjerdedel av Norges - Finansavisen",
-          "publisher": "Finansavisen",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPRVd5Zkh4Qjh2VENsN1pJRllrTW5XUE5ZYUh4S2had2lab0YwdWhjeEhNdnppU29PU1Jrd0d0bEFCX3FlbUd0STdNZ3NlM3Jvd3lJTVRmMENWNzNqamQtVEdFNS1PQ2FGWVpaSUJ1YjZoal93cVRpczQ2NHgtTTJxRUd4eXZVYm5Ed0RfcDVoY3MwNVpWSFVBRnkzTE5iejNnREQ2X0RQSThMVlpPdUhHMG1fRVc3blJ5VW9Hdw?oc=5",
-          "published": "Tue, 22 Dec 2026 12:32:00 GMT"
-        },
-        {
-          "title": "Microsoft vil at bransjen tilbyr billigere KI-verktøy i kampen for å hindre dataangrep - ABC Nyheter",
-          "publisher": "ABC Nyheter",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPNVhvVk5abUNXVFgwT2dCdDJWdk16dFZQdkxRVkdPSEJrZjAzajUwSW9oR1gxQk10ZjBaSC1MWHlTRzhIUEJnUS1KQ0ZXRVkwbzRseVAzYXlERkhmQ0hFajJYczNSaWhLVnB2RUVaQmZYRThvNW9wR3dKMFMyVUFmYjliV2tQTFNGcWktQngyMlM4RlhEYjY1YWxfcDl6a1JIMHo2blYzMG01UC1JUmdJYmpkX2R3Wm1LNzVlRk1Pc2hZRmJ5bnQ4?oc=5",
-          "published": "Mon, 21 Dec 2026 06:56:11 GMT"
-        },
-        {
-          "title": "KI vil ta jobbene til helt andre enn vi trodde - Aftenposten",
+          "title": "Bank hacket: Norske kunders personnumre på avveie - Aftenposten",
           "publisher": "Aftenposten",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQbGp3X05jcEkyZEVpWlNjV1FJRVQ1QkVXZXNPOU02anBVWGdKcUNOc0N1UmhrQl81cjFheG1vblk0NERHNUJXTE9KcGluM2RJZkJHUUJJWGFWdFZYRXp2X1Bob2RCZHVHSkU5cFdKX3EwdmluTzdpYnVLVHdNLWlWeFhMWjRHS2ZFelQtVTlLYUhEcUl3S25xLVM0QWJsQjNRWWc2aHhB?oc=5",
-          "published": "Tue, 22 Dec 2026 04:41:13 GMT"
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPM3ZGQVhjMkVwQ2diMFAwUk9OUnNhR2dBMDI2ZlhjX21WakhCbmxnaUJkWlJCLVNoVF9kODBWbUF6UzFxRjFEbkdVQVNiM3RPcmxIa2JlMTZ5UEZFa0pYb0U0QnByR3ZnckhLWWhYS1JiR2RPTlNlaHRDOHhMUWlXc0tHU3MyZ3JjMEFjMnVvZw?oc=5",
+          "published": "Wed, 23 Dec 2026 20:40:38 GMT"
         },
         {
-          "title": "Oslo Børs stiger – rederier faller - Dagens Næringsliv | DN",
+          "title": "Fem eksperter: Traff blink i fjor - hit går pengene i 2027 - Finansavisen",
+          "publisher": "Finansavisen",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZ196NnpRbWtwc3pZdHNtc2NuOEFURnJ5NnNZWkVEWHVrOWlQTm5Jdm16MFdfcmJnblJ5WmZMbjl6bUhuWmxnRGlnVm1laDdTVjExSVhsdlhEay1QcUxHSGRQZko3S0h2dHpxeVRGT1dmbnlMaC1ubVdJNkJkbnRWdmt3cERGNUZSQ1k0eGsxVjJGYmx3VFJ1aTVOZG42OFJVTEpHcDRleHlpdGlja2c?oc=5",
+          "published": "Wed, 23 Dec 2026 20:00:34 GMT"
+        },
+        {
+          "title": "Julehopp på Wall Street - E24",
+          "publisher": "E24",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNdlA0aXRDaXVlYXlobmo0YmhpUTU1d1NCcEZHV1FvcmNQdHUwQk5Dd1B0cnNqSTFxSWd1SzZrb2pCU2IwSWpqY2hLZHhEc2x0eG56Y1ZQVzZBR2ZRS3hxVTVoczV1OTYxNG9OTy05QnJITjVuZzFJMEotVU9XelRUY1dzcC03OExMcmhMUA?oc=5",
+          "published": "Wed, 23 Dec 2026 14:33:18 GMT"
+        },
+        {
+          "title": "Wall Street stiger – Anthropic snur etter rekordfall - Dagens Næringsliv | DN",
           "publisher": "Dagens Næringsliv | DN",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQLUhKWHdOMVJlQkNVNDFjRnJ5aXZDMlp6VlRlQzRwVHhpMUw2aElMeWRtbmFnYVFvT3BzR2hNRTFoY2tMY1VNTmJfd1dHOWJrNUJnaXg4LTZmMlJLR2M1Q2FRSFRhSEFEeUZNNE1WZF95N0RaeTlpRHBWZ1Jwc3N3Z3p6NXk4dUJ6R0FTOHhNUFJRakNxV2c?oc=5",
-          "published": "Mon, 21 Dec 2026 23:02:00 GMT"
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQeVR2UGxJVURPMmozbHFobWlVRmlGZHBHeF9VV0ZSdWNQSmQ4QVRfS3F3Sko3UG56bmpFZnpPNTg2dWhXNUFvcnhCckVkcERXaFFzaU15Nll1dDR0ejVkVE9MVkt2SWNHYjYyakJnaXRCd3NNd0hjN0ttZlU3UTkzOG5XN1E3aVpPcTBwNDFtSXE?oc=5",
+          "published": "Wed, 23 Dec 2026 05:36:00 GMT"
+        },
+        {
+          "title": "Oslo Børs: tredje dag med oppgang - E24",
+          "publisher": "E24",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1BYS1Sb3YtUEZQSkk2X2hnSVh1d2k5VTc0WnBlRi1FdmE2b2ozbVlkbjZQME1EWVhZWkhjTGxENW5HX0Q2UW0tcTRfa3hBcXlESHpIcjRZZGItU3RjN0xtYkdXTFBNT1lGWEpvN0tKWQ?oc=5",
+          "published": "Wed, 23 Dec 2026 15:38:47 GMT"
         }
       ]
     },
@@ -86,34 +86,34 @@
       "label": "Sport",
       "items": [
         {
-          "title": "Myhres garderobetale: – Da får vi faen meg som fortjent - Hamar Arbeiderblad",
-          "publisher": "Hamar Arbeiderblad",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZTZVQUZCTkFORGJieVNkN1Y1VzZsbTdIaHZpUHBUeTZDZXZ6MlVGYlBYWDFUX0IySlBXZWxKMjNvc3lFa3NrVWNQRUNva2UwQ2k5S243M2ZWUGRlZTRrU1JNRGx4OEdaYWZMSjZIdmJaVngxMzhWLS1PazBkUWJkY0hlNWlVNnFwODluXzZEc3g?oc=5",
-          "published": "Tue, 22 Dec 2026 16:22:33 GMT"
-        },
-        {
-          "title": "Kan vinne pris på idrettsgallaen - opp.no",
-          "publisher": "opp.no",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAyTkxsaXR5d25ZOC1JVVlfRHk1dkxaUE03THBjTmZTWTBNQzNJd29fMnRIaGZ0WDlJd1BIYllGdGZLNktCNE43VlEzRnVmTDh2a2lCWExxd216RWNRVFQyTlJkNVpSenRLdlEwZG9ZdTZNaTlHNGc?oc=5",
-          "published": "Tue, 22 Dec 2026 14:05:16 GMT"
-        },
-        {
-          "title": "Brennhet Isaksen senket Inter i supercupfinalen - VG",
+          "title": "Braathen tok annenplass – ingen norske på pallen - VG",
           "publisher": "VG",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5kc2NqU2RaNkQ3dXlhMWVUaVEwVmhGNzVhQWZFZHNKQkRrbTRiamxwX0JVcVlLRy1IM3RXWUM3Ui0wZThEWHBraktxMEdoU055c3Z1ckljMEQ4bnBvemZCUmxEM1BCcDkzU05jTGRrbEY2ckVvZFlPbWhn?oc=5",
-          "published": "Tue, 22 Dec 2026 22:13:24 GMT"
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNbTg1M1BpTGxYcG8tQzVMZENBc0t1YUNMbXhHcVpuaTVfOUtwSlVUQ0VkR3gwZzBGbE53M0h6a0VLN3BRMXRoUE1Rdmk1RHdhZWo3eVVfWTJZcVRDOVQ5WnpLSVhfZXZKRGxuV0JLSlJyTFVPYTJEbUJfMEZzcXoyTzFUWjJQWEQtVWExOUZxWjBhcTdyUHc?oc=5",
+          "published": "Wed, 23 Dec 2026 20:49:14 GMT"
         },
         {
-          "title": "Slik spilles Branns kamper i Eliteserien i 2027 - Brann",
-          "publisher": "Brann",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQY2ROOWtVTWEzZFdfYk9tUUF0R2w5RmxROEpKZ3dyczQxY0tLcUhQS1U0TE55QTRHdFV2QjlIeUU4dEZIQzRUSjNxT1BldXBYN0dWMWF1aXNqdnFPSGJycnNHV3lzZDQ5dElVakh6cW9YbmFwNm1VcU0zRUdGTGRjNXl3?oc=5",
-          "published": "Tue, 22 Dec 2026 14:07:32 GMT"
+          "title": "Ankelsmell setter Strand Larsen ut av spill mot Arsenal – Mateta også uaktuell - VG",
+          "publisher": "VG",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMU1UZnFUVnJ4ZlVrREthYTU0SHBUcDVvRE1VVXJqa1hFY1Y0cUloeWx2S2ZXMHBEUWN6QXNSOTB0blBneThSeXNURlF3bXpsVE9XNnNjR0pzT0pabWRqZzBrS2lRRk1vMzBmbEk2djlqTjFza2NwX3dvQWw1U0tROGtFc0pKSnpTUk9aTVYzMVUtVmtDVGItMDVnYW5taVU5YXNpMmQ0b3NXZw?oc=5",
+          "published": "Wed, 23 Dec 2026 17:05:59 GMT"
         },
         {
-          "title": "Ernst A. Lersveen hardt ut mot Norge-protest: – Dårlige tapere - Nettavisen",
-          "publisher": "Nettavisen",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdmZhRHgyRnpLa25URVV2bkp0c2hEd052OS01c055YndVYXlSRTF6ODEwVElaVFhONFBHUENmdG1Dakg3UUliNXhKYkFYbGNvRWhmM19tN2RKWm5IeEtBNkdoUzd5Yk9xWjZ6QTctak42Y3lWM3I1NzdqdUhXbFgtMHBoY280VnY1cWxYWlRfODFkTjNEOURpc0U0UW9fS2h3LVExc3FWSWw?oc=5",
-          "published": "Mon, 21 Dec 2026 14:47:21 GMT"
+          "title": "Nyheter, Blaker | – Hyggelig å bli nevnt i samme setning som Haaland og Ødegaard - Romerikes Blad",
+          "publisher": "Romerikes Blad",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNeGU5U3FaVzI0TjNFVmR2aUkyQ0REckE3WWNoR1N5V0lHbThWNlpWdVdRZ29zZ25QTDBPWGJCS05GYk9zZmlaUkxaTzl5OXlBSzZ0d24xVlN2Q0lSNkhneUt5amV4cmdjS0xvX0NkRV9RalRfbWJ0dExNY0ttVHVpMVZMS0E2YklkMGZuem5CLW80QjlFZkR2YQ?oc=5",
+          "published": "Wed, 23 Dec 2026 06:09:06 GMT"
+        },
+        {
+          "title": "Kjetil Rekdals Aalesund serieåpner mot Stabæk – slik spilles Obos-ligaen i 2027 - VG",
+          "publisher": "VG",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQOVhLaFJ5NzJWVHduTHA3WjJieWxzS0lscnRySTZybW16NURCb1lLSW1FaENaQ0ota1B3blY0cHVnd1dabWdEdy1YTVFOTWI2THRtcXJMSHNQRFZKQldRZm1ZXzU1Qkc4MG13QmMxS0FMZXdicG9WaVkwQ09XdW9FQW5FWnBZWDJRM3E0Y1ZkdUhEbVhiYmpwclVMSV9zNlRfQmwzZDdZWXdMTDRIUDY4dQ?oc=5",
+          "published": "Wed, 23 Dec 2026 11:00:49 GMT"
+        },
+        {
+          "title": "Slik spilles Eliteserien: Viking starter borte mot Tromsø - Stavanger Aftenblad",
+          "publisher": "Stavanger Aftenblad",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOS3RUbzdGR2RSMjNVcC1la1N2bzQ1bC15TWxNRktDNXZHNW83ZU9wQVM1S3Z0RGRLaU5aa2RmX3pQZWxnTVR1RThnQnBocFktZ3VnUzg5dFlJLUVTdG9KdUxXS1I1YkJZUy1lcmxuOUU0N2NCV0RwVndndHp0QXl4ZDJhQ0NINWlydjJ0OHdyWGdwbTBPUjV5Z1RnN2ZxOVR2?oc=5",
+          "published": "Tue, 22 Dec 2026 14:19:56 GMT"
         }
       ]
     },
@@ -122,34 +122,34 @@
       "label": "Science & Technology",
       "items": [
         {
-          "title": "Supertsjernen advarte mot KI på direkten. Samtidig reklamerer kæresten for teknologien. - Aftenposten",
-          "publisher": "Aftenposten",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPaFNSVHZmc0I5VlJzSkQyWWpwcDhmZ2FBNkZNZkxka0t5eUNPakQ1RFlmZktkRGxTcGRnU2s2WWJPWDFEVnVMQnZpQ2RWSHpDcmxqcnFvRGlOb2ZTV21ZWW1IY2JNaDVuWnF2Qmhab1gzM0dZUmxNSjlra0Q3MnVURFlWRThfRGhVeFpBTHlaWDdCZ1hGcTB3cWt2N2FoVzRQ?oc=5",
-          "published": "Tue, 22 Dec 2026 14:30:07 GMT"
+          "title": "Anthropics KI-agenter løy og jukset - VG",
+          "publisher": "VG",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPakk2OVVLMzlfbXhYRWNhSm9VSC1PQnRmdG5yTHhGTHZCOHQxdF9UQ0VhUE5Lc0VDOVBoMVBMUzJITjA3bzVDY1NTSktSaFcxRjJOV1h4a1VJcjB4VjB3aHRSV0FqSjREVklza2RZM3pQVVBxZUV2Wjd2bS01WDFyNHo2bUQtcmZw?oc=5",
+          "published": "Wed, 23 Dec 2026 07:43:19 GMT"
         },
         {
-          "title": "Tok fleire hundre telefonar for å motbevisa KI-bruk - Stavanger Aftenblad",
-          "publisher": "Stavanger Aftenblad",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPcVlrWDAxcDhMRGs2VU1QSDRsWFU0TDN6TVYyeHpia242aVFFLUVOQUJyMUdDSHRVaEl4SVlLS3BYQnlRRko2VlFGLW84QVVGcnNpUDBjMVZGLWh2ME4xc0R0Zl9YT3ZuV1pLWkVPU2w2SmNVUGZWOVN1a2lJRWdaMzMwWDFhcVlQMS1qbkVlU2laSTlrWHRIZGNLNA?oc=5",
-          "published": "Tue, 22 Dec 2026 08:56:17 GMT"
+          "title": "Nasjonal kommunikasjonsmyndighet hever beredskapsnivået: – Vi ser en alvorlig utvikling - Aftenposten",
+          "publisher": "Aftenposten",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPRWJnOXZlSUlLNGt3bFAzcE5ZVS1GbFlfU0t0Y1Z0ck85RW0xUUZ6eEJOckdqX0VVdXJEN0t5Z1JsUnRJZ21SaTcwTUFTLXNLR1RVLTF4T0c0c1ZKOF9zRVJCVElzb2dEWVRDbUN0QnRJRXhGRjZoQmFEdE45aS13X0pDWDVOTDVhX0lhdW9iNFZKVWRzQnJnbG1IUVVXRHk2dkdYQzVrb2VEV29ydnhTVFlEbGNYb3RhWnRqYnlVbjdlQmk2REE?oc=5",
+          "published": "Wed, 23 Dec 2026 13:16:34 GMT"
+        },
+        {
+          "title": "1 million Coop-kunder rammet av dataangrep - Nettavisen",
+          "publisher": "Nettavisen",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPQjc4a3ctdE5NRFhTYXk1eFhPSlIxVDJjMWd2WWNNNGdSeWVDSU52aTJaRk1jdzdSbG5xbkQ5QkowVGcxSk9ZYngyMkw3R1hYcHl3SXdPUWFvTGJsMHZHUC11amRLWEJPbndJNm1iaTBYbHpMTmFOenNPWTRvQTRpMmdZdGtudUFtcEE0b21n?oc=5",
+          "published": "Wed, 23 Dec 2026 22:17:19 GMT"
+        },
+        {
+          "title": "Ny avsløring: Ekspert mener Norge må ta grep - TV 2",
+          "publisher": "TV 2",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5ZRlpoQjZzal9pWTg1eE1oWWxrdl9vNmVaTElCeDFYelFLSDRiWWlpTjQ5eWRVS0l4dm93UTN5TVI5UV9TSGdvdHRBX3RIaVNEb1dhTlRCc2ZYTE85U3QtYnBmY3o4SVdNbFBJ?oc=5",
+          "published": "Wed, 23 Dec 2026 15:32:45 GMT"
         },
         {
           "title": "Nytt verktøy: Mener alle må ta grep - TV 2",
           "publisher": "TV 2",
           "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPamllMGpDMThSdzdSTU5SRmFfZUx6NTRuYVdQT3NuMkVVc3dtVDNnd0s5QXFNNG5GMEpDWkRHWjBSeWVvaVJjN1lvRmJVQnlReUJJcm9ZUW4wQ1ZJX1F0QURXY29HNmdjRmpIUFJEcWJjQkdGY25IMkNaallzeEVTMTJ0alg?oc=5",
           "published": "Tue, 22 Dec 2026 23:41:58 GMT"
-        },
-        {
-          "title": "Newsweek: «Smutthullet Norge?» - Børsen.no",
-          "publisher": "Børsen.no",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9uOEhwRGVOd0FYdmVtUmJVZGo4TmVtcnpZRXFzRWpJQzZRSE9ZUUtjQlg5OXFOeFVDaUtxMFNJVXNhTWQxUnpJOTV4T0NXcS1Id0ZfOGFBMWtOLVVoLWF2OFcwRW9sSE5ybDVoNkUzVFF0eHJ0YVd0YllYOA?oc=5",
-          "published": "Mon, 21 Dec 2026 17:25:05 GMT"
-        },
-        {
-          "title": "Kan bli svært krevende for Norge - ABC Nyheter",
-          "publisher": "ABC Nyheter",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5ubFhyVEZSQlNZSmtkcEMyTGdJT1JoX2w1M2RoaTIxMGNqM3d1M0I4YThPYkJWVFRwa0FQMFdTalN0S2ZPcGhUbVJkMTZRT0F2b0U0YlBKRzBNeEZDaEtxWFRfNUViUjZ4SXVWZnhXaDBlUk0?oc=5",
-          "published": "Tue, 22 Dec 2026 14:03:59 GMT"
         }
       ]
     },
@@ -158,10 +158,16 @@
       "label": "Football (Global)",
       "items": [
         {
-          "title": "Julen Lopetegui keen on Premier League return after Qatar exit - The New York Times",
+          "title": "Premier League 2026–⁠27: Latest projections - The New York Times",
           "publisher": "The New York Times",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZmdlT2NYbWZVbzVOLU9yZFVjWUpkSjhNSmdybGRzSnlkdXhIbW5uY2tvTE1RcExTRFZoclA0S24xZElCY1p3Z29YMEJLT0FTMVFjeE9vV0JJeHQ5LVpnam9uWG9WVDhRVVpMZFRURWZIZ01kU0Fxd3BUSkc4QjZiMTExQ3FOaEEyM1dNZDB3QjZhcjA?oc=5",
-          "published": "Tue, 22 Dec 2026 16:19:00 GMT"
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxObktpd3U0ZVh3X1cwT1I1UHVBMnJ5dUpSX0VLSjY1U0ZXQ0xXUFZwQTEyckE3bjB0X2hFTFNERnFiY0V6OUJ6SUhzdC1tbTdza3B3V2I1RFJoQ0N6aTNuSXNNMmY3ZWxHMTRXTWlyTlE0MVRIOWN3eHZiWTg0N0hZdEVYekZHSGh1Q0l3UG1R?oc=5",
+          "published": "Wed, 23 Dec 2026 21:38:28 GMT"
+        },
+        {
+          "title": "Biggest Premier League Storylines Ahead Of Boxing Day Action - FOX Sports",
+          "publisher": "FOX Sports",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQOHRXQXhDM3NFV0M1LThnNnZOa1BSZVp5OXgwQmtpZGo1YU50cU1WN1RvbjFGaEZoMXFMbGxjZEhPd3B0MDdMN1NTM3U5RkFiMjY1TGxsSndJeGprYm9iM3A0TmZKSHUtRzAybmJNRDRhX2lBOUJadDRxWlp0OVpRMm5OX0h6ODZqa3hMSmVwb2NXamFVbWppYVNCcHlsZk1xVFF0LU9xSWI4bFBRZ29ESnU2RGzSAbQBQVVfeXFMUFNhblBoWG5vaTVwdGNxMkNwOTIweFVzVkhWYkhpczFlVnZaOVNfamp2WTduTGlOUGpvZjIxOC0tVm9XclZHOENaN0lIdFZZTmQ4RkJVdmM3UTZTTDhqWHJxUVJGTWczWkRHX2V4cWplZFRpMjJLNVNTcExXNHV4ckNnZUgwdHZXNkEyYndyMjBoZXVBUE1WWXdQZW5xTmhvTUlzcjlNRUhQdm9VdVd2V2hTWDEt?oc=5",
+          "published": "Thu, 24 Dec 2026 00:55:58 GMT"
         },
         {
           "title": "UEFA consider introducing fourth European cup, whilst new Champions Cup also under study - Yahoo Sports",
@@ -170,22 +176,16 @@
           "published": "Tue, 22 Dec 2026 15:25:00 GMT"
         },
         {
-          "title": "‘I don’t see it rewinding’: ex-Fifa exec James Johnson on mega World Cups and soccer’s North American future - The Guardian",
-          "publisher": "The Guardian",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcDJCZk04RGtCaXRVNkptYWI3OWxQTGU2TlM5RFU1S3NRNXptU3Q5UXczUnpSR3ZmQnVtbm5BX0JhUG16SmgwV3AxenM0LWFUTzNhVXNSdS1nZVc2azE2RjhLd1lsS1BxTFJQckkwaUlqTHVJVjUyZ1IxRUwyZ0J4dzVETkVUbU9HeXI1aFV2eEZ2U0E3QVFUdHlMWVJyUQ?oc=5",
-          "published": "Tue, 22 Dec 2026 10:00:00 GMT"
-        },
-        {
-          "title": "New US soccer coach Roberto Martinez wants 'arrogance and personality' of a World Cup winner - ABC News - Breaking News, Latest News and Videos",
-          "publisher": "ABC News - Breaking News, Latest News and Videos",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOcDlrSWdVbXpIWXRka2Y0QzRJTWVrUkNhdnFJVXRiT0dxY3dqWVdveE55a3o5TnJ5TEdMMDNqRGVYUkptbWRER1lHZkl2NXZGNHJXNmRCcEpkVC1LLS1wOTltbms3b2JpLWlsd0RSX0lhRHAwREl0SXZEOEV3YnYtWi1tREJTZ2tBQXhzUFgxQjV0UGQ0ZGdtQzU5QTE4ODJmSzUw0gGoAUFVX3lxTE50anZhNmpHRGdtdE11UGxRSjRGV2JyQUdwZ3VCRV9fZEYyN2FSQTQ0SmQ5TW5HQXlJNDFndDFpeHRLWHZkNG0zMmx5dEZXYVVsTXFxQ0p0R2d5MmQyUmdoallEWkFpcjkta3JhV2VUakMtS3hXdExZSU5EcU9rbWtMS241ZmNzUzR2YTF6d1g0YXlsWjhZWVdXZ19tQkZMUE9zSGJQSXFpSg?oc=5",
-          "published": "Mon, 21 Dec 2026 14:26:32 GMT"
-        },
-        {
           "title": "U.S. Soccer names Roberto Martínez as head coach of the men's national team - NPR",
           "publisher": "NPR",
           "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSmVKUUxKY0ZROU8wYUZVVFdUOF9uSjcyUlVQZHMzcUNzMzRmc1VsMG15TWF3TGF2S0Vya3BYUTZmT2kzU2tFOFJ2SjR1ei1yVzZRZGFSMG5ya3FIbDJnaXlUZWJpSnphWVlwZDhJakJIbTFPaGQwbzFCa1JYNlNJNDJJUUJ3dmhIc29R?oc=5",
           "published": "Mon, 21 Dec 2026 14:02:39 GMT"
+        },
+        {
+          "title": "Premier League 2026-⁠27: Schedule and game projections - The New York Times",
+          "publisher": "The New York Times",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSkZqVDBUb29OYjVmak5Id3lmUm1obWMwWjBBUEVCWS1odFhiMDRqeGlDejQyVXNKT1ItRWQtb2FBN1F6VXdVTnVFMEt4NjVXSEFGelVlWUF0LV9hTnJwaTRBSV9tMkJMeE9icGdMMFNRb3F5QnVsQWhPZTFYSmZvcmZWT2dSYUdqTGJRZE4tLTVuN3QwQ2kzWkV4eXBCaGtGalczVDJqYnJja3FBNGFfaGRtVG1kTjh3dDVz?oc=5",
+          "published": "Wed, 23 Dec 2026 21:38:28 GMT"
         }
       ]
     },
@@ -194,34 +194,34 @@
       "label": "Entertainment (Global)",
       "items": [
         {
-          "title": "Live-action Legend of Zelda gets first trailer - Ars Technica",
-          "publisher": "Ars Technica",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNcTNiSnhRQTFBNnQwR3FtNndYQ25fUkZTUkZ0SnctMjg3M1JseGNfWEVpQWtSUzZWV3QzNEpRUk1QaUpJYkotWHQ4dVZHUTBFcEtNNHgxS1phQWk3YVRfb29Kb1NFRFdzSWRGV3ZVUWo4SkFjVGRWZ1FZMDZDQUg0Ukx2VEFONWNGWGR2ZlZiWHY?oc=5",
-          "published": "Tue, 22 Dec 2026 19:30:18 GMT"
+          "title": "Meryl Streep On 'Bridges Of Madison County' Co-Star Clint Eastwood - Deadline",
+          "publisher": "Deadline",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPS2JOT2N3aGV0VEV0YnY4R2lfU3BJSzVQbDNwVktWUlVWRXQ4SEVYX0pkMnA3UkFZMHJKUXBvUHo4MnM5YUUwUzR2S0VZc21lLWJfbXB2R192cDlqQTViZ0tVZ051TEE0ZDVPVUNhSGw5bjRXRjgwM2NwdktkMTZDY3pBbHFScEwwY2FOT3NxWVNKT3BSQVpSNTBqTUNxWnZMVnB3Nw?oc=5",
+          "published": "Wed, 23 Dec 2026 21:45:00 GMT"
         },
         {
-          "title": "Gen Z Loves Movies, TikTok Sells Tickets and More Findings From Cinema United’s 2026 Impact Report - Variety",
-          "publisher": "Variety",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQeWNLc0NBTWo4NmktMjI5U3A3RDR5clhvSVc1V1liMmlHQVhDODU1UVRGenRrV0N5Ml9OdUMtUmw3amtpaGdYYjZqMzZLdEM1eDZpMUEtTmlZUlYwNnlGTXUydnVlaTdxRkhVTGdjQ2pzeWNqYlEzUEFscTFGRTRXM0paUEJDbzlnR0FJLQ?oc=5",
-          "published": "Tue, 22 Dec 2026 15:30:00 GMT"
+          "title": "The Russo Brothers on ‘Avengers: Doomsday’ - The New York Times",
+          "publisher": "The New York Times",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQeWx5Y1RJRDh0SWwwbGZTaHBTVU5JcWZJTGl4ZFVGQzFDclZiVTV1c0NrZ1ViRkJ6YWdLek1DNTM5b0hzY3ByRmJGSWZwWlcxckVkN0hkRWdfZ2ROT3g5NC1zb292amZTV21OSkNUUFc0REQ2R2VwOW1TaVBGM1ZSSEZURVh4V3BPNWY2Szk3X2NieVFyVUtnc1VMT0E?oc=5",
+          "published": "Wed, 23 Dec 2026 10:01:06 GMT"
         },
         {
-          "title": "Jonas Brothers Honor Frankie Valli With ‘Can’t Take My Eyes Off You’ Cover in New Jersey - Yahoo",
+          "title": "Nick Cannon Allegedly Offered Kim Kardashian a House To ‘Have His Babies’ - Yahoo",
           "publisher": "Yahoo",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZUpjZ2M5ZGt0V0NoanJZc0RubFlHWlNobDlDYTVDSTJicGxsLURtdmlrNC1BcWNiNkh6aGRrRWcyYVExWHl3UHBNQk5kaUlTMzRiT004eFFpZkJfSERDRC1lOGtQbEJfcG53SkYyR0RfYlRaLUtNUDNvc0xmYTZ3THY4Z3h3bUdFcUg5Sm9HaFlGemJ4QWZPdk9ob2pvMU1pck9Bbk9NTUtNcEY0Q1NENmIzbS0xV2pMRTJxTlJkcw?oc=5",
-          "published": "Tue, 22 Dec 2026 15:36:11 GMT"
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOaVYtSE5PWDRfLXNwWXhueGw2bnB2dThScVJPNmZ0NlhPaGRJREljOWNsZHB6N0FwNGJYb19WTmlGbTgwQW5jV0N1Rlc2SmE4ZzJUMjVSTGxtWnpfSFY5Q1JjVjg4MzRCWVF0cnBJVTl2ZTB4UWlLUGk5SzVKb3duekt6SlAwT2Z4cGpIc3MzZU5tdjFVUllURkxKcm5UU1EteXZ6VzhR?oc=5",
+          "published": "Wed, 23 Dec 2026 17:25:23 GMT"
         },
         {
-          "title": "Nick Cannon Reveals His Staggering Monthly Expenses of Raising His 12 Kids - E! News",
-          "publisher": "E! News",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNaWtjaUNFenpzZ21PVjZTQVZReHdkS2VRYjBZeVhNWG54NVRpT1ktWlJ5b000OFpUWTczVW5EVjgyX1plY3NqbUpRdEFoNFBOYVRKejJhTjM4SXNkdTU4bnZJcURGdnp2bzdPeWdzcVRDN3JoaEdjYVJWb3dGUDMxQ095QzgxYUhNb29lanNhRVBSRGVaQWlCelB5M3B2akRY?oc=5",
-          "published": "Tue, 22 Dec 2026 20:23:00 GMT"
+          "title": "‘Anything but Ghosts’ Trailer: ‘Obsession’ Director Curry Barker Unveils His Wild Next Horror Movie - Variety",
+          "publisher": "Variety",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQkFrLWVESnZWU3VwRWFTbElncWxqdllsYTdpSXdSR2JzVkEyUFVaT09xd3BRUTNsaU41SElreWNqT2wxNkNvdDRMZkh0LUF0cnJfZUw3LU1idV9TOHVLa1NvWFJ6V0xmc3NLOGpwNW5meDJjNlk2MEZWaDlReUNDbi11ZFY4Zjh2RjZVSExNekRuTWJEc2x0NXgxT0VMakJnYmFkVW5lc2dxQQ?oc=5",
+          "published": "Wed, 23 Dec 2026 13:30:00 GMT"
         },
         {
-          "title": "‘Avengers: Doomsday’ Rotten Tomatoes, IMDB Audience Scores Drop - Forbes",
-          "publisher": "Forbes",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNV3RvWFUxaENrU1VPRUFyV3lURUJoaXQtaE9HRk12VlpZU1FYUmpEQXFyZlY3b1FDZVVrdEpTNnlhdUxaUnRTQWhDY1o3SUJncVQ3ZFVDcFZNT3Z0Wm53c25jUEdxbXF6bE9vX2RDYmZ0RjlESC04TGdLT1Z6SlN0TFF3dmpXc1A2Wk9jSEE2S0hRNVJidDRKc1lxOWY2MF9hWDVrbVl1YzZYanFQeVk0?oc=5",
-          "published": "Tue, 22 Dec 2026 16:02:03 GMT"
+          "title": "Lizzo Shares Bloody Video of Cosmetic ‘Hair Surgery’ After Claiming ‘Irresponsible Stylist’ Gave Her Traction Alopecia - Yahoo News UK",
+          "publisher": "Yahoo News UK",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOTTREbGpMZi1lRTFJdFBOd0xPNXpmNkd6R2c3TkpoYnpyakgyLWpjTVo5TV91THBkbGJBOXRqLTQtS1lSU0UxT2RYdjVEc0lDYkVhV09nZ3RCM0JYTFVua2NQempBN0h3cng1SE14bVd2Wm0yaHhQVThwRGVpNE5CNQ?oc=5",
+          "published": "Wed, 23 Dec 2026 17:36:22 GMT"
         }
       ]
     }

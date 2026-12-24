@@ -1,78 +1,47 @@
 {
   "market": "BG",
-  "generatedAt": "2026-12-23T01:57:58.646450Z",
-  "validForDate": "2026-12-23",
+  "generatedAt": "2026-12-24T02:16:06.911543Z",
+  "validForDate": "2026-12-24",
   "source": "Google News RSS",
   "topics": [
     {
       "id": "local_national",
       "label": "Local & National News",
-      "items": [
-        {
-          "title": "Как се установява дали онкоболните са получили необходимите лекарства - nova.bg",
-          "publisher": "nova.bg",
-          "url": "https://news.google.com/rss/articles/CBMiywRBVV95cUxPc1J3bVZUUTBjaWw1cHBGa0pJczdaMURMV25ITTV0QkVCckE5dXBka2dGZFdqNnlpci1GOUNWMkNrc0Q0X3VfMk9JNm5wejY3eXFneWpIVmx5XzNLNkpodUo0OHRQc3pHU0ljOWVLZ2dTMXRaZ2ktOFFBSUxRVkhrdUJPSGtxTVRSQ0JQLUt0QUtqcFFQXy14ZGNlUjR4QnJoamxVNGRSYUdRRVJySFhOdkYxb1dZT1AyRzI4TWVTb2ZsT0tBU2VtUWg1TWtWTEQ0NTZyeEpuZl9jQ3d6eFRSOHVMWnJzUi1ZMnhtb1RrTVhwYUE3SzVNdlVTLVNpZXM0OG14R1hfa0xQdWlCNzVtZERrb3FQb0ZyX0dmQ2RnRXlEOEJ4UWZIU1lKYzcxalZ1NVJKZ3dwa1VaMXBpUlVhbGF2YzZFQWxyMllnLUt6NE92MVVZd3FwNTlrcTM0bVRuYW9LQVhSUlBDVm91T1VwX1pNR1piUDY1VmU5blRWMk5fVjFqQnNvbU1JdEpzbnd2UWQyOWNWM2M0STRMUkFpT2VkUy1wQ09CVUFiYUR6TC1MbVdOUmZVbUNfUTFvZjBMQWNzVWcxT0RPcUIzVVNSTExQS3lGd3dwbXlTc1M4OUQwdFA0WkpKbmY5SGROeDRqb0ZMdmEtRFhiR19PN2IyV0ptSm43U1R4TmRhcVZJNThaU3h5YW9lZGFELWk3TlVILWJxbFNNeEJoWnVodmJEaFlqZWZZT3BkV3NzY08zQ2FGbEIzZ2ZEVGFoaw?oc=5",
-          "published": "Tue, 22 Dec 2026 07:57:00 GMT"
-        },
-        {
-          "title": "\"Овергаз\" завърши газифицирането на общежитията в \"Студентски град\" - Dnevnik.bg",
-          "publisher": "Dnevnik.bg",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTENjTm5nd2JuclNEdFBGcVR5SGktRjhtNmwwY29IRExpeENxTFRXVzVNQ1JSenh6OHA3bU5HWFQ0VGpMWUxmZUNpQlFtakJ4Y0dJalBDZXJybHFXYjdERUl5Skc5WElxVEh1a1Y3RmNlUkhLaDd6OWM4UGkzVUJMLXduenUxVVRxZ0ZJeWNvOS0wTF84aW8wSmRQTjBsVTREMG91Wk5n?oc=5",
-          "published": "Tue, 22 Dec 2026 18:11:00 GMT"
-        },
-        {
-          "title": "Вдовицата на Мартин Божанов-Нотариуса обвини министър Демерджиев за атаките срещу Николай Филипов - Dnevnik.bg",
-          "publisher": "Dnevnik.bg",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVDJneEQ1a1ZXME1iWGpsWGhNM1NqOWJoM0F1alZzZm90ZTg1UzlpcDk5cHJtWkllREJWSGxRRW5hTENISHhic0pJZTM4cE1YcWdBMUNCcTVFckU2am5UME9ZWXZ0eS13S3E4NzdVY2tPemFvcU5keE1yTTB1WW1PekRrQlNjc1VpTFlhemtIa2gwRHNObUdjWlNtMFJCemJtck54bmRn?oc=5",
-          "published": "Tue, 22 Dec 2026 06:39:00 GMT"
-        },
-        {
-          "title": "Назначават вътрешна финансова проверка в УМБАЛ \"Свети Георги\" - Dir.bg",
-          "publisher": "Dir.bg",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbzEzNjdxQXZmaE9tMHRpM0p6ajRpTm5JeUYtNnVzWmlwVWlmVXFZZ3ZRNGRPUmhpNlVJY1BWZmVGOWpFYUcybF9nTU9seUpRdjV3ZkQtTDF3d0pXU1dwT2YzTmh2LW5PZURQSDBjbjRqMVgwc19iZFZLaE1iZ2J1azBiOVNoVWpLMkxPblhDeWlrMUcwNncw?oc=5",
-          "published": "Tue, 22 Dec 2026 12:55:47 GMT"
-        },
-        {
-          "title": "Маркет линкс: Българите пишат среден 3,20 на политическата година - offnews.bg",
-          "publisher": "offnews.bg",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZlRNNUh5S3BSRTRWNEduNlBXSmJEVGV0NWhaMDVuUW4xMW41OHhGeFFLSWIwWWV5QkJhSkpidHA0bjBmcEozeE5SVXZJdWpOdU1GdC1KR3hTd24zWkJkVGlXdWZEQjFYSGlld0o1Uk5wcExlVXFjQzNvVXNLY2FBN25GUlZMcVRsbF9oa3dEX3dVUE1MREhwNWJpemVpN2c1SWh5cm80VXM?oc=5",
-          "published": "Tue, 22 Dec 2026 07:00:50 GMT"
-        }
-      ]
+      "items": []
     },
     {
       "id": "world",
       "label": "World News",
       "items": [
         {
-          "title": "В \"гръцкия Сибир\" съкращават разходи заради високите сметки за енергия - Dnevnik.bg",
+          "title": "Русия предприе масирана ракетна атака срещу Украйна часове преди коледното примирие - Dnevnik.bg",
           "publisher": "Dnevnik.bg",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQbnp2MURhNmNXV3o4LXA0OWFoLVBST1h4R1FKZzRNV0s5a25vejdBa3k4NjFidldweWxnLVJfUzhyaVhnb2FqZG96SE5KN0luc1V6R0ZhWlZBUVRac21YbV9UYkdnYUMwLWJycDNWSUZRN29lUkRXX0JHN2k0cTRvZExmeVVJRTlCNTVUcnZMMzl5N3NOTDZ4UmZPMm0zU1FRaWhRNg?oc=5",
-          "published": "Tue, 22 Dec 2026 04:03:00 GMT"
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxORU1DakswT0o3cW8tNzVYUmo5WFBjeEFJQjMtZkNUcnlPcC1lV3JLZGRTVFh0SDgzX25fQkdOcGNpbWxSVnNIaV80X1V4NmhMYUNFdTlOR01VNTVrN0FicERNX2YtLWxiZm8tYWN6bVpMTUdxckQ4QndWSTZDWmZsRmNxV2tIM1JhTWc3SDF3dk5WQ01McVYxRE9rTnRpZnRnbXZxV0F1ZENsRWctN21RajNzajZVeFR2dGJQN3Jn?oc=5",
+          "published": "Wed, 23 Dec 2026 09:41:00 GMT"
         },
         {
-          "title": "Фондация на Тръмп купува централата на Червения кръст - Новини СЕГА",
-          "publisher": "Новини СЕГА",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPc3hxMmtYVnpBVDNkUVpTeFU0Znl1STkxdXlkbnRqRlFvekJEb0xieFI1OFkybWh5MFJrVU1DckRKZkwwNTVTeUFHRmNOOU94b3NiSEJSVDRWaTluZEthQjFZcnJ6SDJ3LTdwRDhwV3NkUmNvOFlBWVprcDJodEZTUElocFdqbm9aOG1SemFQU1VSbFltR3hjdk9OVFdXUVc0MWZYdmg5eEg1SGZI?oc=5",
-          "published": "Tue, 22 Dec 2026 17:27:14 GMT"
+          "title": "Примирието между Киев и Москва влезе в сила, Зеленски е готов да го удължи и след 8 януари - Dir.bg",
+          "publisher": "Dir.bg",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOejEtZ3N0akgxbkJvWjZmd1J0T0tRb1ZMdm1VdmVwVVgyX1g3X2pmSHA0M1RZY3lCM2hCVllBOXBiUWZsTlRCRF9ZQXNwTV9iY1p4Vi1mUExBT0QtTy1MYnZxT0E4RjhKakdtOURqOFdDUDlJN3kxMGNTZHVJVjZDdHdDNkFWZ1FKZlNDdjlncWZBWHdaRm1uNV9MQmhJcnRfcEpXa3IzTmxvVE9mUnc?oc=5",
+          "published": "Wed, 23 Dec 2026 21:22:52 GMT"
         },
         {
-          "title": "20 станаха жертвите на експлозиите във военния завод край Белград - nova.bg",
-          "publisher": "nova.bg",
-          "url": "https://news.google.com/rss/articles/CBMilwRBVV95cUxQaUxHdHUxc3BCRWd0QWtmWG92cTQwSW5HZHFUTFVrNF9FQjQ5NnlyNWc5SFl4SmRGQTdQQWtwMzlVaUVMYzQydHpHRl9jUTMxcGg5M0dyOUhZeWhjcDNBaDM3NXJIWV8xNFkxUS1tR3Q0RTU2LTc4cENQeHNHWlluU1lrc3pIME1MVmFnSG9uaF9fZlAwRk02Qk55U1dJRTVPU25mMzJBVFphUzB3VzI3WmRnbUxmVjlfTEZ4bkUwaEdlOW1nbDhtcDk3SlBjUXFuZGpiZWdxd295enpmYjY2cXNHd1B6UTJyOGp0SC1mYVN3Q0I2czlTcVVLMUFkNTNPMU1CZW9nMXBaQTB2V0Z3ei12VWxKNkQzWk5yNGhWUHZJMEJFejI0cF9xT1pBV2VGeXRIbUVoczgxLWtiRUEzWUZoLXFwUWpac2VhdGtTMmIyRmhKZHYyUmI5NTU3U3ZJSHRBSHhOM1R2VllGdFVFMDZYSDQzQ3g5TVdnNXp0ZWl2US1GVDYtYXJMM0NndkJBcHlMOUVHSUJ6MEFCcjVoNzBZWmFsdDBOS1d6RWl4Sy1jbDZ4V1NqQVhjT0ZfV2VwUGRPM2VTUTZ5S0pJVUtwTnJlUjFGT1AzbGxWUjhUMWtlNS1nQm1JRi16SE5hWUNSNV9zWFM5UXpXVGREMUsycUUxZVpTVmk1Z0sxOU52eUw4SWgtVDQ0?oc=5",
-          "published": "Tue, 22 Dec 2026 11:47:32 GMT"
+          "title": "NYT: Експлозиите в Барич са предизвикани от руски дронове - DW.com",
+          "publisher": "DW.com",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNcUozVUxxM2dBTnNQcFhnWFJlUG5xekhiOWN6QUJsQndYMFBSV3phUzR0YzZCRFdLd1hhZkV0WUVEeW5WNUhUUmlqUzlfZlE4a3BaYjF5dFlhT0lYc0lJY3MtMndRd2w4UDY5ZHliOFc3UXpaWVNqZ0gyUzN6QUlPbUR1T2NXT0lySFppUEFaWkpxZTDSAZMBQVVfeXFMT3E4SmNScHM3eDRNZWd6d280YjRpdVByUGZhaDhJY2lzZWRFMHA0dzlUY2ZGdnlUU3RUWmFPT2pUckRzd21fOGFhNHFDV0x5WjBQUkxiR21pN09nS0FPbmZKTmZxS1AtbjBJSGJrcjZVa3BpSU1WaURLZDFCRE05cXRZcm0yTVlYSGx6UV9rYmZMMGRJ?oc=5",
+          "published": "Wed, 23 Dec 2026 10:31:26 GMT"
         },
         {
-          "title": "Украйна порази първа цел в Русия с новата си ракета FP-7 - Dnevnik.bg",
-          "publisher": "Dnevnik.bg",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOM2E2RXAxU0VUV3hYM2tyT2I5b25ZTkNXd3BjRkxzMVEyUGFOMGdZRFNwaHgtM2pCLXF6SjFjcldWaVZZc3ZobnFkbXBCSE1YRm5xeGNPZHhicFBZNlFmOGVtSkdKVmlPV2F0YVZXV2tJTEN2M1dqR0loV2dXbnlvTXk3aFpEWU1fZXFwMXo0akFXNVRiYlUyd2Vwdmo2VDNkbUkyVm9SYw?oc=5",
-          "published": "Tue, 22 Dec 2026 15:56:00 GMT"
+          "title": "Тръмп засега не подкрепя рестарт на войната срещу Иран - Mediapool.bg",
+          "publisher": "Mediapool.bg",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOY2hidXhZdlFjeWs1Y3E1VUI5dVNWR043Yzk4QnQ1bHNyZUR0S1Q4SVF3VWo5X1FjNEVfejYyLXVuN2FCQXl1NWhmTUZUT0hoeUZxcHoyMXk1RFh3ak43djdRZWt0NHZwTks3UWlFUkNUUHF0TjhocHlfR29Ub1lWUERhbFZJTFdqeGRWdW13SjNKYnJDQzF2YjAtQkw?oc=5",
+          "published": "Wed, 23 Dec 2026 08:32:44 GMT"
         },
         {
-          "title": "Първи случаи на опасния MERS в Китай от 11 години: Какви са симптомите на коронавируса и как се лекува? - bTV Новините",
-          "publisher": "bTV Новините",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNSzNzbU5MbURUNmdHOWhseUh5MGpmMDVLVUZDUFFkMmZpcHl1X0ZtUzNMSWxETUd3bEdod3YyR3k2OWtMQ0ZnT2xKSnVJMVpSNlg1Y0pqRHJ2eDMyZWxSc2ZfRi1iTGV2Q0U2X2VfUzhWMlo0TTBXcW9xTEZlVlZ0bTZXMjdUVEFKaHFRaElsNjliU1ZlUkdzc0N5aDFkc2FVS3k4MV9xUDI2R0ZRX3ZiZkp3cmY1dnFuMkk3aHZOTFZwZlNUalhKeA?oc=5",
-          "published": "Tue, 22 Dec 2026 09:01:00 GMT"
+          "title": "Летящият обект, свален днес във Финландия, е дошъл от Русия, заяви командващият финландските военновъздушни сили - БТА",
+          "publisher": "БТА",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWm02TS1XbDF2NmpRdWQ1S1duaTZZTjFyb1RCUHZsenRPVF90MFBMV09oUzhMN1lXaVREV3lwLUxsMERwWmtSQlB6OWFKSGxTWXNTa0hKaVFHeXpjeThFaVd1djRjeEszSk52azZqX0Q2dG96LW5fYklvYmVHQmJ0TkJ2TTRKa2VKRXdLaU9KdDdLNGMtb29qbl9fTGhJbER6VnJJNGdwX0VJZHh1bG1WeTNMUVhzX3cydkE?oc=5",
+          "published": "Wed, 23 Dec 2026 15:28:21 GMT"
         }
       ]
     },
@@ -81,34 +50,34 @@
       "label": "Business & Economy",
       "items": [
         {
-          "title": "Цената на природния газ на хъба TTF се понижи до 68 евро за мегаватчас, на \"Газов хъб Балкан\" се повиши до 70 евро - БТА",
-          "publisher": "БТА",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPZEdvcXZvWG1WZnB2VHh1SXVLNU1odGlqNXpjM1JXdERNa2pZT0R6R2c5Y0Y2cFBQaFJoSEdUaHNXbGY2Ym9YRWtjVGQ2R3FYWHlQSmdkNGRZT25FSlRPNmFXU3cwYXM3djFBeVFoSDY3M0NKTVdmX2NLRGNIeWRVMUlnS213eUNOX1cta3lHbm1wTk1lU25uMlozbjdvSlRlQUc1TmE5Skxoc3Z1VkVVMmVCOVhxZXN2Ylp6Ykhn?oc=5",
-          "published": "Mon, 21 Dec 2026 11:43:30 GMT"
-        },
-        {
-          "title": "Еврото е напът да отбележи най-големия годишен спад от 2015 г. - Капитал",
+          "title": "Парадоксът с ниските цени на газа посред зима и с празни газохранилища - Капитал",
           "publisher": "Капитал",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNLXdDRFdub19DZnBMSmRBVHZDeDJ2MFkyajI5R2U5R1NBOXdjLV9YT2hTSlFlZmpSTFYyeFN1akVaV0daWUQ3NHM0M21XeHF1aklsWFdkVnpkTmpKVE8zWkE5UEEwVW56UlBadlhodEZ1TWpRbExUVTJTczZvSmFrekx1SEZHX2IxaWY1WFZWMVpSbEVOR2xHWVZlcnR1Nlo2RTRvaXVWYUI5Wkx2?oc=5",
-          "published": "Tue, 22 Dec 2026 09:17:00 GMT"
-        },
-        {
-          "title": "Завод за \"Ситроен\" спира работа заради слабо търсене - Dnevnik.bg",
-          "publisher": "Dnevnik.bg",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdkNOZ2dXM25LVEE2ZkVINEw4V19RN1RqaElOdDltX3N3dnY4bHZEbEJkakt5dGE4SmVpYjlCVmxaazdXNGhyRDM3emtaVmFMNnFpV1ZLenhlVkJXWlhtWTU0TTJ6WEFIUnprMkJiTi1xQnR1ZFBTVW0tOWpDZHFmLUI0NGpvYjU4bjVYdWFJY0d5VlJFSGFYZHg2ZHBJRC1yLXpIWElIR1laUQ?oc=5",
-          "published": "Tue, 22 Dec 2026 10:42:00 GMT"
-        },
-        {
-          "title": "Биткойн инвеститорите са изправени пред нереализирани загуби за 400 млрд. долара - Investor.bg",
-          "publisher": "Investor.bg",
-          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOcGpsYWtFdEtEdER4SWctNFBPR0JhQU5tLW02SHdZZ01ueGg2MlBza1RTNlc5TGtMa3dPNkJ6Y3cydHFkQ09xRmFPY1VLTzVfOXZQUkV5MkdCMWwtMGtyZmZ5RFhwT3A2dVlvZHZuQjFDZ0NDOGJZa0gzU0VIam9MQjFfRUFpS0N4NzFtemdRbmJraFY4UHJDZmFtWW0xZ2NibTdaUksyb2V4ek0wMlB1Q0U1X3g4eVZZV0tkbjNzbThwNVVEMVNwcnNmSURtZjE2VlI4TzdaN1FYeWZseHRNeA?oc=5",
-          "published": "Mon, 21 Dec 2026 19:12:00 GMT"
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQOFRsU2RuRUdSaGYyY0toUUtrYndwTzl3b2x2RnEtejg0cVJhZW5tSUZtNW5qZlM5ZXliVWxJMExEOVc5MFQxc3ZCVnBhVnE0RDR3TzhURWNiNEpNVmdRSW1mQ25SLWZNRU1Vd2hPeUpCai1UQzZfNGdTLUtLUXFsWkh4S2R5b2hGbHZla2JzSFlMeHIyX0FueVhnMThJSlJfbVc3dGdqa00wQk5sT3pj?oc=5",
+          "published": "Tue, 22 Dec 2026 15:25:00 GMT"
         },
         {
           "title": "Златото падна до близо триседмично дъно - Forbes Bulgaria",
           "publisher": "Forbes Bulgaria",
           "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOdnJfTWtmQW5GTWVnY0wta25xUTJMZWZYWVhCcUNyRWhsRGhMazlxa2drcllLcG9DM2l2cW1DR1B6bmFZN0swaHZPdzBQdkhmS0F2eXd6Mm9ZbXJKelBMRzliUEFtQ3FmRGliWHlYajJmVnMzbzF5WEdQSHU0aV9ReWcyZjdtZw?oc=5",
           "published": "Tue, 22 Dec 2026 07:39:31 GMT"
+        },
+        {
+          "title": "Китайците далеч не са приключили, искат да правят по 50 млн. коли годишно - Carmarket.bg",
+          "publisher": "Carmarket.bg",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbExiLUNaaGxRMlhaMTRkRmdydkVaQWVFTU43NVZHVGJzZEU0X2lOT3RuajRMY2Y1RWlZT21ieThUVkpSVk0yc0E1YmRONGpyUWlqTDF0eFBKY1p6TGRZd2NJQVBSaDNOY1pIOGtyaXpPWG8yeWN5QUVNTk44YkFNYklNLW5fTG5tQXBhdDVqTlNnWnNOTVFLTEVYdWRWcENvSWl5RHQ5R2VURXQxamtV?oc=5",
+          "published": "Wed, 23 Dec 2026 09:51:59 GMT"
+        },
+        {
+          "title": "Еврото е напът към най-голямото си обезценяване от над десетилетие насам - Dir.bg",
+          "publisher": "Dir.bg",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOeU5UdldHNmpjbE02U1ctRnBzWEl6ZjEwNmp1Wlk3UWUydVl3ZVZ6V0FuWGNvLXVPaVhpQkVGdThRMHQxeUF2RGlpY3Iya3JjbzN5S1pHc1BzZ1poVTRCQzd4TDdFRm1GSHk3aFA4VV9CVG4yazNYckYyMFlYQXhvRXNqbDhYXzZEaTg4MzFEWmU5MmVabXRuN3haR1BWNDR1OTUzSUE4N0RmVjl0clhkV1plOS0xQQ?oc=5",
+          "published": "Tue, 22 Dec 2026 08:08:52 GMT"
+        },
+        {
+          "title": "Експерти: През 2027 г. цените на колите ще отразят множеството кризи - Carmarket.bg",
+          "publisher": "Carmarket.bg",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPT25CYXVFVndiV3AySXBpQkl2YjJUYURvQVE0NDFYMHJBRmZlT0xJaHlBclh3M29HWjJ4WV9JT2NvbFA2M2NEOHViZnJubzhjWjBLUjhmRmplVHlqU2VSYncyOFozSjFxRTl3dXgwSkdaVDVGSGJWczR5M2pQcG9qNGZiUVIta3lUV3E4V3FwUmotMnVaM293T1lTeGJuMjdSLVFibFlNRQ?oc=5",
+          "published": "Wed, 23 Dec 2026 06:13:51 GMT"
         }
       ]
     },
@@ -117,34 +86,34 @@
       "label": "Sport",
       "items": [
         {
-          "title": "Интер и Лацио излизат в спор за Суперкупата на Италия - Gong.bg",
-          "publisher": "Gong.bg",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZlBaR1hEejVGYVJiUGJyQV9td0xRLWwwZm5TVlVBYXE3ZGZSaF9BOG12bGJ5bXVOSGlMRlpVeVFib1hOdks5UFVHdkxvVVpvZFpaWU41MmZfZk5BckhFNm11RFBVU083S1JCakZsb25ueFRMaWhBdV9ZbkNqdnM4bV9hX0ZaWF9RMG9HeEpuRThjWF9HbjVzQmtfaFRTeFo4?oc=5",
-          "published": "Tue, 22 Dec 2026 06:09:37 GMT"
+          "title": "Fantasy Football Rankings: Hayden Winks' QB/TE/DEF/K Blueprint for Week 16 - Yahoo Sports",
+          "publisher": "Yahoo Sports",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQcFdUWHVkbS1haTUwNXBDU0JocjF2cnRVOW1SaHlfWW1QZUt6QWlSQXhyS2REOVI0cGZ2VUkyNnBDT01TdFVmbFV0aVQzRC1DZWFMZ05rTEdsU29vUmg0NFdUR1lDQXRTRTBEeDlSaHBZOVk3UG5aeENRWlB3WV91MkZ1UmFEcTJOLVpEZTBqbnN3dUxnYk4wTjdlTWZ2QXlaTkZ2VkhPWFo2T3NzM0Z4czdKMlNhVnJwMTQ3Nk9SbndDMms?oc=5",
+          "published": "Wed, 23 Dec 2026 21:33:42 GMT"
         },
         {
-          "title": "Исторически рекорд: ЦСКА продаде над 15 000 абонаментни карти - Gong.bg",
-          "publisher": "Gong.bg",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNekV6bHZXaG8xazN1SEdzR21qLWtZRDJGM3Rub2lXZDd4WnhwTTVHS21lMWpNWVBjNTQxMFZ5dDVULVdhZnloSm5YNkFtOWprc0N6d2lGalNxcFNOVkg5SDFpcFNyRVAyemI4U2g2bFBPblVLTERsWWk0c1Q5NnV3SjBEY3VHN0p6bHpmcnZOSUFtRFZXYkJiY3EtZEVUdVdiOXdOZlc0NlRvREE?oc=5",
-          "published": "Tue, 22 Dec 2026 17:54:47 GMT"
+          "title": "USWNT star Wilson leaving Portland after 7 years: Time to say goodbye - ESPN",
+          "publisher": "ESPN",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcDJ0R2VHQ3ZqR1hRNnlRVkl3YWs4OW5pblNkaFpOcGw5RWJCTV9fUWlCTVp3TGE3MngtLUNMWVB4NnVPTnhOMGtqZ09IM2FUbkFBZFpDck5QeWpWSDJtLVI4SGNKbDBxa205NmoxWkJMOEJmU1ctTmxUVUl1enNMNTd5cF9uRjRpLUF6Zll3?oc=5",
+          "published": "Thu, 24 Dec 2026 01:03:00 GMT"
         },
         {
-          "title": "Шестима от медицинския екип на Марадона бяха осъдени на общо 37 години затвор - Dir.bg",
-          "publisher": "Dir.bg",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRGdnbThoSm1FOERXS1psYXRYX2h5d3llOFNBVGFHbjN0aFQ4V0k2alpUQ3ZwdldEVFk0eW8xOHN6Z3Y1NjV3Q0ZwUmRDZktncERkV1d1b2JySnZvOUw3TktlX1RfWHJIdmxCUXhhV1d0eWhTcWxTVnRjc3ZpeFdxQTZsSTdmcDU2YUhEQnZ2Q2NVUWxsdFNtY2p6M0RrNVAxb21Ta29PS3pINFF2Q2FfZlZn?oc=5",
-          "published": "Tue, 22 Dec 2026 16:29:58 GMT"
+          "title": "Eagles place RB Saquon Barkley, QB Joe Milton, and iDL Byron Young on injured reserve - PhillyVoice",
+          "publisher": "PhillyVoice",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNYjZ4c09wbVp1Mk9aQkd4TzZxMXBSTlo4M1FaNEVxeElVZkQ0Umd4MVc2em9yVlUwRVN0VUlZVk1JWVdxZW5vYmVnWEJNOTBzSUpFck9rTGwtazdTQUJIWTI3LTBpZEhldGZXdXdpa3AzVnFnMkZyMGFsekVhYVFrdU9yQ18xUWM0THhETXZqSnZuVnllaXl5RGllMA?oc=5",
+          "published": "Wed, 23 Dec 2026 21:21:30 GMT"
         },
         {
-          "title": "Два бразилски гранда се огледаха в звезда на Левски - Dsport.bg",
-          "publisher": "Dsport.bg",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcHFQdF9MYjU4MU9ua2tGa1I2SGU4ZHNDNTBPeWpIekhabExUeXFMaC1sRHZZN0FQUEtESnNfanY5blpvRC00S044alFFb29pcTdPZjI2RGFtbzhtcUFxMERfLXh0SUs2cjhueGQ5OWwzaUJOTnEzajRXaUVWVTVGTnNGZXBSclhG?oc=5",
-          "published": "Tue, 22 Dec 2026 17:30:01 GMT"
+          "title": "UCLA basketball coach Mick Cronin rips PCSA's international player cap as 'clearly discriminatory' - Yahoo Sports",
+          "publisher": "Yahoo Sports",
+          "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPczZwcXZHaTQtYklLZzJFSE5DQmpFRl9heEctV2NUem16emNSYkJITjFoMUJldzBRZHU4akYxVTNfUERQOE9zTUZhVldLNlJmaVBuS3VORmZoeUdnUG1EZDkzMmJKZjY1N2FVZjFibjFSNmUydERJNDdYYnYyQk90R3VXQUR4b0RmQjhyTGh1a3lzSE02STBhLVdTN1NsbUE4OHppRVdzZnJmYmM0VEJJNHlrd19Lc1VsWTJnalVwMDBXSWhDWi1XeXFTZ1JNWmUwUUtWX3MxVmw2QlFHT21scFpkWnBPeUtsay10bmU0MTVFand5Y0MzSWNoaw?oc=5",
+          "published": "Wed, 23 Dec 2026 19:18:46 GMT"
         },
         {
-          "title": "Тодор Батков-младши показа билет за затворения „Велодром“, ще го подари на УЕФА - Gong.bg",
-          "publisher": "Gong.bg",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOUlNnUFJrS1F6eFkxelNlYWJVQzVyYmFBM1ktRlVTNkpfRnl4Q3hiak5YRlRTODE1czZWWDBoX01oRmJpQmFsdXJLWVFFRG1FNUZYOWlDVHZ3YUczTEp4VVUybDM4OThIdkpWRk1ya0E1ekRIUFNOSUZHQlotTXFORlRscWZuT0x4M3cyRjRlN29paUlQUTFpOGhodHZnNXVpdFJoR3NQRzJ6RWRzZEozWmZPUXFUTEw4eUVMbkhR?oc=5",
-          "published": "Tue, 22 Dec 2026 15:13:44 GMT"
+          "title": "MLB doubles down on salary cap push in letter to House Democrats - Politico",
+          "publisher": "Politico",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNckw5TGFZRWd2eXFKQ2xzYVZYNDJYR0NFVHA3UERuMWNac0ZtaG5NT0gwRDlWNXBZd09JRlhFS19CMkhzU28xNmp0dWNSQ1Bzc3FEY1BMQjBDX1ZHY3pJUDFBQjhNTkZXYzhwZEloNkpxSFliRk5LdXV0X3QwdUJaMzVyU1YtcGtvZ0VIY0pyekRlOUt3ZnRvRW5oTTFXRHZLaUV5UElQdEE?oc=5",
+          "published": "Wed, 23 Dec 2026 21:53:57 GMT"
         }
       ]
     },
@@ -153,34 +122,34 @@
       "label": "Science & Technology",
       "items": [
         {
-          "title": "Няма по-важна тема от AI, глобалният хаос идва - Mediapool.bg",
-          "publisher": "Mediapool.bg",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQY1paOS1LYnhyd01haDF0MzhNcjZVYUFRRTJWRVhxMEwzb2ctWFFtNnRPNzFKUFJEYUlZNkdmd3VybkNhSG5Pc19oVmNrMDVLVmw5dUYxTlBzbmFlRllGWHhVcFdHaGpFQl8tSlVkQkFYSUItNHhfTEwzSUs1QjJtYUphb3hOdG8?oc=5",
-          "published": "Tue, 22 Dec 2026 06:14:00 GMT"
+          "title": "SpaceX установи мащабно нерегламентирано използване на Starlink за бойни дронове в Украйна - offnews.bg",
+          "publisher": "offnews.bg",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUW9lNkJzcUE1MG5odjZ2Ui1HMmJEOURjaldQOTRtcGg2c3hSb1R2a1dpN25FV3FudzQ2NXRyUGh1dDN2bGZlR1dfYlozYjFyUWU2UHBZSGJPMTJsX3ZpbDNpblVGV09yNmt1SXZvSFI1SjROQVdSal90YVBUbXhTMnVTQVZ6bU04UEo0U3hDaHBGUU5Xc1RhbldMS0JvRWxheEk1c0lJODVBbHM?oc=5",
+          "published": "Wed, 23 Dec 2026 17:15:24 GMT"
         },
         {
-          "title": "AI агент си създаде дъщеря, вдигна сватба, изключиха го - Vesti.bg",
-          "publisher": "Vesti.bg",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPdVZUZjJocTRvemhyVGVlcGNacFBZY0FkQTJWc1RqWldLa1E2azZMOHRPWW5XSTZBTXlrRzRheXpPS1RwYlh4clktMU9iVFd0Sl9FM0RsRHg4b1g2T0RTM3RMb0FPOTc5NEx5MVRoQWRUeXVnNTNTanF1UzBKc2loVGxIRzU1emxXeFhGUXhDYUlPQUpRU0JzRkp2ZTFhTEk?oc=5",
-          "published": "Tue, 22 Dec 2026 07:45:00 GMT"
+          "title": "Руски военни дронове са предизвикали трагедията в Барич - News.bg",
+          "publisher": "News.bg",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNmhqcjYyUHJDWmpra0pmTFFnLWk4aGZIT3FCbldGWEFZWURBNnU0WFhzUEtXYVlYRExGdUtYdlNCTWQ2ZUxFa2l0Uk1DU1ZEZk9Sdjl1Q09WQ3RCZS0zYTVNLWRvSnZucmxETHUyNzJVNDRDUHgwN2FiYnJ4ejFGczF1TmJ4X0lVREppOEg2S283dw?oc=5",
+          "published": "Wed, 23 Dec 2026 03:24:28 GMT"
         },
         {
-          "title": "Apple предупреждава потребителите на iPhone за пропуск в сигурността, свързан с „изключително сложна атака“ - bTV Новините",
-          "publisher": "bTV Новините",
-          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOS1JneHFtcU1hbVcyZ3NKN0FXV2lIVmU0dVJ1YldsNGFzNVd3TjQ1aGFsTDdPckE0c2lWWXJzaTY0Z0xDWnNsdXEzX19aWEF1RkhtRkd1azZOT0JwMFRWQUExMjl0NVBaUEFGbUI2VlIwN3FkdFRTbmV6TmtPWmwzQkZaM3A3QWtaY1RsSUVnY2JUem1fZlhaNkR4YVZ0c3RkQmppaDd1Tjd5LVN6RXJ4MC1HeS1DVjJXTkNVRmtlOGVFMzhIdnJJZ2RabnhZSmcwZUdZLVd1XzJQb3M?oc=5",
-          "published": "Tue, 22 Dec 2026 19:32:00 GMT"
-        },
-        {
-          "title": "Мащабна кибератака в Чехия - bTV Новините",
-          "publisher": "bTV Новините",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9OTTRRUFJUVldvTlYyWUlqUnFjT1dOWk5ReDN0MDhNYUctUHRiUVBwbWNCcnFqZ0lyV3dEOFRzT1ZBay1aanZUMWdhVlFGek9mcEtfajRUVnlnODcyWGtVQmhDSEY2UGI4X1I5MGIzVUhyQ2c?oc=5",
-          "published": "Mon, 21 Dec 2026 20:19:00 GMT"
-        },
-        {
-          "title": "Защо Европа трябва да инвестира в изчислителна мощ за изкуствен интелект - Dnevnik.bg",
+          "title": "Министър Вълчев даде зелена светлина за шести университетски филиал в Бургас - Dnevnik.bg",
           "publisher": "Dnevnik.bg",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdDA1WmFHMDA1djkwY05fWG1NZVQ2Ul93a1JHYnR1eGpGN3RMWGdUMVBYQndYNzZ6cW9IeGxXYWpqbGZUSHdyTUhCTkctOHZlVEctNkpYVWcxYjlIZWxIbi1CR1JlZzdtcXlCajhkYlFlaWhweXpZUk02NUxwWE1Qa2wxd2FFcGhvOFliZU50dm55NVNpNXNkRl9xS19yVlJiQW1N?oc=5",
-          "published": "Tue, 22 Dec 2026 04:36:00 GMT"
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOd2hSSEh5QlBOdmRIZGh4S3hLblNrRFNuZXB6SDljc1NBZHZEODZ2VzVNWWM5NGpyVkpWdTk2MDgtZUFMblZSdzBqSEJUb3U5SEVoaHBUS2dtaV9sQUd1eFFac3dfOGZZODNuVTE0eU9YU1JGWmlzYXdjc3YtZFUydGUtZ05uMjF2dHNudnJJLS1HbXM0MFJpemcxR0VMZG82c2gycQ?oc=5",
+          "published": "Tue, 22 Dec 2026 17:52:00 GMT"
+        },
+        {
+          "title": "Изкуствен интелект разкри точно какво са си казали Зидан и Матераци във финала на Мондиал 2006 - Gong.bg",
+          "publisher": "Gong.bg",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQWmZMZ05aWXpEcUNzOXRXVUFNZDQ5ZnRCQVE5WmhpUlhuVEVPUDU3LXY3NXpucWtzVUlYaWQ2WWx1NnEyVnZhdVh4MDR1bzlGbnJ3X0RQTWk5OU1HNXBHSnROT1JldC01eWtPNjI1cXhBbnZhejFFSzdyUC1DdGtTZlRBVVVFa1Q2NnI5NmhRMFYyZlZCWmZJVjFVcHR5dktGZ3VWbE5SOTFMUmZLbFZEazVLME1qU2N1blRHbndpSDVFMmV1dTNQdlUyU1lGeGdjcUFOY0RJb2c?oc=5",
+          "published": "Sun, 20 Dec 2026 13:23:09 GMT"
+        },
+        {
+          "title": "Делян Добрев: Надпреварата е за ток, само той може да спре изкуствения интелект - Mediapool.bg",
+          "publisher": "Mediapool.bg",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNnJUVENCS0NBMjNkNDBYTDM1NGQwT281TVlva1o0Xzl4dndxai1JOFdRN3hiczg0eUl3dWVZTzhyVERuV0E0NE9sMjVCbW9zX0dGbzZENkpYcnZQU2lIOG9jbEQteXlOY3pwb29TMmNoRUw5cklLdWp4TER1NVVvRTRuNnNqZFgydndvOTA4TzFiNFpSYnlmUkNQT1FGM2ZzOG43SjNlbzZDS3dZUzBSUXBraw?oc=5",
+          "published": "Wed, 23 Dec 2026 08:39:11 GMT"
         }
       ]
     },
@@ -189,10 +158,16 @@
       "label": "Football (Global)",
       "items": [
         {
-          "title": "Julen Lopetegui keen on Premier League return after Qatar exit - The New York Times",
+          "title": "Premier League 2026–⁠27: Latest projections - The New York Times",
           "publisher": "The New York Times",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZmdlT2NYbWZVbzVOLU9yZFVjWUpkSjhNSmdybGRzSnlkdXhIbW5uY2tvTE1RcExTRFZoclA0S24xZElCY1p3Z29YMEJLT0FTMVFjeE9vV0JJeHQ5LVpnam9uWG9WVDhRVVpMZFRURWZIZ01kU0Fxd3BUSkc4QjZiMTExQ3FOaEEyM1dNZDB3QjZhcjA?oc=5",
-          "published": "Tue, 22 Dec 2026 16:19:00 GMT"
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxObktpd3U0ZVh3X1cwT1I1UHVBMnJ5dUpSX0VLSjY1U0ZXQ0xXUFZwQTEyckE3bjB0X2hFTFNERnFiY0V6OUJ6SUhzdC1tbTdza3B3V2I1RFJoQ0N6aTNuSXNNMmY3ZWxHMTRXTWlyTlE0MVRIOWN3eHZiWTg0N0hZdEVYekZHSGh1Q0l3UG1R?oc=5",
+          "published": "Wed, 23 Dec 2026 21:38:28 GMT"
+        },
+        {
+          "title": "Biggest Premier League Storylines Ahead Of Boxing Day Action - FOX Sports",
+          "publisher": "FOX Sports",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQOHRXQXhDM3NFV0M1LThnNnZOa1BSZVp5OXgwQmtpZGo1YU50cU1WN1RvbjFGaEZoMXFMbGxjZEhPd3B0MDdMN1NTM3U5RkFiMjY1TGxsSndJeGprYm9iM3A0TmZKSHUtRzAybmJNRDRhX2lBOUJadDRxWlp0OVpRMm5OX0h6ODZqa3hMSmVwb2NXamFVbWppYVNCcHlsZk1xVFF0LU9xSWI4bFBRZ29ESnU2RGzSAbQBQVVfeXFMUFNhblBoWG5vaTVwdGNxMkNwOTIweFVzVkhWYkhpczFlVnZaOVNfamp2WTduTGlOUGpvZjIxOC0tVm9XclZHOENaN0lIdFZZTmQ4RkJVdmM3UTZTTDhqWHJxUVJGTWczWkRHX2V4cWplZFRpMjJLNVNTcExXNHV4ckNnZUgwdHZXNkEyYndyMjBoZXVBUE1WWXdQZW5xTmhvTUlzcjlNRUhQdm9VdVd2V2hTWDEt?oc=5",
+          "published": "Thu, 24 Dec 2026 00:55:58 GMT"
         },
         {
           "title": "UEFA consider introducing fourth European cup, whilst new Champions Cup also under study - Yahoo Sports",
@@ -201,22 +176,16 @@
           "published": "Tue, 22 Dec 2026 15:25:00 GMT"
         },
         {
-          "title": "‘I don’t see it rewinding’: ex-Fifa exec James Johnson on mega World Cups and soccer’s North American future - The Guardian",
-          "publisher": "The Guardian",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcDJCZk04RGtCaXRVNkptYWI3OWxQTGU2TlM5RFU1S3NRNXptU3Q5UXczUnpSR3ZmQnVtbm5BX0JhUG16SmgwV3AxenM0LWFUTzNhVXNSdS1nZVc2azE2RjhLd1lsS1BxTFJQckkwaUlqTHVJVjUyZ1IxRUwyZ0J4dzVETkVUbU9HeXI1aFV2eEZ2U0E3QVFUdHlMWVJyUQ?oc=5",
-          "published": "Tue, 22 Dec 2026 10:00:00 GMT"
-        },
-        {
-          "title": "New US soccer coach Roberto Martinez wants 'arrogance and personality' of a World Cup winner - ABC News - Breaking News, Latest News and Videos",
-          "publisher": "ABC News - Breaking News, Latest News and Videos",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOcDlrSWdVbXpIWXRka2Y0QzRJTWVrUkNhdnFJVXRiT0dxY3dqWVdveE55a3o5TnJ5TEdMMDNqRGVYUkptbWRER1lHZkl2NXZGNHJXNmRCcEpkVC1LLS1wOTltbms3b2JpLWlsd0RSX0lhRHAwREl0SXZEOEV3YnYtWi1tREJTZ2tBQXhzUFgxQjV0UGQ0ZGdtQzU5QTE4ODJmSzUw0gGoAUFVX3lxTE50anZhNmpHRGdtdE11UGxRSjRGV2JyQUdwZ3VCRV9fZEYyN2FSQTQ0SmQ5TW5HQXlJNDFndDFpeHRLWHZkNG0zMmx5dEZXYVVsTXFxQ0p0R2d5MmQyUmdoallEWkFpcjkta3JhV2VUakMtS3hXdExZSU5EcU9rbWtMS241ZmNzUzR2YTF6d1g0YXlsWjhZWVdXZ19tQkZMUE9zSGJQSXFpSg?oc=5",
-          "published": "Mon, 21 Dec 2026 14:26:32 GMT"
-        },
-        {
           "title": "U.S. Soccer names Roberto Martínez as head coach of the men's national team - NPR",
           "publisher": "NPR",
           "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSmVKUUxKY0ZROU8wYUZVVFdUOF9uSjcyUlVQZHMzcUNzMzRmc1VsMG15TWF3TGF2S0Vya3BYUTZmT2kzU2tFOFJ2SjR1ei1yVzZRZGFSMG5ya3FIbDJnaXlUZWJpSnphWVlwZDhJakJIbTFPaGQwbzFCa1JYNlNJNDJJUUJ3dmhIc29R?oc=5",
           "published": "Mon, 21 Dec 2026 14:02:39 GMT"
+        },
+        {
+          "title": "Premier League 2026-⁠27: Schedule and game projections - The New York Times",
+          "publisher": "The New York Times",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSkZqVDBUb29OYjVmak5Id3lmUm1obWMwWjBBUEVCWS1odFhiMDRqeGlDejQyVXNKT1ItRWQtb2FBN1F6VXdVTnVFMEt4NjVXSEFGelVlWUF0LV9hTnJwaTRBSV9tMkJMeE9icGdMMFNRb3F5QnVsQWhPZTFYSmZvcmZWT2dSYUdqTGJRZE4tLTVuN3QwQ2kzWkV4eXBCaGtGalczVDJqYnJja3FBNGFfaGRtVG1kTjh3dDVz?oc=5",
+          "published": "Wed, 23 Dec 2026 21:38:28 GMT"
         }
       ]
     },
@@ -225,34 +194,34 @@
       "label": "Entertainment (Global)",
       "items": [
         {
-          "title": "Live-action Legend of Zelda gets first trailer - Ars Technica",
-          "publisher": "Ars Technica",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNcTNiSnhRQTFBNnQwR3FtNndYQ25fUkZTUkZ0SnctMjg3M1JseGNfWEVpQWtSUzZWV3QzNEpRUk1QaUpJYkotWHQ4dVZHUTBFcEtNNHgxS1phQWk3YVRfb29Kb1NFRFdzSWRGV3ZVUWo4SkFjVGRWZ1FZMDZDQUg0Ukx2VEFONWNGWGR2ZlZiWHY?oc=5",
-          "published": "Tue, 22 Dec 2026 19:30:18 GMT"
+          "title": "Meryl Streep On 'Bridges Of Madison County' Co-Star Clint Eastwood - Deadline",
+          "publisher": "Deadline",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPS2JOT2N3aGV0VEV0YnY4R2lfU3BJSzVQbDNwVktWUlVWRXQ4SEVYX0pkMnA3UkFZMHJKUXBvUHo4MnM5YUUwUzR2S0VZc21lLWJfbXB2R192cDlqQTViZ0tVZ051TEE0ZDVPVUNhSGw5bjRXRjgwM2NwdktkMTZDY3pBbHFScEwwY2FOT3NxWVNKT3BSQVpSNTBqTUNxWnZMVnB3Nw?oc=5",
+          "published": "Wed, 23 Dec 2026 21:45:00 GMT"
         },
         {
-          "title": "Gen Z Loves Movies, TikTok Sells Tickets and More Findings From Cinema United’s 2026 Impact Report - Variety",
-          "publisher": "Variety",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQeWNLc0NBTWo4NmktMjI5U3A3RDR5clhvSVc1V1liMmlHQVhDODU1UVRGenRrV0N5Ml9OdUMtUmw3amtpaGdYYjZqMzZLdEM1eDZpMUEtTmlZUlYwNnlGTXUydnVlaTdxRkhVTGdjQ2pzeWNqYlEzUEFscTFGRTRXM0paUEJDbzlnR0FJLQ?oc=5",
-          "published": "Tue, 22 Dec 2026 15:30:00 GMT"
+          "title": "The Russo Brothers on ‘Avengers: Doomsday’ - The New York Times",
+          "publisher": "The New York Times",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQeWx5Y1RJRDh0SWwwbGZTaHBTVU5JcWZJTGl4ZFVGQzFDclZiVTV1c0NrZ1ViRkJ6YWdLek1DNTM5b0hzY3ByRmJGSWZwWlcxckVkN0hkRWdfZ2ROT3g5NC1zb292amZTV21OSkNUUFc0REQ2R2VwOW1TaVBGM1ZSSEZURVh4V3BPNWY2Szk3X2NieVFyVUtnc1VMT0E?oc=5",
+          "published": "Wed, 23 Dec 2026 10:01:06 GMT"
         },
         {
-          "title": "Jonas Brothers Honor Frankie Valli With ‘Can’t Take My Eyes Off You’ Cover in New Jersey - Yahoo",
+          "title": "Nick Cannon Allegedly Offered Kim Kardashian a House To ‘Have His Babies’ - Yahoo",
           "publisher": "Yahoo",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZUpjZ2M5ZGt0V0NoanJZc0RubFlHWlNobDlDYTVDSTJicGxsLURtdmlrNC1BcWNiNkh6aGRrRWcyYVExWHl3UHBNQk5kaUlTMzRiT004eFFpZkJfSERDRC1lOGtQbEJfcG53SkYyR0RfYlRaLUtNUDNvc0xmYTZ3THY4Z3h3bUdFcUg5Sm9HaFlGemJ4QWZPdk9ob2pvMU1pck9Bbk9NTUtNcEY0Q1NENmIzbS0xV2pMRTJxTlJkcw?oc=5",
-          "published": "Tue, 22 Dec 2026 15:36:11 GMT"
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOaVYtSE5PWDRfLXNwWXhueGw2bnB2dThScVJPNmZ0NlhPaGRJREljOWNsZHB6N0FwNGJYb19WTmlGbTgwQW5jV0N1Rlc2SmE4ZzJUMjVSTGxtWnpfSFY5Q1JjVjg4MzRCWVF0cnBJVTl2ZTB4UWlLUGk5SzVKb3duekt6SlAwT2Z4cGpIc3MzZU5tdjFVUllURkxKcm5UU1EteXZ6VzhR?oc=5",
+          "published": "Wed, 23 Dec 2026 17:25:23 GMT"
         },
         {
-          "title": "Nick Cannon Reveals His Staggering Monthly Expenses of Raising His 12 Kids - E! News",
-          "publisher": "E! News",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNaWtjaUNFenpzZ21PVjZTQVZReHdkS2VRYjBZeVhNWG54NVRpT1ktWlJ5b000OFpUWTczVW5EVjgyX1plY3NqbUpRdEFoNFBOYVRKejJhTjM4SXNkdTU4bnZJcURGdnp2bzdPeWdzcVRDN3JoaEdjYVJWb3dGUDMxQ095QzgxYUhNb29lanNhRVBSRGVaQWlCelB5M3B2akRY?oc=5",
-          "published": "Tue, 22 Dec 2026 20:23:00 GMT"
+          "title": "‘Anything but Ghosts’ Trailer: ‘Obsession’ Director Curry Barker Unveils His Wild Next Horror Movie - Variety",
+          "publisher": "Variety",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQkFrLWVESnZWU3VwRWFTbElncWxqdllsYTdpSXdSR2JzVkEyUFVaT09xd3BRUTNsaU41SElreWNqT2wxNkNvdDRMZkh0LUF0cnJfZUw3LU1idV9TOHVLa1NvWFJ6V0xmc3NLOGpwNW5meDJjNlk2MEZWaDlReUNDbi11ZFY4Zjh2RjZVSExNekRuTWJEc2x0NXgxT0VMakJnYmFkVW5lc2dxQQ?oc=5",
+          "published": "Wed, 23 Dec 2026 13:30:00 GMT"
         },
         {
-          "title": "‘Avengers: Doomsday’ Rotten Tomatoes, IMDB Audience Scores Drop - Forbes",
-          "publisher": "Forbes",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNV3RvWFUxaENrU1VPRUFyV3lURUJoaXQtaE9HRk12VlpZU1FYUmpEQXFyZlY3b1FDZVVrdEpTNnlhdUxaUnRTQWhDY1o3SUJncVQ3ZFVDcFZNT3Z0Wm53c25jUEdxbXF6bE9vX2RDYmZ0RjlESC04TGdLT1Z6SlN0TFF3dmpXc1A2Wk9jSEE2S0hRNVJidDRKc1lxOWY2MF9hWDVrbVl1YzZYanFQeVk0?oc=5",
-          "published": "Tue, 22 Dec 2026 16:02:03 GMT"
+          "title": "Lizzo Shares Bloody Video of Cosmetic ‘Hair Surgery’ After Claiming ‘Irresponsible Stylist’ Gave Her Traction Alopecia - Yahoo News UK",
+          "publisher": "Yahoo News UK",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOTTREbGpMZi1lRTFJdFBOd0xPNXpmNkd6R2c3TkpoYnpyakgyLWpjTVo5TV91THBkbGJBOXRqLTQtS1lSU0UxT2RYdjVEc0lDYkVhV09nZ3RCM0JYTFVua2NQempBN0h3cng1SE14bVd2Wm0yaHhQVThwRGVpNE5CNQ?oc=5",
+          "published": "Wed, 23 Dec 2026 17:36:22 GMT"
         }
       ]
     }
