@@ -1,47 +1,78 @@
 {
   "market": "AT",
-  "generatedAt": "2026-12-24T02:15:41.904661Z",
-  "validForDate": "2026-12-24",
+  "generatedAt": "2026-12-25T02:10:08.159534Z",
+  "validForDate": "2026-12-25",
   "source": "Google News RSS",
   "topics": [
     {
       "id": "local_national",
       "label": "Local & National News",
-      "items": []
+      "items": [
+        {
+          "title": "Warnung vor großer Lawinengefahr und Überschwemmungen in Tirol - Der Standard",
+          "publisher": "Der Standard",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPN1Q0cGdaUnVfV3NEcGZNdndDS3NqbW9rSVFVcHhLQk0yVUUzektLUjdqWnpvek9ncUxtSFI1eERnak41YWN5dXZPd29PT1Jybm5zMmVBVDVZd2thZ2toZnhqejdJMGJUM2tONjFud3NYcWloN01NUDk2VmpQenMtTUc1T3QtN29hd3ctdkJvRVpNVTNGZDhjNE9Gb1p1WW9nRHBVTEtvZDlaaThXbUhId2ozTQ?oc=5",
+          "published": "Thu, 24 Dec 2026 13:37:48 GMT"
+        },
+        {
+          "title": "Kindermetten in unserer Pfarre - Katholische Kirche Kärnten",
+          "publisher": "Katholische Kirche Kärnten",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdU9fYk51ZmNrX0tYdVdmblhfQTRZelVyMzVDXzNSSzZFbnQybmpiaXQ2d0ZfN2NDYTR2NmdIa2hTOEVTY2FMUnctZklJSFhEc1B6cDlMNl9CaGhPVnBCV2hlQ24wdnNYSWhJSXRneGRVcUFrY1VkckpHV1hCM3ZTczNPV2E5amdVbUVBUXp1WF8?oc=5",
+          "published": "Thu, 24 Dec 2026 19:58:00 GMT"
+        },
+        {
+          "title": "Feuerwehrjugend: Friedenslicht aus Bethlehem im Hofanger des Stiftes Vorau gesegnet und verteilt - MeinBezirk.at",
+          "publisher": "MeinBezirk.at",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNRGJlTVJaNkR5a3pWb3BGMjZ2YXhfQ1I0VVFrS1Y1U0JKSzRiQ3hpcXUwUkFmMjAwdl9VcFhiSWprUExFVmNCZ3RFdDJvdXNzMUtHTVEzZE5MWFo1X3RfcU4xN3N5TlRqUThCWjQ2Z3dlWEtYbFBxSG5qbThJMy1QSk1JSE1FWkRjWGRNalVCSGw1c3NLZlFIVkU2elBMM0psbC1QT1B5WUd0cDktMS1vVmpHUGc4cE9XSVlfbVZrSTlXaGVGc081dkdwc0F5MWRCMmQyMzJnZXh0czlZVVdr?oc=5",
+          "published": "Thu, 24 Dec 2026 14:46:30 GMT"
+        },
+        {
+          "title": "Kurz vor Heiligabend in Salzburg: Kokain-Lenker ohne Führerschein und 1,5-Promille-Unfall bei Obertauern - salzburg24",
+          "publisher": "salzburg24",
+          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQelREMEhBV1ZKMVpkWklTUTV2cWxYTy1qcDllZVdWT1o5TElQUGJpLXFIdGkzeWxrclYzdTVOcmhZMmdOazNnSGRQN2JRdUUwQW4yOEZud1Q4c3VyZ0pqeDNncENpcjZWdkdqV25XWHZQQXFPT1BWTC05bmRIYTB5VFUzTkRZVVpXTWd4MjNLeFc1NXdzeDJGMHRZQVRLZy1JQ2NzaFVhRFVFU21US2xlMGZuNDZGdnZqcktFSS1TZjhrdDdnUy0tcUh0V0t5eGF5QTJmMzRjM3BlVjFhc2U4Z2prU1NmMk90SXc?oc=5",
+          "published": "Thu, 24 Dec 2026 14:43:10 GMT"
+        },
+        {
+          "title": "Ö3-Weihnachtswunder brachte über sieben Mio. Euro - ORF",
+          "publisher": "ORF",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9URWNuT0xObmdaeFB3R2R5Smk1SzB6VUthckxzMGxrSU9TdVFwd2lwUEl4Vm1fN05ScFYxajRYRkxqdWd2TFE?oc=5",
+          "published": "Thu, 24 Dec 2026 09:36:05 GMT"
+        }
+      ]
     },
     {
       "id": "world",
       "label": "World News",
       "items": [
         {
-          "title": "Vor Waffenruhe: Russland greift Rotes Kreuz in Kiew an - ORF",
+          "title": "Während Waffenruhe: Russland wünscht sich „ewigen Frieden“ mit Ukraine - Kurier",
+          "publisher": "Kurier",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOYl81YmM3dGtyU2cyc3dBS1ZKcnZVWU5yN3VjM3hiMzBTa0RJRERhVlM5d3NkRlN4cGh1bXFqbWRBeUdTd1pIQzhUbGZpUXR5OWNFOWZRSERGVkJRRFZuU2MzUUJ0LWRLRm1xRUFYZmYyNnlFMlVjV0ZjV3RkTHpBVk1GNmQ2dlI1dWNidFVfUjFzVnVzWF81OC1obVdjQQ?oc=5",
+          "published": "Thu, 24 Dec 2026 20:25:00 GMT"
+        },
+        {
+          "title": "Tausende bei Weihnachtsfeierlichkeiten in Betlehem - ORF",
           "publisher": "ORF",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1hUGpMY0IxbkxETDlhS2ZSYjlKblVpbzFrbm9kY09pV2QycXZtZ25abXB4SndCTllkZWxfcE1mNXlDQ2VzVTBzeGpTNUhueXc?oc=5",
-          "published": "Wed, 23 Dec 2026 20:54:40 GMT"
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5BOEFEMnVPdDBRRzBTLTZienVNbDNsckNWTHpPYWRFNjhtSk55dDZNVDREU2tVV1pZdkJ2R2JMWHV4VzZpRmhRTGh0SDVtaEVTZHAzaC1MR0x1QTA?oc=5",
+          "published": "Thu, 24 Dec 2026 18:59:47 GMT"
         },
         {
-          "title": "Papst Leo feiert Christmette im Petersdom - VOL.AT",
-          "publisher": "VOL.AT",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBnSGdoWnlGVVVZTF9GS3VXZW81S3ZlNjZPTzdaajQ3M210OURjMGRHQktiakRRMm5PMjY2cE02ZmhBcnVOeldXRDJwQ0Z6S2xvUFR2WGttVEx6OHFfTmRPc2lCSFl6M09lZHRTNGFIekRCcmpnUjhvMQ?oc=5",
-          "published": "Wed, 23 Dec 2026 20:42:58 GMT"
+          "title": "Papst Leo XIV. erteilt Weihnachtssegen \"Urbi et Orbi\" - Salzburger Nachrichten",
+          "publisher": "Salzburger Nachrichten",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbnZ6X0wyQ1Vvd25DQ2pVU0VzbzFNNUZUejliSVRQN3lva2pqRGhMUjhRbEIwcHpCM1lxZUJTeDdoTERBRm5UUFJYMWxoRG55X1FXLWpMcjBnT3VRd2ltRVZsdVZWdjctNFFaQWdxZFdDNGNXLTJZVjV2VnZnYlc4ZjYwaDE4VWlydE1qYkFFV2xwOGN6bnBRQ0UxQ3JhZ1NI?oc=5",
+          "published": "Thu, 24 Dec 2026 20:32:00 GMT"
         },
         {
-          "title": "Catherine Pollard als interimistische UN-Generalsekretärin bestätigt - derStandard.de",
-          "publisher": "derStandard.de",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQc0NRdXpqWU9hcnFSSGo4Zml4cU9rdURndzV1NmIxM0t4TWhMQ2Q5M0pfa2tILTBJZWV1ZDE1VWlwYmhhc3BXdngtOVhLUkthQkxOc29RVkY3WEthMnd6OUNScTUyLWhEcmNaSVI3RkhiRmtnU0xxbTRfbDFWT25lWVNJaTNacUdjUUdad0ZyUDdvQVZ2SUVSX0hvckpXdGVEcklFOExQY3JFZw?oc=5",
-          "published": "Wed, 23 Dec 2026 21:00:00 GMT"
+          "title": "Erzbischof Grünwidl: Weihnachten braucht keine heile Welt - Kurier",
+          "publisher": "Kurier",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTVU4TmlSTnB0bHN4dWhnMS1wbkFBaHhBcGtlLXBJb1VJa2VHbkFUY3BkNVIza2VvdENZdWsxUzloSnNlaXZ4Q2JmeUZ0Zm8zNF8wQVBJdWIxNlpiV2l6Zk9PdkZQMmd6bHA3c0J2UW90M25nWmZ4bkR4MEFUcGRDcmRIdUVkb25M?oc=5",
+          "published": "Thu, 24 Dec 2026 19:42:00 GMT"
         },
         {
-          "title": "Mühsam wie eine Papstwahl: Serbiens Ex-Nationalbankchef Dejan Šoškić wird Premier - DiePresse.com",
-          "publisher": "DiePresse.com",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOUWdENEhxc0xlWGUzRmRWZ3NHaEdDWWQxTGI3cTBpTWl1T1BrMEh4dUFRNnlDQkduMkpHbVlJMEdIcXdNMzQ5S0ZkR0Rfbk1aUzRyRjN5cjJacUIzOWxqamJ2YTFtZmNVYlhrYzJITmpzbnVyeGxJbTJCV29NajBPQWxUdGhUX181NEZkMmFJSHFMYUtqSE1vMkpVSFhhNGlvTEpJTnd3?oc=5",
-          "published": "Wed, 23 Dec 2026 15:18:50 GMT"
-        },
-        {
-          "title": "Eisenkot-Besuch bei Trump: Der \"verrückte Ex\" wollte mit nach Mar-a-Lago - Der Standard",
-          "publisher": "Der Standard",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQjJjRmlwNDc2bkY0aTBvQ2lEb2JzeEIyenhERGZKUnV0cWhWMUdRN2VDMWo3a09SR2hDSEhycE0zUE5fNGpKUTd5WjhiQ3lReEhwSUZhZFlINmJ3a050cGVzaXY5Q25kY09TRVhjX0VUeXl4YVhrWDU0S0c2bFBvUHlrcjBqVTh2ZUUzSnBrRVRxeS16RXl5Q2s2YlBuWklLQzhVTUhTRlZ3aVhtRjN4d1pXVzg3SGtP?oc=5",
-          "published": "Wed, 23 Dec 2026 10:44:00 GMT"
+          "title": "Weihnachten feiern - Aber wie? - Kathpress",
+          "publisher": "Kathpress",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4zazRmc25hcjBzTTVxZ2hDM2RSLXlreEVUYXBEeEp0VDBOb1J0dXY1bk9odkx5eGZOZ2tzSWVDakRHY1V5VU8xSTVLeEF0TXJ4TWhGcDItdmhKY0FhTGZfN1NZMGVoWjJJVm16NzdJLXZiaFgzcjkwU29WTzJNUQ?oc=5",
+          "published": "Thu, 24 Dec 2026 05:50:00 GMT"
         }
       ]
     },
@@ -50,34 +81,34 @@
       "label": "Business & Economy",
       "items": [
         {
+          "title": "Niederlande: Gericht verbietet Meta Verkauf von KI-Brillen - ORF",
+          "publisher": "ORF",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5rbmIwSzh4RlZ6eE9zRnZyREZiUk9VRjhJT1VFVHBZMUJuMXhVR0U3aWJqbklJSEtTRml6SThnUDQtaDlGN3c?oc=5",
+          "published": "Thu, 24 Dec 2026 18:01:15 GMT"
+        },
+        {
           "title": "Mittwochshandel in Wien: ATX Prime liegt letztendlich im Plus - Finanzen.net",
           "publisher": "Finanzen.net",
           "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcEc1TWxNQjIxR1FwVGZDN1FvVWpCRjNtMC1LQjNkMlJpOU9vM1hBQUEwWmQ5TWl6aWNNbTZzNV9tdlhzeUZiVlFvZDdTcnEwWFFrVUc5aU9hNUljS3BERFRGSUlkSlhVZE1UQ281NV90UUhUcUV4VkRDR0N3Q3RtYUpBQy1rX2Z5d3VpSVN3SlFjT1I1bWJnT0hRenY1QnlvUndycFlZalByNmo5RWtUdw?oc=5",
           "published": "Wed, 23 Dec 2026 16:57:41 GMT"
         },
         {
-          "title": "Österreichische Staatsanleihen mehrheitlich schwächer - Wiener Börse",
-          "publisher": "Wiener Börse",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNS1hhWlJzWTlVb2JOU3N2alIyWTNZWTJET1hEQVhaY0FfZUpmbVhmaXVfTWtpX0FHMngzODlMN3ZIWWR1cUNQYUlwTkFxT1Z4NEg5Y1JrYzhwWW9ZNk42S1d2anR2aXVla3pmb2IyRUlrcWg5LTlaelA4bDNqTjZteE9GUlctMjFHR0FLMGV3UkNaeDdtaXVqMDgyU2NVT1hEejdrcw?oc=5",
-          "published": "Wed, 23 Dec 2026 16:56:00 GMT"
+          "title": "Imperial Brands Aktie: Verwaltungsrat knüpft sein Ja an Bedingungen - Börse Express",
+          "publisher": "Börse Express",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSVc2b0owMEZLUzRaZ0dUWjlhV2tCRTNQLVhLVGN4UXJyWGJhZFJhX0ptZUtIUndjZWRucUZuWWJST2VSYjdCLWNPVU9OZUZ5bFNxUEJQMU5ZY1FmZFdrTDNHR3hLV05CeGNmcDE2d0FKRmhsbG4wTFpGRWh1a0xsVVVyWFJoejJEbTlROUdxeEFKb2YyNGpDVUhkWWJvV1h1ZHFHWDFQamZaczlHSDdySjhTQk04UnZBY3RR?oc=5",
+          "published": "Thu, 24 Dec 2026 19:58:05 GMT"
         },
         {
-          "title": "MÄRKTE EUROPA/Technologie-Aktien bremsen - Autotitel stützen DAX - finanzen.at",
-          "publisher": "finanzen.at",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUGJqb041bXlRLTlxUjRUZExtWmFhY2xzeWN3LWVZd0pFREJtYXpkMFZQamc1UE15cDJBYWg2R0dzZnNWNVBuY3ZYeTJfTUxnS2lMQ3FMUWdlcWh1cDJZWjZmMjNPck9oYWtBc2tOdnpya1FTVUdjZmFKSktKYU4xbW9qa3NBZVU3TmNmWmVJbFJrQml4VTAtdzdHTU5zdTEyam4teDFfUjA1R0hEOTQ0ZTcxVi1fX2FWZGc?oc=5",
-          "published": "Tue, 22 Dec 2026 17:00:44 GMT"
+          "title": "Dubiose Nachrichten der Easybank-App waren Folge von Sicherheitsproblem - Der Standard",
+          "publisher": "Der Standard",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOczNLZ1c1c2JlX1RWQXBuTlNPS1lkSFZhLXpENElGenF0ME9Wbk9BNzJPOUVuRlk2SndiRk5sNzl2cG5yS2swWDkxNXVTSDZUdHIwR2E0U2oya2Q0T3BYSkpTUHdiMkczbGgzZEt6UmY2dnIxV0cxUnlhUnRBR3RFeVIzUjZhMFBoNkZuR1hFanZqTV9Md1dTSFMzWkNXMmZRcFZJTmI4NTVTWnRSc21aTUptQXVjSC11ekJiTTduUmRLbjJUS0hPNlZB?oc=5",
+          "published": "Thu, 24 Dec 2026 13:20:02 GMT"
         },
         {
-          "title": "Erstmals beide Raketenstufen bei Starship-Test aufgefangen - trend.at",
-          "publisher": "trend.at",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPRlZNVnRxUVVsd29jN25ZTG50TUUtaVJtVGVIMW1CMm0xZHpFeW1NS1dTZTdSNDNlMEtldW1YUmJHN19WQUFINV9nRVJHMEc2dDBSekY3NzR1TWRMVnRpX0VpN1BGNEVsc2VpZWdnSDk5VWp6V0RUTEUzRDV0aThhSWhYYzYtaVA1YzFTQQ?oc=5",
-          "published": "Wed, 23 Dec 2026 08:12:00 GMT"
-        },
-        {
-          "title": "Voestalpine Kindberg: Sozialplan für Beschäftigte steht - VOL.AT",
-          "publisher": "VOL.AT",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPN2JQdTMtanFXTTlkU09OV0lLa0I2aU5yMjBBaVZHeTZJc1RsN1FWQUc3UExoRnZlbVdQVkVDdUx0VFNCRlZLUmFXYklUVzVGekVJRllZbHJpdWdUSC03eVl5cFdxWDc5SGRneDNaZ3dKV0x4RFVDM01BMnJPRnhnNi1JTlNMVVR6LWk3TQ?oc=5",
-          "published": "Wed, 23 Dec 2026 10:36:45 GMT"
+          "title": "Trump will Exportkontrollgesetz für Chips unterschreiben - ORF",
+          "publisher": "ORF",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5RZEFkR2c1ZHhTYV9QWmpQNmRFYmNvbUN0TER3TmtDelNoUVo1MUR4RmVWSzZYTm5jMnBZVnBCVGR0MG1UZHc?oc=5",
+          "published": "Thu, 24 Dec 2026 18:46:07 GMT"
         }
       ]
     },
@@ -86,34 +117,34 @@
       "label": "Sport",
       "items": [
         {
-          "title": "Colturi im Weltcup ganz oben angekommen - sport.ORF.at",
+          "title": "Paco Rassat gewinnt Slalom in Madonna: Simon Rueland überrascht mit Platz sechs - DiePresse.com",
+          "publisher": "DiePresse.com",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE10SzBfVlJpTHE3TlR3S0h5Ukd2TUZxaGtuOFBiM1Z5U3RnMXRhbjdnMFhFSUVzckhfSzZrOEpnN1FXQ2d3XzBfMncwMURFRWVtS3JUTzBJNVVfV0twZHZpQTBDbkpraU9RcXhJM2Z0bjA2RERiU1BLVjZTOEp2Qlk?oc=5",
+          "published": "Wed, 23 Dec 2026 21:13:06 GMT"
+        },
+        {
+          "title": "Mit anderem Trick zum Sieg – Ski-Star hat Red-Bull-Helm, nimmt anderen Wachmacher - Heute",
+          "publisher": "Heute",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNS3BNcXZicGVJUDJ5RnM0MC1HQXZ2cXNWLUoyLW82MkYtMnhFeWc4MDVSMllnTnNnbm0xb0lSSVdvaU5qM19maWV4eFF0TmJvV0VHRGlVNl9iTS01QVQ2MExtZU9Rck9lLWFmRkVkYUFBY1d0eExrNlRxQjJCZ0E0a1FxVWZPbU1DcmMzbg?oc=5",
+          "published": "Wed, 23 Dec 2026 21:52:00 GMT"
+        },
+        {
+          "title": "Ski-Star verkündet bittere Diagnose nach Horrorsturz - Merkur.de",
+          "publisher": "Merkur.de",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPOUdXNl85dXo3YUhsQXh3VXNLVlNpdlM2djJaRVVoTFgzUXZiU0FjeWFscVNzSWlzcXllN0tJSkV5UWY5TkhBTzhjd05FYVdMS3U1YVpEYzQzcHRYYy1mNEwzU0d5WC1rSmtRaURSTS1SS0U3dlR1OVpBNVUxSWpaUjZqcENQam9sX3N4bEx3V0VUXzR3U3BFRmdpd1hDbVFPM3p2NW1SS0lEVW8yZVA5SzFnVHI0aGkwU2hzcHFxV2QtWXh1S0tN?oc=5",
+          "published": "Sun, 20 Dec 2026 17:47:20 GMT"
+        },
+        {
+          "title": "Chronik: Volles Programm an den Feiertagen - sport.ORF.at",
           "publisher": "sport.ORF.at",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1CbTNmQ1Y3ZWVDY0VHdVhreTM1X2ZpaGhMYU1oR1hNNU9SVkVQeW1OQ2lkRUx4NUlGbEZmejB0bG5nNDlGMzUtbjlIUV95TUhvM2RDMFRDRXVMMzk2SVdoQ1AyRQ?oc=5",
-          "published": "Wed, 23 Dec 2026 19:23:22 GMT"
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE90Rzg4LVU3c3dyQjNXSGRzaEYyWjFNQ291eWI4SHdQSGVYdmp0NTJJc0VGamZiUHNHclkzX1kyYU9WdVZack1tRTVNbl8xZw?oc=5",
+          "published": "Thu, 24 Dec 2026 14:46:35 GMT"
         },
         {
-          "title": "Ski alpin: Straßer lässt Felix Neureuther ratlos zurück - SPORT1",
-          "publisher": "SPORT1",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTDcyNXQ5LTVDOXVRU2hRcExsS3NZamZPOVpsdUNFbHdaZ1dzdVU4cHdPcnRFLUpCekFYMzlSWlhENUFWM2tMZzlnaUlPd0tlUzdKQUFjMDlocjMtYk1SWGNnRmhxMVp4SjE1MTZkNks3dmdvN1JZaG5GM29TMlRockJvRC1JWHVxNGRxUG5vcS1LSDNPRXZEUDFZYW9aWERnbUIw?oc=5",
-          "published": "Wed, 23 Dec 2026 18:55:00 GMT"
-        },
-        {
-          "title": "Wiener Austria verpflichtet slowakischen Mittelstürmer Griger - Der Standard",
-          "publisher": "Der Standard",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPclpfZUlmWjdIVzhScUhQMUV1dTE1MDFrN3RUM3VXUmdIejJUcTl6M1RzR0o0Z0RvS2RBUkJKd1FHTDR4ckstcXE1c2dGbzFWb0M1VGNNd2c3OEc5aVhiWGtPdURoVVNBLWlJLTNLQVlZNVZodjNvMkpKMXlXNi1TRmdiUE9nQVhiMFJiSjVGZnBycVBYbmJpVVBnUTNPbUlIZDlUbnh5RQ?oc=5",
-          "published": "Wed, 23 Dec 2026 18:00:00 GMT"
-        },
-        {
-          "title": "Neues Mega-Talent - Zwei Millionen Euro! Salzburg will „Baby-Haaland“ - Kronen Zeitung",
+          "title": "Prohaskas Kolumne - Eine echte Sternstunde – das war Gänsehaut pur! - Kronen Zeitung",
           "publisher": "Kronen Zeitung",
-          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9jZ2VFTV9fTWtLcV9FNjJERWtaek5tWnpiUmlDYmJJWXJTNm1EaURocjVPQnRYUlpSQVV3WkQ0QVlWQQ?oc=5",
-          "published": "Tue, 22 Dec 2026 15:38:00 GMT"
-        },
-        {
-          "title": "Vierschanzentournee: Neuer Job für deutsche Ex-Weltmeisterin - SPORT1",
-          "publisher": "SPORT1",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQLU5SZkNFN3h0MWo4ZFVaRzZQR2tNOXNuQnpCOXhiYmZMZzlLRjlRMkNfbmZkYllsekxoMVc0QV9HTXlxWHZpQVZBMzRjakNmdkxIb2RVd2tZdlQ5bmVTanhLNkk4WXdnazVaME1CTlBQcEY4RU9VaFlnOEdIRFVxWmVMRWZ1NHhpUHM0dVVLWTd4M283VTlNd3d5Qk5jbkJPNlhOR1U5Mk9tWU1pYWxKeGpwbTZRTngz?oc=5",
-          "published": "Wed, 23 Dec 2026 13:48:56 GMT"
+          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBvMmpfNVpOajVPeGVfeE5oMWVGRm1fN0VEUlhMUkdWMTNObDhQTUlYUTlQUEIyN3UxcDlVQnFTRFFxUQ?oc=5",
+          "published": "Thu, 24 Dec 2026 17:30:00 GMT"
         }
       ]
     },
@@ -128,28 +159,28 @@
           "published": "Wed, 23 Dec 2026 17:01:00 GMT"
         },
         {
-          "title": "Kind „bestohlen“ - Handy von Fan landet in Andersons Hosentasche - Kronen Zeitung",
-          "publisher": "Kronen Zeitung",
-          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBpTGR2eFRwU3Vvd0RYOUcyWTNPakFyTnBsdF9TUjk4dDJYeUlfcklWVldGNVR1X2tZa0hXVVNUcThmUQ?oc=5",
-          "published": "Wed, 23 Dec 2026 05:34:00 GMT"
-        },
-        {
-          "title": "2026 war ein übles Jahr für IT-Sicherheit, 2027 wird noch viel schlimmer - Der Standard",
+          "title": "Zwei junge Dänen knacken mittels KI noch gigantischere Lego-Probleme - Der Standard",
           "publisher": "Der Standard",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOQS1HQUZNRDdBQ3lqM29hU0tsRVB2eVNTeUVVOUc0emJoTG4xcGJucFpuR29RTml0NlZ1NkpKbF94d1hBV2VTQmpqMnNCYUVxcjNOeGFIdFkzelZLTDNvT0s5YndnM1l6dUpqdXhPeWlMS0RXUGx1LS1EUFFPel9jRW45TGtlaHdBR1U2b1ByV0VwVTl2bFEyT0FiR1BUTFpGWUNmVWNhcGJvb1BidGJKN1EzMGNwOTV4WnA5aQ?oc=5",
-          "published": "Wed, 23 Dec 2026 08:00:00 GMT"
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNVnVJWG1kMW40SnQ1ZGl1aWUxdWx1UFhWN1lzTlJfT3dsY05nSmxuaHUxaGtVdXNBQ3RBOThFQ29MR1o4bWxBcU9ZSGhZY3NiQzlYQzJZaXRrUnJ0UFVUU0MxOVVGWjVqMkR0Um5sd3JvbEVYci14aWdoWE1QTHBvc08zSi1FZmMyZzNicjkwTnZGQmRtUU1KY1dZWXZxLUZFUkhGZjV1Z0VsYjZKSWFZaHlsMnRfV00?oc=5",
+          "published": "Thu, 24 Dec 2026 16:00:00 GMT"
         },
         {
-          "title": "Bankdaten abgefragt - 240.000 Kunden betroffen: Cyberangriff bei Kelag - Kronen Zeitung",
-          "publisher": "Kronen Zeitung",
-          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5XRDhvSG1oT1pudUhEZGswLU96QTMzcXc4UVRYbmhJZG5XOFp2RkYtR0ZTNExCd0NIZkJ0ekV6VVZHQQ?oc=5",
-          "published": "Wed, 23 Dec 2026 16:42:00 GMT"
+          "title": "Beim Einkauf aufpassen – Hofer-Kunden brauchen jetzt unbedingt den Kassenbon - Heute",
+          "publisher": "Heute",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOUGkzX2Q1S0pNUVc3ZWpKZ0QxSVp5TVdReHRCVTl2bUdjZlQwbVB3eWIyd1RONTI5V1hGQzNTdDVlTjBFMHMxV2cxU1RnWU1Ob01valFCbmo5NjEtXzkzOUhqUy14SFZiTDhhcWJmTkFpVjNZenp2aHVoQkQ2QXlsWEQwMU5DRDZtVzRyOA?oc=5",
+          "published": "Wed, 23 Dec 2026 20:10:00 GMT"
         },
         {
-          "title": "Starship-Test gelungen - Musks SpaceX schreibt Raumfahrtgeschichte - Kronen Zeitung",
-          "publisher": "Kronen Zeitung",
-          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1sWW9tZkIxRVdFVXNFc01LME40RVdTd253SXZ4b1BLa1lyUm5ZLVdDaFRPNlhmWkNnY0N4SmpiRFdIdw?oc=5",
-          "published": "Tue, 22 Dec 2026 21:25:00 GMT"
+          "title": "Abgeblasen: WEB gibt Pläne für Windräder in Wien vorläufig auf - derStandard.de",
+          "publisher": "derStandard.de",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdDZFbDRiWjAxcjJqaTlaS2U2WVZyWnhFUWJYb2d1bzNqNVdEOUFKZGJYRmN5QmVNMFBPeHY0UHg5SDZQRGx3NFlYdnJjdUdIR1JJS0Z5VjJDVWNKSkFRcVU0YVVnWi1DTnFDYmpjd0FjemRfMmZpWDVEeHR5VWMzQ2Fqcl9EMXdXdDNYUFptckd6dEtGY3Y4SUhHVkVKZW1RR0FPaWRPV3VoN0ExNXBZb2Vn?oc=5",
+          "published": "Thu, 24 Dec 2026 14:15:00 GMT"
+        },
+        {
+          "title": "Drittes Millennium-Problem der Mathematik durch KI gelöst - Der Standard",
+          "publisher": "Der Standard",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRGJ1Z0RucHVIZ0dDb19NQVBJQXBFWlNjNGJRSEgzbnY4SjItSnZtOEdUa0hIa2ZHWVlRVndYT21tMUFkZkF2M0tZM3ZGWktfSldhYXdjMEhHWEYyeXdYanNOTXFzN2lYRFh5c0xiZF9YT3V2MjZTalU5dzhWTFRWTkpuU1hwalJYOGQxR3lVR2NJbTVQOE9QTDZxc3NOVWtOM2RoYTdqdTU?oc=5",
+          "published": "Mon, 21 Dec 2026 20:00:00 GMT"
         }
       ]
     },
@@ -158,10 +189,16 @@
       "label": "Football (Global)",
       "items": [
         {
-          "title": "Premier League 2026–⁠27: Latest projections - The New York Times",
+          "title": "Introducing the 2026-27 Premier League Projections: Forecast, schedule and odds for every club - The Athletic - The New York Times",
           "publisher": "The New York Times",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxObktpd3U0ZVh3X1cwT1I1UHVBMnJ5dUpSX0VLSjY1U0ZXQ0xXUFZwQTEyckE3bjB0X2hFTFNERnFiY0V6OUJ6SUhzdC1tbTdza3B3V2I1RFJoQ0N6aTNuSXNNMmY3ZWxHMTRXTWlyTlE0MVRIOWN3eHZiWTg0N0hZdEVYekZHSGh1Q0l3UG1R?oc=5",
-          "published": "Wed, 23 Dec 2026 21:38:28 GMT"
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZFcxZjI0QkJYUG5VVlFiUHZvcE5mcmRFWXVXV21BVUJGdmJkc2lFbkNTdE1aeUJINkFMMTdTNmYybFR4a2hocFVPdDJ3d0FYTE5aNXBmTVhoZjVEdGFHWUg3SlFaVmJNbUczMVhURkU3bXQ0clRNZk9TcGZhMF9WWlNDdl8zODRKZGswdHVB?oc=5",
+          "published": "Thu, 24 Dec 2026 15:17:12 GMT"
+        },
+        {
+          "title": "News Analysis: U.S. pro soccer leagues suffer surprise World Cup hangover, with eight teams folding - Los Angeles Times",
+          "publisher": "Los Angeles Times",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOV3BtZHNtV1pPbzBjYTZSSFBCeHVhYk9JZ0poNlVMTTVYTEVFUDZyLVU5anJiblQzRUdscjlycWh4b2VnME5SVFRJTnJIQmhmNkViSE9jSTNsUUFHdlhYbklMVFRIbk1TTlFSXzRSZGdiYmxwd3I3TkRUeXhuOFptb1huVkdrU2pQdi02c1JFY0Q5VEs2WG9TMUtKMnFMZDVIOEc1UXA2c2N2Z19HcGllTlNTVEkwMms?oc=5",
+          "published": "Thu, 24 Dec 2026 12:30:00 GMT"
         },
         {
           "title": "Biggest Premier League Storylines Ahead Of Boxing Day Action - FOX Sports",
@@ -170,22 +207,16 @@
           "published": "Thu, 24 Dec 2026 00:55:58 GMT"
         },
         {
-          "title": "UEFA consider introducing fourth European cup, whilst new Champions Cup also under study - Yahoo Sports",
+          "title": "‘I don’t see it rewinding’: ex-Fifa exec James Johnson on mega World Cups and soccer’s North American future - The Guardian",
+          "publisher": "The Guardian",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcDJCZk04RGtCaXRVNkptYWI3OWxQTGU2TlM5RFU1S3NRNXptU3Q5UXczUnpSR3ZmQnVtbm5BX0JhUG16SmgwV3AxenM0LWFUTzNhVXNSdS1nZVc2azE2RjhLd1lsS1BxTFJQckkwaUlqTHVJVjUyZ1IxRUwyZ0J4dzVETkVUbU9HeXI1aFV2eEZ2U0E3QVFUdHlMWVJyUQ?oc=5",
+          "published": "Tue, 22 Dec 2026 10:00:00 GMT"
+        },
+        {
+          "title": "Rio Ngumoha outlines Premier League and Ballon d'Or ambitions amid Liverpool uncertainty - Yahoo Sports",
           "publisher": "Yahoo Sports",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNOU1IYmZEQkQtZ1pTWWJXQ0JrNk5lT3BrNzhMWkFaVUtNaDQtLWFXSUNxYl92V0Fjejdoa2w5SlFrR1RENHB3ZGJUT0RXOTV1WnFFcEtzQl9sNU5xOFJEQXM5QXlQeDF0cUpOQkxydGY2Nnk1cEc1UHdUZ0lDMjJ5SXVEQzU1dXE0ZkhKN2phWWhKZWJxdXplWXR3b0FKQQ?oc=5",
-          "published": "Tue, 22 Dec 2026 15:25:00 GMT"
-        },
-        {
-          "title": "U.S. Soccer names Roberto Martínez as head coach of the men's national team - NPR",
-          "publisher": "NPR",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSmVKUUxKY0ZROU8wYUZVVFdUOF9uSjcyUlVQZHMzcUNzMzRmc1VsMG15TWF3TGF2S0Vya3BYUTZmT2kzU2tFOFJ2SjR1ei1yVzZRZGFSMG5ya3FIbDJnaXlUZWJpSnphWVlwZDhJakJIbTFPaGQwbzFCa1JYNlNJNDJJUUJ3dmhIc29R?oc=5",
-          "published": "Mon, 21 Dec 2026 14:02:39 GMT"
-        },
-        {
-          "title": "Premier League 2026-⁠27: Schedule and game projections - The New York Times",
-          "publisher": "The New York Times",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSkZqVDBUb29OYjVmak5Id3lmUm1obWMwWjBBUEVCWS1odFhiMDRqeGlDejQyVXNKT1ItRWQtb2FBN1F6VXdVTnVFMEt4NjVXSEFGelVlWUF0LV9hTnJwaTRBSV9tMkJMeE9icGdMMFNRb3F5QnVsQWhPZTFYSmZvcmZWT2dSYUdqTGJRZE4tLTVuN3QwQ2kzWkV4eXBCaGtGalczVDJqYnJja3FBNGFfaGRtVG1kTjh3dDVz?oc=5",
-          "published": "Wed, 23 Dec 2026 21:38:28 GMT"
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQOTZzWGFhNVVHQi05NGRqamdTYzB3RXVaVzJjVHZOU1NWdzZDcTBQMU84aGdVZTBwQ0tvclBGNndQQlViVnhYUXkxZ2xTV0RGZ1pPckVSUjhJSEljUXMzUzdTc0dnb2pTRmQwYjZpakFtYTFqV3NrS3dRVk9QYlBMbUIzSVhHeGswLWtrR3puR2d6T1QyRVE?oc=5",
+          "published": "Wed, 23 Dec 2026 21:47:44 GMT"
         }
       ]
     },
@@ -194,34 +225,34 @@
       "label": "Entertainment (Global)",
       "items": [
         {
-          "title": "Meryl Streep On 'Bridges Of Madison County' Co-Star Clint Eastwood - Deadline",
-          "publisher": "Deadline",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPS2JOT2N3aGV0VEV0YnY4R2lfU3BJSzVQbDNwVktWUlVWRXQ4SEVYX0pkMnA3UkFZMHJKUXBvUHo4MnM5YUUwUzR2S0VZc21lLWJfbXB2R192cDlqQTViZ0tVZ051TEE0ZDVPVUNhSGw5bjRXRjgwM2NwdktkMTZDY3pBbHFScEwwY2FOT3NxWVNKT3BSQVpSNTBqTUNxWnZMVnB3Nw?oc=5",
-          "published": "Wed, 23 Dec 2026 21:45:00 GMT"
+          "title": "Avengers: Doomsday Co-Director Joe Russo Thinks Fans Forget Marvel Makes Movies For Kids - SlashFilm",
+          "publisher": "SlashFilm",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUnJTMzlUajl1TTNhdWNObjdLemFiazV1eDh0aVNyTDFQV0xqcHZHaGVXMkZTdWdkNm14U0JRa1pUMEk4RHlhcGl5ODEwNU1LOFd0VWk1ZDlkeDBBMUk1SUs0T3RFN25QeVluVU1SZkhncDdNUDRpeUpKU01KRmg4R2t2enBCZHY5dzdn?oc=5",
+          "published": "Thu, 24 Dec 2026 17:00:00 GMT"
         },
         {
-          "title": "The Russo Brothers on ‘Avengers: Doomsday’ - The New York Times",
-          "publisher": "The New York Times",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQeWx5Y1RJRDh0SWwwbGZTaHBTVU5JcWZJTGl4ZFVGQzFDclZiVTV1c0NrZ1ViRkJ6YWdLek1DNTM5b0hzY3ByRmJGSWZwWlcxckVkN0hkRWdfZ2ROT3g5NC1zb292amZTV21OSkNUUFc0REQ2R2VwOW1TaVBGM1ZSSEZURVh4V3BPNWY2Szk3X2NieVFyVUtnc1VMT0E?oc=5",
-          "published": "Wed, 23 Dec 2026 10:01:06 GMT"
+          "title": "‘Jumanji: Open World’ to Lead New Christmas Box Office Options as ‘Doomsday’ Eyes Repeat Win - The Hollywood Reporter",
+          "publisher": "The Hollywood Reporter",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQ2Z0ZkhxTWpRY0RfYmpqNVozOWxQSEt5eFczM0xjWmVCenliSjVRSzdNdGJJVmRPdl9yZXoyZzZyTzZQa3RlUzF3N25uZjAyNW9hUU9Kd25ZWnN4SmFLMW9MOFRPM2IzVjRRVzJ1eFZYQ1JwTWh2VU5sdEVFVjlKSDJJUmFmRjdSYVZvUzFJWkdSb2N4TDFCSXdFTEgxRWhLU1FoT1Y1azROQ3ZxNW5HM1llLWs0Z2dZZEtWSw?oc=5",
+          "published": "Thu, 24 Dec 2026 21:27:53 GMT"
         },
         {
-          "title": "Nick Cannon Allegedly Offered Kim Kardashian a House To ‘Have His Babies’ - Yahoo",
-          "publisher": "Yahoo",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOaVYtSE5PWDRfLXNwWXhueGw2bnB2dThScVJPNmZ0NlhPaGRJREljOWNsZHB6N0FwNGJYb19WTmlGbTgwQW5jV0N1Rlc2SmE4ZzJUMjVSTGxtWnpfSFY5Q1JjVjg4MzRCWVF0cnBJVTl2ZTB4UWlLUGk5SzVKb3duekt6SlAwT2Z4cGpIc3MzZU5tdjFVUllURkxKcm5UU1EteXZ6VzhR?oc=5",
-          "published": "Wed, 23 Dec 2026 17:25:23 GMT"
-        },
-        {
-          "title": "‘Anything but Ghosts’ Trailer: ‘Obsession’ Director Curry Barker Unveils His Wild Next Horror Movie - Variety",
+          "title": "‘Werwulf’ Director Robert Eggers on the Movie’s Disturbing Transformation Scene and Why It’s a Great Christmas Film - Variety",
           "publisher": "Variety",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQkFrLWVESnZWU3VwRWFTbElncWxqdllsYTdpSXdSR2JzVkEyUFVaT09xd3BRUTNsaU41SElreWNqT2wxNkNvdDRMZkh0LUF0cnJfZUw3LU1idV9TOHVLa1NvWFJ6V0xmc3NLOGpwNW5meDJjNlk2MEZWaDlReUNDbi11ZFY4Zjh2RjZVSExNekRuTWJEc2x0NXgxT0VMakJnYmFkVW5lc2dxQQ?oc=5",
-          "published": "Wed, 23 Dec 2026 13:30:00 GMT"
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNXJQMjRSbmpFSkZxTlJvLWcxRkVHNHhIX3VNOTlmVHk0UzB4emZMVURtSkFUcFp0LW95Z0lHdXRabFF2ZWFuUTNZQjBmZU9BZmxMRXNMZ1pZZ3p1cGRCSzBhcG1OdlczLTl3TjdWa2tOLXlLdExvOGdieWtwVG5vWGpXclpWLVdoM0hDWHpHZDY0XzFGd3NxTktnRk56d2lWcnRreWRqNUxDb0NncF84?oc=5",
+          "published": "Thu, 24 Dec 2026 18:00:00 GMT"
         },
         {
-          "title": "Lizzo Shares Bloody Video of Cosmetic ‘Hair Surgery’ After Claiming ‘Irresponsible Stylist’ Gave Her Traction Alopecia - Yahoo News UK",
-          "publisher": "Yahoo News UK",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOTTREbGpMZi1lRTFJdFBOd0xPNXpmNkd6R2c3TkpoYnpyakgyLWpjTVo5TV91THBkbGJBOXRqLTQtS1lSU0UxT2RYdjVEc0lDYkVhV09nZ3RCM0JYTFVua2NQempBN0h3cng1SE14bVd2Wm0yaHhQVThwRGVpNE5CNQ?oc=5",
-          "published": "Wed, 23 Dec 2026 17:36:22 GMT"
+          "title": "Future's Baby Mama Sues Him For Sexual Assault - TMZ",
+          "publisher": "TMZ",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPRThPVC1JZGM0MEM2NWxQeU1WeEhvSjVVU2k0dG4wdmpKcjFFaFAwTHV3Ym9pWlhMUzd3UVpXZ1g3SzlUS3JoM3BtVUpHNUsyRG5RZGl0NFZYQVpPR1RaQlp3MTVBQ3Z2eVNnVnFxWDZvYnZPdjJCMmVoc0VYOU1TZ1hn?oc=5",
+          "published": "Thu, 24 Dec 2026 23:10:40 GMT"
+        },
+        {
+          "title": "They’re Planning to Watch HBO’s Harry Potter Show. Please Don’t Tell Anyone. - Slate",
+          "publisher": "Slate",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPN0FHaXc1QUhnVVliakUzR2hyVzV3US1sU29QMVhrWm5RR01icnFZRUZ3MnhmMElmNTFKTllUekR5SEZMWnhTaWk0TWhoNFdMeS0yYmtQVXFISU1JMzd3RHJSaE9OVVBvM0FnTzNrOTU0NDJXcUJVTjM3dkR1Qk5HVUNhYnVRN1BBVUU1THdwOWlPSEFxczBocWdvbGk0S2JaaTJtVFZaS2JDVDM1Q0I0V1Fqbw?oc=5",
+          "published": "Thu, 24 Dec 2026 10:40:00 GMT"
         }
       ]
     }
