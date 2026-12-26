@@ -1,78 +1,47 @@
 {
   "market": "IT",
-  "generatedAt": "2026-12-25T02:09:56.599103Z",
-  "validForDate": "2026-12-25",
+  "generatedAt": "2026-12-26T02:01:46.028803Z",
+  "validForDate": "2026-12-26",
   "source": "Google News RSS",
   "topics": [
     {
       "id": "local_national",
       "label": "Local & National News",
-      "items": [
-        {
-          "title": "Fatima e Fatiha, i misteri del duplice femminicidio: la casa senza tracce di sangue, il ritorno della madre e il giallo dell'indirizzo della figlia - Corriere della Sera",
-          "publisher": "Corriere della Sera",
-          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNZGdCSVI5SmJPc2VNejFmY3VUeUdvN096elFqendOdkJ2dV9Wa0J4RE40eVZvUm5PckV6WGdHZ1N3YmNTY2NKS3k1NGs4aGlXdnFyaDJROWpkVWRJckZ6eWlfaVJ6SmVjQVY4akt5QU4wRnNzVy1YX1RsaklYSjBkWk9VS2dMQmlIQTM2dFZwREFqQWNTMFlvLURPeWVqc0tEZ19lb2JjUlg5d0hSaUFsOWdTMmowNV9FV2VOT3Nvcld1Q0F1Tm1sWjJPRDJOeUVMWDlwYXBfTXA1WUlINTJ5dDNlZ0nSAeoBQVVfeXFMUGxwVEhYWlhsaGMxS3pRU2dZQ0hZUkliSS1BeTNfUWdQRFJMdmtGSFk4NUlxOXNsaC1ZZmpaYlVqN2JGdndQRk5Yc2FfdEVzVko3Xzh5UUtNY1hJdW85d25xVWZXUFVJcUJVdkRBYjRmQTlTRnVlV1ZsdTI4RzA4VklRSXFZTXh2bGh6QVFsLXk2NXNRQWwwLTlSX1ZZYmZSaS1reXhkenMzZmtCVzh2NGRmcXd1azY0aXB5LUdQVklyVGhZcVVLU2ItelpIQnRrOHdCLWZaa2JkUHVYSEtpbUEzSHNkZjZWYVd3?oc=5",
-          "published": "Thu, 24 Dec 2026 18:21:32 GMT"
-        },
-        {
-          "title": "Meloni visita militari italiani in Bosnia per Natale: \"La pace si difende anche con la forza\" - RaiNews",
-          "publisher": "RaiNews",
-          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNWEpRZGNTdHhUQ3FFVjJUXy15Zl91THc4c0wxcks2TW1LdTU2cHpsZ2FkZXd6RlJtS3BtRWNSZFltT0lzbDA5MC01YTc5Y1NacHNYckVIXzJpVGZIdUttT3ItQm5TNFhTUEFXcDNGcEU5SS1CU3dYOTNiZmpKenNmdW1uVE1mS3BvQ2VuZ2M1eDczY2hSWFJoVldPQnZhekhZSTVvbTBBMnFwTXZjdEVHX1lHS09HMUE2enFyYUJXcHUxSlhWQzNsUGdCTGkzM1lUaTNzcWJlX09PY3diTWJ1VXN1NE9LWTc1a2gwNG130gHzAUFVX3lxTE1PM1JGMHBycHU0Z1ZlVjR2cDhFbVdiSmlpMmhYSFVyM1RYdkpmUFJmLVNyMUFjRi1zd1NtZGRPUXlKRlpwZ1dhTzJXRzh0WExCMjlSVkRZZmJTQkVuSnFsN0JDYkZnaFZ2MnFqUmQxQ1RDSmlNUGdPMU02cFRPeTdNQWNtYmRtMUpOb0pqMm9kT0lBcEJZZncwakRHSzVBUWsyUVN5T01JNXRXOW1hUDBuVzdaNi1XWUxNbThiVzltT2YwQjhFM0pCRmlqdzl0OTBRWUtRUUxNWmZqTXJQazVpYUNJV0YzalZDelUzRWpFSlVybw?oc=5",
-          "published": "Thu, 24 Dec 2026 15:47:00 GMT"
-        },
-        {
-          "title": "Corruzione all'ufficio Anagrafe del Comune, dai 10 ai 50 euro per saltare il turno: 15 indagati - PalermoToday",
-          "publisher": "PalermoToday",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQTXRnaEd2ZzdDWmJNS213N2trbDdUT25YZVdqQmxwRUNLeG5EZF9UcGZGUkdFSmNGRkJoMG5fVUtJWGlfeWtkcElJYUZaakNhVWUtRHRLa3B3VnlhME15S2I5QnB2WUlzX3lRRUcxVWgwUWlzM05sdlBuRWYyWGZobjcyWDhMVlRVTE5FQzlEV1VTU1lO?oc=5",
-          "published": "Thu, 24 Dec 2026 11:06:52 GMT"
-        },
-        {
-          "title": "La sorpresa di Natale dei carabinieri di Bologna al piccolo Gabriele: visita la caserma e sale sull’auto di servizio - Il Resto del Carlino",
-          "publisher": "Il Resto del Carlino",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxObmVQQ1ZhandrRTZkbDV4b0RRYWVac2ZiRlNQRjlRV3FRMWdGNUhWdnBpRi1OY3Z1aTV1MTF0Q3F2dzZjeGM1c2JWRGVEVE1CRG5PUjF6RmNybkh2SExMNU9kUE8tWF9lZUpOSk96TTc0dFpvX1EzaW1vaDk4N2RYaGdpZkV0NGViOFFyLURR?oc=5",
-          "published": "Thu, 24 Dec 2026 20:16:58 GMT"
-        },
-        {
-          "title": "Il boato e poi l'enorme valanga, tre scialpinisti tagliano un lastrone di neve e vengono travolti: uno è gravissimo - il Dolomiti",
-          "publisher": "il Dolomiti",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbWR5UnhHaUx1WmdNYW1ESFRaMzVFZ3E4N09PVHRSNmdSZlh5TndmeWs4TmZsQ2dnLTR5ZFBjVG8xemFIdkxrNmJKSVBkTU85SE9SYUZFbFRJS0lfcFN3M2ZSX2xLZmhnOXhkWGYzU1BfU2JXM2FUa0RUelU0czJTc1BOS2FaSmxTRFdHTERrbw?oc=5",
-          "published": "Thu, 24 Dec 2026 15:16:51 GMT"
-        }
-      ]
+      "items": []
     },
     {
       "id": "world",
       "label": "World News",
       "items": [
         {
-          "title": "Guerra Ucraina-Russia, le notizie in diretta | Accuse reciproche di violazioni fra Kiev e Mosca, ma la tregua di Natale regge. Zelensky: «Estenderla per due settimane». Putin: «Nessuna proroga discussa» - Corriere della Sera",
+          "title": "Guerra Ucraina-Russia, le notizie in diretta | Conclusa la tregua natalizia, raid russi su Kiev. Il sindaco: «Colpita un'infrastruttura» - Corriere della Sera",
           "publisher": "Corriere della Sera",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOYlAtaU1pQVhUVWZJU3lvUmx4VVRyUDdTd1ZkRC03azRlVkRnaFpYdk1iLV9TYTZzVldPQXdsNTRUYS1zOExQQjVmQ1JSSUhaUndpVXo4TzJpaWJueUpCUDZXRWV6R0VSQlVpcFdBRTJZalZ2ZEowblhFVzB1bzFmRlBvd2hjWkkyVlJlclo3Q2Vvc2VxMWNIYlNR0gGfAUFVX3lxTFBpbElZQkNFRkNIU19zSW1LbXhXRjNxdXRNV2JVRVRBaWVRS1dXR0JQRS02bkRXTDBKbWd6TjBVcmZGb2NwNVZzZU5Uc2pXalh6WFJwLVFxMGZqWjM0a1V3T3pGUlYtbzFOLTFZRVpMRnpLdmhDUmpOdURFLVNKMlJNT1dESWt3LVdXV3RRSzdhYU5PcjF5LTJPSmp6VXAzTQ?oc=5",
-          "published": "Fri, 25 Dec 2026 00:15:43 GMT"
+          "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxPcFF4Vk9WWjBfbnZTamptazRCZ1VUTzJjRVpHV0YxSF9nTHZ0NWJBczVJVlJqc1hCUmxBZk9WaVU2SWpOc3dWWm1aQlFlaVNfRlg0eE9aaEFtUWpJWEltRnpFZ0lqNzZPeGtRY1dkYXBKRFJiM0ozLV9wdkJZXzRQQWowX09wbUtmcE9hYi1xczhfYlI3aS1XOVhFSXJ5cTBJYWxBRFNpYkE5ZkJyd1pfbUh4MUoxTGtPUEdrc3VVS1U0VzJBQUpHYkdKWW81TGF2MzBjLTd5ejE1SDJEOFpudDZwa2g4cjBzWmlfVmpFMGF0MW5XY1pNa0JoZ2t2MmpRQVBOY25YVDNkdFNwNE9DbUN3MkN1WWRXV1cxQkFn0gGjAkFVX3lxTFBjMEF6OXVlczBQZEdLWktLQXM4NHRiRmlmZmJIN291U3pZQUp5eGZtMHdnR0lmQlFIY3cxdUIwX1EtaThneDRPY3BTNW43S2c4bGxUcV83Z1IyTzhPUkd4OUE4QWlEVXBjdnFMbmlFRlBjLWI4QTQ5alM1TzNQZnh3N1AwT2ZfTGR6LVJqSUhlQjAwa3RwN1RNVlZrVy1qSmFTUmlTS0hhMlIxY19paHhFaklwelBIOG1ZVE9QRThwVVpZZ1BlcFNEclp1Z3dOS2x0TWlyYlJvRlBVX0p0TEUtdWFIU2QzUHRCNzl2anhNWjVFMnJjX0VPcnRLclVBUFQ1MUJrTUhNd1JsUmRUYnlOTTZ6QTFqcXhTUzZsRk1wRDMxdw?oc=5",
+          "published": "Sat, 26 Dec 2026 00:12:13 GMT"
         },
         {
-          "title": "Pizzaballa: 'Nessun'arma può estinguere il desiderio di vita a Gaza' - ANSA",
+          "title": "Conclusa la tregua in Ucraina, Kiev sotto attacco - ANSA",
           "publisher": "ANSA",
-          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQWjBPSV9hQ09sVzBpa00ybXdWbjJKaS1sQzQzUEs0X21tYjFGRGpnOVZfeXBndE5QendCQXROdzU4Mi1vNXB5RmgwZ2ZDS1lHc21HTWlHQktHSU8xb2dPakppbXZpN1E1cFFSbldLcS1Uby1Yd2hqdnY5OFMzMHhmWnYwRWQ0UGNZQzZ1ZG5wTjFpQ3p6U0RlR08yVzRjdDk4Q211d25xa01Gd3ItWjN2S2xXSzRSUGhYazRJOHFwZjZRT19JMk9vZEg2Nk1LdWZJcnZqR3Qtc3NHdzlXVjIxckxkU3pwX0J1RUg2RNIB8gFBVV95cUxPbjRPRzZ5WEhqdGlaS01vQ21LRThTTlBwZ0VOTTd1SmV0YjZKX0R1STUwQmtvbmdBWlFQODVtNEtvUjJDR1BZU2xwcjIwREFtdS1MNElfWlM3Q2Jpd1B6dlNKcTdmR0Q2S01LalNOaURKNVczR3poUUVFak5TQ2I4RENSSm9hRDFLQlhIbVozenBXa2N2NEV2aVB4N2xSSXprdGtOSWQ5T2RKLXFpclU2R3VlS3ViM0lmNXlsNzdXNVFhR1MwYWE4TEZJWkRwbHNGRUZTTU9lWF94anlYd2RoMmMzdk1mYV9qQ1dhcjgtdWhKUQ?oc=5",
-          "published": "Thu, 24 Dec 2026 20:58:00 GMT"
+          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNcXBpejg0Mkc2aTM2UUEtRWQ2MlduQjlic0JsNUtnUEJZMmVmSUdFbDFOb2VDM1IwcGMwaHlObWFmT29pOVFYWlJIaXhmaVg5cGlWZlhWQVFRZ1hreXdzbTNFd2pxNTdaU0lpX29ZN0VxLTlNamQ5UTFYTFJGWk1NS0NVZkF5ckliUnlwNFhOcl80aWtETl80cHFmQktBbDMxRkw1QXZGT2ZsbkIzMVhuNUY2R1htb1BpY1lDWUs5S2Z1V01ySzBnZ0VNRWpxb3lHZGl5QXhveXZkeV9GYVZQMVM3VzRRbkZwR25RQlQ1clN3ZHfSAfgBQVVfeXFMUGVIaklVcEVOdFlTeHBka3RqRmZSSGZ1TEpvSGdwRUN0aUMwM2NHai1pZ1hTRWFrdFhia2p1RWhxRUpuSkNnbXBNeXVXZGJWQ3ZUbDAzMzlSb0NPbmwxUG04QnEybHUwMl9kNk1GQ3cwanF4bTFtZGgtMUhvQ1d5aXh4UmxPREFwNEJKeWxBby10bjlRSmoxLUdPNjlDUEw5b0JDRFppLU9jM003QXNBYkE3WlFLUjhjYUk1R2JoV2hGMXZZajFyUlJOcXVqMElfbk92VjVCbnlrQnVWVnIyNEYwa01RWC1XUENzdnJNOUp6dE9DSzkzQmg?oc=5",
+          "published": "Sat, 26 Dec 2026 00:05:31 GMT"
         },
         {
-          "title": "Trump: valuteremo se agire su Cuba nelle prossime settimane - Il Sole 24 ORE",
-          "publisher": "Il Sole 24 ORE",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNX0NwZWtXeFdtX09jakRkOXplNTBLNlVoSkp2eU5obFYzSFRjMk9KSmQ5azFrWEsxdFgwRklTc3hMS0ZERF91ZC1TYTJHSjI3bEpxZktuN1VJSlAtam1VamROVXpjMkpOMnlIRG15OVdWUHBIRm5LdXAwUTFNbXNjM1hmRU5rTnhwUTlzV2lDZGROTEFVdFF2NkNsMGIxaGFZczJHN1BrVG9TZ1dm?oc=5",
-          "published": "Fri, 25 Dec 2026 01:18:45 GMT"
-        },
-        {
-          "title": "Maldive, Natale vietato anche nei resort. Stop agli alberi e a Babbo Natale - RaiNews",
+          "title": "Allarme missilistico ed esplosioni a Kiev poco dopo la fine della tregua - RaiNews",
           "publisher": "RaiNews",
-          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPUkd1eS1KTXRoSWFmQXFUTnF6VUpVT2xnNE5NQ0NKWE5IVkFOTGFNUV96MzNlX0dtRWVibUhKaHdLUnBvdWNxNkxBRVpJN3h6VzYtY0dPUkhlRTFqQTZYVWVuZFY0djgzRkNtZkZ6MHctS2EtdHR5Q0lqaXhWTFA5anFYLWdibVlTd1BVcVZ2YUhEX0xQWlNyMmk4eWJyZGlMMllEMDdRVkxyOVAzWlhGcERyZFNxRzZ2TGtVbE1PY3BHc3ZCc055X1Y1Tnp6ZWhCaW80NEozMzF5RW52Ymo0NTN1dlNfbkpUclZN0gHwAUFVX3lxTFA4M3AwdlZXRTZiYlVUWExuYk9iTURhQ0N1bDNYcml6N2U3WUpfamJmOTVyMTRRdmRCcUlHX29udURBZHdzYTNPYzBqTVdERjVPS3FnaUlFVFA2bVNsUTV2WDR2dHc4MmNsUllLNEJ3WmwyZXBlODlaTkVNd3hJNFBDSlVuVmFsaFJMeDh3ZmVjT21waUJJc0NfRnlXTXZyRE5DbzJPTVhFa1RtMF9VZ1ItTVQ0c2xmUjlLOE9ldXBVSTMzU09aOVYyZGc3NmEwclJSVFUxeUpFLWt0VXNXT01jWWkxc2V5d0lVMzZiOEZoYQ?oc=5",
-          "published": "Thu, 24 Dec 2026 17:40:00 GMT"
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPbWFBYl9PM0xoQm9QaEtpeVVNdUc3SnBfazN6MzNRYWpPVzJqbW5DdV9YMlE0c08zeVJPSHBkZU9BU1pZZGhLOFllOTZZVEFXRFNiOHE0SXU2RVpRcmQ5aU1vSlZWSW1zallpRFVRR0lVeFJzMmxiem9Ha3hsZFVSUXdmLWVQemhITGNoRDdhRE03NWRsVU5UQVlJYTJNeThvQVVweDg4MlVhaDI3UHlJWlB0bkF5dk5MRmxNYdIBwgFBVV95cUxPc1p4SU9YUVg4NHBRem1vSGRDbUdMUUlPYVdjTTZlSWVjcHF2OHNsNlRoNzE1NllpWkdCSzUzaWdfeU5yb1lCaFptWU02XzlXQjExcU5oMVljYW5nMTAwNlFMQWdDNDdkaW5ZUzJ3VTktdmJWQVFXdlVYY2JtLU1XVG5jdmQ0cVRhRUVwd0dkeVBDcVNkMnNVX3B2Q0lrdFZqZEdMMDU3SlZZUjgtUG5QUlk2eV9pMWVsbDljemhBRGFwZw?oc=5",
+          "published": "Fri, 25 Dec 2026 23:15:37 GMT"
         },
         {
-          "title": "Israele, destra in piazza contro Eisenkot: scontri a Gerusalemme. L'allarme dello Shin Bet: «L'Iran soffia sul fuoco delle proteste» - Il video - Open",
-          "publisher": "Open",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOekV1blQ0V0hKdkFwYTRCZ3V1OUJXZUdNUko3NmRWelQzQnRkcWpZbnM1ZWtDUy1xamVzSlJzSXpPV3FoR1ZBTTB4ckw3R1ZKdVZLWmgtODhVb1N2Zzl0ZGxpc3pGaFNPY09QdXF2OXRzbjlrTVhVdGJsWjZDalpxQ0lIeEktckJqbnZrR0hOQVJ3eWFzYXRUbTZGNTY?oc=5",
-          "published": "Thu, 24 Dec 2026 20:36:17 GMT"
+          "title": "Medio Oriente, Eisenkot vede Netanyahu: colloquio sulla visita del premier negli Usa - Tgcom24",
+          "publisher": "Tgcom24",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONWJFUVhEVmk0a05tVGk2XzFoZUhQMFRDTmRvOEE0cU1TNHBHQ0tBN0VIb2gzSHJ5aGRpSExkWXl5YTlnSzE2VjQyNzJVWmE3TDd6ZTdCeHhwa3JDTDVadmdsaXpqcFlWTmVlZHdLaVZqTDZJV2tVMWVRdkV2ZHhTYnJJT0l5U3JyNG5NUVNUdmFXbkdxRWt6dHpn0gFoQVVfeXFMTlRGeWkzajAxMU5xeGdNd1pDR3ZBZXBHZnBleTd5R051RjBiUGJ3N3M1YjdIdk9hdG9DVzI3eXhyLURtQURHZU5RTTFZam80bVdsTmNyMXlqSVluZ20yd2JELVEyc0dCazQ?oc=5",
+          "published": "Fri, 25 Dec 2026 22:53:41 GMT"
+        },
+        {
+          "title": "Cina avverte gli Usa: conseguenze gravi in caso di attacco militare a Cuba - Il Sole 24 ORE",
+          "publisher": "Il Sole 24 ORE",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSjFkbEU0TUZFb0swQ3BOTHRtUVI5a2dVa29GNi1BcWV0ODVuQ0t5dVhrOEFyZUJKNm4xbFY1S2wtRWpYZXp4MmhHdl8xU0VfbV9sUkRmQ0dPZkEzUUsyOWVtUk1Bd3VrQm9YX3ozTmZiVlhMa0cwNllfTmNkN3pOV0NxaTRfV2g3dEYyckt0eFBSQmZ4Z011cmw4RkN1cGo3clRuaDc3YXdSc2ozWVhpWEtKbUNOU2Y5dHc?oc=5",
+          "published": "Fri, 25 Dec 2026 15:21:22 GMT"
         }
       ]
     },
@@ -81,34 +50,34 @@
       "label": "Business & Economy",
       "items": [
         {
-          "title": "Le Borse di oggi, 24 dicembre. In Europa scambi ridotti, il Bitcoin supera i 48mila dollari - la Repubblica",
-          "publisher": "la Repubblica",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZXhreEMydjBxUjBRaUg3R0l2eGNiR0pHRE9KSFg1M1NONFZVQ3F3c1htc0lJN2h6SnRqd1Etb0xxMmVWaXZVVVEtTkZIVDRET0hyZ0x3ZG94dFNmMjVFRTNtRXpjZ0RMaU94d0xNVVRVVFoteHNvVTB1VmdFT1cyMVZxWDU4ZGZka29PQ3lZQVNDNk5xVlQyNA?oc=5",
-          "published": "Thu, 24 Dec 2026 08:45:35 GMT"
+          "title": "China warns of \"chaos\" if Trump signs chip exports bill - Axios",
+          "publisher": "Axios",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1CM2VfZmJUbWxETl9LY0Z5TlI1UDlxX3RjYlltR0pPb09RMmNETV9EcFliZTJWZ016ZFNJLS1UM0cwbWtQMFZzVFc5YzBUREMybjhLdVVIdGp3M1BqRExPVVdOelVxYmVYRWtN?oc=5",
+          "published": "Fri, 25 Dec 2026 21:37:24 GMT"
         },
         {
-          "title": "Auto aziendali, in Gazzetta le tabelle Aci per il 2027 - Fisco Oggi",
-          "publisher": "Fisco Oggi",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQR2VzblI0QXhwWVVMSUxYMWV5TmFjS1B2RkRLVkM2NjlJOFRXUW5rQ1hZTXZNSGRVNlJualRhTTY5Qzh1dkNXQmg4b25FbDhMYzRyVHctV3VualpuT1NqRVE4WnFjVmI2QVdTTWJGSW5KWUJNZ1RSUDhENnFkSkVKd0M0YkhrMXd0UGhCbk9ENTdadw?oc=5",
-          "published": "Wed, 23 Dec 2026 11:53:16 GMT"
+          "title": "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains - Reuters",
+          "publisher": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOR3ZJV0FWVFd5VzAtN3EtRV8tTllKZkNSTmF5OHFMbkp4eVc5bUJLNGhLTWlzNVh1UXNXbUZsM0R3VEd2NTZ1SlNtMlZZN0FsNi11M2JyZjJoT21sZ1F0OXJTSVJ3MDE3MFd6S09fczFXa0c3dGxVeEN0bjhhYTQ2dUItczU3a0FvTUlJckFSR09GRUFIZ3J3Q2dhRk9xU1VKZnJWRjlETENIbzBCYXZlR2JPbw?oc=5",
+          "published": "Thu, 24 Dec 2026 21:39:47 GMT"
         },
         {
-          "title": "Per le Borse è ancora rally di Natale. Wall Street chiude in rialzo: Dj +0,86%, Nasdaq +0,63% - Il Sole 24 ORE",
-          "publisher": "Il Sole 24 ORE",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNOURQQ2FpZDRBSHpSNWpjTkhPbzYxbWFHQmRVOEpwZUpLeTlybnJ6di1BOEE4ODlicWZpZi1LZWtvSmZfNjZmdjVHbUw4am1TRHlxWXhkVzNRX3Y4NjFHMGptREo4dHp3ajRKczZGTllHdUhEc1FQUmtqcy1mMTVKYzl1NUt2SVJjcnh1eTBwdm8tNjd0dXBOZA?oc=5",
-          "published": "Thu, 24 Dec 2026 17:28:04 GMT"
+          "title": "An A.I. Agent Did My Holiday Shopping. It (Mostly) Saved Christmas. - The New York Times",
+          "publisher": "The New York Times",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQTW0tSzRnUS1rdWkyZUlDdlNRVTVIMkwzNGx6UFZVWGNOazRZRkdnelowVmthYkEwWFRsaE5RRUdwaEZwakhNd0tOT0FmanNUTlV3TmxkSWp2Zk10ZHBxZzRzdlpaSGZyck5lXzB6SGFzc0l1QUJFZmh1T21mMUVuTE5n?oc=5",
+          "published": "Fri, 25 Dec 2026 10:00:48 GMT"
         },
         {
-          "title": "Medici, dal 2027 aumentano gli interessi su riscatti e rate ENPAM - DottNet",
-          "publisher": "DottNet",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUzdac1dIWVlNLTVEWDhEQUY0MTJGdExpQUE1OU1jc0VRME1JdHBsSFVCLXZFZVVLM1U4dzhZWVJkTzFaR2Rab0h1cUFoMmlPcl9QVWd4NXdOVEhaQXlJdzdabkgzOFhYWlVuVFdxSTFGaU1MQXJHb3dYbzZEWUUwUUZuZDJBSTFZUFlqZlFVTHFIV0dqLWE1QVotM3BBc3NKQU5jLXNJUlU?oc=5",
-          "published": "Wed, 23 Dec 2026 11:33:21 GMT"
+          "title": "High Housing Costs Are Giving Rise to Multigenerational Living - The New York Times",
+          "publisher": "The New York Times",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOMzhGdzNaLV9OOFZxbmNHNFp1MkhhV2p3NzZpNGs1U0tWYmFfTHo0WDRKUnJ6cUx5MDBIYlF5R3BiYkc0cFRJRFJuVEpwN0N4UjVaVDV3MkViVVU0X1dRaGxpckNCOS1xN3dpZE0xUjdXVUlFaEM4UXRaNDJkQ1RqamtuQQ?oc=5",
+          "published": "Fri, 25 Dec 2026 21:05:57 GMT"
         },
         {
-          "title": "Cina: stretta sui chip \"danneggia gravemente\" le relazioni con gli Usa - Sky TG24",
-          "publisher": "Sky TG24",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9hTXdvcmZaLVc1RXFPTlNHQWU5bGhhNFBFa0kzLUxRWnFQeVhkMEFwbFp6S2JyOEF0eXFDVTZfSGE3MUFFa1VNZ0xvZGM1ZXN6TEVqZjJqR1paa3Z5Y3NpYnp1YUUyUQ?oc=5",
-          "published": "Thu, 24 Dec 2026 08:04:54 GMT"
+          "title": "Prediction: A $10,000 Investment in SpaceX Made Now Would Be Worth This Much by the End of 2027 if It Adds 20 Gigawatts of Compute Capacity - Yahoo Finance",
+          "publisher": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWnRKemdXQ09LX0lXWDkxNE9lcnlBNFF5c2N6ejdjUjJ3bGxnWHhOaWp0NjVCUEh6OHdHNGlJWm91TjlIeExPV0RoUzZXNV9TeXVaOGg1S1UxcmhRZzRxQ2VhM3k1NXJka3VsVWttVDR6VmRmamhGSTZiUHBpRi1NenJOR0VUOWNlS2pTUWxjdWVvQXJ2Z004bm9ucUsyYWtNMlE?oc=5",
+          "published": "Thu, 24 Dec 2026 21:05:02 GMT"
         }
       ]
     },
@@ -117,34 +86,34 @@
       "label": "Sport",
       "items": [
         {
-          "title": "Leonardo Bonucci verso la panchina del Lecce: ecco perché Liverani non è ancora stato annunciato - Corriere della Sera",
-          "publisher": "Corriere della Sera",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxONXBkYnA5ODBBRUREbXNGdWM3MGFVM2djdTNuaEZoQ09pS0p5M2R6VDc2X2tTOFhpbnpsQkpmMmthZ1R3Z3JDLUd3TFF2M0pIbHliTHl6T1R1YndXRHY2QjRyTVlEejBwaEVBVjJWMGRHdWo1WERxbGdkc2pCbXRHSkJGbHlvTzVnbjJfOFAwMkJ2U2tnVk1RM2ZDVEVBalF2VEs4NTNPdTdrMTZNRzFoWlJvNWtXS0ZyeU5hOW80N0dtZ3VITEcxS01pYWhaeS1MTlHSAdcBQVVfeXFMTlkxdHA0T0ZfQjlNZjIyYW1vdm8xamNzSnEtOGJLRlJ5X3N1Sm43djBTaElyTFFwMkJTSUZFQ19paW1aSzVzaEE2dkxiQWFocUwzSzJTZGExRGJYQzZPTUNUMGxJOGI4TzM4NjBXckJ3MUEtQ1J4RTlLWW90QXFjNThLWi0xWVhEa19EQWlPMEctYkhsenJoeXFhd0RfZGQwREwwMHRVMUczblFFaGE5TWZvVXdGaUJ4bmFOU3VQODJKNlVEdGROMGlQcGhXTHMxOHFiN3dkVWs?oc=5",
-          "published": "Thu, 24 Dec 2026 15:44:10 GMT"
+          "title": "Bonucci resta in Nazionale: niente panchina Lecce - Sky Sport",
+          "publisher": "Sky Sport",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPakhKZm9CVWVMTU5KN251SFdqREc5bmxlajg5MTlvd3JCOUxIcjAxeTRMSjE3Qzk5T2xDdXVGZm0wSUJnMmRCa3NfVTBfTEdxUWdzTXRtdkstQkdwdEZjMFo3UG1ZNEphNVdtSmh5cElrd0dEQkh3UEZvQkFoVEFldw?oc=5",
+          "published": "Fri, 25 Dec 2026 18:09:08 GMT"
         },
         {
-          "title": "De Laurentiis: \"Tifosi state tranquilli. Io, Manna e Allegri proveremo a...\" - Eurosport.it",
-          "publisher": "Eurosport.it",
-          "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxOSGtqdVQyUGR5MWNxYmRwcGJRVVNYTF9qaHdlX2dySDFGVXhENFVHTWQwcUFvcHZOMWUwSllYMDJra18wRU5NZXpwcm5QcE9SenlIZnREMU8zY083elUzdk9udG50YTE3SnV3UWp1VEd2Zk5zMTFXeWJrQ0lBVEhVbW9ydWlPdUNpU1p2SE4zZWZiaEV1bzVsSUR2SldTcmdsU2l6MGxUNzlrYjBuTnNDM25IY216aFFtTUphSkZsU0dXNkRKb0haRDhicFR1T1h1WDhneWZLc1l6bkNvenc2REcwU1ppTzAzSjM5TnJDZzJlblFaT1FlQy1uV2h4UEZTSnFneGQwUUxlY3ctZ29IRUFmVHd1dkgtZjU4TUl5SE9yNERDbmQw?oc=5",
-          "published": "Thu, 24 Dec 2026 14:24:22 GMT"
+          "title": "Jake Paul, ko terribile per il pugile youtuber: Doumbé lo abbatte al sesto round - la Repubblica",
+          "publisher": "la Repubblica",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOanhPX0wybmlhZF9ONGFta1lfZjY4dEtGU180U0I5cnY4TEVPOFZtV3lmNGpST2lOWWZvN2c1akRzUUZ2Y2NFcHlRMVp0WFQxZkFjdjVFbkVDQTh5VXN6N0g3NXc1bzROZlVDNzlzMjFfZUphaWFETXdBRTFOYTU0YnVUNDN1MkVXcG5MTVJXYnB2QS1zNmpmVG5Ra3J4ZExRRVE?oc=5",
+          "published": "Fri, 25 Dec 2026 15:15:06 GMT"
         },
         {
-          "title": "Tassotti: \"Tiago Gabriel è buono, ma fare il titolare al Milan... Tomori invece è una certezza\" - La Gazzetta dello Sport",
-          "publisher": "La Gazzetta dello Sport",
-          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPcGZFcjdVcFR2eW1xd29kOW85SF9pNUkzNUkybWpGRGVzZlRSZVVFRjgwMjMzOENXMUNhR0I1ejFZT2ppYmstV19HZ3RlcWxhOG9vWlFLNlg2ZmdQLVlfZ1VkbkhtUDZvRU9qclpfVkh1OXE3WlVRaGdVNXJxOWgtX25HTUVWSDZfNGZYVjM2M3dLeWxpWUIzUWctWjl0eDUxbUZUS3liRk1YdVRrZjJiS0g1QVdrVzhxcDhmTFdPUWVnSmtWOWFSV3FnUkZ4OWJCR3ozZtIB2gFBVV95cUxPWHlIRk5CT1loeHNNT2gzbmlYV09fNXdvQ3YwQlB1bjBMaDN5TGFxd0tJcEZQb0t5U2h4RXNoS0FUeUxFZE1aM0FyNUxfRDZvRFNRd2tNOE1qU1dDaUhVSW1VVl9wQnNpNC1DZS1hcXQzVzlRcWJoOXRCZm92QnBvbGwzbVRPVnlkWm5taHFJYVRYdWpMbDdoaGNiZVFrZGl2UHYycF9CRnRiX2xfLU1IdlROTEZjT2lWNFViRV9TWWl2ZE1zR2dFOXdac1RrcjJoc3Y4V0F6UTV5QQ?oc=5",
-          "published": "Thu, 24 Dec 2026 09:31:19 GMT"
+          "title": "Clarence Munyai, morto ex promessa dell'atletica. Aveva partecipato ai Giochi aperti al doping - la Repubblica",
+          "publisher": "la Repubblica",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQ3d4UVlCMnVHM0FCZFFaaWlLVmx1Z21qSUJwYWN2UmpqOU9sb0xDT2pnVzVqZUlCWHMzWGFwdkFjdzZQRE40OEVzdW1DakJwZXU4TFdDMi1RRXJrMmd4Z3VId21kUzdJMzkwckNQTk1yb3pIck9lTGNIWTYxVVBMUXZYYUc3SHFaNHJtZW53eXFiQWJnXzNJd3NmWWNDMlhOYkdiVnhLWlRxMzA3SlpkRHZWOEY?oc=5",
+          "published": "Fri, 25 Dec 2026 17:36:17 GMT"
         },
         {
-          "title": "Gli azzurri ci sono, la Serie A pure, la Juve no! La classifica dei 100 più forti del 2026 - Tuttosport",
-          "publisher": "Tuttosport",
-          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNTlVfOW9yR0hYMURBNVJ5TldYU1VEVG9ZMGE1aDc2Z2pVUWNlc19hLW1GbjhKSEttbk1iZTl6Z1M4aVpXUktVSEdkb1ptbGVMcmxJbWFiUTR2a2Q0eDZBVXlRaFpHU3NwejhOSTNGSEtRdWFjYkR5a0stdGJTanM4bGphdTJLSlcxNTN2d1FDeXFlZGI3TTFXOUtyMlF1RE0zb0ZKbmdvdGNITEE3UnFpeGd3RkkzbGxNM2NRS2RvaVBPVGR2WWdXcjVCa3NGODdhSzB4UVE1My1oT3pOSnkw0gHiAUFVX3lxTE5fTzhMM1NLUi0wLWp5WmlPblI2a2tEV1FYbEt2RkNjZkFPT3hUUmFBX25LbmZJLWxMdkZrSVBGY0lXektsZV9aNGNTdXJUU1Zqdl9YYUR2enlFbS1pTU1TWUJFb1VnRzRwTFA1NW1DMlVYZG56WW1oaEo5V3JpNW1YNjZmSG9GRzlrNVlnQzlPRkh5clVYQ2FJclJRb3pTQnRlbGo5d2pSLW9PejZFN3NSTUVZWmlacUE2UE45QWpva0RUblN1ai1ReXc4cjNTcC1QSDIwcHdKRHd6YXp5RHU4Zmc?oc=5",
-          "published": "Thu, 24 Dec 2026 14:48:45 GMT"
+          "title": "Sci alpino, semaforo verde della FIS per Kranjska Gora. Ma sarà una corsa contro il tempo… - OA Sport",
+          "publisher": "OA Sport",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNV1JncTMwYUlJcnB3MHZoSkQ1TE00aHIyLXhJYVZPRDdKUEhqVTN0OGx0N3EwTmJRSzhOcUN6cjlnM2hMczNGNXpVWktrZnlydlM3LVc5azhOdjBMNGxJb0xreXhBZFlJUlN4LThlc1dnT1hoSzlrQkNWVENqZExUUWlESWJIUXVsaDdjVWpTSmV3WUw5TkE0M3ZlcU54RXktU3p2d1dqLVMzQjVTV2hKcFhOWmNtekdPc1pv0gHAAUFVX3lxTFBpeERUWTdwMHBYUXFsb09ra3J3YkpqZGRVMWFQdW5iejhvM2k1SHJOWjFtaHVUOGpKQzVDZG8yWHgzcThhS2FNUEVHVXpoYTRnV2wtOU9IM1J0OTlBVnpja0tYWFdsZ2J2d2JtYkFtN19ISzM5Y3I3bHAyYVVtRXM2Uzl1Q0NTVC1HNm5ZUkgzQUFoalI1enhOZlhWektheGhDX21HRi03M25jUUdWWFJFb0VRVnZ5Zl9TSFMzQXhXWA?oc=5",
+          "published": "Fri, 25 Dec 2026 16:20:53 GMT"
         },
         {
-          "title": "Cristiano Ronaldo vince Supercoppa saudita e vola a quota 37 trofei - ANSA",
-          "publisher": "ANSA",
-          "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNSW9mUmcxTVhjMmw1VkNwUHI4LWowZ3FLUEZQazNEdXlLcWMyQXN2ZklsNDg0OG0xYzlTbDhmUkNOaGR4STBSeG1id1Z2SmRVQjhMc2dyOVVaazNycWlvalFzRkg5eHhBZWc2Smh1NzFPUFhxOHl6eDI2c0UxaWp3TU1oWHB3dW5QWmljUnVDaENjMEVxX1JwNFo2RHZFbmV3S2YxWlAyeU1mZ0xyUGNha2VPc3BSUUVtdko4VDZKeGNCSmZkNmpOcEtBQTBQUmMwTHlKVlJCRWJCemdadTgwQmtFajAtUVhMVU9mazE5NGpCTkxmYXFFRnRoNU9ROW1NWjc40gGIAkFVX3lxTFAzXzRXMTNaallXTldXYlpvcFRkWWhhWjZNakI1SXFhalJidnJIRDNEc0FZTjY5Snh1Q01adHJSQllGS2JLRzZjTHJmM0FXR0J5dkZKZjgtNjJZU0tkOG91RTEwQmRTaVJlZzNFS0ZkbEhCalRBWU04dmo4cnROa0J2TGRXODFWQlM1cFEyVWhLbmZ5bVdlTHhrOEh6TUs4NUhvcy1FemlTNUV5T0JnSjFyVWx1M3NTeHMzM2ptaWNBWFEtVmNnV2FMdjgwQUVFT2VQc29qVHN1SjVQc3N4VDM3a3gweXVkVklDUi1HanNyNEprWmxqY3dVNGVjVnlmV2RoU2JwOWhUdw?oc=5",
-          "published": "Thu, 24 Dec 2026 11:20:00 GMT"
+          "title": "Forbs chiama il Milan: \"Mi piacerebbe, vedremo\" - Sportmediaset",
+          "publisher": "Sportmediaset",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQeVhGbnhFNkV0aXdtM2NUYTVqZVZXNXNPLW1FMk1jZGhQLVR3NWpmNDNmOE9NcFg3OEE1b2FDQ2liRVk4LUlTSWd4Qzk5WUNwQXBuaUpWajZwbno5QjJld2pNY3BITVZsUWZmSFFfN2tlcXk2bFdDaFA4V1pNWGpucVptanZFZ1pDU1RFYzRqQTQ4ejJIeDFuT1lmRlYzbWRWV1M5RnZiRlA1QnhSSUNzUFdzVFYyMEFMZXNBOGZTdkdRekpPNm9kaG90VEVOUDVaaUZ5eNIBeEFVX3lxTE8wYThKTGNHUWQ4cUNuWDdNOGZqWGZFOVhEOVNzN3g5QTdsY0h3SjR6UzJvV29hWjBhYVB0Nl9jcmVVT3lWY3J6MW5xWE5yemFVOEZsLUZjNE9seXdiNXItbV9SRTNGRkstblM2Z3dHcVFmYUVEN1YzSA?oc=5",
+          "published": "Fri, 25 Dec 2026 20:56:00 GMT"
         }
       ]
     },
@@ -153,34 +122,34 @@
       "label": "Science & Technology",
       "items": [
         {
-          "title": "La ballerina e il campione di ping pong: chi sono i morti di Zaporizhzhia (dove anche l'albero di Natale è avvolto dalla rete anti-drone) - Corriere della Sera",
-          "publisher": "Corriere della Sera",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNdEdPUjNDUk5MOEJKNjBKeEpnNXNBTmh2bGtmTWo1SXEyajRRekFjR2RLbG15RUFab3ZZbHFjYkc5QlZReVpPOGgzYzVMU21aSk9TaXBLOFlmVjRIcmxpT216Zjcxc3QyWnFKSGdYZFBNOU1vdUhGQUZOQ0lPQ0hPV1RiUWdyZUwtc04yOUdHVTRGUktXZjBFVVpoNExmWFRJOEM4dkhycmZKWHJiVWxBcThnT29rLVhMYy1GTm9ETzNkaW5nWW5rM2530gHPAUFVX3lxTFA1LVRYcmtDYTFPWWJ6NmN4WmlRTGYya2NIWWJoVWhDZzlLV3dqR1pxQWE0NVAyRS1peUFFZU82ZVEtRFVXVlo1VkxqQjZMZmxHa0tjM0hUNWVUSVg3cjhTZmk1ZUpaUG4yU01fZ2p4QlVhenlTVnZzRmRjMk9hU1o4TjlQYXIzblcxZHBQWkdlUnh6Smdfbjk3aHEwRmRsa2U1NExfMllOdGZEc2d0bkdOdVRad1FMRGx3ZHNENXcwSDRxS1NKRkd5NFBCMmVkcw?oc=5",
-          "published": "Thu, 24 Dec 2026 07:53:00 GMT"
+          "title": "Nexi: “Abbiamo subito un attacco informatico: rubati dati delle carte e codici di sicurezza” - La Stampa",
+          "publisher": "La Stampa",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNkpra0ZDMHFsX24yd29KR1FyaGJ3NktFQWtKeHZ1bk9SSG5rcEJIY0FodUZoVWVZTnB1ZjduMzlZVnJUa1I3TVVPNTBiSUtEOHZ5bnhaV1FVUGxHa2ZtVFhFbUlIUnB3ejZDNWpkZ3lDMFp0ajBOSVc5V1hSNWFtc04wT3U3VkFhc2pQb25EdmZ3aGxyWDlmaHREUTlsU2tsbHZXWTkzME5Rdw?oc=5",
+          "published": "Fri, 25 Dec 2026 15:47:00 GMT"
         },
         {
-          "title": "Russia-Ucraina, Putin: \"Salvo violazioni minori, la tregua è rispettata da entrambe le parti\" - Tgcom24",
-          "publisher": "Tgcom24",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNcEpYWVh3MzVIdGhmbHUyY1Yya1htakxUNHJiTGlFRUhNXzhCbXJMMDlEaE9HZlhPVkc5Xy1BQUpwYlE3MlhjLUloM1ZJTmZMZWM0bHVLa01yWV9vWG9PTEs2WEgwSE12M25MTHUzRWNmMnBzMEZsZE9JMXR1ald2ZEVycGtvQ2hqQ0FmVUd0TGt1UDAwSEp2S21KRkk5ZVY2T2o3djJMT21hVFZSUTY00gFoQVVfeXFMTWl6OVMxV3NhSHFYTUZSWUVRWkVxRXM1aTBBYWVWeXNNZHZVbGV5cEZMdDVzN3NoS2plZTlfNzVWdlF4RFJHdXVsV1dIRFk0NmdzazEydU5wUHBIUV9ONmVvTE91SENVRC0?oc=5",
-          "published": "Thu, 24 Dec 2026 20:11:52 GMT"
+          "title": "Helsinki, 'Aereo militare russo sospettato di aver violato il nostro spazio aereo' - ANSA",
+          "publisher": "ANSA",
+          "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNOVhaRlpaSk5TbGhwSUZqcXlEUXZCb1AySEQyemFWZ2ZLTng5ajNabGpDTkJjUXFxSlkzWTdDVHpZb3poNmNTQ01zWFNOZG9zcEFSSnZtaWZ0WmlJUlRUcnFrWk5jcklMX3Q0dDhLVm5vV1BiNVhsSEY4N0g1cTVKZnAxU1RnbDlzdC1ocEc2V3pHMW5RbzN4Q1d2VS15dEZkdGdZZEx3bVRhSkNvQzYxRi1YdkpNR0JPMDZqd096ZUdycHlkQ2NTMUVZTXpVVklzN0R6dkp2TnJSSm1oUm93UXNqcVMwQUdTWkRuaTFPZ1hqX1RoWVM0RE1SWnc2d9IBgwJBVV95cUxNdVlMeUxHOGF0VWFOQ2NXc1FsRl9rd3R5WjhKU3pEMkxmaDViclF6WDdtNXJhNzIxQWRVbzIxQjlzMGMxM2xnRU8zQ2RSTTNkUExqbnJYOTFqa2xSbnN2VlJNdW5jckVDRGsyeVduQWduRzBZS1hqUlU4eXZuTTNma3g5Y2FGTmlBM3k2WnBDcXV0YUs1RGlKWVNQaGhPYkNVZmhhQkZHX2cyaGdLU05Ha3ZHQ3g5T3I1Q0F3dHFTb1ZGUHdScnAteTU5UTdIbWxCak1NN3U3a05wVW9MY1JDcTlpa1JwcE12OGUxX1FFLWh1YnNvNGZqYlZBYWVqX0plZDFr?oc=5",
+          "published": "Sat, 26 Dec 2026 00:12:04 GMT"
         },
         {
-          "title": "Sicilia, arriva il Reddito di restanza (ma solo per 166 giovani). Nella Finanziaria l'iPhone Duo per un assessore e 53 milioni per le parrocchie. Le opposizioni: «Mance e mancette» - Corriere della Sera",
-          "publisher": "Corriere della Sera",
-          "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxNX1V3cWhWWWo5eTgyUmRiWXlETDRaRWt3TjRZVmV6UGtUR1RGRzRvTDRuNXhTcEVkNVB4bXdpTDJQQ0ZQNm5nd0VXX3FOMWhROUxNZEZPNmtQQmFKR0Q0Sk9lcFZLWUk4Mkh1UndmVXBIaGxTTnZ5OEZpQ2FCSU5pWHVsTlFqSWFDWXVFemQ0TVd2cElnWFI1bmFyNExsRUp4dUxTWjVMbVl2bTk4dHo0dFpRUW94X0pidnFoMThleEZ1T0NmbmN2MWhSdjdVcmZ4ZmhPZG5rT3QyRFRpLVhqc2NoQ1htX0dzN095WHNuYTVtdmlBWU1Gdk16WDJWWlpBUnZrWlZ2T0oydFc3ZDdaeUNOWk1ha0FBV1loMG0yTzR6akNfNkNOOF9mUdIBsAJBVV95cUxNOGR2RkdjZ3dsc3hDRS1wNnJBS1dXb0tTbzlndk1mY1Y0N2hOVy1LWmFVb1NCSGdaMnFBLWpmRXpuXy1FTjY4bTB3RkV3WkpKLTNuaEE0LVR5c0pEMmtRVDc5cUZoU2xIclB0dDBCb0lqUXNXSk9NUUNlQjc3SXEzWTdPVjJRdm1YV1g5RTYyNlZBLTUtQnNpbFlaXzU1bmdRLTI3MkJkNmZnMm5tRE9BMHhUREtWVXI1NXJHWE5CVEhkNGV2cTR2QzFNTG9DUDZYM1Q5eG5tQWFDeXZPcmFMaHlXaUJEREhCaXl1SktNbEc2djg3di1lenA2V2xxN2NUQnJNZUhEUE5TVUVuMlUxRXhHQzZydjhycElwWmZvNVVUTjhXNUJTQmpZVjBvRk03?oc=5",
-          "published": "Thu, 24 Dec 2026 12:52:27 GMT"
+          "title": "La riparazione del sistema di raffreddamento della Stazione Spaziale Internazionale non è andata come previsto - Il Post",
+          "publisher": "Il Post",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQeWxDc3BEalQ3TlBJYS02VEhnTGlweHJlNHdNZXBvcnNBeVlKNVh5dG5ZU2txR1VMNTBqcFdtajdFcjREQ3JhS2ctVTl1SVE5MDU2WXVuekRKNF83SVFGc0lMY3VtZFlaaE82bFptZjJ0WlgxZHdYZmdOUGZXSkVvZzB6M2JKbTFaRWlpbXl5REJyUQ?oc=5",
+          "published": "Fri, 25 Dec 2026 06:52:29 GMT"
         },
         {
-          "title": "La nuova truffa via SMS sfrutta il nome della Regione Toscana - Libero",
-          "publisher": "Libero",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOcVMwd2ZqTEU0MTZRRWM1ek12RkYweUhwZlVDRmZScEV6LUgxMVpiTW9xYzFXbndMYkg4cWtyNVZEbTBqdVlMNTlTYlUxd1d6TlV6b1o3a1FZM3VyM01NcmpJYjlmdmFOVGU3STVPOC0tVGJjVEdGV3R2dmx4ZUJ2RllSaV9WODVjX1ZKNUNTLU9FRV9IaGRB0gGcAUFVX3lxTE94X2hGYUJxM3pobVVCVHl3SEFuazZfZ19xV3c0OGxkUEJtWEhtZ21Td1pTNE45dEJRM3c4RzFrQTF0a2x0OGdDRFlfeWY3bVpRV3U1ZkhyOE1CNFpKdGltOUlqdTdXbjRvemFIU25UVTJhc3daVGRVWXJOWWZ4YnloeXdYbEtwYTc3T1NFOFJrTnJXY0lMd3NrZUYzdg?oc=5",
-          "published": "Thu, 24 Dec 2026 09:30:00 GMT"
+          "title": "Ucraina, droni su Zaporizhzhia: morta una donna. Esplosioni a Kiev - Sky TG24",
+          "publisher": "Sky TG24",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUmlVay13SEIwYkw4bmdTM29JbGVzQ0xobTlGWTNDT3AzbXp1T2Nud1NUWkJ6UE1GSHJjeElxX2MxSUpMekFYd1JEd1c3YWVEZlVHRFA4d1ZZZW1Ya3Z1UkQtQ1dnTlJyc0lCbE5xaUVLVGxvTlcxMGtyVklIQkt3MjdBSUFvbG5k?oc=5",
+          "published": "Fri, 25 Dec 2026 22:28:35 GMT"
         },
         {
-          "title": "Attacco informatico a Nexi, hacker rubano dati delle carte e CCV: \"Non sono sufficienti per i pagamenti\" - Virgilio",
-          "publisher": "Virgilio",
-          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPbkgwWDJjdmR6eFdQdVotUEZiblI0VVltX0FYTUhFREVvMXg5eFBBUWhMeDRtQWc3TFUwZ2hJMmRvdDVidWhBY0QzSFBNNFJfTHFaazhtb0pKMU5XSUwzVjVGaWRrYVZoNl9zUVhSQTlGSDIyUXdBWGtuNlQwMi1TS2drS3dJUnBESkJlRFYtbUhjYUlUVS11SzJRVV9mVVAtTzB1WVhBVmxYcnZLNWFRNnRBR2dmUk1oNUNIdVZNVzdJWl9CbHIwaHdPQmdQZFBmU1FTWUZ2a9IB3AFBVV95cUxOSTJGQUFTNmVsU0pVTF9FeFdQUlNISUh1dmN0VmFhTTk5SFdsSUNZWW1YNkRYUE5KVXl0Q0Y1Nm5YZFF2ZXNqTEtIOG82Q185SFBXZ1BkQWZybG4td2ExN29oQXFGWV9kZXp0MXp6am1ueE1adzJCMTRUUWhCeU1ST0dsR3JpYWhZTVVaWmZZV1NBUHpCODZxY2UyaVEzaVdkVnJJWlNPOWVrRzlUVGlhdVlZeWt4VjRZeWtOeTdqZGtXNXJxWHV1RE1KX0ZFTTVIUnVtQmNpUUVWTi1V?oc=5",
-          "published": "Thu, 24 Dec 2026 19:47:00 GMT"
+          "title": "PS5 e PS6: addio drifting degli analogici con il nuovo DualSense? Le ultime da un brevetto di Sony - Everyeye.it",
+          "publisher": "Everyeye.it",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNV01QajFnQmhONmUxdUpLS0YzeUlWamVHWUxpVUU2UVhYQTV4aVpxenl1T05DbGQ2d3EtQV9Fdm1XMllUamZkLV90M0d5TE04QTBSb0Q5SFhHeXNjNnlPQm5BMU9nSVJRYldpeXMyR3NycVU0UUJMcHV6LXE5VTlOQUNtMlo1YS1HN0E4UVdMMXFUMkk2WFk3ZWdnSk5qTEt2cS1SaHVsbHNaSEk?oc=5",
+          "published": "Fri, 25 Dec 2026 15:51:00 GMT"
         }
       ]
     },
@@ -195,28 +164,28 @@
           "published": "Thu, 24 Dec 2026 15:17:12 GMT"
         },
         {
+          "title": "'I had the feeling that I let the whole nation down' - Ex-Man City star Manuel Akanji admits he cried after Euro 2024 penalty miss against England - Yahoo Sports",
+          "publisher": "Yahoo Sports",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPTWZMYnVSSXJ6LV9US0FlSnpLTXNWQ0tabV9zbEM4SUZ2TmVrSm5MeFlqRHZYQ2lyaGhUeDBWSUVCbG1QSVU2R1Q5RC1vSEVGZmRPN0E3bzRlTlZWT01xLXlmNDRINUhPeHdRbGZPZVdpNGZ2VS14N3FkS0RrOWZPeHhRcVdCN01paXRoZQ?oc=5",
+          "published": "Fri, 25 Dec 2026 17:11:28 GMT"
+        },
+        {
           "title": "News Analysis: U.S. pro soccer leagues suffer surprise World Cup hangover, with eight teams folding - Los Angeles Times",
           "publisher": "Los Angeles Times",
           "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOV3BtZHNtV1pPbzBjYTZSSFBCeHVhYk9JZ0poNlVMTTVYTEVFUDZyLVU5anJiblQzRUdscjlycWh4b2VnME5SVFRJTnJIQmhmNkViSE9jSTNsUUFHdlhYbklMVFRIbk1TTlFSXzRSZGdiYmxwd3I3TkRUeXhuOFptb1huVkdrU2pQdi02c1JFY0Q5VEs2WG9TMUtKMnFMZDVIOEc1UXA2c2N2Z19HcGllTlNTVEkwMms?oc=5",
           "published": "Thu, 24 Dec 2026 12:30:00 GMT"
         },
         {
-          "title": "Biggest Premier League Storylines Ahead Of Boxing Day Action - FOX Sports",
-          "publisher": "FOX Sports",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQOHRXQXhDM3NFV0M1LThnNnZOa1BSZVp5OXgwQmtpZGo1YU50cU1WN1RvbjFGaEZoMXFMbGxjZEhPd3B0MDdMN1NTM3U5RkFiMjY1TGxsSndJeGprYm9iM3A0TmZKSHUtRzAybmJNRDRhX2lBOUJadDRxWlp0OVpRMm5OX0h6ODZqa3hMSmVwb2NXamFVbWppYVNCcHlsZk1xVFF0LU9xSWI4bFBRZ29ESnU2RGzSAbQBQVVfeXFMUFNhblBoWG5vaTVwdGNxMkNwOTIweFVzVkhWYkhpczFlVnZaOVNfamp2WTduTGlOUGpvZjIxOC0tVm9XclZHOENaN0lIdFZZTmQ4RkJVdmM3UTZTTDhqWHJxUVJGTWczWkRHX2V4cWplZFRpMjJLNVNTcExXNHV4ckNnZUgwdHZXNkEyYndyMjBoZXVBUE1WWXdQZW5xTmhvTUlzcjlNRUhQdm9VdVd2V2hTWDEt?oc=5",
-          "published": "Thu, 24 Dec 2026 00:55:58 GMT"
+          "title": "Chasing the League: 2026 in soccer from Arsenal to the World Cup - NBC4 WCMH-TV",
+          "publisher": "NBC4 WCMH-TV",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQWmRQd1MxZHoyM3IwbldGejlzVlc5dWRQQkMwTlpUUmItXzBWb2hEWnlNUE5Telk4aThKMWZaM2FrakZSNlkzbkYxYS10Sms5Yl9iQnpoSmJIN1N4SmZRd2ZFVWtCZTVPRS11b0N5WUpaeGJBbHdibXFsdVBTY3FZOTZnNmJmWTh0bGllTHlvRGhfQTV5ZHJhedIBngFBVV95cUxQRHZjYjE4MVVjNEN3WGpmbnk0SWUwY3NpeGVYVjFMNUZBaEFDOGtOU295dFdTc3oxekZrU3VpeW1WNkJyYXdGdzZrcmNoVU1hdVpnaE1wX2JydUdLX3U5QjlRMEw1Y1ROMEc3YVBmRC1PYmt5WWxtaENJYjZDWVhENXBpYmlSVHpVQ1ZjUndnUXJTaFNRdVhCeUUtb3B6Zw?oc=5",
+          "published": "Thu, 24 Dec 2026 15:00:00 GMT"
         },
         {
-          "title": "‘I don’t see it rewinding’: ex-Fifa exec James Johnson on mega World Cups and soccer’s North American future - The Guardian",
-          "publisher": "The Guardian",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcDJCZk04RGtCaXRVNkptYWI3OWxQTGU2TlM5RFU1S3NRNXptU3Q5UXczUnpSR3ZmQnVtbm5BX0JhUG16SmgwV3AxenM0LWFUTzNhVXNSdS1nZVc2azE2RjhLd1lsS1BxTFJQckkwaUlqTHVJVjUyZ1IxRUwyZ0J4dzVETkVUbU9HeXI1aFV2eEZ2U0E3QVFUdHlMWVJyUQ?oc=5",
-          "published": "Tue, 22 Dec 2026 10:00:00 GMT"
-        },
-        {
-          "title": "Rio Ngumoha outlines Premier League and Ballon d'Or ambitions amid Liverpool uncertainty - Yahoo Sports",
-          "publisher": "Yahoo Sports",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQOTZzWGFhNVVHQi05NGRqamdTYzB3RXVaVzJjVHZOU1NWdzZDcTBQMU84aGdVZTBwQ0tvclBGNndQQlViVnhYUXkxZ2xTV0RGZ1pPckVSUjhJSEljUXMzUzdTc0dnb2pTRmQwYjZpakFtYTFqV3NrS3dRVk9QYlBMbUIzSVhHeGswLWtrR3puR2d6T1QyRVE?oc=5",
-          "published": "Wed, 23 Dec 2026 21:47:44 GMT"
+          "title": "Manchester City, Trump and the final that changed hands twice - Flashscore.com",
+          "publisher": "Flashscore.com",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOLVVkOUJaNC1rQW05R1FPalVsT1NTQlBqV0s4aHJXNms1MTZRaFluYTV0NGVhVHhaMXg2VTBHakdudkkwaVBybVVRS1hXeVk5UUZobW85a01SY2lnd3ktOHg1SUdwYUFZZVhUenJmX2tvaHZvUzQ3LWIwLS1mYlJnaE9JN1Z1c0tlVGpVb09DclhsY1BiWklkRGxpV2xFZWxHV2MzV0NZdGNvT183UkJiYjFDblpGUQ?oc=5",
+          "published": "Fri, 25 Dec 2026 17:58:58 GMT"
         }
       ]
     },
