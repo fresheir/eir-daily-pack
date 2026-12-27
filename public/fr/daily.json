@@ -1,47 +1,78 @@
 {
   "market": "FR",
-  "generatedAt": "2026-12-26T02:01:31.211408Z",
-  "validForDate": "2026-12-26",
+  "generatedAt": "2026-12-27T01:10:16.894469Z",
+  "validForDate": "2026-12-27",
   "source": "Google News RSS",
   "topics": [
     {
       "id": "local_national",
       "label": "Local & National News",
-      "items": []
+      "items": [
+        {
+          "title": "Disparition de Joy Valentin: le téléphone de l'adolescente retrouvé, une dizaine d'auditions réalisées... Le point sur l'enquête - BFM",
+          "publisher": "BFM",
+          "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQSVV1cXBXVV9YQXlMSTVUVmtoN25VdDd4RWxFN21MZ1pVRldrc1lMU1BmdHRDVGU0dmctWWFhOUZRQWoxNnBQSUM0a0t3emdBTlBuNC1SNHNQbmZPdzBfSFdkWmJPdFR3Yy0xTFdjRUVLRktaSUNhNkVnUEtuSy1hWjVvdmZGSnNXVTZwVDl5UmZXYm9ZQXZiOHdEeXpHZnhDbVY1dVdadHBZMXZUcnFfdUtDZExpWUYxY2JMNG1uem52R0FrQmdCQ19uVnVDc2lzZDVxeG5WYnZJQ3lCOXRMNzd3b3V3X0VSVFprYlk4NUNJbUxTZGt3UWZ4WXh5QVZLTzRXSFMwaWZGRVF5NUE?oc=5",
+          "published": "Sat, 26 Dec 2026 18:31:38 GMT"
+        },
+        {
+          "title": "Brie, camembert, gorgonzola, parmesan… La France et l’Italie sous la menace du «Farm bill» de Donald Trump - Le Figaro",
+          "publisher": "Le Figaro",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxONkN0cmNkMTVrNzRtSEpGSEEzN3NCNmwydmVQdHFYc2xtUjRqNkxIUXZ1X0NLTDVkQnE5enNwdXpxLU5kN0hleUxjclNRbV9SYlYwSHhhX1FCemY4ekg5VEhvQzVRbGRPVDRfd2tVRU9memhHREFBX204aTZ3YkdyV3Fod1hYc1gzR0pJTEFkUU5MLVZha0RkY2xTdkVKMGFDbk9mRWRpaHJJcThmZHBmaVRndXV0LXRIdGVxX1cyQmNlNGMtZ1VNUXc2QXRRUWFJQXAwVA?oc=5",
+          "published": "Sat, 26 Dec 2026 12:00:02 GMT"
+        },
+        {
+          "title": "Bébés défenestrés à Pantin : le suspect, ex-conjoint de la mère des deux enfants, mis en examen pour meurtre et tentatives de meurtre - Le Monde.fr",
+          "publisher": "Le Monde.fr",
+          "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQY3dPVVd0X1pwOGdjSjI4ZE5LWjFrTUNUdnVTTVlxTVQwM1NEVWtBYVE3ZGJ1QS1YZ0FxUTE3WHVUcDI5a0toa25wTWZic2pNai1iN245MlpMR2Z4R1d2T1A0T19QdXNmNnViS1Bjc0tEV0FTdW1ydmRKU2pwVEdOdFVUY3Z0YS1ZUU1hdGpVekxDektBcDdvNmVrNjhNcFJiNFI4MDVhWDQtNlRFSkJoNUFHWlFUN3EtUW9mSkFrOEFfYkxqcWQycDJQb1lQNXpPTmVteFZwX2ppSG1EZHpfR0VyNEp0UE5sQUJtaUgxNGN5UDN5ZURKWFdDYWZrRmFaY3VWSjNNcGVJcnUtTUQ4T0RrX1Z0YnB6cEo0SUg3SFlhV3c?oc=5",
+          "published": "Sat, 26 Dec 2026 14:05:56 GMT"
+        },
+        {
+          "title": "La date de reprise du trafic du RER B encore incertaine - 20 Minutes",
+          "publisher": "20 Minutes",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdGtVZ1A5SzdCckhFUXk0clFvSlJZWExmNEd3aC12OFlFSVhURVp6YnB0anVYTGw2OVpwMXQtb2o3VlNjR3BNa2lTVkt2MWN1QkxRMmZSM29GU0lIRWstVUMtWFVHeC1UZkxtZ0I0MUEyX1pQZjM4NVlkemNmbTNYUVpJeVlyN3E5NmFsSGNmV0g0c05QRjBDR0VUYUdHUHQ0NmxyNmhR?oc=5",
+          "published": "Sat, 26 Dec 2026 18:38:00 GMT"
+        },
+        {
+          "title": "Dans une tribune parue dans « Libération », 140 militants socialistes dénoncent « la faute morale » de Raphaël Glucksmann - Le HuffPost",
+          "publisher": "Le HuffPost",
+          "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQcVF4cU1HQU5ySFFaSTVfUEI3VkNQZW1zcnR5VVJXOXZmM1Z6NGNQdkxPR05yWDNudVlsazY0OVljZmViek53bnI1VGQ1ZjFyOFRGTjg3eTNOaHNlQTk4RzNZa095RG9aWDJWT1BiLVFrTVlfU0NaakFtS2gwcno5TXpOa2MxOVBVN1VmY0JWWGpaRjFBQ1FLVkRCaDNKclYtdHZfalpQOEkyem1ER0xMNHVMU3ltcjU4bVdzNWhaYzZoakhyNXFuSnBNMzdMSkw0V3Zad0dJM1FYOThsVE5lMnhiNkkyN3BhbXdHNzF4ZWozZWlpLV9hbUJyc0ZaVVhndEE?oc=5",
+          "published": "Sat, 26 Dec 2026 17:32:28 GMT"
+        }
+      ]
     },
     {
       "id": "world",
       "label": "World News",
       "items": [
         {
-          "title": "Pope Leo issues Christmas 'wake-up' call over AI and global wars - Reuters",
-          "publisher": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNU2RRZlBoVWt1VllULW5TN1BPNDZXX3RTRjd6eVJyVDRzMl9GMmtwS01XRFlxWi1ESTN1cERFWlFKSFZVdlkyREdKbGlCYVdLV3VIVUcyNTNTLW5Ub2NVZXQ1VWt5VEdyRGVQZWJnbmVKOVVfYmw5VGlDVHVfTXNIWTA4WW1SSTJ1NjZCeThnRVF5V2Z3X0tDejZQMEk?oc=5",
-          "published": "Fri, 25 Dec 2026 21:18:05 GMT"
+          "title": "Cuba : l’armée américaine repositionne des avions ravitailleurs en Floride - Le Monde.fr",
+          "publisher": "Le Monde.fr",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNUW9DYjFWclRoelJFeHphNzM3cExvOFBQVXVxTkx4REc3eldfd0kzNHlZeEVUMmFoWjdTQ0MwTkw5TmtMdjdNSWpiSEd0TlFQTEItd1B2QzQ5ZTJIVFd1UHlDYXBCdU9na2wxTnhkeXo5dldWQlQwSXFVVmxFLU5EQTh3SVNIdzJfOG5KNGsyaThFQWVmUWpMV2VMMFh4dG5WOXdkbzZjbnEycXA3N3VrSUhuV3oyUUZqUkc3dTUyOWtESlFIRTJGTHI4TS1DNldpLVJYZC0yUjkwZU5BMXhj?oc=5",
+          "published": "Sat, 26 Dec 2026 21:50:29 GMT"
         },
         {
-          "title": "Finnish president says it's 'highly likley' downed object was a Russian cruise missile - PBS",
-          "publisher": "PBS",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPamp0Tldldm55NEYxZW1YRTFCRXhiZ0FaOThZVnB5bUdmTi1XSmhVbnN3LTFDeS1Wa1N5MWJtQlBQcVRkeEsxSXZjMU9CMVYyX2J3cjRCLThhVEpycjhBallxRTNuMmRvTXpnZ0didkhBNDZVNWlGaVp6U1FFZVdZZ2hVWDNQUndMUGdaYVRCeXZLR1RRWUhQN1NsRjlwckNOWDJpeXg2SFZGc0hpak9STWRvUW5VNTlFVnc?oc=5",
-          "published": "Fri, 25 Dec 2026 17:12:47 GMT"
+          "title": "Face aux inondations liées au phénomène El Niño, une ville de 7.500 habitants entièrement évacuée au Paraguay - BFM",
+          "publisher": "BFM",
+          "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQcWdwM0VidkpsWGJjMk9WeFFJRGFHX1h4MEZvZXBiQVpQNzFkM1ZmRDFLbXpoQl9UalF1TnYwcUFtdml6RG5VRkZ6elpZdDZkRXQ2QlVncXdVYUMzTmVJby1hS2tRU2FCOW1QRVhDUVgxSk5GTDd0MlhrbWx2WGlLczI2SXc5aGFERURseTFsUDg1QmZKZC04ZUctMTVyaVVJTzFMZ3JoN0l4QXlPcW5iRjNaWW1ILVN0Y05uTS1ZU1VZcjhxc21ORmZ2d01XczdOb282UlhYQ0IzU0RBYUtqUDNfdmxkTG9sTHRGNXlWcV8tSzdTTWNlaFpyaF94aTRxandpNnBJc2M3ZHdJWEE?oc=5",
+          "published": "Sat, 26 Dec 2026 18:23:51 GMT"
         },
         {
-          "title": "Russian attack kills 2 as Moscow and Kyiv trade accusations of Christmas truce violations - AP News",
-          "publisher": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQOGtFbkhqOXFFN0J2eUxYZnlRaUxwY1hseDZmNVlnOTVGVlprSUpJb1VEbDJ5WmRLakNxTjBPejhaYURVbnltaXRBeng1Y2t5c0ExN1NobGY0Z01pQVJsQ2ZqY0dPNjJmZEFpQmtVRFUwWUx1XzF5MlZ1ejN5UUVqdzJUNHU3MGdkVmRkWlB1Rnc1aWcxU081ZGJxRkxtRGc?oc=5",
-          "published": "Fri, 25 Dec 2026 17:05:00 GMT"
+          "title": "Guerre en Ukraine : Zelensky prévient qu’une attaque russe « de grande ampleur » pourrait frapper Kiev avant le Nouvel An - Le Parisien",
+          "publisher": "Le Parisien",
+          "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxNVXR5NW1BcjVPN2Q3LXFWN2dJZGpLbkhtR2wyaTB0SHExRF9RMzJlcW9pV0hpNUVBeTBPUjdYbWN1Z1g4ZWJXa0FQbzZ2VVFMdkdPMFVTci1QOGstNTY2UXpvendKMXMzcEYxVFBicUx4V1BYblBtUTVHMDhHVkFpZWQyMmtPRWhfa0k0ZkQ1S1NVdG9FVlNQOVJnZk5IX2pSQ01UNHo3NnpuQlJINGNwSkhhcVNiVEEtSXI1WEpzM2ttc0thVEYycVY4ZWp4NHBOaG83NUloeWVydFh0MVUtcmw4NzVneGgyQ3dRejk5bmh6ZGQ3c2NtQnNyUjZTNHd1eTBsdEFLTkhEYjVScWxTcVdwUHJGaDFIRi1Ib0xDSzJiTC02bU16cjRtblM?oc=5",
+          "published": "Sat, 26 Dec 2026 15:22:17 GMT"
         },
         {
-          "title": "Stampede at Christmas charity event in Nigeria kills at least 19 as crowds gather for food, police say - CBS News",
-          "publisher": "CBS News",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORXcxbXMxMmRJNW1Sa3V5emRwRDVEejdFS1hvdnhDZFBxZkVrd2FhdlRZQlJHNHhFTXNQd1dJSVk1aDlYMzVRZVBOekhPM2RKbXEwajBjdXU1bVlpU1I1WTNCbXhYM0JycnAybTZvXzRrR1JJd2RzUVhmMXNkaGJ2Qm1KMkw?oc=5",
-          "published": "Fri, 25 Dec 2026 19:51:00 GMT"
+          "title": "Manifestation à Tel-Aviv à l'appel de Benjamin Netanyahu: 13 policiers blessés, sept évacués pour soins médicaux - BFM",
+          "publisher": "BFM",
+          "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQSzU1c0VVRDhHZXNhb0RZRGZBSFVQSnZUYVpHajJrZUlkWUZ4eXNCUUhiX2tzLTJEVF9kVXFUWHQxY2NTUHpwaEZ0WnVVNGljSFYwdExSRnMxMU1KblZiTE0zWDA1dEE2RG9uVE1zbi0tVjVBUllqbG1WTFc5Q0Qxc09oWDBfclZJYlJsdjBuaWFWQXotVEl3OF9oNE9fazl6clRXaWpJdXFMZ3BBTDN3U3FyR0FRVlVPRHQtMUlQTHRZU2poanR6N1l1YVNYY0VCdjl2UmZYdFgtSWppdnRMdEJrUzlnZEI1M1Z0ZXBwZWxjRXlFX0tlRXBNOUV3RUJXeUExZ0JWQk1zSDVXNzlLc1dKbWE3dw?oc=5",
+          "published": "Sat, 26 Dec 2026 22:41:36 GMT"
         },
         {
-          "title": "Zelenskyy on Christmas Eve: Russia can't steal our Christmas - Українська правда",
-          "publisher": "Українська правда",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAyZzNEX2hKS2J3QzJKNDZ3TWxvVjlsVmU5RXBjVUVOX3R6MXpILXVjR25WWEc4WDhtN1Z0a0JEY0diUmpDZklUSnhNOTBKd1h6YmgyWThDSUpvTFVFN1VLRW5mdlnSAXBBVV95cUxPSlhpVWFIcjBrWlY2YVU2WHU5eHdiVTI3UGRKMG14LXpHS2tUM1V6NEJDTHpzbjJ6UjJDaDZvU3ZNTmd1WTZVQmJMNmQ1em85bUNJNWQ0RWVkUTNyQ1VrRVIwVXZ2aTZnWlp3RUtjSUtG?oc=5",
-          "published": "Thu, 24 Dec 2026 16:21:00 GMT"
+          "title": "Guerre au Moyen-Orient : un haut responsable militaire du Hezbollah visé par l’armée israélienne - Le Figaro",
+          "publisher": "Le Figaro",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOc3ZleGszbHZhemhwTk90XzVOT1RZRGZiQmxEcmhyWGV1YnVtcFRWclgxVG42a1h2ZklDejFqeWlTVjNXSlJVWjZQVGo3ejVDQVBha2ZSLU5obHdCWTNZX0FlT3E1dDlTY19oQngxSVI1UWduRlJ4VVBTcVNPenM3cDlwc09RRXlWXzJ3V1FrZzlnSV96NXVjSzFLeDlmYVV0SjlVcnFWa3dTd1daWk5RX3J1azlxSE83dFV0SzBBTk5JTHU5dWNOU0NPNkJmazNiZENpY1NQemI?oc=5",
+          "published": "Sat, 26 Dec 2026 21:26:35 GMT"
         }
       ]
     },
@@ -50,34 +81,34 @@
       "label": "Business & Economy",
       "items": [
         {
-          "title": "China warns of \"chaos\" if Trump signs chip exports bill - Axios",
-          "publisher": "Axios",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1CM2VfZmJUbWxETl9LY0Z5TlI1UDlxX3RjYlltR0pPb09RMmNETV9EcFliZTJWZ016ZFNJLS1UM0cwbWtQMFZzVFc5YzBUREMybjhLdVVIdGp3M1BqRExPVVdOelVxYmVYRWtN?oc=5",
-          "published": "Fri, 25 Dec 2026 21:37:24 GMT"
+          "title": "« Un immense gâchis » : le BHV, grand magasin parisien, emblème du Marais depuis 170 ans, s’apprête à baisser le rideau pour toujours - Le Parisien",
+          "publisher": "Le Parisien",
+          "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxObXNRN0hzWkJVS3FLQ3Ftc0JtSVhPVkR2b1VRTTREcHBac3ZQdmZyODlndHlSQXN6OHFiRThLM0pyc01IcklxNk9JbHdEMlhWMkVWYmVpTmdUWTBQZzA3SmJjaWVJYmdmanUwTHlGYTNEeTc0aHc1dXkzR2dlemRXVi1ra05aaVFJVk5PcjRNcmh1Wm1GckFUOWQ0WHExZk0xX0dTT082Q0JXTWMzb0pJUEszWHd0dVRBTGx1UU4wOTNITkMwLVRVeUhra2h4dGFRdjRFSEdxTmpFOUJncXpNazdjaDBRR0FaN0FMMUpoVWlYVnh6NjduZUMxenE2TG4taWpSYnQ2UDR3NUh5QVpXY0lEUXl2WF85ekFocGlaY0YzNmxPUGxj?oc=5",
+          "published": "Sat, 26 Dec 2026 18:30:00 GMT"
         },
         {
-          "title": "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains - Reuters",
-          "publisher": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOR3ZJV0FWVFd5VzAtN3EtRV8tTllKZkNSTmF5OHFMbkp4eVc5bUJLNGhLTWlzNVh1UXNXbUZsM0R3VEd2NTZ1SlNtMlZZN0FsNi11M2JyZjJoT21sZ1F0OXJTSVJ3MDE3MFd6S09fczFXa0c3dGxVeEN0bjhhYTQ2dUItczU3a0FvTUlJckFSR09GRUFIZ3J3Q2dhRk9xU1VKZnJWRjlETENIbzBCYXZlR2JPbw?oc=5",
-          "published": "Thu, 24 Dec 2026 21:39:47 GMT"
+          "title": "Revente de cadeaux de Noël: près de 550.000 nouvelles annonces en ligne depuis le 25 décembre sur eBay - Charente Libre",
+          "publisher": "Charente Libre",
+          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQTkFFaUcyd1ZCMkJhbmJoSmExd3l5aWlEbVB0SUlVNnNnY3J6bDVzOTEtandlU1J0UlBGMTB5UlhhaUtJd3U3ZFlJQnZPOTdCMjJ2TDhkbXVKNlhkaWR2VjJHZmE0Um1zYThmdkR3dGRfLTV4R3BpYzNFTzd6bFpMZHdwdHpRTmc3dE1vVWFKa281UU56UE1CcUxrLVh0UDBya0ZyNkdPTncwOFBXbnR4ZlNGajg1THZ3QUp6R3gzeHZRNTJwLU1iTXpPZE9iaHRTVHVwMVhNQzhJT0REOE12SVFaUy1KMmVxYXRmUQ?oc=5",
+          "published": "Sat, 26 Dec 2026 09:50:18 GMT"
         },
         {
-          "title": "An A.I. Agent Did My Holiday Shopping. It (Mostly) Saved Christmas. - The New York Times",
-          "publisher": "The New York Times",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQTW0tSzRnUS1rdWkyZUlDdlNRVTVIMkwzNGx6UFZVWGNOazRZRkdnelowVmthYkEwWFRsaE5RRUdwaEZwakhNd0tOT0FmanNUTlV3TmxkSWp2Zk10ZHBxZzRzdlpaSGZyck5lXzB6SGFzc0l1QUJFZmh1T21mMUVuTE5n?oc=5",
-          "published": "Fri, 25 Dec 2026 10:00:48 GMT"
+          "title": "Le cabinet d’avocat de Nicolas Sarkozy et de Pavel Durov victime d’une cyberattaque - Libération",
+          "publisher": "Libération",
+          "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPSFBTMlpDMDhGYkNTRUhuUlp0WmIzem9DYnV3UU1lMFEtZllzSW9aZS1JV1pvMEdUWGZ1VUs3NXFQb1VDOEgxR0lnUDl2ZTN5UFdPa3E2U0k1Q2VJUVR1bVZqVi1fQ2dpNG1tWjIwR2JYcGN5ZXpscjhLaENXNVRMdU5mVHMzM3lVNHBQT3R1NFVkWERvMG5SREl0U3BVRWRfaG1MYVlCaGdxTFVkQjFWdHVhWXJkUE13cy1QRUpXNk51aFJOZF84bFlVRVNvRGRiQl9EemlOSV95ZUNLeks4R0tvek9US2FhRHhfY21PaUhXRUgtSHd6RGM0S3VxNE1DVHc?oc=5",
+          "published": "Sat, 26 Dec 2026 19:30:52 GMT"
         },
         {
-          "title": "High Housing Costs Are Giving Rise to Multigenerational Living - The New York Times",
-          "publisher": "The New York Times",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOMzhGdzNaLV9OOFZxbmNHNFp1MkhhV2p3NzZpNGs1U0tWYmFfTHo0WDRKUnJ6cUx5MDBIYlF5R3BiYkc0cFRJRFJuVEpwN0N4UjVaVDV3MkViVVU0X1dRaGxpckNCOS1xN3dpZE0xUjdXVUlFaEM4UXRaNDJkQ1RqamtuQQ?oc=5",
-          "published": "Fri, 25 Dec 2026 21:05:57 GMT"
+          "title": "Plus de mille voitures Alpine immobilisées par Renault à cause d’un risque d’incendie - CNews",
+          "publisher": "CNews",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPM0JqV3VkNU1LdTI3QWlVWW5hUmpfLVVhSW9lSVo1Sjg3TFJuLXJldnZGMncyU3d0dE5DdG1VQTd6Z09KVkJ2SC1JczdVdDFlOHF0UGE2N2JhWXUxUTQzcktsSnA5SXloWEgxcXFDSUNndUFydU4zbDFYUjRiUlR3cTktX1hIWEdZNU5MYzd6OE5pM3p1NU81NzJBRGsxN212YUo3Tlc1a21MU01DckNxdHJsVmk3UTJiWW5Kbw?oc=5",
+          "published": "Sat, 26 Dec 2026 13:28:12 GMT"
         },
         {
-          "title": "Prediction: A $10,000 Investment in SpaceX Made Now Would Be Worth This Much by the End of 2027 if It Adds 20 Gigawatts of Compute Capacity - Yahoo Finance",
-          "publisher": "Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWnRKemdXQ09LX0lXWDkxNE9lcnlBNFF5c2N6ejdjUjJ3bGxnWHhOaWp0NjVCUEh6OHdHNGlJWm91TjlIeExPV0RoUzZXNV9TeXVaOGg1S1UxcmhRZzRxQ2VhM3k1NXJka3VsVWttVDR6VmRmamhGSTZiUHBpRi1NenJOR0VUOWNlS2pTUWxjdWVvQXJ2Z004bm9ucUsyYWtNMlE?oc=5",
-          "published": "Thu, 24 Dec 2026 21:05:02 GMT"
+          "title": "« Une file d’attente dès l’ouverture » : après Noël, le rush du retour des cadeaux dans les magasins - Actu.fr",
+          "publisher": "Actu.fr",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQemI3dUdvYXV4cGlMUmxVTXFKY01Jb2ZyVkh0ckdzTnAwdU82SWhlWjd3bzhRdUJTRG5PRkN0RVh4cXA2TzAtVVZWOHpERnZ6T05ncThXUWJETWtpUmtmb244TlZFT3JMU19WV1ZMX0tqdlFHaGpPOVBDMTdrRlY3bGRwbTFJZ2YwOWJtd0V5dXRucElRX2FzZWZKV3lwR2xmeVhHRzBlRjhxazAtNlhTNVllQTVOa2VXaHZCTlhnS2F6QVJwU3lJLQ?oc=5",
+          "published": "Sat, 26 Dec 2026 16:16:01 GMT"
         }
       ]
     },
@@ -86,34 +117,34 @@
       "label": "Sport",
       "items": [
         {
-          "title": "Les Spurs de Victor Wembanyama s'imposent face aux New York Knicks dans le remake des finales NBA - franceinfo",
-          "publisher": "franceinfo",
-          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOY0lmQ3gyWFZXSWxWdDg0SERJQkZNcDRBSU1IcFlsY1ZjUW9tR2pVcjEwSlZrOVFCVkNsUXVpRm5YNC1mcC02ZUh3Nk5rZTAtamFGbVp1MFV2dFZySGFFMTZhMXFlSi1oUTVYeHp4RXBnM1hMWDRGT21OWkVXeXdkT1hXdnFkNloxZVhwbXRjRVJ3SmR3MXloU05uZlFCUjYzZFh3d2VNZ0JTd1JQYUR4c2FpX1FOaGdmMFdLbkVHYnNTSXFFZGRCRklPSWJMRXp3MmtPR3kwN083RmtiSnJrZlRzYXdvSUVDVmc?oc=5",
-          "published": "Fri, 25 Dec 2026 20:14:17 GMT"
+          "title": "Manchester City : Enzo Maresca veut mettre de côté Gianluigi Donnarumma ! - Foot Mercato",
+          "publisher": "Foot Mercato",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZVA3b1laZ2ZqSWcwdnd4WDk5dEZWQ3ZsT0Q2bE5hSzZ5ZjZmTnJSYlc5ZHZTR0xOcjdMemc2bjBTOHRQNEhqOEdBTVBsUmlNX3JhR2lvYmQ4NHBVc1J3VFFqRkdJOG5wU0syQmxiMFVOWUF3NzhBbTlLbk04QzJBQTdCVXVzWE04VTQ2TlQ3bHBjOUI3ZXJDWS1ONkFoV1BONGhHdzhOYnY4dk1oXzlKYUZzT1FFTWhSTnc?oc=5",
+          "published": "Sat, 26 Dec 2026 22:28:40 GMT"
         },
         {
-          "title": "Athlètes français de l'année 2026 | A la 5e place : Gabby Williams, une année de reine - Eurosport",
-          "publisher": "Eurosport",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOWTFnTWZtWmViVEhYUTVqQXRmN1UwWUlJU2FSUWNhNTVid2RUNjhSelZ0OUtGMEVPODA4SlVIMHJfb0tMSXMzQWNVNV9HMVRUdWg4VnhOVEZYeGdaTUVCY3Z6SnNtUzRxZi1TMDM1U3Q3MUc0bVdZdTZJblFBRm5QTTZwbDA2RWlnMmRvODNRdkg5RzlzVDJYNW1HNHhENThFNDVDZWdpanBZNHdCaGtPdFdUTG51MGFQYXUybDg4ZzZ1WmNWZ1JSY2F0am1sWnBRUVdRTlBn?oc=5",
-          "published": "Fri, 25 Dec 2026 22:47:00 GMT"
+          "title": "Union Bordeaux-Bègles. « On ne peut pas faire pire » : à Castres, l’UBB face à un tournant de sa saison - Sud Ouest",
+          "publisher": "Sud Ouest",
+          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxObHFGU1FOem9pUkZQVGpxdjlfUmEwSjRSM0FCa2dKVmJqZ2JCTG1hdmNoNWg5dXViRXRiMHVyT1FucWxxLXRFVjktUDFUOWVmejAyaDRmcUF6RU9meXFpQzZvcUVPaF9Bc2RJM2tUTjJWZEFlbVg0aFFZRHFzSkRTbzB5ZjdacXVqV25xTDFRVlQzWWdrOVZWR0VVMWNtV29LLVJnNjBVY0M4LTh6Mk1Vbi1JVlB0a1Z6SkIxcEJZZzF0Vk9YM3RkVWdQVzFsMGdSYW5TRUpzSGtCMXJrb0l4bVhRMzNzTlV5TEpoT1dyYUVYQQ?oc=5",
+          "published": "Sat, 26 Dec 2026 16:17:59 GMT"
         },
         {
-          "title": "Raphinha estime qu'atteindre la barre des 50 buts en Liga comme Lionel Messi en 2011-2012 « ne serait pas fou » - L'Équipe",
+          "title": "\"L’impression d’être dans le jardin de la maison\", LeBron et Bronny James, le premier duel père-fils de l'histoire de la NBA - RMC Sport",
+          "publisher": "RMC Sport",
+          "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOYWExSklTZkRyY2l3TDdQTkJVSEFocTVHb21yRTNPVFdqOGN1NWVWMXZBLThtYzF2NVVDNDlJRmVfWmIyU0U5Wkgxci1DbVZIN210V05BdkIwUS01WHdPbjVGWkNMX2lhNXZDMWNyeDQ0OFpOQmZvdXNuelF5X0VxUlJnMV9HeWhDZlVENEZtc0Z5VEtkaVRVVnBSSm95RUtpWDVNcXhYOC1iU3JPTHRndnhIeXlVQ1l6UktXeUozSHZGcmhhM3FRQUJJVUw3UHVlUmlEZ2RpMC01VWxhY050OU40Sm1PR1lIak1najRFSmhEY2Vac1oyQXAwUk9oRXh1Vnc1WTFOM0xZXzRP?oc=5",
+          "published": "Sat, 26 Dec 2026 18:27:22 GMT"
+        },
+        {
+          "title": "Le Boxing Day, une institution au Royaume-Uni qui peine à séduire les autres grands championnats européens de football - Le Monde.fr",
+          "publisher": "Le Monde.fr",
+          "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNUUxLM0NibTA5UEtrNkI0ajZ3bzhOMUdRSjlvN2RjUUk3MWVXcnd6elRqZEVUOG1sbW16VW1pbDc5bTBVN0VWTnM5TTQ4OTNmUWpZZFhqOUpURHhHYVFNNG5wNzFkb2hsUTY5T3pWZHVwWnQ1TFppc3VJckVVZjNNbUx6SGg1MmpOMy05b2h6T1pyNW50Q21ZRkI3NE10QUlwLVBMOW1LWVdfTndpRWNXVVM5MFBpNmRrTzBUWXJtWS0tc0lVYTluMlQwMHZrUVc1WWtOeDlsbFFjaDE1WFY5d1lpeDE4SWlFaGt3all1VFdKSzF2d1I1aUM2OUY0UmVZLXlmb0dhR3dQdW1iRF8xTQ?oc=5",
+          "published": "Sat, 26 Dec 2026 09:30:04 GMT"
+        },
+        {
+          "title": "Cédric Doumbè a-t-il un avenir en boxe ? « Il a l'arme magique, le punch », estime l'entraîneur John Dovi - L'Équipe",
           "publisher": "L'Équipe",
-          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQWWF5TGV3dFRVZkRvcG93ZjVLRTA0V3lxNHFhMXpzN096aHBEeDNQVm41dVRCVllZdVJ0bDFvNGRHVU43WGE2RjV1dUg4RlBabF9OS2xGWElYNUhBS3Q2WjhpX3R0c091UzNLdWN4U2VEdm00NVNxSFBZYXQ3cXJTVHdRZUlmV3dmTXRhWmVhNzg1NTBhR010UUtPRWxpQUg1RFNBZDFBUWg1MWdjdnB6enlhQlJYb0gwWUtrazFnN09TRmZBbWhhQWYyTU9ZQ0gzSnZ4LVBLSG0zVnotSzA0Uk5xYmhVcEtJakJ4T19kOA?oc=5",
-          "published": "Fri, 25 Dec 2026 22:36:16 GMT"
-        },
-        {
-          "title": "\"Un pic de forme adéquat à la performance\" : Pau peut être champion d'automne pour couronner une magnifique année 2026 - Rugbyrama",
-          "publisher": "Rugbyrama",
-          "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxPVnUzUzNoYjBWNTFBN2xqbFh6ZkF4eUR5dW9GMmNaaGFRUG90YnV2WDhDVzJlcGtDMUlGemxJVHl3LWg1SVpkSlM0NVRZV2I0VmhnNzdGRVBLY0NFblQ5U3lFbDU2Q3NtWmRjd3NfV1YyLXhjRGp2TEJHVnN6dms1eWFIZzVnZW9WTWRUREVOcjQ4YWtVQzNWbG04VS10VDdpR3B5NW1vLXRKdVhZZ1F4OHEycUFPckZJVTRqZ1pLWTg3aFZCc2d5N0lRMW9BZTQ4MTRVTHd3bG1MWEdWRTJpYzl4Ykd1QzREVExvNkN5MnhwN2t5VHNHVjNfMVNXb2c0a3FuVnN0ZG5pRm5aVmVpU1Bja00tZEN2TkhsejBXajlmQlZZ?oc=5",
-          "published": "Fri, 25 Dec 2026 17:01:00 GMT"
-        },
-        {
-          "title": "Meilleur marqueur, records de spectateurs, nombre de bières vendues… Les chiffres de la décennie du Racing 92 à l’Arena - Le Figaro",
-          "publisher": "Le Figaro",
-          "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQUFpIb1Z2UEJyUkNZNm1LLWhaWlVPX2VmNzEtMEIzY2R2UWZvQlVfdk1KaFM5SU1hNl85dUxsMUZ5aEs0aVlVUC0wa0JSeWxYYklubXNma19wWVlmWHlXazQzanF3WVhBSGNCMEtIMDFNOXdybDdZVkR2bVgxS2gyamxoemZCZUkyc1Q4YVp2QU1JS1k1YjhqcjBuU2xLcDVaUVNkeHNVWTFoSWNGcXFjU0xEM3JIdm93NFlKelMwN0RHVDl1MkNWQ1AwWXktSGQ1MnlSWDRJTndSQWZidnM4aVdJWm5rOFhHUGNfSl9vcXFyUlVTRUxyTjc0d3N5QQ?oc=5",
-          "published": "Fri, 25 Dec 2026 17:16:43 GMT"
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPX0dKU2JDcnZsUDFPS19QTUVTSXZxLTUwRHZkYVJRM2hJMkFPSFRUNjlDT0JSTlR5Vk8zR0Y5U0o2dUNqQkV5SnlqOUVqSEozR011akZ6V3d1RFpmaGJyUUJZNW1Lc3ZhVEZBOTRJODhtZkRsYjdldDF4Y0dyUzVTREVPNFNGTW1DeUJLT2VoYjFGWGxqRndVZHF4U3lIVnFpYmlSbDJ5RFNqWUEzTEtpQWRvejZNRDltM1dnWFBpcVJ5c0thaUpEbHZDZmlkUmpTazBkYnBaRG4?oc=5",
+          "published": "Sat, 26 Dec 2026 16:25:47 GMT"
         }
       ]
     },
@@ -122,75 +153,106 @@
       "label": "Science & Technology",
       "items": [
         {
-          "title": "Échappant au contrôle d’Anthropic, des millions d’IA bâtissent les inquiétantes fondations d’une «civilisation» non humaine - Le Figaro",
-          "publisher": "Le Figaro",
-          "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNUEZ1TTZVeFpZLWlCeWFNVEJCT214UFNKSGRwenRzV0Jyenl3eF9BZm01WW81V01FQXhMa0hNYUFzY3ZQeUMxVkJJV2lNbzdPV2l4SmFlclNJblpUcTNjLVVMcWg5OXJKc0F4am1ITU5fY2hKYm5ZQTlsZmJWdEVJNUJSbjRwZHdVX3Zmemt6aUFmSDIyLVU3UmNnMTZPanhDOC16Q1otYW1QcXI5eDVaRno5SzhjQ1oyVktJb2hpWFFKalJZWHBsYlNzNDV2dTFudUdmNi01eEQxR2xzNzJwSFlVMjhWOU1GVW5aeXBiZXZST2dtY0ZPZHd2T3JsLWZp?oc=5",
-          "published": "Thu, 24 Dec 2026 17:52:15 GMT"
-        },
-        {
-          "title": "\"Nous sommes à l'approche d'une pandémie\": bousculée par l’IA, affaiblie par une lourde dette technologique, la cybersécurité à bout de souffle - BFM",
-          "publisher": "BFM",
-          "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxQSkFnQTZSZXRnUllzWWdfNmw4QzFEUDVoQzBFOVoxWnNPZ3NwQ2hsWDhfdVlYZEJ1X1Q1bkdOXzZYd0RsLTdTZ0hLSk0wMHR1ZE9wQ2RLOURGTnZOREozcTE2SlFuQzhwZDdzbnVYYkMxWlRmcFllLUtORklZNGRYdjRwdE1SbW9YcDB2bTZxVjhnQzlQRjFOWXM5YzQ4X1FWSjZoNmM4dERidG5UUVl4SVNrcUJVYUlPby1GekJVUkpqektDTDREOHlqRmxGMTlEMkhkODYwcFZYcWlRMVRONjZPXzRWeU94V2ZURmg2QU9XRXVrMDhxUDd0WEU4VDc4aHJOaTdnb3VmUmt6VXBsVWVDSjFnNmdDejhoSmFLcjZaMmNtY1Br?oc=5",
-          "published": "Fri, 25 Dec 2026 09:46:26 GMT"
-        },
-        {
           "title": "Cliff Booth (Netflix) : David Fincher explique comment il a remplacé Brad Pitt grâce à l'IA - Télé-Loisirs",
           "publisher": "Télé-Loisirs",
           "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQY2t1OXNPaHZWUWJ6VlFGUGVmbV9YUzAycEVzeksyd3hBOHA0aVhwRjNkR1JaemNYLVRSOUFGVUoySm5nWEx3aElMSzZiRnlHbjdoNjRjYTVhWllITjZybklhOEp3OUxYRExYUEtoajZYTjRTRzc0ZFd3MWRfaUE5SnRDbC04b0NpM2xtdk9lNFlxUERFTmljT0RUVTUtelVMeVpOZlZTNi1KdktmWmlFNmpmSF9wYlBDWF82MWFpUzdtUXBjang3ckc4M3d0UlhB?oc=5",
           "published": "Fri, 25 Dec 2026 16:31:00 GMT"
         },
         {
-          "title": "Vol de données liées aux contraventions : un pirate informatique a revendiqué son vol et publie un échantillon - Ouest-France",
-          "publisher": "Ouest-France",
-          "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQdXMybDh4SUFjRDJ6aGNoU1dJWGZjNHJhZHhpakNlWUpWRjZRTGplb2RTMGwyQk1pT2NVQUlzUTk1ZlFyQzRrczBjVnl0NklqeTAyNXRYZE11ejVxOTVsZ3lDT2pVZ1ROUUNmb0t0dU9Dc1JEMnVDTXNSNkx0dHlkUEozY1VuTDdEcUJaS2pLN1puNElCcFNEUzBvNHJ1VzB6MWpwSW9MT3ZVY1piZjVOY21DMHFhTnJ5bVhTOFZBZVhVOEFacU9nZnVLSGo0SEN6MXIwNGdMMWZjM0pHbFE3UXp5M2RoUGx3cFZ0SEQwdFNfUVdMTUZwZ1N2SW1iMUhWMGp1SmFkdU4zN1F3VXVPVWNfSEd1V1J4SFJOMlBtTQ?oc=5",
-          "published": "Fri, 25 Dec 2026 18:02:32 GMT"
+          "title": "À Hollywood, ces nouveaux métiers que Disney, Netflix et d’autres studios s’arrachent à prix d’or avec l’émergence de l’IA - Le Figaro",
+          "publisher": "Le Figaro",
+          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPcWJ6WHltbUdmWE5qckd5MlIyU3hnU01jOXpfS2NFWV9QMGh2a0FLRmh1Y29zU3NFZTFhS2JtZjRPRVcyYUZEbE1vcUZaVksxMU85ZXZTUUtaajV3ZkhJaHUwSzBPdUh1WW9ORk1VLXdUaTFyVnZWZWdqM0M5cFFRQ0FSb0UwQUpPRU0wM3hTU0ZQTmZsaXQxLXBacXRhb1N6aWxrYm5wY2RSQl9PeTRJaEIxaGFzSGVNanJlTVpsam43djhCMnc5THZ2cTYyQnVwZGw3V0xld1JkM1lNVlpxWEV2MUtkWjc2djZMc3RaZzFCdw?oc=5",
+          "published": "Sat, 26 Dec 2026 18:00:00 GMT"
         },
         {
-          "title": "Un homme photographié entièrement nu sur son balcon par Google Street View en Lorraine : seul son visage a été flouté - Actu.fr",
-          "publisher": "Actu.fr",
-          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQSXc2ZFEtelNNbVdEaldaNFhuc2Y0T0pZUk9CaUdsMWQwcTJCN0JlNmVHQ2hkQmZYZUlPYmFFc2pfc3RaNXJtQUhrOHNhWHkyYVZEWkVrMHVZZTNySGtQMzRJem03RmJmODFBM0xLUExVQmpZRXpHcnR1MkJ0ckMtYmdqajNfSy12SHRib2p4djFVeVkzNlkzTjRjR2V1R0xMczNFbW9vQUJxQWJxVm1iMHA5NE9QM1NIdW9CeldEc1pMNU4yXy1MMXNqNDVUeWJzUnRHMXE3Y0w0VjMzVWlFNWhPczl6aFBa?oc=5",
-          "published": "Fri, 25 Dec 2026 18:24:12 GMT"
+          "title": "Donald Tusk annonce qu'un drone, \"probablement russe\", a violé l'espace aérien de la Pologne - BFM",
+          "publisher": "BFM",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNLUhvLVdCOFVabUZKZVJkdktfcXhmanFjU2RpOHFuZGpLSFZVNDVtbzlQenRrY0dPd1MtUkladXJHOFJ4Nlp3dllqY3A0S2sxMzZwcXRCTVBaTG0tQS14cXI5NldfY1pPckJ3TTVQbUEtemhoMVVNWURLU3Q0VUlWb1czMmNDTmlqU1hza3VZc2UxTE5TVEF0QjdhLVZ2R1dUcVhrQV8zMG5oSFlSdHlKRnc4Nko3VFp4dzc3Y1MtVlNyNGZzdG0xXzNVdWdzVkZ6TzRyUUh6OTNhY3JUSk1SVlhaOTZCVlE?oc=5",
+          "published": "Sat, 26 Dec 2026 20:38:33 GMT"
+        },
+        {
+          "title": "Un développeur réécrit l'interface de Windows 11 et réduit de 87 % sa consommation de mémoire vive selon ses tests - Les Numériques",
+          "publisher": "Les Numériques",
+          "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNaGlVU1RwVFMwZ3MxWkxVWjRKa3VOWUhVcHROMWN3MGV5OW1HTEE0YU9jU1VUMjREWVh4Q1dCcnRtUm9QSVM0TXZJTnllV3pPa2RmeVJGamhJYkphZXZlTzRTcndrWG9fY25CblREcDgxV0dHVFBRNnJQSm4wQWU4NVhWSTFWZGxvVlhxSzBwbnFqbEZJaEx6d0wwNW50TnE3S29BMVJDTXRJUnE0TGlTd2RfdXFwTmQxR29fR0dkdTRGZldTUjhHTXNlRUdSX0I5c3BjZEpTUklCUUR3QnlPNjEwM2xQaEwxTkgxbldrN0RVeWdIbUxvbmRkTk04YXR3cDk0NkV0bw?oc=5",
+          "published": "Sat, 26 Dec 2026 09:15:00 GMT"
+        },
+        {
+          "title": "Vidéo IA contre vidéo IA, les soutiens de Raphaël Glucksmann répondent à ceux de François Hollande - Le Figaro",
+          "publisher": "Le Figaro",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPX1RYek1WSHg5SU5TV3NzNmVmNHJwSFEyZGJaM0FuYnpnNlBIdy1zSFlZZTdpV1B2SWxoX0lEYklpRkcwdXB2V1owb2pkWlRxa0puRlZnU0tLZWkyNm9TcGFobWFyMzFtTG1tWVYyYi1kU0lMS1ZDN0NMTXBSUVJocVpkenpTVXBJVzlESC1JZ05jUE8yM0pJdXNCckFsUEI1bUs3NzczMnBoQ0YtdjBaMlVOYnEtZG1aRzl1bkZhdjFLNjNyTVZOZGotNE9HZ252cVlrZy1xamE?oc=5",
+          "published": "Sat, 26 Dec 2026 16:53:39 GMT"
         }
       ]
     },
     {
       "id": "football",
       "label": "Football (Global)",
-      "items": []
+      "items": [
+        {
+          "title": "Premier League Soccer: Stream Hull vs. Liverpool Live From Anywhere - CNET",
+          "publisher": "CNET",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPV1FYYm53U2p6Z0tJRF81eUVkTXZDdkFha2ZsNlZaWlBja2tKTEtPRFdwRXAyZDItT3pYZzRGUkJfZzA2bU5CaVlxUWxfeWpfamFTWUJzQkFfSEtYalgwZ21zM0dCM05DODRDc1Ftd3ZuUnd5S3hCLXhPSGRyWFlCZVFkTkRrbElWbjdocDhKcVhhTUFrd2k0?oc=5",
+          "published": "Sat, 26 Dec 2026 14:30:16 GMT"
+        },
+        {
+          "title": "What is the origin of Boxing Day football in the Premier League? Who’s playing on December 26? - Diario AS",
+          "publisher": "Diario AS",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNOWFqSTFXVmtlR0VLUW5wNDhOMkpYMmxKRlhsQ0NNNWxPR1VwY3lEbjRWQ05BSUlFTjFpdDdqa1FLckFqcklJcHdmRlJ6OFVpN1NwRk5kZTZmWk5HcEd6T0pfQnlEU2hjMmI5Tk00a205aXJxZXF6Yk5zRGoyN2FtSGZMdTdrRjJPSXlqVGo4YUU1MVVGck5iYjJQcWFkQTNfbm43TnN2NldwN1lLWnJKMVFBQVcwR1lDVzhwZlhyOE1kRWRoOFHSAdoBQVVfeXFMTjYzNFJVWU9fdS1ld3NlNGdBcTRMUGxxZWV1YWNjeU5QRHUwbWRHeVM2dVl3OHZqWVlwc01uRnpKblZSV1F0cDFwcXluTFZJOC00NVdDZDFGNVlON3MyNmNfa1RjVWtXbFE3VEZqTFdtOGJQYzJtdnFLWjdNSzk3ZzluQlB4dWg1cERGRWw1ZlljM0Z4aXJNSV9jM2EyeHVRdV91dVNQdUF1TlROTmVOZ1ZZbjIzZTdfb09kS0FhNk45R2JFaUxzbjNqZVJQalA0ODVaelJvbVJSeHc?oc=5",
+          "published": "Sat, 26 Dec 2026 10:24:22 GMT"
+        },
+        {
+          "title": "Liverpool faces Hull City in English Premier League action today - Here’s how to watch live for free - OregonLive.com",
+          "publisher": "OregonLive.com",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPZ201WGFVc2x5ZGxKdmx6UVlfWjYyMTZMTGRQckFCY3VqaFVHeFJqVHhxV2pLMUMyaExqTndMRV84UjBRWS1RSXZUSHNYVXFXd3RhdFNJck00RjdNa2dxRjZwZW1FdUtMc0lwRkNjNndFQ3NKblZzaTlmd2x1b243U0liMlVIaktDSzJhbUdMUk84cTFhQU16UzFXX0lMbjNZNU9hcW8xVmowVEMycmVBN0RzQUdtNVJ1dkdGZ2JCWWJGaDhhLUR0VVRUVm1MRnVoUy1rR2ZqY9IB6wFBVV95cUxQTzhfbDdUb3Q2cjdNMHVVOUtzb0VadmlPTm1SdlFaQUEyZXRnTlFjb0I4eXRTQVl1WEFWWTJLSkNLZndqb0M1elZmSm10cUdjdjFLLTcxZXZWY2dHZWlCU1dQWUJadUI2RklUbzFZSVZ2Nkl0SHpIUjREdFRmUkxLUlVaRWlkbzkzVEwtVzJIbkgxNDdQZDYyT1dhOUR0b25YSnAtUkRNdzN4bFBuRWRudHpZMXBhU25jN085SFRFQjVxTk5OQ0dQY1k1Y2thUy12WFU1SkdRcFVMZ21SSV9tXzRPajVqV2loakg0?oc=5",
+          "published": "Sat, 26 Dec 2026 14:47:00 GMT"
+        },
+        {
+          "title": "Trent Alexander-Arnold is set to reject a Premier League return to fight for Real Madrid place - Paper Talk - Sky Sports",
+          "publisher": "Sky Sports",
+          "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPd2VpaGJvMWRGMFcySWtoeWpFQ3YwMGZGbW84cGs4MVFlNWVjMHljMjZQcVk5R0ktUzZzX3N3b1FnZndRa1FIckE4RGt0dGM3UGZ5eHJoUmhkVndWRDB0V21abk9paDlpTzgtOThfeGVDRjJSZXY4X1JoblRiR1ROdmd4SDUtblJSU01ZZ0ZZUmtYS3cwczU3eklaWk1IVTJtRF9idGRobnpFczhUcmFpbjNhM2p4YmRHRFROc3k5YTVMYmhCV0pzVWV5T1ZrNWlTQVFId3ZXOC1Ra0tKWklEaE1xeUZka2l4bFY4TF9xNloxYUNEVFpBYmo5dVRtZw?oc=5",
+          "published": "Sat, 26 Dec 2026 22:49:21 GMT"
+        },
+        {
+          "title": "Review of 2026: World Cup heroes (and villains), Arsenal triumph, and a jaw-dropping judgment - The Athletic - The New York Times",
+          "publisher": "The New York Times",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQ2dvQndsU3JWQ1Z2bkJmOFJ5VnUtdXZhY0JBa0stYWRLZV9oV2RoY1RCX2Y3dFp4Vm5EbjVTbWhUbzYxVW1kOTd2WWl3cHAzRFpuNzNWZUZaN3FGTGJoeGFDdjNjcktTU2VNNXYtOTJWVGlCV3l3bU5WSzlub0RpV3Q2cjBnS0U?oc=5",
+          "published": "Fri, 25 Dec 2026 05:18:25 GMT"
+        }
+      ]
     },
     {
       "id": "entertainment",
       "label": "Entertainment (Global)",
       "items": [
         {
-          "title": "J.K. Rowling Responds To Comments About HBO’s Harry Potter Series Cast - Deadline",
-          "publisher": "Deadline",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQLW1mc1owUEZUT0FaYzVKZzVLaHlUMElFSGFMc0lCRklRV0lpWnk4dWViVzZpdUQ4SENaZm01NjQySk00aWJhTS03OG1xRmFmaFkzTWVabVh2dVpqQjZLbmxhS3FHYmllazFsaG83c0oyZVF0N2RQRVpPNXN6WVI0MWlIbUpkRnM?oc=5",
-          "published": "Fri, 25 Dec 2026 23:22:00 GMT"
-        },
-        {
-          "title": "Christmas Eve Box Office: 'Avengers: Doomsday' Leads Over 'Jumanji 3' - Variety",
-          "publisher": "Variety",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOd0VFYlA4RGl6MFlyM1dBRy1fUUtMZXFXdThMcHNjVFZPaE5fSlFCalYtRWdFOUhjRXZ5V2stdXA4aVF3SDVvV294LS12ODUyUEt4Z2FGWXU4ejdmTzdEVERGZzlRd3JKSHhlcF95cHJjVEdvT2ZQVFgyVFJmSUFURkVhTFdVSGpzMUdWYjVTT2dMSnRsWEtTNHZNdTUtZl8zUnlORU1BcWk1aHF2SXNjVmhyY1g?oc=5",
-          "published": "Fri, 25 Dec 2026 18:37:00 GMT"
-        },
-        {
-          "title": "Actress Hilary Swank gives birth to her third child at age 52 - CBS News",
-          "publisher": "CBS News",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB0QzVNdlVKWHBRaWFSM1FPbnBGeGpLNG9FWTlhUGNrUl83R1ptNFVfZWhZczh6T2FYZGcxLW1yVEpqektwanRKQjN5a1ZaaVFaRjhNeXFsaF9JSkEzOUt2UjRUZmJiQjVIX1V2c1FFVlNOd0xwc21qNDljTkdadw?oc=5",
-          "published": "Fri, 25 Dec 2026 22:26:00 GMT"
-        },
-        {
-          "title": "Scott Eastwood Speaks Out After Father Clint Eastwood’s Death, Says “Family Can Feel” the “Love and Support” - The Hollywood Reporter",
+          "title": "J.K. Rowling’s Family Gives HBO’s ‘Harry Potter’ Series a 10/10: “This Time, We Did It Right,” Calls Snape Actor Paapa Essiedu “Phenomenal” - The Hollywood Reporter",
           "publisher": "The Hollywood Reporter",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPcFRmZ2FSZ1pfczZENU9RSjVJX3hkX0ZzOVRQSG82Qzg1OXYzcldmUUlUU05SbTdnMUlOc3BrNGtmOFY2LWxKSnVYR0lScnRYVGhlcFFzelhmT1B6UXFCTUtVVVd1OThwRzFkWVRWWWlXYTc2UVBid003ZVhMeXUwMGtMV1F5aEJ4REloS3oyVFpZck10UEVRYm5TOFBYMUlvTl91SG1KaFpoVWNzb2pQQ29uLUh1Y2JPc2U0?oc=5",
-          "published": "Fri, 25 Dec 2026 16:43:38 GMT"
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdzkwV1VPU0tXNUg2U1l0UzVDdC1xZmNndDJCTW9PY2hSQXZ0czdaTERJUWZIcWU0SWVZS3lGaUJNb2h4ZnIwcjhhMnVQV3hnZDlTdU9ZVVJmaDA4UWdJMnQ0WkdiNDd3clN4VFFvRFg1cTFfVEloWW93YVo4YV9PQzEtMXdqUUhYaVprZGxidlJjclc0Yy1SUUM1OEVsaGp5RW1lS0U5cUM1YUIzUXpmNnFB?oc=5",
+          "published": "Sat, 26 Dec 2026 20:59:13 GMT"
         },
         {
-          "title": "Millie Bobby Brown shares first Christmas family video after adopting son - USA Today",
-          "publisher": "USA Today",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxORFFndWJlT2U3U1BoM05UWEVTSDNWRU9FeHRFM2RWb0h4UUNCRTNTMWdmU2VUYkZNaF9tdGdqNkJQVUx0ZXpuQmx6eDAzbGJNYzNPWkZfblZxZkdhVDN3VE9XbnlHUVFLOXR2YkpNamtzRE5KcFFuc0JzNlhtYXlrQzZDZ2gxWHlic1ZEY0VodDhNdmRzaEI4dDhtR19objRfMXU2M05KVkhsRTNuN1RWcXR0QS1kRTZRc3JwNFgtX18?oc=5",
-          "published": "Fri, 25 Dec 2026 18:36:00 GMT"
+          "title": "Christmas Box Office: ‘Avengers: Doomsday’ Remains No. 1 as ‘Jumanji 3’ Powers to $25.8 Million Opening Day - Variety",
+          "publisher": "Variety",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWm5yb29OWlh6NmxQZmZwTjFMRXVtcXdXSmRQWkl6TGxIcGVsdzRtM0ZoRkNJYVpHMER6SVpLSHVmX1ZfdTNpOEVCOHNhcDc1T1hlVnk1OGZ2U3VhNXN5czFtZUl2TjVGZ0c4TnlscVI0SnpvNkg5RkNnc0hQbnVCTGVUVi1PTWFBTFhOZGdCMTNoUE5XTXVwcWNHal9vVk1fQUFF?oc=5",
+          "published": "Sat, 26 Dec 2026 16:35:00 GMT"
+        },
+        {
+          "title": "Clint Eastwood’s actor daughter pays tribute to legendary movie star - The Independent",
+          "publisher": "The Independent",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOUGFOSG1DSVZ5LW9yYXFNek9fTU5nbTNuWk1wN1BnMWZLbXk0ZWJta1phaUJtWnY3OXV0dnRxUmJRd3N2V0QwbnFYVlZ3SERmeHo2eVZOLVdnVm42S3lXcmUxZmdOdmpKekJEUnRMbktiM3FBRE96cVZ5ZEtNaWtsbU5ZNUs2cDNGcDVuUk5vQXRfZ0NQeVF5R0J3SHhubmE5TjZIczJ4ZG9VNDh3aEVlLWV6d1ptZTg2WlE?oc=5",
+          "published": "Sat, 26 Dec 2026 15:42:00 GMT"
+        },
+        {
+          "title": "Blueface Says ‘None of Them Were Right’ After His Mom Fights His Ex and Her Mother on Christmas - Yahoo",
+          "publisher": "Yahoo",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPRk9DdWpYR095T01ia2VoN2dmeU82UG5WOG9KMC03dEVEOEYtc0duSkptTFdxUzdfSVRONnVxdXduemhuWUdjVFhObGZnTEc2dHhqbmJQb3pHNXVvM2lfc1A0MERIdEtRaEF5YzBKRlN4NHg1QkM4d0dFYnJKQUdkZlc3RDF4Y09ZX2s4MkFSdFhTRVdVR0RITmp4a2RxRUk?oc=5",
+          "published": "Sat, 26 Dec 2026 21:15:12 GMT"
+        },
+        {
+          "title": "Netflix quietly cancels beloved teen drama as a dozen other streaming programs axed - The Independent",
+          "publisher": "The Independent",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPajBzSm1oVkNyQkpyTXZybHRzRWRrRDBNYy1uWmQ1dWozVDc0RGVta3htblhHWXphY3JJbEdOTXYwTEVOdEVHTF9sbnBRZmNDamg0RklpcjcyMVE2LWxHVGktT251V3dhc0FtWTgtUHdpTENRQjNuOEowMG50VHh2SjU2ZFpuU0VJZjNnUjBjamlRNTRlQ1FzXzJvRVJ3b1BNOEVMOGNCNTJHdGRmVHgtWU91WXBzM0hYQkE?oc=5",
+          "published": "Sat, 26 Dec 2026 18:17:00 GMT"
         }
       ]
     }
