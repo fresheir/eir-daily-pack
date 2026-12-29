@@ -1,47 +1,78 @@
 {
   "market": "FI",
-  "generatedAt": "2026-12-28T01:56:57.744947Z",
-  "validForDate": "2026-12-28",
+  "generatedAt": "2026-12-29T04:07:54.246774Z",
+  "validForDate": "2026-12-29",
   "source": "Google News RSS",
   "topics": [
     {
       "id": "local_national",
       "label": "Local & National News",
-      "items": []
+      "items": [
+        {
+          "title": "Orpo MTV:lle: Putinin anteeksipyynnöllä ei merkitystä ohjustutkinnassa - mtvuutiset.fi",
+          "publisher": "mtvuutiset.fi",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQS3RTVktrSnNnWWthVUN5VTFGcG5vWTlrdVcydm9wRE9ERl9yWloyODFCcjUtcTI5SDRWUHYtTEJjZGE4Wlcyd2RNZFlZX2JTbzFIZUZzaERvSzlpREtwR0xET3psM2wwMm9NZ2h4bFNiXzZ3bmFfSVlFejZRMGo5Z2xlREU3eDJXTUdpZXduM2FxQ1pqVjJQbElHUXcxd1hZZGFoUVF6dGZQTWF5V2pnNk5HYw?oc=5",
+          "published": "Mon, 28 Dec 2026 20:48:25 GMT"
+        },
+        {
+          "title": "Tällainen on Naton AWACS-tutkakone, joka lentää pian Suomenkin yllä - Ilta-Sanomat",
+          "publisher": "Ilta-Sanomat",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBsTzNjX1YzQVlpb0dteGRQLUFHRVFEck9nTUc2QzM3ejFGc3lVYVVUcFdxT3dsQU1MNTVvZXQxcDVzYjBZX1J0eGJuaUMtMzdtRXkxbDhiUEh3amtrZXc?oc=5",
+          "published": "Mon, 28 Dec 2026 15:52:00 GMT"
+        },
+        {
+          "title": "Päivitetty: poliisi etsi Vantaalla kadonnutta 15-vuotiasta tyttöä – on nyt löytynyt | Paikalliset - Vantaan Sanomat",
+          "publisher": "Vantaan Sanomat",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5LY0EyMUNqVmwzT3MzbTU5LXJYWGprcTB0Tld0N0lNN2pCUk0zenRmaGVNenFJZUY5ZEdBRDJnX1lYTENiRDBJMUotWXhQdFdfd3VEUDg5aDhSYnhOYndz?oc=5",
+          "published": "Mon, 28 Dec 2026 18:12:37 GMT"
+        },
+        {
+          "title": "Poliisi | Passinhakijat joutuvat turvatarkastukseen Pasilan poliisiasemalla - HS.fi",
+          "publisher": "HS.fi",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE15NTVqMDItMkNDeUdRU3ZhUGRfNHlNVmVkTXBCQjBiV1g4WGN5SkhfZHR4US0wSm40OXJtSlBkdXRDc0VidFFqYUFwVXRUZFBWT08wTGdDbmRjeHJ6VUE?oc=5",
+          "published": "Mon, 28 Dec 2026 17:11:00 GMT"
+        },
+        {
+          "title": "Tietomurto ohjelmistoyritykseen koskee myös hyvinvointialueen ja Imatran laskutustietoja – laajuudesta ei vielä tietoa - Yle",
+          "publisher": "Yle",
+          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9vUHRLc2FFbmlVLXNMWU1LY1VIMVhxQnVENWZaN0xQT3QySENEaHdIcEJjUHpadEtmUGoxUExiOFpJZw?oc=5",
+          "published": "Mon, 28 Dec 2026 10:40:25 GMT"
+        }
+      ]
     },
     {
       "id": "world",
       "label": "World News",
       "items": [
         {
-          "title": "Media: Slovakian Fico vierailulla Moskovassa - Yle",
+          "title": "Pallonpuolisko | Kuuba on Trumpille kokoaan suurempi vihollinen suurvaltapelissä - HS.fi",
+          "publisher": "HS.fi",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5MaVFYQnA2OERFN1pmamZ5R0Q2MENndjgtNGlDTHBlYTc5ZHlqREFFeFBEWUF6LVp4ZEhnZE5lUXVQOXhSa2RGV1lJZTFJUDdhZnFYdGxnd25HNUZG?oc=5",
+          "published": "Tue, 29 Dec 2026 00:00:00 GMT"
+        },
+        {
+          "title": "Ukraina iski tehtaaseen, joka valmistaa osia Suomessa torjuttuun H-101-ohjukseen - Ilta-Sanomat",
+          "publisher": "Ilta-Sanomat",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9nUTZDT1lpdmI5clZIVk55dVRoOGhwQUgtU1EtTWZYQ2gySmNyb01IMGI3YVV3dXQ0Y1AxQTN5UXg2cTRvTTlfMFA4MDhLbTh3blFTZ1dpTi1PZlJDTVE?oc=5",
+          "published": "Mon, 28 Dec 2026 20:15:00 GMT"
+        },
+        {
+          "title": "Putin kertoo pyytäneensä Stubbia ilmoittamaan Puolalle, ettei venäläisdrooni ollut matkalla Puolaan - Yle",
           "publisher": "Yle",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBCWE8zbldQTU45bmk4emFrR01aRlNnWGt0R0MydVdqZ1VacDFjZ0VfYVBjU2xpRWp2SHVvcERXQzdXdjh2Yk1EWjRvRE52eS1yZkE?oc=5",
-          "published": "Sun, 27 Dec 2026 18:43:26 GMT"
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9FdkpZYkR6MjdKSHdGdDBBblJnOG5JR1FLMUE5c0ZmZTNic1hfYTFKQi1KNkU3UFhFZUpVeGF2OXVPX0I3MWpSZndaMWJ4MHhIVlE?oc=5",
+          "published": "Mon, 28 Dec 2026 20:19:08 GMT"
         },
         {
-          "title": "Opiskelijaliikkeen ehdokkaalle murskavoitto Serbian presidentinvaaleissa - Ilta-Sanomat",
-          "publisher": "Ilta-Sanomat",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBWcEl1dXdoUHlNazJLZi1uVTNEWkVXaW4yMmdaRHpGdWRYVzMzUThUdDEwTnJqZk1pVkxJM1hBajlyMVYzTWp0ajBwcVlrdU53QkpqWEhmdDgzWWdaeUE?oc=5",
-          "published": "Sun, 27 Dec 2026 21:42:00 GMT"
+          "title": "Gazassa Israelin iskuissa kuollut jo yli 75 000 ihmistä - Hämeen Sanomat",
+          "publisher": "Hämeen Sanomat",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9abjk5NUlReVFNLVN6Xy1VUzBwdXhuVnpKN3pSeEV5Y21JRjAtQ3NNNE80bE4xaUhnTUszUjkzS084TGFDYm5zcDk5UUhoUEZTQ21KQkFubVRBeUsxZ1B2enpnZUQ?oc=5",
+          "published": "Tue, 29 Dec 2026 01:42:46 GMT"
         },
         {
-          "title": "Kaksoismurha Tukholmassa omakotitaloalueella – SVT: Yhteyttä rikollisjärjestöön tutkitaan | Uutissuomalainen - Savon Sanomat",
-          "publisher": "Savon Sanomat",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE43eUJfUDhMejlJZHRZT0pjV1hFTi1jb0gwLWJxOWY1V3RlNzNjNmRmTG0tNURIOTFmOUcwSy1BUHVpbkxrTTMzRmI1aHdydnpwSVdTTTVRd0JfaDR6RVRpemZybw?oc=5",
-          "published": "Sun, 27 Dec 2026 18:27:35 GMT"
-        },
-        {
-          "title": "SVT: Ruotsi rakennutti salaisen tilannekeskuksen - Ilta-Sanomat",
-          "publisher": "Ilta-Sanomat",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE80cFM0bHp3eGlHWWx1UnlOY1NmUGVPY3FWNVo2RzJOaTZVQlhEVTVLNlkzSkxYVmgzQ2cyaG9oaEVGaU10bHNIS2RJbnN2V3VCMEtWcGU4MWRGQ25nOUE?oc=5",
-          "published": "Sun, 27 Dec 2026 21:15:00 GMT"
-        },
-        {
-          "title": "Zelenskyi: Ukraina iski ensimmäistä kertaa Venäjälle kotimaisella ballistisella ohjuksella - Keskisuomalainen",
-          "publisher": "Keskisuomalainen",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1vM01RS05pQzRYakR2bU5GS1VONWdGMnE3ckV6QUFlWnFTTmdOem56bGRpN3JUQXBhV0tPSG1zWV9NNTlKdm9JSzk4bXlBc29LZGhrakUyV1E?oc=5",
-          "published": "Sun, 27 Dec 2026 16:49:46 GMT"
+          "title": "SVT: Ruotsin poliisi vapautti yhden avunannosta epäillyn Tukholman kaksoismurhaan liittyen - Yle",
+          "publisher": "Yle",
+          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFA5djVVVWRleGVBcTd2ajRodWhPNW50US02djI4YzhrN1NxS0lQRUpaSlk3TkZtWHVVMWlSbW1hWVZ6Zw?oc=5",
+          "published": "Mon, 28 Dec 2026 18:23:46 GMT"
         }
       ]
     },
@@ -50,34 +81,34 @@
       "label": "Business & Economy",
       "items": [
         {
-          "title": "Axios: Trump varoitti sirulain voivan johtaa kolmanteen maailmansotaan ja Kiinan hyökkäykseen Taiwaniin - Yle",
-          "publisher": "Yle",
-          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5qUEpodDJfZjVLemFlUjZ5U0JJdzFweDE3YVV5SU5mMDktMnBUeGIwUEdZODJiaWlHdG51YU5wVU5Ydw?oc=5",
-          "published": "Mon, 28 Dec 2026 01:33:55 GMT"
+          "title": "LähiTapiola Loimi-Hämeen uudeksi toimitusjohtajaksi on valittu Riikka Luukko - Janakkalan Sanomat",
+          "publisher": "Janakkalan Sanomat",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9rOFVQMm1FcDBDY3JYTk1jaWswQ1EtaFVXSXpnWUdTTURKc2VwUDNaRjBYbl9YVkFmZVlEajZtdXhRR0hVZUl3RUhpdmxEcHpXT2JuT3N2Mndfbml2WktqYjFHRGdJdy1YZVlydkZKa2w?oc=5",
+          "published": "Tue, 29 Dec 2026 04:00:00 GMT"
         },
         {
-          "title": "Talous | Maailman rikkaimpien omaisuus kasvoi lähes 500 miljardia dollaria - Satakunnan Kansa",
-          "publisher": "Satakunnan Kansa",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE82ZXNtWHdBakI4SzZSTk9JQVZmSnBLSWYtSk9JSnRYM2NsR19VUkpORmtmdDZkTk1VUEgtV1B1NmpaMTFQZkhnZ3hjeTF5SWlScndVWDFtMUlUekVSbjREMGtLNDl1aDBSNnRMVQ?oc=5",
-          "published": "Sun, 27 Dec 2026 14:30:00 GMT"
+          "title": "Raportti: Trumpilta varoitus uusien vientirajoitusten johtamisesta kolmanteen maailmansotaan – pitää Kiinan hyökkäystä Taiwaniin väistämättömänä - Mobiili.fi",
+          "publisher": "Mobiili.fi",
+          "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPeTNYWkVMeXo2Zm4wTFJ1QmdWRDNRLUJ5Rm5GRnphbnBIenY2UnZ4Y1dCbFZXVTdILU5fa2Zuckp6SU55WDJTdXJFVWtsX2hFVTcxcnNMVThMOUFiWHlWbnhOOVVFdXNLMUJzNjduNU5yOTNLQm5ZRXRHYzhSZVRoVklhRFB4V3NncXoyMjRFd1RlTG13QnB6RzJtbnhxem9OWEhCSmxZYUU0ZnpwQURNYXg0YXVOQnE5YnBjU2ExVmE3UlZTUS1jamgxYnl4M1Y0RFM2VEN2S2N1VFNiUzZOQmRaMWZ2aFVMTXdqNlNac2FWbngxLUhxcnRBMVEzSHNqQnc?oc=5",
+          "published": "Mon, 28 Dec 2026 17:11:00 GMT"
         },
         {
-          "title": "Työttömyys kasvoi Kainuussa kolme prosenttia – talouskasvun jatkuminen tulee parantamaan myös Kainuun työttömyystilannetta - Kuhmolainen",
-          "publisher": "Kuhmolainen",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNMUlLRWtQY2Nzd1VUVE90Q2NjTW1nRWJhUmxrTDVhUW9YS25UN1RCWDZpd2VTaHBGV2dWOGtLN1FqWGZMbkdpdUd4aGpVTmN4MTdSV2RWRkhrdjh5OGIxdnhTaWY3ODBST3lrWkFYNm9aWUpHT1RmNDFLTkNDaHUtQzdoMmtoRkgzTFlWdXg5ZThncHNJaFBfTDhXUEhQYnNsdzkzbTFTblFDamFuQ0MxQXFFY3M4YWFMZlFRalU1blZZUWVjeHYtUjFPXzJ1Q3dH?oc=5",
-          "published": "Sun, 27 Dec 2026 14:15:00 GMT"
+          "title": "Helsingin pörssi punnersi iltaan – Wetteri laski, Keskisuomalainen nousi - Arvopaperi",
+          "publisher": "Arvopaperi",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1RSWoxQkpocEFLUHdKRUx1WFNMUDVQcXBJVTV3UHE3UDY3NmpxX1JsMlo0NkpORGxEVHdQYWhXZm1iZWxzQkptbmFKWXhUUUtybkFFdXRYLTRndUZmRGlkSHlqelRzSUVpcUZ1RjNDRkU3Q29lUkFmNkhkdE8?oc=5",
+          "published": "Mon, 28 Dec 2026 17:14:52 GMT"
         },
         {
-          "title": "Wetterin ja Vehon tiet erkanevat – Näissä kaupungeissa Mersu-huolto menee nyt uusiksi - Iltalehti",
-          "publisher": "Iltalehti",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNOU1CRmJWV1ZDVjVPcTBVTWdvTUJ4UEZKYjJIR09DNHBKbDlRX3F3V2NWY1h2dzAxOHdqVUFvVndtSjlBcHNHaTBKSWVoaVVxOGpRWXNVVDNIY1phRWViRHhmR3gzbkhzMlhmUmxHNHZaUWotcHVqRjNzRE83d0tRcA?oc=5",
-          "published": "Sun, 27 Dec 2026 15:53:31 GMT"
+          "title": "Aarne Simula syrjään Wetterin johdosta - Lapin Kansa",
+          "publisher": "Lapin Kansa",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBWbEt0ajUxMUhsTTdtdUJUZkJPSS0zRjgzQkpmc3dJUWdfWWJLb1Y0VkNkeFcyMU9valpKN3lDWFRwRmpfRUo2MmJUMFUyR3hHamd4d1l0NURfaTlicDBEemFmVzdEbUxfcEdsdmRKV3l1N2UwNDhReU5NdTFldw?oc=5",
+          "published": "Mon, 28 Dec 2026 10:45:09 GMT"
         },
         {
-          "title": "Pörssi | Osakestrategit kertovat, mihin sijoittaisivat nyt kymppitonnin - HS.fi",
-          "publisher": "HS.fi",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBmSkxIOUNJRWJvTDFGSUZPS01FbU16UmlxT2JsMW56dGtJSWJ3T1poLVp0Z2JBQ3hJSHJTUGhGQ2lyODkwWXR4cGdXaFYwaXpyQ0ZlV3ZZWGFXdw?oc=5",
-          "published": "Mon, 28 Dec 2026 00:00:00 GMT"
+          "title": "Rudus vahvistaa läsnäoloaan Pirkanmaalla ostamalla MV Betoni Oy:n - Y-lehti",
+          "publisher": "Y-lehti",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZG12ZVZLRmgzcGs5cW5fRGg3V2lmZl9TcWlhbHRsX0R2X2lmZ3NfUUlTaEhNWWtmOTkzcjlKV2xIel9rSXBxVVJiOUMySFVhVXJTN3JHeXViOEo4X1NLUVV3djNuU1FhOGs5R2F3OTNFMHhTU1lRZ2YzQnA0WnBYeUl4ZURyOUR3TVZSTg?oc=5",
+          "published": "Mon, 28 Dec 2026 16:51:00 GMT"
         }
       ]
     },
@@ -86,34 +117,34 @@
       "label": "Sport",
       "items": [
         {
-          "title": "Nuoret Leijonat vaihtaa pelaavaa maalivahtia – voiton torjunut Jooa Sammalniemi kokonaan sivussa - MAAJOUKKUE - Jatkoaika",
+          "title": "Anttoni Urosen tuuletukset toivat hymyn huulille – Nuoret Leijonat jatkoi MM-turnausta voitokkaasti - Jatkoaika",
           "publisher": "Jatkoaika",
-          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOVjBmUzM2bWM3cmpBcnBmeFlCclhGYVR5QzBlRTVsUFNWeHRoLVJrNUFZQU9SV1k0SVlsMENYQkZubWM1dEVOVVZuUHVZQzFwRnRoWnFaRl9ZWllucXBYaFNkWEVaalFLbldHbUhLSWJVU0hQUWhkcVFOckkwRVdYNzhmR0VKMDJsVm8xN1IwMGNndEpmcF9iV0E4dXVpZmxBdG5rUmNLQy1aRmo1Q01wSTRzVGhjb3VEOUlvYkpQQy1WUjRKOXdIR29VLUczbkhzS1RlMmFBMk0taENVSHc?oc=5",
-          "published": "Sun, 27 Dec 2026 22:38:55 GMT"
+          "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPTmVjb1kwcWF2QlNnQlFyb2RYWnJqOUlGenoxQ0NtZU1CcmQ3MGtNY1NRbGYzajNwU2xuV0xCZVhDUnRrdXNBRy1QamZiR1VqVUo2eGlEcVBodkVUOTRtVWYxWXVHSE1jMExudHBHM3BPdGhTT3h0N1ZyaTVtaEFpMldxQUpmaDNEQWt6eTZYZU93TFVhNGJ3a3paWm1fTFV1MXFoeTFIdVp1ZFZfMnJlMnpXcmg4by1Mdk5aeEprdXpoZWZENEdqZ242aWkwaFVmODQ5TTZXVzRRNTdhSXlETTRyWDRhT2JXeHJoaWw2N25kTldWQjV6dGR1Z2p1ZGhScHVnejdMWHNjRkNtZFlz?oc=5",
+          "published": "Mon, 28 Dec 2026 17:55:59 GMT"
         },
         {
-          "title": "Koripallo | Siirtohuhut vellovat: Lauri Markkasen puheessa on uudenlainen sävy - HS.fi",
-          "publisher": "HS.fi",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5JQWp2MUN3b0JndU1jbUtiYlp4MHAzSk5KRFQ3aWpoR2wxN0pfWVUyWmE4TXhzZ3N3d0o3Nm9YcVRFVjIzUi1rVEtFb3ctRVk3TWVkUEkwRHQxT0Z6?oc=5",
-          "published": "Mon, 28 Dec 2026 00:00:00 GMT"
+          "title": "Tommi Miettinen ei hyväksy tuomarien selitystä – älähti JYPin jatkoaikamaalista - mtvuutiset.fi",
+          "publisher": "mtvuutiset.fi",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPekI4S3I2X0hkSm02YXB1d3VoSEMwUmt2R1ZVcXAtQzV5T0lXdmdfY1RoeDczZFU4VVZPTFVTX0FDSlRhR3g3VkNoZnZDbUYzZjFZX1c2MV9qSzZwZ05hVlR2aHNHaUhuSzN1a3VQdXNETmpOSXp0ekphNk5reUdrM1pnc0RYSm9yb01vc1poRGtBQjdZUkNfZy03NzBZZjV2Rl9wRU0waGJNOHlzekd0MnJtMHAwWFIzY3gtc3Jn?oc=5",
+          "published": "Mon, 28 Dec 2026 20:47:36 GMT"
         },
         {
-          "title": "Jori Lehterä palaa kaukaloon – siirtyy itävaltalaiseen Red Bull Salzburgiin - Yle",
+          "title": "Rautakorven Tappara komeassa pisteputkessa – KalPa yllätti liigakärjen - Yle",
           "publisher": "Yle",
-          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE01eHBfTTBXUlJ6N240TnhDdHpudVhYZjdfSUVicS1GcW1qSUhJejBSSU44Mi12anBaUVMxUDNLd2IxQQ?oc=5",
-          "published": "Sun, 27 Dec 2026 17:09:55 GMT"
+          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9iVzFJcHJ2b3B5enJOYlh2LXhTTU02ZUpHSTRpaVdZZXhNUjgyWGdTUHgxNGlfdk51ZVRiZXVhRVQ2dw?oc=5",
+          "published": "Mon, 28 Dec 2026 19:18:37 GMT"
         },
         {
-          "title": "Manchester United otti valtavan voiton – nousi putoamisviivan yläpuolelle | Urheilu - Etelä-Suomen Sanomat",
-          "publisher": "Etelä-Suomen Sanomat",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBFSFk4RWpCejJROU9PQ0Z4dm1GRVhfNlowaElPN1hhUlVBdzNpNnZDS1NQc3dSY0FJSDk1aE81bC1FcGdyWlREUzA0WQ?oc=5",
-          "published": "Sun, 27 Dec 2026 18:29:03 GMT"
+          "title": "Mäkiviikko: Kaksi supertähteä ulos! Suomalaismiehet selvittivät Oberstdorfin karsinnan - Etusuora.com",
+          "publisher": "Etusuora.com",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNc0hnMEtPTS1SQ0FfRkM0VVBKVWRfem85c2MxQ2ZEUThDN0ZNN3pibnhMQWdtcjRoQWpnZnEtRGxuUWRYMTI4WEFuQXVRZHdQNDJvaXlidHduWmdRM1gxWFZmNk5HUmtNVDBYbDRLVDlITVNldFdfbEl2MmF6bnlaMkMxRFJRelJQX0VJMFpJNGs?oc=5",
+          "published": "Mon, 28 Dec 2026 18:12:33 GMT"
         },
         {
-          "title": "SM-liigassa törkeä temppu haaroväliin – nyt tuli tuomio - Ilta-Sanomat",
-          "publisher": "Ilta-Sanomat",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB6cERiRmhXMFdFeFkteTVocUhodHozc084UFJfa0lVdkIxLVFtY0txbUNBd0lRNzc5WGJUMWFYaDhEVURsUzRETHZTSVFxM3NDTVVCdE1RckRJV3BHSThOWDc3WQ?oc=5",
-          "published": "Sun, 27 Dec 2026 21:23:00 GMT"
+          "title": "Hiihto | Ruotuväki: Tykkimies Turo Tervo hiihti vuorokaudessa 148 kilometriä taisteluvarustuksessa - HS.fi",
+          "publisher": "HS.fi",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5XMnVvQkpwN21ST0VQMXBubVllM2h6YVYtNHRuU3ZYMEpuaXZxdG9BWEM2VTk2M29CT3FRS3J0NXJwQkp5S2xvZEV1c2EyT0RWc3JnZ29YVkRrT1ox?oc=5",
+          "published": "Mon, 28 Dec 2026 16:17:00 GMT"
         }
       ]
     },
@@ -127,34 +158,34 @@
       "label": "Football (Global)",
       "items": [
         {
-          "title": "Tottenham and their 582-day wait (and counting) for a Premier League penalty - The New York Times",
+          "title": "VAR review: Why Havertz goal vs. Palace was hard to rule out - ESPN",
+          "publisher": "ESPN",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNb2VzZEZ1SXFLS1ZVY0pvdHZjMGxpLXNPcG5nZDc5WGFjbXMxN0hfcncyb3JVUUhlYTdjWVp5OWZEUHpSUmdtbmN1RHNSZ051cVkzbEtoOUV2MDg5S0FFZE94RDYzY2N5MF91NjQtcENhVFpNVllTdFlON1p0dFFUVkJrdl9fMDRFWVBnWXlrcThrbFIxeENDazJJdFZvcXhNS3IxVXJHV190ekZzUDF3ZERLZFBHbEFjLWRDbw?oc=5",
+          "published": "Mon, 28 Dec 2026 12:52:00 GMT"
+        },
+        {
+          "title": "Tottenham and their 582-day wait (and counting) for a Premier League penalty - The Athletic - The New York Times",
           "publisher": "The New York Times",
           "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZXNQOG5rdEhtcFZtei1xTUFzTk1xZ1lXSmVaNnRtemhzdnB6ckVxMENIc1N0RFJYRjc3YUFhMlk2Yi0tSE8tTDZ5d193TE5WMVN3dGpJSFQwTEVmUjlMcDc5NnYxQW56aFdZQjd5ZHY5dnhGT1lhNVZsdkgyRkJrWENVRHpMa2xYLV9NOGViYXk1bnpBNDVLbnJGRQ?oc=5",
-          "published": "Sun, 27 Dec 2026 09:21:00 GMT"
+          "published": "Sun, 27 Dec 2026 09:21:29 GMT"
         },
         {
-          "title": "Premier League Soccer: Stream Crystal Palace vs. Arsenal From Anywhere - CNET",
-          "publisher": "CNET",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTzZSU0VoWWFpOC1HWktWejJFUGJ1TF94MnpfU0Z6U016a0JKMnlmVmdYem1iUXFHN1J6YVNYempxR1FicVdlaHR5NzU1Ynk4aHNweUk1anAyclB6LUxGY3gyMFpJMTBvMDIzc05CR3lUUm45U1VBV2NhTTZfMlRfUm8xbEUyMlFYcFFCRUtUY1o5SVdDQnpuNHpRUQ?oc=5",
-          "published": "Sun, 27 Dec 2026 15:00:11 GMT"
+          "title": "Premier League cashes in as U.S. soccer boom leaves LaLiga on the sidelines - Diario AS",
+          "publisher": "Diario AS",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPX3NNX3lzR21jQmM4N2FqOWdaT2p2UU94b3Myd3BGZ3MyaHg4WVpsLXZ2R0k0ak5ySHNvR0QxeGtWZ2dPa3JoeXNKTnhYRFBudjBiQlVUdXlqZXR1VnNORWozS0Z0VU02d3QxZjhJdjNCYUFjTnVnd1JJM0hRVnlETFA1TDhGZ3poZE5vSHo2dWZ5ZDYwaHlfTGtUSmc3YlZJRUhDODZlckZhRkpObFHSAcIBQVVfeXFMTUFpRERsWHB5SmhVM09tRkkxY213d3B2VWVkUUF1REh2c0E2dGY5WHM4UUJzMnhOX1hQLUp3ejJQS0VZN1Y2ek5XRjhUOVhOVjV5UGEwV042YjdhZ3F6VzdUSTlHOFZZSE5HRFQ0MWcxd1kxUU05YldDR1hNNGQxREtkOWxyVkdDV2pmTkpVN1dzRm85d29zVkExSjF1UWNSTnMwSDF5dlhnZWRaQTdCOS1OOGs5aGJIRGoyOU1QT0RkT3c?oc=5",
+          "published": "Mon, 28 Dec 2026 15:35:50 GMT"
         },
         {
-          "title": "The World Cup boosted demand for youth soccer. These leaders want it to be more equitable. - Inquirer.com",
-          "publisher": "Inquirer.com",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNT2VIV0UzZURKUUpJbDZPSWxXbEhwUlI3VDVwX2pCTkF0cGZWQVl4dXAxcDhWMW5LdVFKOTdmNXZkMXJZTFZIRzd0NERLRlh0dUNNMGxTRlhsWmhiZ0wxbWxyVmdJNHN1cW1VbE5HelBZWE1iT1VrNGJvazFjeEt4dlUtVFA5dS1p?oc=5",
-          "published": "Sun, 27 Dec 2026 10:01:00 GMT"
+          "title": "Football: Bayern star Tanikawa eyes World Cup glory with Japan - Japan Wire by Kyodo News",
+          "publisher": "Japan Wire by Kyodo News",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1LcktpZTJJbG1kU1FldWtYUlF1dWRDYkw1eDNGNTI0U0FHY1F1cVpNbDBVdERwZ25zSjlOeDFMa211cTlzbE03aS1LYm5wd1d1NDZISzU4U25NZw?oc=5",
+          "published": "Mon, 28 Dec 2026 09:03:00 GMT"
         },
         {
-          "title": "‘I don’t see it rewinding’: ex-Fifa exec James Johnson on mega World Cups and soccer’s North American future - The Guardian",
-          "publisher": "The Guardian",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcDJCZk04RGtCaXRVNkptYWI3OWxQTGU2TlM5RFU1S3NRNXptU3Q5UXczUnpSR3ZmQnVtbm5BX0JhUG16SmgwV3AxenM0LWFUTzNhVXNSdS1nZVc2azE2RjhLd1lsS1BxTFJQckkwaUlqTHVJVjUyZ1IxRUwyZ0J4dzVETkVUbU9HeXI1aFV2eEZ2U0E3QVFUdHlMWVJyUQ?oc=5",
-          "published": "Tue, 22 Dec 2026 10:00:00 GMT"
-        },
-        {
-          "title": "Premier League Soccer: Stream Coventry vs. Chelsea From Anywhere - CNET",
-          "publisher": "CNET",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPWndKZDZVdTdaWmwySE05STVxMHZPM0ZXTDlQQUczSXFWWTVqdXVIZHNIeEctZnU5alc5RVZZM2o0YVpYSmhkUmZsN2NHU1hjU2F4TVd2eTRaZFB5ZklOZjVuSVQ4MWxRcElvXzVPNUJ3RFlqejJCSTlLbW9TZXc5emNCLXg2TDlrN1JLaTAzN3hJZGM?oc=5",
-          "published": "Sun, 27 Dec 2026 11:00:08 GMT"
+          "title": "Netflix’s World Cup TV deal sparks political debate — but how will impact soccer fans? - Page Six",
+          "publisher": "Page Six",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQSi13dlNENjJTVFNKNDVCVXNCYW5uRDBWYWs4UEFOUnFOUmRQTjhFVTFKQktnb2ktek4yV0U3OFNQaTJDMm1wdnB1ZzNNRFM1S291T3FuZndCV0dKeFhFaUh4MHVtSmsxTEh3M215czNMQ3VQcXJCUDMxTHRLMmJWamNkOGhUSDlRempnTWVuLXVGOUlIMEszMWQwWktud3lycHp5WExDMnBvUzBpdjdQcGdjcnkteno5bDJWX1g3M0dndw?oc=5",
+          "published": "Mon, 28 Dec 2026 14:45:00 GMT"
         }
       ]
     },
@@ -163,34 +194,34 @@
       "label": "Entertainment (Global)",
       "items": [
         {
-          "title": "‘Doomsday’ Rises To $1.5B; ‘Dune 3’ Worms Way To Near $400M; ‘Jumanji: Open World’ $114M Bow – Global Box Office - Deadline",
+          "title": "‘Harry Potter’ TV Series Debuts To Record 46.8 Million Global Viewers In 3 Days - Deadline",
           "publisher": "Deadline",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQYS1ldk8zMkxZMlFIbHlEQVJ6eHhMbDMzbURCaWNvUXpudFEwcXBxb0FwWlNOSEhOSS1QWndteEF6WjdET1ZxVXc1WFJweElYVXFKTl8xV0MzdEl2MHhyRDZSdG44YlZtUUFYalU3MUJRbWgtZFRfajZYTVBSbFh5LWNmeUdYazNuUVE?oc=5",
-          "published": "Sun, 27 Dec 2026 18:36:00 GMT"
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPOHdFdkUzVi1kbzhzYUs1UERsQVlndjdFMlE1Ykp4Y0VSdkdCcU1oOU02LWprbGZ6WnIwYXVnVHN5dUdEQXlaOFRQWm5iMlE1U2hicVdRT2I0ZzdyMVpLcnkwVlJaMVVVYTJGM1Q0SnVheTlUWFBGV3I0c3VXaUhYWGMtSU9OWnZDQ3FqWnVsQ3Q?oc=5",
+          "published": "Mon, 28 Dec 2026 20:13:00 GMT"
         },
         {
-          "title": "Santa Claus rally hopes collide with chip export concerns. How we're positioning our portfolio - CNBC",
-          "publisher": "CNBC",
-          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQd3FPZFJtX3g4LS1QZ1p1SmlKb0QwZjM0UDNjTzlzYjFTSjBWclUyckxPbFZuVXhhR0NMbG5CMjN3ZmdZb252ZDRnd0FsVmJNMTM5Y1Q3U3NPb1hfa3ZUVVdCUVY4QTFGc0h6Q3A3VWM2SFVCYXV4ZkMtZ1o5UFUwLWxWTFlpejg1SkgzeUlDckNfRlVMVW5aUjlUNzZjc2dTX0hudHZ4OUdRQ29uYlJ6Ri1taHhRTV9yakdjRkNhRVRRZFZLYVpTa0hlUWRQU2pDOHBmMFZjUDZ5dmM?oc=5",
-          "published": "Sun, 27 Dec 2026 14:17:41 GMT"
+          "title": "Zac Brown and Kendra Scott Breakup After Seven Months of Marriage - Vulture",
+          "publisher": "Vulture",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5mVW05U0ZkaGR5Tm1sREdGY2dISDF4ejZMNnRLQ01SQnNROElaVWt2Mm5QQjdrZklzbjdKbjZaNERGdDF6YVhkbGxackJzQlZmWS1ycGJGa09GaFgxdEF6MEVvNXdEN0MwcWxpYkZCcWdnMEpFdVE?oc=5",
+          "published": "Mon, 28 Dec 2026 22:52:08 GMT"
         },
         {
-          "title": "‘Making the Band’ star Denosh Bennett dead at 50 - Page Six",
+          "title": "Exclusive | Nick Cannon’s multimillion-dollar tax debt revealed as he juggles 12 kids with 6 women - Page Six",
           "publisher": "Page Six",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdmRRMXVyTkpwQlhhRDlRQjVMb0xISUJzX2prWmZPZ2lJY0pvenM4NlB2YWNiVU5RSXRxbkpycHVucXBtSnFDak4wbHl0alExaGZBOXB1Smt6cURCdF92bUlYbl9qNkhIdm5Sb1M2a2pBNmdSUjlkdDFjRkFRTkJHMWhlLTV3ZWlsWmlPR3NFTHdDOVcxU19hVw?oc=5",
-          "published": "Sun, 27 Dec 2026 18:38:00 GMT"
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQbVhCUk5Jc1IwYlU2d3Njcy1LTlpxd3ZwMWg0QmFqVU1PVjNSWTNpMXR1QWN4d0xncXlMQnNDRHhOczJWUlExS0QtbkJfT0Y2eFJFa3p2VnZnTjVsZUhleGNPOXU3NHdDV1FYVUNOZE5VdndreWYtTDAxMlJPRmoydmxrZk16TndNSzJMVjVHTXAzTjZuQjVhZEJ4SkNCZ093SlJwVHZPTlpLcTliYlVSVzdJMFl6OGFDWWUyUkJrLWZESmhEYnRFX19Lekc?oc=5",
+          "published": "Mon, 28 Dec 2026 22:02:00 GMT"
         },
         {
-          "title": "Jessica Simpson and Ex Eric Johnson Reunite for Matching Christmas With Their Kids Two Years After Split - InStyle",
-          "publisher": "InStyle",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQNVBBVGVfZVYxSHpUbzFpcUx2R2hrMFN4dENYVUdXU1NCVC0teDV4dHByblQyWkpWLV9fbTljOTEyeXZ5RkdvMnlrbEZUSUdFSGVnOGlmYTYxUll2OFNsaUpPcHVBanhsY0FZaTJZREJyTHVuSUVJbHBEQjJkMTBUcERpUHVqeDdXcTdTa21QZm4?oc=5",
-          "published": "Sun, 27 Dec 2026 14:30:57 GMT"
+          "title": "My First Produced Film Credit Was Clint Eastwood’s Last: How ‘Juror #2’ Ended Up in His Hands - The Hollywood Reporter",
+          "publisher": "The Hollywood Reporter",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPV1dkZEwtcWQ5RjZPUUtacTlfQTlMWUplT3ZySVpoUmhEVjNPU3BrZVJjZHpNVkFWZ05RMWc3bG02eUJyM1ZxLUNFZVQtTEJrN2R0dElIaXNQMTZNQWpINDFXb2ZGNHAyMHJJOHNzMlFhV1prWnhDSHhvT0t6SllITnVkajZqaTlVZEotX0JLNUEyLThhaEpsMk9tMFctY25sUVlXemtpX2p6TENZOEY3d0lJWF8?oc=5",
+          "published": "Mon, 28 Dec 2026 21:38:43 GMT"
         },
         {
-          "title": "Frank Ocean Shares Rare New Song That Opens With a Voicemail From Taylor Russell - Rolling Stone",
-          "publisher": "Rolling Stone",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPaXIzanNPeWtpS0FueUhaWWQ3TVBIMGdsLXljaVVFWEVNZVBUMHFwZWczRzdBWml6cm5NSnFiZnU5QWVYblcwdkhMOFV3Nk80dndMY3BaSjVpVHY0cXcyNlhfdWN4OHRxQmg5eVJJTm42S0Frb3dGc2VibExpWXhJTTNzdnhMVG55MDFxanVCYTJvZ2xXQU9lMXVicWw5Slg0QUtJZk9R?oc=5",
-          "published": "Sun, 27 Dec 2026 12:33:54 GMT"
+          "title": "PK Kemsley’s Lawyers Claim Dorit Took Piano, Artwork That Belonged to Him When She Moved Out - TMZ",
+          "publisher": "TMZ",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVUR5YlVScWkyR1FPTER1N1lQbTU3REZBLUhYOFJHMmhfSC1BMW1SVjFJTGFXRzhwZGM5MWdjSG9pU1Y4cUo0VGdrQ29HaG9uYlBmN3JXRmMzeEtXZnJQckdmWG5rRzVzTUZETzlkNGV2eXA3Y0NJekdxUXhuZkYtV1EzTjRCVlN0RW9zTVB3a2pLR1hObzhJ?oc=5",
+          "published": "Tue, 29 Dec 2026 01:20:59 GMT"
         }
       ]
     }
