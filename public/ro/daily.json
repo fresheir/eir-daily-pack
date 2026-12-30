@@ -1,78 +1,47 @@
 {
   "market": "RO",
-  "generatedAt": "2026-12-29T04:08:08.835604Z",
-  "validForDate": "2026-12-29",
+  "generatedAt": "2026-12-30T02:27:14.007699Z",
+  "validForDate": "2026-12-30",
   "source": "Google News RSS",
   "topics": [
     {
       "id": "local_national",
       "label": "Local & National News",
-      "items": [
-        {
-          "title": "Guvernul a suplimentat în ședința de luni bugetele a cinci ministere / Cea mai mare sumă, de 845 de milioane lei, merge către programele de investiţii locale / Banii alocați provin din Fondul de rezervă bugetară - G4Media",
-          "publisher": "G4Media",
-          "url": "https://news.google.com/rss/articles/CBMixwJBVV95cUxQbWZzMjZsZHh3VVU5djlyQlNfbm03TUJoZTRua09vNW02RFFtdmRPMjkxaVVyd1lWcU5nOFV4UXZOS3N5ZTd3VjNwekFOc3o5aEpydktCVkF1Q1pFWGh2dEJrQ2p4REhrV0NMa3ZNV1NpVzM0TnhNN1BKTlctWjFOYVpzdjNiY0REMnNCN01LS2Uya09JSzVRY2JWYmdUU0lwMDhScHJvMUh6ZEdEcEdNbmhhbnFOSEdwQ0RTNWpCTzRxWlU4V2ItT2x6V29lbnlQM2pXX0hBdVBwMTNjTWFDMU5ueFppbmF0WTd2TGpjaWhkN3VlOE9yNUJydXNBLW9yb1JjM3JvMWxUZ29FX081WmctazdfS1ZWNWcta2d5RDY4VkhfbnkyRjE5Qzktak1FQXpYZGlnbjBXbkZqdGNXNWJvd1pJNU0?oc=5",
-          "published": "Mon, 28 Dec 2026 18:44:34 GMT"
-        },
-        {
-          "title": "Grindeanu, atac la liderii PNL și AUR: „Bolojan a lăsat în urma lui austeritate, Simion vrea să lase... - Digi24",
-          "publisher": "Digi24",
-          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOMko3MHBoQ044SVcxOFd5NW1tazR5MlU3WENwYWk1WmNIMXdmWGNiV1k5QVhTTjh3RlJIWEE1R2Vua1NNWlg2VTVBYkxGWXJiQkhndTNTXzRiUmdFajVnMkJDWEkyUmJpR3kxMjNtWFNFZVVhNE5kTDZTbFJmQVZWQk9DRmE4NUVtOTNSSVBfbEh5NWczM2p5eGd0dW1FQTJDcDhna0RTNXoyZGRDTDcyMXUwRkh0RU5wZllzdU1JcGMtOFhzeEJONDAyc0FxSDBWQnNJM1JrSGh6NnplZENLbGFfQkNLRmJPQU5MY0t1cUJTd9IB_AFBVV95cUxOdGNuOW9WSFFNaXB5NDFnQVpXa0gzNW1qekQ4VUhJNzU2ckNaSUtjZmVqY1puaE5qbTR6WFJ5ZmtXaDRUYXBqRXhkMDhOaHNBSmVYNUkwM09lS1dtVXJhQzVZaGpaVTRDUUtHdTdOMDRFNEJwMmRMNmRJVjVoRks1a0wyLUN2QnBuR1NfWmUwaEU3X0xsSU1GTDkyZlpUVWp5Ykhyc09QaVVsTkFYa3FxVndrQktoT25tbUhsZE4zc1hJOFVkbmdIbGpHQmdYMkk1amlQMHhmcjVVeWlsUk5GZHVEcjVwWnY0cWFlMktQOWQ0cmdKN3BNemZlSXE?oc=5",
-          "published": "Mon, 28 Dec 2026 11:20:06 GMT"
-        },
-        {
-          "title": "Ambasadorul Rusiei la București, declarație halucinantă: „Tocmai NATO reprezintă o amenințare pentru... - Digi24",
-          "publisher": "Digi24",
-          "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNLUw4Mkg4SVVQcDNUVUYtN3RSQmJPREItTWNNRDMxMjhSelFmR091ZUg2VldKRnV4bllSUDVGVnNIamZzRGc0cXhZQVRPTUJwZTVGa09hX0wzRnA1b2NDcHNaVEkyQ2UtanlKQ1RsTHdTUlJJcUQ5YTlNN1JWV3RtbkttdmJ6Wjc5cXoxRGs5SzdFMGhkdmVfWDlIM0trdmJibHkzUGxQTFJRMXZOS21YLUFGSk5JQU1wWUhiQldHM2ktdlNhS3JaaklCZHdqQnktTkN4NjNEYVB5N0o4VG14T0tlaHhMYVZReHFrM3dENnNfdm53Y1E?oc=5",
-          "published": "Mon, 28 Dec 2026 18:01:12 GMT"
-        },
-        {
-          "title": "Doi procurori din Constanța au brățară electronică de supraveghere sub acuza corupției, dar pot ancheta la rându-le oameni, a decis CSM - HotNews.ro",
-          "publisher": "HotNews.ro",
-          "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNOUVMekFUZ0JGZ1VfdXFwYS1TWmF1ZG44eHhLWEhfUzJyTTU4NHgwcGJfbTUwcnI3bFRrYXFxcGluOVZJNk5WamVBbU1sQXlrWEI0OGl2QXpvb2ZhcGswRlRCTlA4QXFLQ1Y1NHlLNjNtbU01dUJSS1lIc1BrUzMwYnU3VDltcEZ0U2F5OGVJOHh6QlFvNVdtNTFSZGU5VTZxbDk0OVo0bnNaRFViOHFHLW9uQU0zaHpOckJXX0lrazJhbUxwT241OGJBc2NVWkt4U1N5a2N3TFJNbFpmcU1oYVhtN3N4T1lEbmd3R01rSC1XZXlrZGc?oc=5",
-          "published": "Mon, 28 Dec 2026 14:46:58 GMT"
-        },
-        {
-          "title": "Cum s-a dezvoltat România cu bani europeni în ultimii 20 de ani. Bilanțul investițiilor europene - Stirile ProTV",
-          "publisher": "Stirile ProTV",
-          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOMGRCV1BWRWhCSlFLNnpGTEFCZjM1eTFOSVdQdzRDN2tCdmRJZzktZ0ZuNFlBTG9SX0xSRVpBVGZlTHV0ZVlBOUdINGpZNEI5M05lVkVTenQ3OGw3d2ZLYlh1djAxWE11MHUxSXRLSFFhMV94RmdPRHRuM2Jabld3UnQtbVFkeUJVSm5kd1NwZnlveGswVENJa1l6YkVwT3VrRURVX0w1SktOMENyUmdKY0pZc3JVb3BKT3pFZGZ6QUhrWUY3bVZnNXpoOHBJalVkZ0RDcUdUSQ?oc=5",
-          "published": "Mon, 28 Dec 2026 06:01:35 GMT"
-        }
-      ]
+      "items": []
     },
     {
       "id": "world",
       "label": "World News",
       "items": [
         {
-          "title": "Putin tells Finland’s president a malfunction sent missile into Finnish territory - The Washington Post",
-          "publisher": "The Washington Post",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNT2VqZ242c2tiNDc1V1hKbjI5RkRKS0RWTFNkWjFXRVFiVUxEWnM4UlY4Zm4tTzNwVC1EVG4wbE1XMzN0Y3k2QVBsY1RMN0NhNUt2b2Z2TmdGYTI1WnBJLU1kNzVORFdOWGNFT2dRQ1I4N3NHYUlabjgzNVRJMlZTX3g5V2N4LTZGZ1R1a01pOWJqNTFQOWtOV1pISnIydmF6VTVHQTNvOGs5UnJuZ2FuWGxnM3p5Sm51cDI2Qk1BRldfdzY0aFE?oc=5",
-          "published": "Tue, 29 Dec 2026 00:22:05 GMT"
+          "title": "Congresmanul Ro Khanna cere destituirea lui Trump după atacul militar asupra Cubei: De ce democrații fac... - Digi24",
+          "publisher": "Digi24",
+          "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPVENraTdOdHdaZURQSVRrcGtBd3NCYV9XWWY1SVk0QzJaa1hNeklzNnN0T0FnZGhaVkZoQjl0cVF2Zk1meXlxektvYzUtVHUyb3hWUlFmSjIwU2w3b0JzeExvbWkyclJkSXZQaXZFdGtZQUJURjJscmdtcVVLLXpfNVZYMy1DUzhIdzQzZGpTSm5IazhQbkRYVF9lcHYwRUsyYjZZclJPNnhjaGhwZnVWQngzaHBVWWludUk3NEFRTWpGeEtuQ0ZsYTJDTnJ2SzlmaTJ0QXpTUFJKYWVxRThaci1vVFBMbDloMTRKTVF0U0hYcDF0UmlVTNIBgwJBVV95cUxNVFN3TURKN3JFVS00SGVTTjAyVmRxM2MzWmI2M0YtZVg0VGowbnBzUWg4bW82WFJWcHBFTXdKNkxyNUJmSDBqakExb2RqcVJjVFRnMWxPc1VJc0dmLWlEWEhCbVVHeUZ3ZkZ4aGVXeTdfM0Y4YnJqTXV4YTlOWUpxWEp5SEpUSFcycVhiOVZlNFBTWGd6aWdDaHJ5dXBhWklWWHhTeGhmMmRGMUtEMlI1WUFYZzJfVjVWb1dIX1pwbkhzd1VBbU11MUc5ZDJVVlRUWU1DNDJpSEw1clZ5aGhyXzVGS1lBR2ptZUdhNmg2U3MxRVZsOF92eVcwLS04Z2p2VXVV?oc=5",
+          "published": "Tue, 29 Dec 2026 13:28:36 GMT"
         },
         {
-          "title": "Sheikh Hasina’s foiled homecoming tests India's gamble on Bangladesh - BBC",
-          "publisher": "BBC",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9tdTVNU0dWaGdfRGItdlJsMWhSQml2bUszdFI2WjBtUDhyQmlXVUN0T3pVRHNIa2ExaFNJUlI5ZDB6NVdRV2loTWwtUEp6VU90SEdqYmZubmh5MDg?oc=5",
-          "published": "Tue, 29 Dec 2026 00:02:30 GMT"
+          "title": "Ce s-a ascuns în spatele deciziei lui Putin de a recunoaște că racheta doborâtă în Finlanda era rusească. Avertismentul Poloniei - HotNews.ro",
+          "publisher": "HotNews.ro",
+          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOaDhrUkNVVUVZN2MxS01SQldaYTZ5TTVNS29ncURob2stcUNGRlRfRmZ1NzBNemNjZWRGSDF3WVltRm13ZmgzNW45SHdPelFfWkJTSm04bWJscE1SSllwRUhYd3FqZHgtS3NWeVdoOXptOEg0Mk9KZk9GTmtIVXVSN1czWnRJeW5uZWhBby1ROS13U1RZbWJTN3RGQW0wTzYzbU9VMUo0Vlc3LTJJOTc5eUxIT1R1RFQ1cWhkak1tZlc3VnI5Vnkxc2NrNlE5S013d0xhVzRTUjUzSy1hTk95NXZsa0l1ZVB2dGc?oc=5",
+          "published": "Tue, 29 Dec 2026 14:31:35 GMT"
         },
         {
-          "title": "Russian strikes on Ukraine kill 4 and bring new blackouts ahead of planned ceasefire - AP News",
-          "publisher": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUmN6S19qZW5tanA2emt4RmJ0UXc3X1p5ZFBJSDloRmRQSjJhOHUzQUxxWnpUcHlFTWMzYzY1Y3hsbXM0WEVKb1pwT3lpZUx0R1RMRnROOUNEZWI4M1gteHpXM1YtdGk3aGNVX1BxbF8yY1lKZWZGZUoxUkdoYlppMUZFNlg4cldDNWQwUWtLQnhBRGVXdVo0?oc=5",
-          "published": "Mon, 28 Dec 2026 18:28:00 GMT"
+          "title": "După ce Serbia și-a ales un nou președinte, liderul parlamentar al Listei Studenţilor spune că se aşteaptă la arestarea lui Vucic - G4Media",
+          "publisher": "G4Media",
+          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOZWN6Rk1ONWNkWXRXNmVOTy04aEpKamphZFhDbmhidXI0OXg3R29aZjgxTGg1a2F2WkF3OW5GMGlhQS1BSXF4bkM0ZFFIY2EwQ2FJZUNnWU01X0h1OHllbnZURG05SmVFX3JxX1FBVG5meVlpYjFwZE80U0JsUC1CYnQyeC1ZR2FqNVdIVnRMc2R0N0RLT3YzdjBSLXZYTkZyVHB6eG5Ld0ZET2ZnZXJKNWhmTFE4UjgwQ05KUUduVGY3amJCenFRU3lZcTkwbjQxWi1Pc3AzakRhc0RrelFEMXoyZWM0bVpIZjJjLQ?oc=5",
+          "published": "Mon, 28 Dec 2026 18:29:34 GMT"
         },
         {
-          "title": "Attacks on Arab Citizens by Israeli Protesters Create Climate of Fear - The New York Times",
-          "publisher": "The New York Times",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZ2F4YmpnVGVPMWItNF9rWjBjbkJOZUkyQ1FudjVBRVBjUHJQTWFGOWVUTTR1ZUpOMUVUZlJxVDYzeFlRODBpQmg2dHEzT1hBLS1rQnhVcU1lbmZGVjRDa05qRFJrYVNqWEptNVk1Q1Vic3Fld0xRUV9QTHhjeElUR2tkZFdXaGhTdG96YnBPYy1JazhiaUR3NzluVGI?oc=5",
-          "published": "Mon, 28 Dec 2026 22:15:01 GMT"
+          "title": "Rusia cere NATO să se retragă la granițele din 1997 și invocă „o nouă arhitectură de securitate” - Digi24",
+          "publisher": "Digi24",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxONjR2VlBZVFpBNEFTQ085TDR3M1M2ZEp0YnN3X1pZTjAteldDZzBjbFB5TEZZY0d1VGlEQm1Hb2ZlSkxyeEJubWU4WWFCWTNET0NpcHVyQk5KaWJlZ0pUUHdLNTR4RVNPYXFuSFFSWG84TVZOV0hhS0kwWVVuUlRSXzU3QWhMUHkyRnBkSXp6TlVoX1lWVURPX241c2VmbVNGLVRXV2liaXk0RFZxendWanlubVZJa2ZjNEhibG9ZeDdxaWhnVUt0UWRVQ201cTBLc2NvOQ?oc=5",
+          "published": "Tue, 29 Dec 2026 16:15:57 GMT"
         },
         {
-          "title": "Japan executes mass killer who carried out deadliest attack in country's modern history - CBS News",
-          "publisher": "CBS News",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUWRLVUZpbkJDbktEQTlZSnZoVFRVVVRITVU5S3hKeW5JaVpOY1ZMdER3MTFwRnppWEZMT1BCSXA4WHpZUG84NDVCeVRHajdHRHdsb1BtMEloN25QOEdlUjEyTUIyZHFRajRRWVNvdGNzWEk2SXFOeHk0MFNlS0hJb3BoNA?oc=5",
-          "published": "Mon, 28 Dec 2026 15:10:00 GMT"
+          "title": "Deșeul industrial pe care România l-ar putea transforma într-o sursă de metale esențiale pentru industria electronică - Adevarul.ro",
+          "publisher": "Adevarul.ro",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOcHM1SzlGT1FQeDhnRUxTZnl1ZVRwd1BwRk1qUmpxYmUtNmRXWGZEZ29UeEVGcEVuTGpRcXdMUEZhZVRHSlFiT2w0Y19DRTVnTjBPQUc5Y2NSZ044bGhyREhOQlluODVPYkMzUkF1dnFiSDVsOFhxVUROMG9qSzA0ZHJhVFczRXRMQVYxSXJZNV9NUDlROThyNDRuLWwzSDVwQTRB?oc=5",
+          "published": "Tue, 29 Dec 2026 16:45:26 GMT"
         }
       ]
     },
@@ -81,34 +50,34 @@
       "label": "Business & Economy",
       "items": [
         {
-          "title": "Ce job să alegi în 2027 pentru salarii mai mari. Domeniile în care veniturile ajung la peste 20.000 de... - Ziare.com",
-          "publisher": "Ziare.com",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBZdVpLODk4NENkdnhHOUJsZmtjZWpzZi1Hd0tlTGNpVXZ0cVdQN0lkOXNqZFY4TmZKRXdYTlpyVFlPSnVvTF9hOW10UUdRRUxvdERuMmpSS1JpUGYwb191WVJtQzhfWUUzMDNPZ3Zlanc4QktGckHSAX5BVV95cUxPNGZvSmRIUGhpeXdwcmdhVllIUnpmTXlBSVBuT0IyN3pGUUpiN1I1Q2tkNk42eTJkRGdEUzJEUEU4czliZjJLNFpWcnlSUzEwUElMSGtraDV1TzVoa0lLeGlCQUh6X2NaSTZ0T0NIekxOcEJNejBucXhrRXV2blE?oc=5",
-          "published": "Sun, 27 Dec 2026 20:57:27 GMT"
+          "title": "Investitorii se asigură în masă contra unui crash AI: protecţia pentru datoriile Oracle a ajuns la un cos - Ziarul Financiar",
+          "publisher": "Ziarul Financiar",
+          "url": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxQeHF1ZFRCVGd1SnY2NlRoUEswN0FRT0lrZlZoYlhnSVozMGpySWFEWmVTdURPQ184WVh5bjJRdU5yUkJfQUFTcEF4Y1ZFYXJsQzVwMnFjMmU0TW1DdzNmd1FjVE9CczQ4TXlZYVc1RWpiN044d2FadldtVE5sZmxMVU8zc0pCVVpxTy13Rm1fV2dtcGMtbVNTd0hhN3RwYTdKcTZMbU94SUkxRjdkYTRiU3JqcTBILVNEOHpYYVRZbWZqcHJPQkhfcnhqVmctREk4MXNqU3ZTQjVWbmtyc2V0QVhxdFRVTmxvcVRDbE5SY1dabFdET3pvdXZlSnRvbm0xdWlfWndlVlVMM2F1UVNfblc0c0lDUkpudmpKZXZDSVFxTmJmSUhJbjBSYWhFUmFweXlOaVZKRXJkaFlpeHVPaXhvUC0xWndtYmg5ZFJrSWNGYlRheG01YUg1VHlFd9IB4AJBVV95cUxOVjZzT1FSSmtJWWhsMUI3TnllaFgwNGhlQ3lDeEx4WHNzRDZMTTBQdGE0aEg0ZzU1b1Jfek0tQ3JjSkl0czRTQUFRRnRKVEhsUzZHV2tISnBZclpSeWw5dG9XVFJwdDBiWGRiamVnakZRRl80ZzVjVmlaT1IySlRORE0xTTQ2NGlsQjNCSUI4TGFUekpLUlZhYkV0b0hCQmgxOUtnMTRGZi1VbndEd0x5bkhmNGVtVnNQMEVnWk14WG91NkItR0xNcGpXd2xHSV93V0ZlQnVFLUhsZFdYdUZFSHd4VFB3VlVuRkVtcy1JT3plZzBZVEpDa2FxZ2FSS0FJdFhtQS1FeUQwTVI5cHloYVlicERqQ0tHbmt2eTRJVGF2cFhGQ2hMTmprWldrRExzY0VEOTYyNzVFc0tLcEszRl9hZXVIX1VGY1BpY0NHM2NSeWlxbWNUalRmYzU1TUI5?oc=5",
+          "published": "Sun, 27 Dec 2026 19:55:00 GMT"
         },
         {
-          "title": "„Mașinile Temu”: Versiunile chinezești ale modelelor occidentale, tot mai contestate în Europa - Economedia",
-          "publisher": "Economedia",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOGdkdEtiUjhpR1JYR0xsSXFBRE1YdXB3cnk1ZGp6bjFvM09MWDRONHlOZ0FzNmF3OW4tRDRCcjN4N054dXp3eHhuOHh4UWJ2TnduQWxZWkExZVJLbk9kVFd1dXl2d25nTzFBTTZMUFlLZkwxQVN4R1pYQ0lBOEhmb2cza29wNVRxTWs0V0ZqR0dGMVlva3BaSXFXWGxKbWwxYmRfOHFUNkgwbDdPWngybWRXWERWNE5Q?oc=5",
-          "published": "Sun, 27 Dec 2026 20:00:42 GMT"
+          "title": "Bănci din Olanda au blocat accesul oamenilor la conturile de economii din cauza atacurilor informatice - HotNews.ro",
+          "publisher": "HotNews.ro",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPc0l2RE56YVlXbS16dXlRUEJsNjZvekVWN1otamxUTkRnN2xKM2h3eEVPRTJxUkRJNWNPbGhGeC1veHI2ZDdjaWZYTWRJNmctOWR3Tmc2cFlzZkd5b01KQ1A3TDdXMjlRaWdCNXlRNWpUc3JvQUpMdEJPdGlBSjNCb0VzWWhzUEpxdUI2VWplZ21VempQbWlfMkFQeldjT05CY1U1WnZTSFhEUTlzMXQzYTZpTzRtTElJdXpxcGg2em9lQU5LOFpveA?oc=5",
+          "published": "Tue, 29 Dec 2026 13:48:15 GMT"
         },
         {
-          "title": "Aurul scade în plin război pentru că dobânda reală a crescut - Ziarul Bursa",
-          "publisher": "Ziarul Bursa",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPcTh4c3c3Z1U1N2M2dnRLVUhUVzZHMy1rLUV0dXIyRHJxZVkyemc0RFM0QWJldHM0bUxoai11bC0zR3haQ2FmTWdTaUFydkJyU2swYlVobjFtN3dKc3NjdlhRa01KWU5XQktwZEM3aklMUk9YOENVLXh6TWhXdnl6SlR2ZUtBM0hvOGJMbmhSUGFUVU16?oc=5",
-          "published": "Mon, 28 Dec 2026 09:35:00 GMT"
+          "title": "Câștigătorii neașteptați ai crizei de securitate cibernetică provocate de AI. Companii care păreau fără... - Digi24",
+          "publisher": "Digi24",
+          "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNV2s1a1c1U0tQd1RTX3RrYmJjakt3Y0lXTVZJX0xGTTdvLWViSEVPOGxWekFyNnJtcXp6Z0lORW9rcjlqdEk3dWVrZFdvTGZNYUxsTFZDSkY1VG1iaHlaa2Fudm0zMnR3V2VuRHl1RUs4a2p4TlNWem5aUDJ2dW1Ob1VlYmJxcmlQc3BYcndrYTctckxxTjA5TVVidnpEUHV0ZW83elRoUzlVdXpQQ29ESTdYQ3dSMmo3R1ZYcEtDeDBfTmtIZ2JmOFlDUDVjcXlveGVJWkxNeXFHTWRqX1VwTHlpRnRGTmlmMG1EVDJtV2RKYnBtNi1yOWkwVXhDTW1Kd2QxZWVSMW9wakFLYlB1NzZtWGtpd9IBoAJBVV95cUxOTTVYSlpMbEdsREx5YjFUNkxSSmJWaVNvZ3NCZUlsOFNQb201Vnh3d1Z5Mk5OLWU2Y1NqOHl6X0pwQjhlcTJubWdTbDlSczVXRmNPd044NnptVXRPanRiSC0zX3VaUXlwLVB6Z3JjTS12Y0VlX2pwTEJVSnhmdHJhRVFVTTBSUzhCYTA2T3hzYzRFSzFXYks2S2ktUDVCbnpPcXUxanNIdm5ZbkZYaFlZSFk0ZEpzTEZ4SFJxU1F2cnBmcVkzN3A4b3AycDU1Y2RTZUF1ME1qdVVULTl3SjBFOUY3a2RLWlVWQXR4QVM2UXhGUERHbTBZSk1fdURPZ1lIUUVITVFyVm5sa0tfZkdrUVlKZE1LQkxfYW12N2FDVlQ?oc=5",
+          "published": "Tue, 29 Dec 2026 05:00:53 GMT"
         },
         {
-          "title": "De ce interzice China mânerele ascunse ale mașinilor de la 1 ianuarie - Mediafax",
-          "publisher": "Mediafax",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNa3lhUU1NLThzUUdGd0dnM2VlTWhTYS1IVXNHMXlVRExibXZKWGw3dnhCNmsxUi00UEFzNEdPTlF6eUQycnFwaDBiU2lIS0VvVHRFbXp0dEI5MnA2TWEzOE5YWU9GUjRXZjc0azRISzk3ZXowZUZRUVJhNmFIOXg4ZGFPamNVbXY5NEFDSGh0ZDBScnBjSGRaX25UNDlQejYtbWxhRS1mWGNWVk0?oc=5",
-          "published": "Mon, 28 Dec 2026 05:34:38 GMT"
+          "title": "Kaufland a deschis un nou tip de „magazin în magazin” GALERIE FOTO - Economica.net",
+          "publisher": "Economica.net",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNX09DNmk4UXRuN2QxQV9pdlB3eXNTcEF3U0FRNGRhd3lXaG5RejExekg0dm1IN0o5ZGVGYTFkU0dCMEFtRmFiMnlVWlphM3N6dTR1bXdPd21lNDgtX3hVdTdWMnN1YTNsbnA3dmdmOHZuWXluSFp2WVU0WjdfNTVRdU8tOUp1cmUyNnVqMThka011NlhBRmNwbWtQUWxnZFV5SnJuTzh30gGrAUFVX3lxTE1fY0pIWEFzZllySTFZUHFPZDI3TTh3N25RamhBbWVCNWVBaXZtVXhuSDE2S3NKS0lDQ3l5YWhNcC00VlNGRzdwb2FaSU5Db2VJbWJ1elROZFppN0N2cUp5LWhoakZldDRhOXcyXzRSdTc3bTlxYngxcVJDZjNnRmlQbXdvbk5vYmJnTC1FLUlweGhtMFpyTUxoOWlEMnlLejByblB4UjBnMEhDUQ?oc=5",
+          "published": "Tue, 29 Dec 2026 14:03:29 GMT"
         },
         {
-          "title": "7 tendințe în modă care vor defini anul 2027. Culori vibrante, imprimeuri îndrăznețe și reinterpretări spectaculoase ale pieselor clasice - Jurnalul",
-          "publisher": "Jurnalul",
-          "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNNG94Q0FkMWNYWjBrZlV3SFV4T01fOC1rNXlCei1BZVRoRzRfbE91WktPS0dKRUpaSkg3alNqRHdxR2VNZ3h0a3lfS05RVHFnTUhaVkdQdHljdjR6cTZvUVNpMGFDbUJncVpLckIwb2hJNlB1ZTVPNDNTNzZya0hXbThhemY3REF0Y1R5OVIydmMyY1pOUHNEbC1fU2VMSHFrdWY2ZE5vSTNRWHo1b0ZEQ3JFZklSaTdoazVjWjJsS21tNHJYcVdwSG5ONnI1WHlLakJnX2UyeldHMkM2dTVuVW1HQkZFWGh3alp1VUhISTNONWU3MFRnYmZXdGdtd9IB6gFBVV95cUxPbmRaa3NBcGtXaEJWazBxWWtwY2dnVElld2lHTmJFOFdIZGNpb21YUzRQNEhtc2tMSEpfMEpsclhRS2w0NWVGUWJ6ZlZ0bjhqUk1oWlRnbUdCTU10ampzSzF5Njh3WjlYc3dxZ1JpS3VrZmI5MVAyQ0FMdjRBUlpqekdzV0tqa2FBdFFFUFl0eFo2RDNzd2hKZnBTcHplS3IyaG9TeXk5bUJqSFJEd1FKcUtramlMWnd5WVhOVGlBdUVYVEVqYzRrTHZzdjNpWVBHTkMtV2N0LXNndDNHeGY4anZoZWNWd1ZFUHc?oc=5",
-          "published": "Sat, 26 Dec 2026 11:00:02 GMT"
+          "title": "Aurul se îndreaptă spre cea mai mare scădere anuală din 2013. Ce anticipează analiștii pentru 2027 - Digi24",
+          "publisher": "Digi24",
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQNUY5X1BlMlUyZGk1VDRwbHRnOFdybmFzeWtnbDlyU1NpUl93RDNpQmpLTTQzcmRZckdoNFk2VkpVUTg5WWRKVmFNN3d6eUlFVThVUVItbDNZVHhjUGpIc1l5NU40NDZBUDd5UVpteXdsU2pubS1zNTlzS05aR0xjaklPaHVCWEJLRzdJSUYtSUt6eXFqUDFFMHEwbHZ3NVphT0lQRVExVnFEelJrU0twZmtjMFViT010b1pWOWZRODlEVnRIR1dPRVozWFlnZy1PRmlBWWdXejJEcERBaEV5ellia9IB7gFBVV95cUxPeGRKZU5uRkRnMDRKeVN5RFVhWGxpN0VXbE9rTEducUl2clVpWXFEdnJXR0ZOQnRZR2U3MlJ3Vmd4ZVZPdFlVbVVKajNTTkV2VklXNEt6Q2xKQVZTTEh1WFM5ZUxyeURpZVRjdzZraWppZ1BKM3ViTFZ0MUJiYmZZZUpOMXVUOGtOdE5xRXIwSjRXYW9yYURoT1d0bFpEVGtJM3VOTmJ1cUtURTBtVEZtd2dPeE04aUN4SnNFSjdfR2c4SWhILThSczFHSEpSNEhJcXUxd3dPeVdBUkZiSkxfWm1TeTdsazIzZ1NKVjlR?oc=5",
+          "published": "Mon, 28 Dec 2026 07:15:57 GMT"
         }
       ]
     },
@@ -117,34 +86,34 @@
       "label": "Sport",
       "items": [
         {
-          "title": "Globe Soccer Awards: Boloni l-a premiat pe Cristiano Ronaldo, care a câştigat trofeul pentru cel mai mare... - Digi24",
-          "publisher": "Digi24",
-          "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNSkdkTjc5RE1tUEJmbmczS1lfRmJvQkRNRGZFdlVxU3NUVDBPRVRNNGlPamo3czhCcmRXbUw5eC1wMGpmNEtUY1JUMkV6NXkyQ21sT2NSRzdzWWJwT2kwaUNlaVFlNEY1WDRjSWF4RzVHbTBYaUpyUFVYZDR3QWhMdTM5dTk4VFd6NTgxWHlNNk5RSDJsUU54aS16ZmFPenRMa0Z3NXpqODVzajZBX0FmWXBMS1VoazJrY215bUdST1dyMW54MWhfeHlnQTNmOFVtYmhnRml3TnlScmU3dzBQQkZnaVpyMG5kaXhENEJsOEF0MGFBOXZxd2s3OUdFY1RFWC1zZ1ZBYW1kSzlCVWJB0gGaAkFVX3lxTE5jRWR3QTlZcDV6RkQ2Ql9fSjV2NnA2NjlJeHhiSDVHNnlDVTlaeDBpNmp0TkFGTW9kb0VZb3pXdmwtbm5TQ1RDM0lIWHZkWnIyUVAtbndwNHBGWF9xekVZRnI0QWpUTlRXa1pFLUpkS25BcUpYN2ZSZ3VHcFZKekRBMUJrOU1LSUtTTWlSM3p1Q2FUWDNiV0xYUVRBajkzeURiRnZBa1diSHZkSEhjSDNwYlNoaTFSTHlyVGFkUmtxN3RGVEE5MUY2dG9jcU1kenV4OTNSUmVNQ0ZabkNkbFpOMXJLeEFyUHJXc1BCSkxhTHFtdlp0MlFJalN4anJjN1ZwekRUSlZral9kTUx1MFozNU8yU081VmJjUQ?oc=5",
-          "published": "Mon, 28 Dec 2026 19:51:08 GMT"
-        },
-        {
-          "title": "Alungat de Gigi Becali de la FCSB, Risto Radunovic e așteptat să semneze cu noua echipă - GSP",
-          "publisher": "GSP",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUDVDaEtvVDJhVDE1ZVZDcWVZUGhROU40MU4wLU5GQXgtbWVCTmRLakRCcjdkU193RXhRRTdDVFpVUnpkcU9iQ1d4bEhrSDhZQzIzSG9fUzdwaGdXSmFURE1UaGt5RGhiWS16RzZleWpXVmNNMW1wczJTMjkwVlZMTHMwc2pTb1lSWm1TcXU1V1dwNFctV290aExBZVgtaldBX1NXQVhxRFB5anNTbF9pRDNiWdIBSkFVX3lxTE9TSUhIYThZVnVTSUJLc2NrYTZHcGVHM0VmUDRucUdtZXlOR0hSRUgwUmRDZnZRaVdHS3k0S0htVHlFYmoxQm0xdmdB?oc=5",
-          "published": "Mon, 28 Dec 2026 17:32:45 GMT"
-        },
-        {
-          "title": "Laszlo Balint a semnat și revine în SuperLiga! Ce salariu și bonus a acceptat pentru ”salvare” - Digi Sport",
+          "title": "Watford - Wolves 0-0. Ce meci pentru echipa lui Edi Iordănescu! Remiză cu locul 3 din Championship - Digi Sport",
           "publisher": "Digi Sport",
-          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQTEhfZEg2S2hwTlo4RnBxYWJscTlfVWlZWkplQzNlM2taaUhPeDVVNnlTMmVkdkZHek0xek44bU55LWNTLVUxN0pXY1pZT0tpSUhLNFJ4bDdnMk01X1RPQ3N2TXA1bUt0Q0dXa3hvQ0ozSHpkT3VMNUFvWndmbV8tcFRxSVRSZDNqY2VXdGVoMzhLX2locmJaTFZjUm8tR0pKaTBiNzk4LTI0LXV5dVVYa3FPcW9zY2x6aGxDUFFYVS10Y1dYak1WX1RzMndYeG96TDgtOA?oc=5",
-          "published": "Mon, 28 Dec 2026 21:48:29 GMT"
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQMkRqWmNWNC01SnVCN2FZY2l1azJnU3AzMUo3UjNncHN5NUVLQlVpN0ZKSjA5WThsaGdwYzRTMEk4MmZId3lZdHpLVDUxZlYtS01YYkxfeHl0REpkUTR5Q3l1YVBsenQzZHdjT0kyaFh4d3gwTFVkVlg3dU00VGlPbk5xSGw0TmVVWlNqa1VQWUlwREtBX0R5cUtIdm9HbnZSMklwNkRVWjJQSlB4RE5JR1ZycjBuNHc0bGZsWTB0Q2V1b3IxMHpLM1I1RmR2ajI3cFhvZzdUOTN0dUg1RXpIcw?oc=5",
+          "published": "Tue, 29 Dec 2026 21:44:30 GMT"
         },
         {
-          "title": "Musetti nu s-a ferit de cuvinte, după ce l-a învins pe Alcaraz la 6 Kings Slam: \"Asta a fost cheia\" - Eurosport",
-          "publisher": "Eurosport",
-          "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQLXc2eHpESHAzRTJxM3NDcERaS29CbVNfcDlpYlRmYmxaOU5XUlBXejNnME1HVjFmOFlnRTNleHlEamVFSmtKbzBFQUExcERmTDk5UDFfMXlad0h3V3NZTEEyUllMTzk2NFdzRTRhc3M4WWlhMXQwUWlFZGhKUEI0ZkNIXzJ4cXR4VTVrQnRJMWNMazlGWHQxalcwR1FnRU83dUItaFF3YXJVOXpuZ0t3MWNlTnJnRldPQk9Mb3Z0MEs3LXh3bHFyQnZzWnNDV2VzazFjYmZCYWpteFc0dFVQVmh6MUwxYWdjSG5ScnZQeF9lYXBCWk9QU0IzSktFUzhGUFZad0VJNGY3XzJieDVFbUpjZncya3IwQWV5Vw?oc=5",
-          "published": "Mon, 28 Dec 2026 21:01:00 GMT"
+          "title": "Ce bombă se anunță la FCSB! Revenirea lui MM Stoica: „E o prietenie de foarte mulți ani” - Sport.ro",
+          "publisher": "Sport.ro",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOVV9IWnN3cWR2U1hjakhfQWpmMnF1M0g2RXlBUWhVV09maXNxV3BlYmN4bXVqQ3VJeUJZblZIY0Y2NXB5WHFLNWpsUnJtR2F6X0FvVS11azVyYzY1MElpZ0VzZ0N2bVFtd2hPQmw1UTNveHlnMGg4T0VEeloyS21LVjVUNm1Zek05eERuWkdRV19zUVd1XzFFRzNVS1BTQWFIS25RaWxLNVZsT0R3Z3ZEWlc4cDZDUzc0Qm52ZU85X2k4WTdxTk00Uw?oc=5",
+          "published": "Tue, 29 Dec 2026 20:38:28 GMT"
         },
         {
-          "title": "Pleacă Denis Drăguș de la FCSB? Reacția agentului său: „Prioritatea lui...” - Rezultate live",
-          "publisher": "Rezultate live",
-          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQbG05UE8wT3dJbEpKQWtDTGgxUGZZUWU4eURmbXBxaXdURW1INGlfMFh4ejZWRjVoTU5lX056NjZSOTZ3TXJMMnVDMUhuWEhUcDJOQnZCS1g1czR1M3czMC1xMDFDRUdURDJ3dWJvTlJwcEtySUFCRnBYUWRpMWVGTG9rTXU5UnZxZUwxODY2S3RPbS1GN1VIblVLc2E3b0Z3UVlQSkMwdlpJS2pRSWsxLTlCUGtVcmtYMHFWUEh6em0zOXItSU5RT1Q4ZTNXSmduR3hYaEpYU2kxSUUwZjF2SWNENFNZbUdIX2ZHdzktaUs?oc=5",
-          "published": "Mon, 28 Dec 2026 06:40:20 GMT"
+          "title": "Universitatea Craiova transferă din Superliga! Culisele prin care oltenii speră să dea lovitura cu un nou David Matei - Prosport",
+          "publisher": "Prosport",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPbWp0bG9fUGFCbUx3ZjRNS3Jma28tLUNHeFpqRE10Q1VWY3pNdlVNZHBQUWRKM1FKWFVIQlRVRWdEMU1Rb1ZaaHRmS2VaQlpWelpRQ0ZUNkF5Zmh2UUpWc1FYb2tITmozQjZ1UXFfOHlEbmxGVXJibWlxRlA5cVE1WmU4a3pKSVBnRl96Sk5vTmJwMGRXRDNXZERxRWMtZFN3cFdicnpsTklKbGhlNkRTM3pfc3Zuemw1SUpwYjdPMA?oc=5",
+          "published": "Tue, 29 Dec 2026 19:06:02 GMT"
+        },
+        {
+          "title": "Și-a dat acordul să plece de la FCSB, dar există o problemă: „Și el a înțeles” - GSP",
+          "publisher": "GSP",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNYUo2S1VuOUl2cjR4WjJQaF94aWhHZHdEQ3hnLXdVMndMNFRFZjktelYydDNuZXpiT1hOTnBpb3pHQk5KendKUGRES1NBdFROYTAxb09mSjdlTzJrSVNLWC1BRnczSi1McnA3MTRwLVBBTXExVGo0bkFtUWhXTTlmWkxENk0xRjgzaGZPcFRrRy3SAUpBVV95cUxQRTM4eHctU01DTWUtTlV0N3ZtckRmbTdyUUVuY3pJV1hYX05KMkdTc1AyU21vWW5ESjl5bmY3MFFPSDhISkhOZE9vUQ?oc=5",
+          "published": "Tue, 29 Dec 2026 17:05:57 GMT"
+        },
+        {
+          "title": "Gigi Becali a spus despre Florin Tănase că ”e al nostru”, iar presa din Cipru a aflat ce planuri are Omonia - Digi Sport",
+          "publisher": "Digi Sport",
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNV0d2cHN5NnZEdGk4TXRpR2t6S0U5a1htNzdhZ1U5dVVnLVNJOHhYaTVySUkxdE5Nei1ESFBlWnhRRWJjVzdNckFYV3NfbWJ2Y0s5TTNlMFh4MmZvZ2FQNG1jWjVBTDJ5SGdQa25kY0l0dzZtWUg1RlBsOG8wb1U0Zy1VQTVKOUJ2YzNKQkpEYVM1TU1EaFZqMnlGbDAwbkk3dW5TRENOR2huQ0JlUnhpN3V3R3JzWDh3TVR3MDlyUlpfTUpvSmZEYU1nbEN5cnplTWk3ZDI2TXdscm4yazRvbHg3eU03QdIB8AFBVV95cUxNU1NqbzJBU3RvUUhNLXNxZGNXUEpyT0xOUEl0b0tNOTRaa1NzMVJIaWc1U0MtbWJNUkJUdW1LM0UxeFJyOTFhRjFRSXk4d0pJSTZ2ZzFxZGhEdFV1RUNCRUxsRmpSdkxOYjgyVVZELWIwRzNSclpTSEtMN2xMNC1pejRCaVFTREM0UUNoMGZ0VHhyZm9ocTZsbDhlTlRMTEtrWlVZdWgwYUowZm1xOFprVE9weFd6dlIweDhmeWV4bGd0eW5QandnajAwTmcxcmthWlI4UFVZZmRtT1FVNFFfU1M0VFNBdExPVE42WFlGOWM?oc=5",
+          "published": "Tue, 29 Dec 2026 19:27:52 GMT"
         }
       ]
     },
@@ -153,34 +122,34 @@
       "label": "Science & Technology",
       "items": [
         {
-          "title": "Addy Osmani, de la Anthropic, spune că testul de colectare a datelor din Claude Desktop a fost excesiv - Unite.AI",
-          "publisher": "Unite.AI",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNU1EtODE4UnFRbzVtN2tnTWdlWjlXakRFVHRSbjhRYzZYZElWM01jN3NMZU8zUXlQM3lRTmdPT25pQ1FaUUFFWFF2dGZsRGJUdlZMTUh1M3ktcEhCalN3dVNsNS1FN0RrdDRFR1Z2eUZDbHRuOEJTaTBwZWl4UzlWOUFSaDA1bTE0VHFsMUVCTDM5TXNy?oc=5",
-          "published": "Tue, 29 Dec 2026 01:02:08 GMT"
-        },
-        {
-          "title": "Nothing Phone (4c) debutează în India la circa 250 de dolari; Are jack audio și slot microSD, dar numai 4 GB RAM - Mobilissimo.ro",
+          "title": "ASUS pregătește căști wireless de gaming cu ecran OLED pe cutiuța de încărcare; ROG Cetra II apar în imagini - Mobilissimo.ro",
           "publisher": "Mobilissimo.ro",
-          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQM3pzNHkwQm9CVG9zZ2tUV3FlamYxdnBGZjlaT2ljd2RIUThTSFNfcmxreWFfSU5sWnZHZU5TS1M2SnR0TmFwV2tTdnM2dW5DLWdJTnk4SUluamNGUUJsWmYxaTJCVzluX2VSWmdEUlFhM0J5SFF4bFlhRGlMWWU5VG5HaEp6VEFBSWR4WW1oUEhzY1NpVW1TNmtfLXREdTM4aE8ySHBCckRkM3dVUVYxdmNLZDdfU2tURDlsQkk2S3JobkYtaHU1blJ4V2M2ZUdYdlZFTjdLZGFaQ1Fqa1pRZmZQcXh3dw?oc=5",
-          "published": "Mon, 28 Dec 2026 18:05:32 GMT"
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQSG1FLUxWUjBnOThmUWpFOGEtRHptSHJ1Q1ljR1BzTy0tOU5EeFlCb3p2ajl3el9mQ29xOGMxanNoZ19wVGpNTXJPZTQtX0FENG1xX0tEM0xWcEdqc2duTEJsRGR5MjhYU3BnbWFLa1B2d2szWDFXRXdsOFVkR3VpaUZqeDJUVFV4MTNObzdqTTJIRHNVQTFDX1FtXzBWeHpjUGRDdGl1YU1QWVdQU1M0dXJ3MGlZX3VIREYtVGstdXJzbU04c2hidktSTkh3MjZmbjQycURkbGYyUUM2Z1BQZ1hjeXI?oc=5",
+          "published": "Tue, 29 Dec 2026 11:00:02 GMT"
         },
         {
-          "title": "Noul laptop LG Gram Pro 17 este ușor, dar vine cu un preț piperat. - Vietnam.vn",
-          "publisher": "Vietnam.vn",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdjZROFhDOThFSS16MnpHdFNuck43Z2diUWwtRVFKeVpqY255OU53WWU0S3RBekYtOVNVTU0ydDBSNFA3WE0xSkNOT2NYYlNMMWRtVTdXUUYtc09wSkxvVXVOM242OVpvclhtMElhZGd1RHdXUC1DS05jakVXbk0tT3dXdTdrVHMz?oc=5",
-          "published": "Mon, 28 Dec 2026 15:58:11 GMT"
+          "title": "De ce nu se contorizează victoriile mele în Battle Royale ca Infinite pentru provocarea „Victorii ca Infinite”? - Epic Games",
+          "publisher": "Epic Games",
+          "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxOaElaMGJQR2pCUlhFVm1RZDlNa1M2V1hkLVBCcW92Q0NTVFRLOExmRnNGQTFPeml1dnU4ZXNqSmE5S1hiTFF3WWFDakFuUnhEWE9ld0xPcWlWSnl6emdCSm1hSURTeGNGYjhiME9WYnNOUExleThCb1JyU21XUEpWbTV5a2Q1NUxXLWhWa01NNk9ST3hSZWh1QUU2V1ItUUNqR3lLWmhLTFRnUWpxNzlubXF3eEFWOHNEUmdiNUdqMFc5MGdWOXdJWTVDYU9vVUtVQkRSbGoyQXBaT0o4OGdzLVM1emx1d25VUzN0dXhpZk9WSkE2WjlReXU5R3h6RV9QVWRJZnN5V0pleHR4YWIyeXFocmhfMVA1UGZkdk1qdnVCS1lfaEo2Vnh2dlE0VUNYd2g4R0lB?oc=5",
+          "published": "Tue, 29 Dec 2026 21:07:45 GMT"
         },
         {
-          "title": "Samsung Galaxy Studio apar în primele imagini - Căștile care ar concura cu AirPods Max 2 au butoane fizice și vin în două culori - Mobilissimo.ro",
-          "publisher": "Mobilissimo.ro",
-          "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPeFdnRjBBNjlhOUo5SzhYaF9uWWZYb0VYdnFwNUg1UnBWMnN1enB0bEdkMG05QllzQWkwYzlTVUQ1QW1zRXd6LW1NTzNFZ0hTS3V4bzhDUHNINWdFd2JNTUhDcnE2NWlselYxWGhjZXZWVTh6LS1JbGNDWFNZalRGWUp5Tk5EWFhuQTFJYWpGbkNjU1diQkNaSFZ1VjFMMm9xcktfYkNrSk1nRmpJcGhFOWJINzJkT21zOTFuZ1gwYWNjVnUwdm9xSDVIaUdyWUktUldNQ01wMlRlc2kxdlcyMEZad3F6NUsyUTZjQ280bUdlVklSV2d4N0w5bw?oc=5",
-          "published": "Mon, 28 Dec 2026 21:55:12 GMT"
+          "title": "VIDEO: Functiile ascunse din Home Screen-ul iOS 27 pe care Apple a ales sa nu le lanseze - Orange",
+          "publisher": "Orange",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPVllMWEdnSl9MZDhBZk9fZEhxTVVfMEx0M002NXd0OW5fY0JNX1M4MmQ0NkUycjZEcjg0TVRzYkpmY0RRN2hpc0J2aHU2MlFIVFQxVEJ1cjZPczBiN3hfanpqUHVxb0tRVUlsQTVwTW5ySmRMVFdGcEM3bmduZEFYOFh0WEdXTVlrbXZYZTdkNnBEcjBENTFFag?oc=5",
+          "published": "Tue, 29 Dec 2026 19:52:48 GMT"
         },
         {
-          "title": "Samsung pregătește One UI 9.5 cu trei funcții noi. Una dintre ele rezolvă o problemă veche a... - Ziare.com",
-          "publisher": "Ziare.com",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA4aTgtWG5nQ2ZBZ281OHN6SElUSU40eTBEOVVzWS1CNUp4emxDMjdUdHJYR0NHNmpDc2ZNMnJON1BKYWtRNUFnWElHRzZ4NTdwOTVxRE10eThHbmhCSzd1LUpVSS1KMmxVN2xLOXRqZzA3cGdyNEHSAX5BVV95cUxOZXFUeGI4WnJLLVFGZXlDc2w0UWNRby0wd2F2RWlKV0JCM1BSZWItMzRUTXlxYmN4RDRIMGRIbUpJR20zV252SXZFVnRaMXdEeVJUeXZCS1Z0RWdQT0g4RXJzS2hjV0VwNmJOTW44bmpvTzlaamtvYVdBYXdpa2c?oc=5",
-          "published": "Mon, 28 Dec 2026 18:03:11 GMT"
+          "title": "Samsung pregăteşte o mutare surpriză prin implementarea unei funcţii premium pe smartphone-uri de buget - Gadget.ro",
+          "publisher": "Gadget.ro",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQYUQ4YUl0bEp5Ukt6cTV2bVA3c0tLQzE3Z3hmS3ljSXluaUUyQnpBbk03WGZQeEh1YUkyYXdBS2lUa0dPSVNrdEpObVFWZTExeEZ5d3JQamdFWmpMUGpxYTNhNUdaT2I3VWxidkJFRE9kd0x2NkNMWWRxUmZmZVJuY2Z1c0RYcjBib1RGTWRWVUZaRTNrdlJvR0R4WW9YOUVNQzB5Q1dsaWRRRTZseExYcWpHNVR5S2drV3dMMVZ3OA?oc=5",
+          "published": "Tue, 29 Dec 2026 19:13:36 GMT"
+        },
+        {
+          "title": "Un bug de firmware-ul AirPods Pro 3 umple spatiul de stocare al iPhone-urilor: ce se intampla in... - Orange",
+          "publisher": "Orange",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRDZwWjdZTURJN1RHamhvRUN3dkN0QTFNNGNmd0k4VFRjLVczSk50TGZFZ1VDYngxLTVvTGVfaTBGUUdGV3p2X0wwMThXeWdQdm85WlRIb2g5b1hTeVVwU0NEcG9HQUtKTTRUbG9iYjluSUZnbWhkTU0yQXE5T3pTNXNHdzdhMmNQbWlB?oc=5",
+          "published": "Tue, 29 Dec 2026 19:52:43 GMT"
         }
       ]
     },
@@ -189,41 +158,72 @@
       "label": "Football (Global)",
       "items": [
         {
+          "title": "Britain Premier League Soccer - Corsicana Daily Sun",
+          "publisher": "Corsicana Daily Sun",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQblJMcVVyTHZLVEhVV041QUFYQ1Exb0oyck0wSFJSem8xOWhScjBYdnBHNHRkUEZ0d2VmLXRaWFZzTTlOLTRyTUJzX2RGeXhhSlJNMUZUU3VESkdEQW9FSXhOdXZPdEpGOENLLUdrbEU1dlowQkVaOWxhZjN1clBFeWVmNjZXMm5VQWs0T0VINUpzV2VjTDdHQnhZSW42M3J5OFhWc2pfSUppdzd0aUwtNFpHU0hfSHY2OGlPUUlKdVVHZng3c2llSFY4RFM0VU0?oc=5",
+          "published": "Tue, 29 Dec 2026 22:25:42 GMT"
+        },
+        {
+          "title": "Manchester City's Guilty Verdict Process from Premier League \"Doesn't Feel Right\" Insists Former Etihad Stadium Defender - Yahoo Sports",
+          "publisher": "Yahoo Sports",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNUNBbkJ5OUEwLWg5SU5vNi1PcENkUjVOSE80Vmw4aDhmWHZNUHZqQTM5aG9mMWZxRXNEYUZmUG1NOXpnZTFSdXVZN00xejNWUGd2MGlEQnBtd2xDTU1LMW9QUjVsWl9Fd1FaeUpibW1YN0JWaE1MRkhMSm05d0thenc4aWFZTVVzSkMtdVQ3dl9rdUFqOF94WlZqbw?oc=5",
+          "published": "Tue, 29 Dec 2026 14:00:00 GMT"
+        },
+        {
+          "title": "【@~Live++Broadcast++】Hull City vs Leeds United LIVE FREE SOCCER EPL TV 2026 - Steady",
+          "publisher": "Steady",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxObXJ0WUYtQWFxcjlYNU9yT2hUemFDV192eVBBRE5Ka3V4M245SmNxcWYxM3hTLTU1bHRGb2w2Y01NaWdGWWsxQ1pRSWNaT2I1bEtrakppS05iVS15eUpDQXg1X3NBcXpxc3dPbjhUZWsxZ2dYOEpwcU9wV1NqZWJ4ZmFDYkg?oc=5",
+          "published": "Tue, 29 Dec 2026 19:41:21 GMT"
+        },
+        {
           "title": "VAR review: Why Havertz goal vs. Palace was hard to rule out - ESPN",
           "publisher": "ESPN",
           "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNb2VzZEZ1SXFLS1ZVY0pvdHZjMGxpLXNPcG5nZDc5WGFjbXMxN0hfcncyb3JVUUhlYTdjWVp5OWZEUHpSUmdtbmN1RHNSZ051cVkzbEtoOUV2MDg5S0FFZE94RDYzY2N5MF91NjQtcENhVFpNVllTdFlON1p0dFFUVkJrdl9fMDRFWVBnWXlrcThrbFIxeENDazJJdFZvcXhNS3IxVXJHV190ekZzUDF3ZERLZFBHbEFjLWRDbw?oc=5",
           "published": "Mon, 28 Dec 2026 12:52:00 GMT"
         },
         {
-          "title": "Tottenham and their 582-day wait (and counting) for a Premier League penalty - The Athletic - The New York Times",
-          "publisher": "The New York Times",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZXNQOG5rdEhtcFZtei1xTUFzTk1xZ1lXSmVaNnRtemhzdnB6ckVxMENIc1N0RFJYRjc3YUFhMlk2Yi0tSE8tTDZ5d193TE5WMVN3dGpJSFQwTEVmUjlMcDc5NnYxQW56aFdZQjd5ZHY5dnhGT1lhNVZsdkgyRkJrWENVRHpMa2xYLV9NOGViYXk1bnpBNDVLbnJGRQ?oc=5",
-          "published": "Sun, 27 Dec 2026 09:21:29 GMT"
-        },
-        {
-          "title": "Premier League cashes in as U.S. soccer boom leaves LaLiga on the sidelines - Diario AS",
-          "publisher": "Diario AS",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPX3NNX3lzR21jQmM4N2FqOWdaT2p2UU94b3Myd3BGZ3MyaHg4WVpsLXZ2R0k0ak5ySHNvR0QxeGtWZ2dPa3JoeXNKTnhYRFBudjBiQlVUdXlqZXR1VnNORWozS0Z0VU02d3QxZjhJdjNCYUFjTnVnd1JJM0hRVnlETFA1TDhGZ3poZE5vSHo2dWZ5ZDYwaHlfTGtUSmc3YlZJRUhDODZlckZhRkpObFHSAcIBQVVfeXFMTUFpRERsWHB5SmhVM09tRkkxY213d3B2VWVkUUF1REh2c0E2dGY5WHM4UUJzMnhOX1hQLUp3ejJQS0VZN1Y2ek5XRjhUOVhOVjV5UGEwV042YjdhZ3F6VzdUSTlHOFZZSE5HRFQ0MWcxd1kxUU05YldDR1hNNGQxREtkOWxyVkdDV2pmTkpVN1dzRm85d29zVkExSjF1UWNSTnMwSDF5dlhnZWRaQTdCOS1OOGs5aGJIRGoyOU1QT0RkT3c?oc=5",
-          "published": "Mon, 28 Dec 2026 15:35:50 GMT"
-        },
-        {
-          "title": "Football: Bayern star Tanikawa eyes World Cup glory with Japan - Japan Wire by Kyodo News",
-          "publisher": "Japan Wire by Kyodo News",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1LcktpZTJJbG1kU1FldWtYUlF1dWRDYkw1eDNGNTI0U0FHY1F1cVpNbDBVdERwZ25zSjlOeDFMa211cTlzbE03aS1LYm5wd1d1NDZISzU4U25NZw?oc=5",
-          "published": "Mon, 28 Dec 2026 09:03:00 GMT"
-        },
-        {
-          "title": "Netflix’s World Cup TV deal sparks political debate — but how will impact soccer fans? - Page Six",
-          "publisher": "Page Six",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQSi13dlNENjJTVFNKNDVCVXNCYW5uRDBWYWs4UEFOUnFOUmRQTjhFVTFKQktnb2ktek4yV0U3OFNQaTJDMm1wdnB1ZzNNRFM1S291T3FuZndCV0dKeFhFaUh4MHVtSmsxTEh3M215czNMQ3VQcXJCUDMxTHRLMmJWamNkOGhUSDlRempnTWVuLXVGOUlIMEszMWQwWktud3lycHp5WExDMnBvUzBpdjdQcGdjcnkteno5bDJWX1g3M0dndw?oc=5",
-          "published": "Mon, 28 Dec 2026 14:45:00 GMT"
+          "title": "Wife of Mexican FIFA World Cup star Julian Quinones dies a day after collapsing - Toronto Sun",
+          "publisher": "Toronto Sun",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPOS1FWUctNmFkWG9GNnVjcjRhYnk1OUdiOVFzU3dKZV81cmxXRlBHUlAxZmhKek52T3hfVm5FRFNmWmFhS24tQ1hIRzNnby1INjF2eHYxdTdIOXJwckoySDNPUFI2S1ZYaDZRLUtGcGs0bFhYQ09GdEtwaGM2eXpSeENreVhQUUd6ODdSbnVR?oc=5",
+          "published": "Tue, 29 Dec 2026 18:31:55 GMT"
         }
       ]
     },
     {
       "id": "entertainment",
       "label": "Entertainment (Global)",
-      "items": []
+      "items": [
+        {
+          "title": "Clint Eastwood's Daughter Francesca Reveals Last Photo She Took of Him - The Hollywood Reporter",
+          "publisher": "The Hollywood Reporter",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTWR6R3RWLUlMLVg4WDB2OHpGR1E5VUVvc0dvbDBoU0xkT0ZzQ2plckRDS0xfeERHdUsxV3l6S3JYakJDbjFvc1JseDhpU3l1ek00N0VZdmdwS2dDOXdIT1FHMXU5bHJHRmpUTUpTbHh1aVFsRUx6ejBldXF6dk10NDVXZGZtdDNtNHRpQk9nUjZEc3dPdlIxYU9lVE1JVTNMZ1RJUjBiaWFYb1hJVFZGalBxUXhEQlhY?oc=5",
+          "published": "Tue, 29 Dec 2026 19:53:15 GMT"
+        },
+        {
+          "title": "Zac Brown's ex-wife Kelly Yazdi posts about 'karma' after Kendra Scott split - USA Today",
+          "publisher": "USA Today",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZndwemJnM212ZHRpejNPa1F2aWlYby1LOW14UXRKWTJOQ25ycElQTzY0R181NjR6ZzJFcXBNSnljY2RrbzlzV1BRdlVlRGVQcW9EWmJmRXFhSjBMa2p2S0VCSURyd2NTOC1IcFR3em43YXhBR0o4SnQ3TTdVQWh2WTZ4cEo4MEdKbGhRcnBId2xyc2JyelJ3bHk5YzhyY2lWMlBhNlBwUWZpZ29tOUVfaE9yVFVhR2FIemV3WjVQMFI?oc=5",
+          "published": "Tue, 29 Dec 2026 14:49:00 GMT"
+        },
+        {
+          "title": "'Avengers: Doomsday' Is Officially Getting Another New Version Added to Theaters in 2027 - Collider",
+          "publisher": "Collider",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOS1JhQlp4c0Z1aWdtc1VXam9hd1hHenF0eVNxaWVVSzJaS25pSWhQSDJkb2dKTUxGdVdiQ2VhTkw5MkVaUlhVYlA0RG1JM3RjZy1IUkhWVEJrejE3UDNmLTZvTTNiQlBCME52S1F6cFlKY094REl5dy1yVU42WFJpUVp0QWJHd2IwSFBCc0UzRjc?oc=5",
+          "published": "Tue, 29 Dec 2026 19:25:54 GMT"
+        },
+        {
+          "title": "Despite an $80 million net worth, actress Emma Watson just graduated with a master’s from Oxford - Fortune",
+          "publisher": "Fortune",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOTm13YUVrRnFSV3BfeXhraUFRcGZQdHZidVlhUVhVWFhWeHFqcWpwSGg0WWpscHMwV01sc1J0UGR1bGNwaXdMUmtlV3YtREtfUU1PamxUOHVOM2h3N1BqX0RuVVdiOVp5eTBUWXJOTXlnYzMxaFViVHppUlF0eFI3SVF6RkQwbkpGWWNUZVcyc09NdFZLU2hGN21mOEZ1Y0NaeE5uRDlqZzBZbWlnR1dFZk1rX2IzcHBnNUhoQk91ZU9XZnNKWEJ2dVJjREhvUUU?oc=5",
+          "published": "Tue, 29 Dec 2026 15:54:00 GMT"
+        },
+        {
+          "title": "Nicole “Snooki” Polizzi Shares New Diagnosis Months After Being Declared Cancer-Free - E! News",
+          "publisher": "E! News",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMG5sOG42VmdYd2VYZVBQNk9UX3BmcnNUX1BsZFpfbWtzVk9wSEQ4aksxS3NHWG1CLXAtX05vWnlnSVBHX1g2Xy0zdF8wTkREejFBR2VQWER2OVNVemRscHVJZlc1OG4xdDJRd3ZjblgzOVlFUFZRVU54VUZ0ZjlKMnhFOTVyTV9Bc0NSQ2tpaXM4MkRTZWFlbG9xRUZnQy1OZ3Vv?oc=5",
+          "published": "Tue, 29 Dec 2026 20:26:00 GMT"
+        }
+      ]
     }
   ]
 }
