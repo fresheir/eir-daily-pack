@@ -1,7 +1,7 @@
 {
   "market": "AR",
-  "generatedAt": "2027-01-01T02:28:47.337023Z",
-  "validForDate": "2027-01-01",
+  "generatedAt": "2027-01-02T02:26:53.737622Z",
+  "validForDate": "2027-01-02",
   "source": "Google News RSS",
   "topics": [
     {
@@ -9,10 +9,16 @@
       "label": "Local & National News",
       "items": [
         {
-          "title": "Conmoción en Córdoba: hallaron a un abogado ejecutado en el baúl de su Audi y demoraron a un policía - Diario Río Negro",
-          "publisher": "Diario Río Negro",
-          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQZlRTZzQwZmNiWFNGaUFMakNnVV94QXlPdno2bkhta3FadS1YU2tJSVBZQVpxOTZCQ0F6ZzBSaFFpbzJCNDdQcEhjQmVjczUxWEotdUd6UnVUXy1POFAwSTNyOUU0ajJna0h4MEIwX0k3aUhNczJkMFEtdVZTSnY0RnpFOEJ3ZXZtb0JMM04tbjJkQmFHLUNmVjRqXzVpUzR6NkJHaFNMSEtvdVZzM2pJNHRtMHBGc0t5cWc0OHZIOUlFLXhJRi1HRGh4RG1MR1owcTJGUjJXU3lGY0RmazlkatIB6AFBVV95cUxOV1NjM1JRa2hvNkhSb1JhWVllMkYtU09VdnV0cEQ3OV9QbVZ4UmVLZVJ2ZnZZVjlZdVotMC05WWdaREdqMHBsRW5DaWt2QjhxNjVBQ1Q1XzdRRVBoT3JWM2QyZXRSWjJwNktaMFdSd0dWQmpfS2tIWVJvOWlQUkdmal92U3lFaDZ3YVYtSVQ2SDV6TG9fZ0JpMVRuaXVabjVaOUE2akdYNkNQUFdYcWZQcS03WndaTk43TnBma2R5Zjk2VGd4dzRUY0RMbWRYY3lvblZvWElTX2NoZ3JyVUVXbU5IcUJJN1F2?oc=5",
-          "published": "Thu, 31 Dec 2026 19:22:00 GMT"
+          "title": "Quién era Diego Britos, el abogado que encontraron asesinado en Córdoba - Ambito",
+          "publisher": "Ambito",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQOU15bnA1SVZRd3A1QlBUTWVVZjVkRXhISlk0SzJpRDhkNXJsdkVwTlBjVGxNMXhHNE1oMERvODc5QzVIVTZhdnV2Q0E1QzAxckdrOXNVSE9aUEE5SXZqVl9zckFMZmJReWdYQ21SWEdheU1NRS1kbG1XNkV2UkJqWXVfOGJLakNQT1ZtWDMzZEp6MW1LYWowVm83dlhjSkcwSWdyODFYTmhEdTNoVUh2OS1KZGlxTy1kbVdJ0gHAAUFVX3lxTE5iYTFxUlBpdm5DT1VtZXd4M240djlNd0VXMTBTR3hiVjMxaG1WdWlzLTAtbk9oajlMYWl5aldCcnFWZm5HTGdNZHhRNDBCaktEajUwRjFQX0UxRVBpcGFSYU4waU82UHZncTBHZF9uYW9rTXQxMTBGV2JDdjJWMU5iWWFCS0dwU2p4REV3bUZfRkVaV0VGNnFjTHJqOERlTkZCUmIyME04bnRES2Q2QnRFZmJIS21LMmt6UVB3YUFGMg?oc=5",
+          "published": "Tue, 29 Dec 2026 13:23:33 GMT"
+        },
+        {
+          "title": "La reacción de “La Toretto” tras haber sido condenada a 10 años de prisión por atropellar y matar a un motociclista en La Plata - TN",
+          "publisher": "TN",
+          "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOam04ZGRYS05BdVpnbFh3MDNfR0xGdGg5MWVzS3JOb1JzWTIxeTRmcmZHcTBIbjR5ZVkwZzJXZ1gya25ZRkp2ZzBpLWh5UERjbnkwUkpnQmhtSDJuVzJlSHlGdU0xNXdmNTdkRG54cHVMUHB6QmFGX3BmUlZueGZ0bU10RmRYYzNzcWJtTHVha3I1dmRvSExZelNGQXpMeWdCYXpZTFJPMW1wdHhxVHM2ZDZXNlZGNUVOVm5RbTM3bVZqWVUtZWtrdXA1N252VzdtWHM5Rm5vaFpqam1yQzRUOEVfRDhzRmhIN0ZkMzF4eGZJZmdXejB2bjVR0gGOAkFVX3lxTE9Lak1famVaY2Y4b0h5MS10Qk9HLWhrWHVaek9vX3I2aUxQdzJsODgxd2EzaVFiZU5oM2VjSHJEeVpxNWtwM0R1RmlqT1djNmNHT3ltN3ViejMtT2hZbEQ4bjlUQWdIY0dCVDJsbWFoWVRGam1mcGtDT3kxSnk3TGR0dkhTUlNGR2IwZHBqOEdZZ2oyMUs4ZUNSaUpCb2FLdWJPcXFmT3VJUGJHMmtEb2dWSkd2Ny1ObWxnRkFmVkprMGVTeHZ2TUJjbXY0cm1PaV91V0VMU0kydlRVY1pIaHpTRi0tejZSODRPWEx5QjRGUFdiOHd6amRyNzQ5LTFEVXA2b0xWdzFFY3FJdDFrdw?oc=5",
+          "published": "Mon, 28 Dec 2026 17:27:27 GMT"
         },
         {
           "title": "El diluvio y la caída de granizo golpean a Córdoba capital y alrededores - Cba24n",
@@ -21,22 +27,16 @@
           "published": "Wed, 30 Dec 2026 00:21:00 GMT"
         },
         {
-          "title": "“Si tengo que volver a la cárcel, volveré”: habló “La Toretto” tras la condena a 10 años de prisión por la muerte de Walter Armand - Infobae",
-          "publisher": "Infobae",
-          "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPWDNScjdxV0RMUVZOUmpfbTVCTEZTdFhMUFVpaFo4SEN6dTlNdURfbEdPZGY1S0FJcmZtajBrYW83ZnNEcHloUHFBWlkybC1RcWFHencxRXN5VF92THdnaF9nbXNDcm5xWldqa1NYZ0FwQXJXNXBOczV2bGVaT3QzSjhXeUZteGxNRXR1NGZFcHZqNDRjcFcyUDRJdy1LQVRGWGRMQjJCRG5vc2VKQXNQTEZDU0oxZW9YSkZ2b1RyN0ZaVzEtaEdKY2x2YmcxLU03aHE2eDU4cjRmSnYwUU1MVkRuYi1WSUctTGdsdkotZ2otUndUWEJ1NEVtNnAtdURzencyU3UzaU1ROWlq0gGnAkFVX3lxTE9EM085ZXI1RkNCQ0h3OXZKVTRUZnR3bm5DcDYxVzNYTEpkVGhfVXZ3bzhzQVVkdnRXT09xYmxJc3F3SFNCYy1tek1ndzEtNVZ4SUlVMk42WENwOUkyam5lUkdNajFZeEtqRVpTaGtvZFU2WU95TDRnVGFlN1gxUGxSTV9VMGtQbnRCeHRxdUY1MVMxS0picnd1SzNyRDFNVU1wOWE1dHBsSmI5MkRMWEJtZ0tCak1KMFhSbVV1a0N4cEJWS2VIVHpDS0hWcFFFOXVtODlucy1KcEhDOVl5Q0lNZHpMTjBONU5FT1Y4eG1XSzRuQU53UTZRWUdzdnhPUmpuZXhkMVJUX19SZE5LMVZGMFRlN0lUV2Q0cWVUdHBhUVdkTUZ3dzg?oc=5",
-          "published": "Tue, 29 Dec 2026 23:58:00 GMT"
-        },
-        {
-          "title": "El río llegó este lunes a 6,34 metros en Puerto Reconquista y elevan el acceso al Club Náutico y Guardería Amarras hasta los 7,40 m para convertirlo en una defensa definitiva - ReconquistaHOY",
+          "title": "Dos nuevas familias se autoevacuaron en Puerto Reconquista mientras el río subió otros 5 centímetros - ReconquistaHOY",
           "publisher": "ReconquistaHOY",
-          "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxNdlBfQjJQUVVwLVRMMU9GQWJORElEUGdoTWRFb2lENFVTc1JiNEdlN1EyN3d1d1dvRGJKZTlEOVBhYTVWSGR5T2lHNURQeGF6YWxiWV9aWl9Yay1iZ2VteWxsNE51YnR0QjUyZ19kVjBPbW9YUXNBekp6cGhVeTFBd2xvSWJGSlE5QlpSOEdxUFByZU5kWVQ5R1QyUUF6NlpQOG5TckxpNWd3Y216eGp5b2wtRnQtNFhQQnZ2OF93ZFc4MVBPVHpndHM5TkRyOWxqdXF6ZHNURXhBUGFwbjNwa0liVlRtRXQzcDE0WS1vUWpEdnZrMGJxa0tlWlhtNUIwSzJFVlVodHllc0NkOFA4RzhMQVgyMlJfQ01oLXp2c0Vfa1FLUXIyZ2xYd0dpRklIcXAw?oc=5",
-          "published": "Mon, 28 Dec 2026 08:59:05 GMT"
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNU2M5cU5VY05TMDJuc19USUZxZUFkM3lyQ2JPVkxiUV85cHRPT3pqOEJYa21LS1lzcU14a09OWWFRck9tcUNtYUFxRm1QdkViSGpJU21KVGNSeHlvSFo1X2NhOGJHV1MzM3hFZUFIQUgxS3N2RmQwVWIycUFEZ1JLSzNPS1ZGWUxUa2dPQzlGSDRhVG1rbVdaZWI5YTBjSXN0SFFUWHY0cTdKcnJDdk1fMW53a1BjUWN6Wmc0LUFEZjQtQjlHcXFjMFZGVHN0S1dSQ3pN?oc=5",
+          "published": "Tue, 29 Dec 2026 16:44:04 GMT"
         },
         {
-          "title": "La crecida del río Paraguay mantiene en vilo a Formosa: \"Todavía falta que llegue la onda de bajante\" - El Comercial",
-          "publisher": "El Comercial",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZFNtcWdtaDFaRVllUS1WRVFVRVJkMEFLLUJ5TnJkSXhNM2dSdkZlNnU4LUNzVFF4SDNGcnN4WmVBaXdZTGVJc3Q1Qm0xdkpQZEJZQjZsYjBjZUR0UEExLVZoWmdBTDFjZEQ1RnZVVVE1eDlTdmtrR1h1aXFqSTBiSHNEamRLd0lxcUtVVlVsWlRSQUcxcDJ4cWgtbGZKYTYxWnUxTjlmemUxdl9nMkZrVW5tTzI0VHlNUmpMUUVtVkNuY1lMVXZkMU1OMjZQVE1S?oc=5",
-          "published": "Tue, 29 Dec 2026 13:52:48 GMT"
+          "title": "\"¡Tengo un tiro en el pecho!\": el desgarrador pedido de ayuda del empleado asesinado por motochorros en Isidro Casanova - Clarin.com",
+          "publisher": "Clarin.com",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSUZ0QnRKYk1OaW1oYnZTdWRPaWlnZ1lSWlBLcGdBdUoxVlh5M216OTBJWWx5YlRHaFFteThtM0l1ekV0dy1NcjFxT1pqN21wb3d5R3Fvb0NfVUNRMVRCeDdTdFByc2xfRWRFZ2ZNOFBVdFpHSGNQZmUzRmg1bE9RWVFpUEpXY01VSzc0ZlFZZHl4eld3Wmx6NkdvemZNT0NfX0tEX0V6X052VEtJVF9fLXQ1S2RaNUdu0gG-AUFVX3lxTE95QjR6eE16Mk1NTTQ3aWVFTXM1UURzUTFuemtYOXNlb0VjY1RJV2c0MnhoNEd5YlUyWUdtWmVGNG1GV0VmTjVKZmkxZ2hVUnA5LTVEbkZ0LWxOUE9qQVhnM2hLazVUV29IZFFjRlVOVXQwaVhEMmtaaUExTmt5Z25QNjNoVUNLMDVSNUtlVlFsNW0zQ2szQjZfNlJlemx6eW8wNGxZUU9GUDd5RmdQbHlOMEJmNTY3ZjdyN1ZBSHc?oc=5",
+          "published": "Tue, 29 Dec 2026 15:21:00 GMT"
         }
       ]
     },
@@ -45,10 +45,10 @@
       "label": "World News",
       "items": [
         {
-          "title": "Fuertes críticas en Naciones Unidas al ataque de Estados Unidos contra Cuba - DW.com",
-          "publisher": "DW.com",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGRFVXo4U3BHSFotVXYxVHhMMHktdVBJUkZBTVkyTk1YVXIyemJMTGRFM0plMF9FYTF1QkV6N0ktQzlSX2VEYldlYldPeDF5YmJhVUhVd2ZfZnRKbDlaSWxxVzZCOXdNWVQ3bE9jcjVKWnAxVWpyLXlCYUI4TXFCOWtKcmZ0UE96VmNWWXI2RXBFUWhjbGhLVkF3UlQxMy1LZWVobVdwSdIBpwFBVV95cUxQdVc0UUw1OHFXTHhoeGZUSHo5VS16eEJ5cXVjSGRDZlFYRFRZOF9jbUEwN3FWbkF1c1llNXQ3dTVVcm1JTnpuT2RLRld5QkNyN1V5LUJaMDAtMmNOM2hnemJYZEtmUEI2WEF2YmhBWDhvSXUzNDE0UE1ESFI4U2F0UEYtSUZOa0NkRG51dnBRTW4xY0dqTno2RnFiVUVyWmx1LTdiWGduSQ?oc=5",
-          "published": "Tue, 29 Dec 2026 20:08:39 GMT"
+          "title": "Cuba aseguró que los drones del complejo bombardeado son \"defensivos\": \"Los agredidos somos nosotros\" - MDZ Online",
+          "publisher": "MDZ Online",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQNHdiZENqeVpZbmhGdmlwN3RnNWF2emxuUjZxek9MSHZWeG85TXBqRzRqQ0pUdVNSRklMQUdNcEswM2FYbU8wLW16dVU3Nm5vLUVqeHpjeWx1azRNcEFaejB0d2lNdnBqUlFQYmlxMnJMNlZjTXhvM250OWYtM3EwZDRPNjBRak1PRVlFMW5aQnVrZUczeml1M05UeDBzUF9zT1BiYlRMT1M4czdvVjRyUXprOWZwOE5LdVJ6WVlsbnhqamplOS1TcFdDd0N2TTZwbHc?oc=5",
+          "published": "Thu, 31 Dec 2026 18:10:00 GMT"
         },
         {
           "title": "Sentado al lado de Trump, Milei le dio un nuevo apoyo a la intervención norteamericana en Cuba - La Nación",
@@ -57,22 +57,22 @@
           "published": "Wed, 30 Dec 2026 06:39:00 GMT"
         },
         {
-          "title": "Este martes marchamos a la Embajada de EE.UU. contra la agresión a Cuba - La Izquierda Diario",
-          "publisher": "La Izquierda Diario",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQcmtYRnpFSFc1V0RwRy02VXhKR1lFUEZGSDRfNWYwX05PZ2ZoOXRFNjd2OG1tUWs3OGNvejMyQVdlMUJuVXd6RDZYdDd0YU9vZGUybTMxTWV5SGNXcFpINlN0RVBxeWo3QzRMTDZKYnNHNE1aUUJjQUFBS0w3eFJpRmtHZUxJc01pOTlqa3lvVTgtY2NVSk1VZG5Qbm1kMFd4YXNvQjdJb9IBrwFBVV95cUxOSlJ1R01CbzN4MlhLS3RHay0weGhyeVFoazU3Y1NYYkNnYy16dU9pRWwtZXA4N056TDZNVmY4WmJsa2FCdDJrTGhrc2sxODdGbGVIc1ZmVHpWRHU2TXNSdkF4clVXd1g0d0pXanhKb1BLMkV0MHNzdDhZeUxlRGtmaHhwdWpwXzZVYVIzdVNaeDRPWGtUbEJ1dng0NDBqX1g1U2l6WUtqNTRXUk55VFVj?oc=5",
-          "published": "Tue, 29 Dec 2026 01:34:57 GMT"
-        },
-        {
-          "title": "Los pasos que Trump dio antes de capturar a Maduro y que ya repitió en Cuba - La Nación",
-          "publisher": "La Nación",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNSWk0VUpCWG9fQ2NtbzhlRmdTbXc5SzRNbkdzdlEtOXF3amhaSF9kLXYyMXQwMjJsNS01VUthYzJyWjBDVkRZR2w4R2JDN0hOcjdvaldzR1JXMFU2cFctZlh5WFVTSk5MbnZMYUhRaU1PdEJDc3g0MGVVWFBKZEZZS25rTUgzWTRETE1ubnh0Z3FCVmlDVjVHMWM3VkkyblFuRG9ocEhBcDJfbDZHME1Rb0RGUmtnMThlMDdtcVRmNmFKTEFOVG90OVZoZw?oc=5",
-          "published": "Sun, 27 Dec 2026 09:00:01 GMT"
+          "title": "El Caucus Negro del Congreso de EE. UU. condenó las amenazas militares de Trump contra Cuba antes del ataque - Página|12",
+          "publisher": "Página|12",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNRUNKSGZuQWdleGZCemwzVklIdjNMNlFmS3lxanp3dUdmODdnOXluN1AzZzlEMEZZekFFZUUtZnAxTmZzUUg0SlUwTDl1eUFoTjE1emgzSnJWSVZySW5tX0FRc25ydXE1NjJ2SkpOaldTSllRb2xicUJWZlNJdlpQak02MERpX3lGLWdBTGlKNnVqT0Z1SlhUQmxDa1Q4aUZleUIxNE9CY0FSTkpBbXB3U3BGSFhhalF5dzNlX0ZNWEFtZVRVcVd4N2gxZWdwRUcxVjVHMzFYZmZ3OGJVZmxF?oc=5",
+          "published": "Mon, 28 Dec 2026 12:10:50 GMT"
         },
         {
           "title": "La exorbitante cifra que gastó Sofía Gonet en un día en Miami: cuál fue la reacción de sus seguidores - Infobae",
           "publisher": "Infobae",
           "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQeTQ0SDdVeWltNm9MTUFhNEhUZGNZS2tMLXMwdEtUSDhKN0lDdTlranRub0VMOUIzNmkxU1RCYmNocUpTU3lONGJwMmN5eDlhSjB6NXNGRnBJOU5xT1R0eFBmanVBOXphV3JIMzZmQkczWjdXNTRiLTQ5UVdfbTJqdEFISjlRRHdIQkVuMWs3SWpqWkgzMjVKWmktN3Yxd2laUk5NMmI4R29Gdk1hTUNLNFNXMlNMNzlGaDBiRTFRalRXbkdkU1Q0Yjc4TEdrOEF6TC00VVFMRkdNcFVxZXfSAfgBQVVfeXFMTVVLWGdiOHJDcTZjQ01QaXZ1dzhsbV9HWVN6RDRIZ1U3VmFib2hKTzJoczktblNEeTBIN0RadjB0V2kxV3VWemE1aWZOQVlmcG1URGtlT1QxZnR4Y3I1WG9KV2ZiYnB3eFlJWU9XTnd2LUt5N0xMcHZPdmIyYjFwNVh0V3EtWEpjU2lLd3ljTDZGY3BpNTRKUzRaU0VmZEZEQjZldmNnUlR2Ui1IU1Jja2hCVFg2aklRNGIxSXFBUTNycVhKeVdaSy1VNUx6bVpyWEVhUXk3WkRJMFNqWDhxN1A4OHk1MDJwblE3dF9TQl9odnFiWGRfUWI?oc=5",
           "published": "Tue, 29 Dec 2026 20:02:00 GMT"
+        },
+        {
+          "title": "El nieto de Fidel Castro que es influencer se burló del ataque de Trump y parodió al presidente cubano Miguel Díaz-Canel - TN",
+          "publisher": "TN",
+          "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNdnFUWWw4THRadXdTTEVscGNtM3VYNVBwSWZqM0txaVZjeEJlZ2k3NVpVQ2RsajIzMHZzYzJ6aTNHV1NteUt4M2lIWTIzRURzUnFqSEh0OGZ4Mmw2a0FtWWF3YnhaaW9aVTlZSXAyZG9yODczN2xmVFN3al9KRXZjLWh5SEE4Ynh2VXdfd1NlSWt2Z2hvaUNFZm1YM0k3dHdGT180Njl5NXNfTjY3Mlh3QlVDZEFFdXZWTGx5eWNZWkd5NkFZY0dwSnFhb0hEZEgzMVNjaXRUQUxSOFREdGYxeVpwbUdLaUd6eHZYb1NSWkF4Vk1pMkVv0gGLAkFVX3lxTE80QXY4VE1fQXEySFVjSnowRWlIaTFuZW1HaEViLTNlN2lCTTV1Y0FXQndDZ2xpX3dCX0loUUViblpELUdJR3U1VlowdlV0cHl1QkRQVExLbmhCbHRsSUFxSTFyYU9NWjNhdGc2eDZTR2xWWTFfRzlwT1U0NnVJVXlQTUtRVHJ5cHNKLUJzcHpMcE5VYlVsTkFpa2ZEanJiaEZsd0dZdFVBSWdUdlZ2RzFUa0hnNXc1clhTc3lPMmdoa296dGYwTk16V1lidFZtV2QxbmdkZnYxRmk2SW8zZjh6bEJOUlZ0YjEyeHNySExwXzRUODF6Z0paM1RZU2hZeWxHdmtnUTdIQTRhRQ?oc=5",
+          "published": "Tue, 29 Dec 2026 13:45:54 GMT"
         }
       ]
     },
@@ -81,22 +81,16 @@
       "label": "Business & Economy",
       "items": [
         {
-          "title": "Posible hackeo: una de las principales billeteras cripto de la Argentina lleva 38 horas sin permitir retiros de sus usuarios - Infobae",
-          "publisher": "Infobae",
-          "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQVE9sb2xiRWNWeHpOcnRPdFF4Y0RzenpuQWJYUmNpblBTYm9OQkpoM05wOE1aNGhPVGpJOXdfN1J5clJ3RUxoUnJiMkhPaE5PSlJ3aDY4MFdOQXppREFlQU0yVGRQUmZSVXF2Ulh3ZXNXejVMMXhLWTlrSURRWngtUjRKcS00dUl5TjJ5MW5lV2RIM182T293WnF4RVlvakNLRnNkdHRUbmw3all6Rm1tV3VtcHRxcEJUNDk1T1A3bnRDVVNreUZuYXJzMzd5Y1BTZHk4MDVkb05LbEZpd3JjQWdVLUNxdTlqLWdXOUd6anVvM3A0dTVVbXdnT0nSAZcCQVVfeXFMUFJXVnYzUkVkOXZ2ZUVzZ1RieEVUN3NucVJTNlZjYkpBbTZORFowWkQ5cjRzRjlSbV8yT0RCaG5PRVpTYWxWWUNWeVhqVTBpZWpLamhBRlRRQ19SVXdPRTl5VC1idlQ4cXBCbEJ2aFdaSUF6VTdKN284QWFXS1dzckhhWF9kSG1SUlcyc2xRaldMbFp6LUJoZEYxeERXdjZnVE1TSjlsV1p6cDMzZVdXNmhHYW5KUWNQdWhmVzlYQWtPdEpzWExKcGt1V0hTRlNMTEhjQl9GWkJmV1JLZVpWYWtSdUlVVXZSM1lFSE5acnNHNUtfcG03UEphdGZ6Z2diZnJaOEplZnIyMTY2NVFmX2dMVmhTRkJ3?oc=5",
-          "published": "Tue, 29 Dec 2026 15:18:00 GMT"
-        },
-        {
-          "title": "Dólar hoy, dólar blue hoy: a cuánto cotiza el 25 de diciembre - C5N",
-          "publisher": "C5N",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdk1Ybkx5bzA0eXpvaGNhaFlsUHllcnlXWVBHY09nUElsTEJMUkVGMTJ0VzVzbnpxQ0U1SVJWR0g5SWpQVjFVZ3BGTWJmeUcxV0ZCc2NsSWtBdmQ3ZlViYjIzWjMzNHJrM0UxanVVdHpiNFpSWjRPNTRhUzYwNXBVb3J4eEJxTEFLTjgxQ1FzRXpfdmEyQ0HSAZsBQVVfeXFMTjQzUDNmZk5IQk0zQzNKMFgtaDI4V29UcG1jbEd0RmlURDN4VkdkY3BBeklPWE5MeFBUWjRWSjFUQ2ROT2pmMU9OSEd1cnp0ZlZoSjZCS1RyRkwwdXo3NmdITVZBWEt6blh0dk9ES0dZaXdDQ3hON2w3cHF2RXdXQ282dnZNRzNxTUJDVXdsZ3NRWXlULVVxbkRaTVE?oc=5",
-          "published": "Fri, 25 Dec 2026 21:08:00 GMT"
-        },
-        {
-          "title": "Google dijo la verdad por descuido - Página|12",
+          "title": "Papá Noel no, un hacker - Página|12",
           "publisher": "Página|12",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9rZmttUE9memZqcUZseWxqRi1UblRxaVRrUXN6RUNDSWloNGh0N2ROWWt5ejRnM3RuV0dKdTd0TmNPMmQyUGthQmpBVmNYRGNOMTBYTVZPNG5fbFJYSkRDYU5SMGFfSk9HX09HZ0dNc1Vsd2tXX1BtRGl4cVE4WFU?oc=5",
-          "published": "Tue, 29 Dec 2026 04:28:41 GMT"
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1mQmFNVVlPQjU2ZlVFYUR1SzRKRFJmSFlENm1TRTJLM1htblZzN1FvWkltLUdPNHotZHlCX19yYllvTlNDeFdFa2pjUzZkanNlZmZyVHJrUXdtR2xnUlc4TEozSUZWVGNmQ0pJcktLMA?oc=5",
+          "published": "Tue, 29 Dec 2026 21:13:50 GMT"
+        },
+        {
+          "title": "El trabajo que hace posible a la IA - Página|12",
+          "publisher": "Página|12",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOUWs1SXdLM0FfNDVONEUxbXh4VlVfUUswbFN3ZXJ5enhvOVJqYUpLcU5qZmNQY0JVODNYc1pzTzVLOEVaSi1LZ21IWEFXcW9EX09LTzBWZjF0NUd3ajRHd1BDbmJxRWpyZ29iNDlVMFNKY1lPX2Z0NzdFZS1zb2xQQQ?oc=5",
+          "published": "Tue, 29 Dec 2026 20:58:37 GMT"
         },
         {
           "title": "Toyota Corolla Cross, Volkswagen Taos y Ford Territory: cuál SUV gasta menos en ruta y ciudad - Auto Test",
@@ -105,10 +99,16 @@
           "published": "Tue, 29 Dec 2026 17:23:31 GMT"
         },
         {
-          "title": "Fue a Güerrín, pidió una fugazza con muzzarella, otra de roquefort y jamón, 2 bebidas y flan mixto: mostró el ticket final - TN",
+          "title": "Un youtuber busca empleados para su empresa: hay más de 70 vacantes con puestos remotos y sueldos mensuales de US$19.000 - TN",
           "publisher": "TN",
-          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOZlNZWDBneWpuOWdOeXEtdnQ0cHdiYWpvbDM5VG9EaGxReE5oSEVNektubWZfNmU4Z1BrNWFYOEp2U05JbUpidWdTU25faDVnMjFuRXhLMi1ZNVVKWnZPSzJ6MmFhVklFM1g0dVhpcDdzNHhFODZSQXhXNUxrSXphc1NmODhVNTRvRlN4TWkxTmIyMnJheXY4LTBlMTZmNHVUNGo3aE1weFg3VGU5S3NVaEliVUJBZU4xbXRBdng2YTBRNWhxLWkwdDFiUjF0NFhlQWdNZnhwSTcwRFpieDZqbmZZQzBvWXBYaUJENkdn0gGCAkFVX3lxTE1aNWdxWXFMUGpQUDFyenh4ekEyMUNtWC0yYzZTX3UxVDlxTUc1UWtFbVlBV2VkS0dRUXdOa3hZcGJZNEFiZjFNT1VYVlRHNUhnaC1wc20yVFZqTjVHdjR2RFc3UjlLQ3RRcWVLM1EtTmk5eF9GOFhldzl5OGQwd2pKSDlDUGhaZVRnTGFqcU5HbXQ5VG95alNqT0FHeVRXUDdfRFFHZUFJYXlIemo3T0dkVjBIZjhwOER5Zko0UEZXR1NvclhyUUZ5TlN5Mm13ZVcxdnJyU3JBcE0wczVXSXZqNVREbW9SMHlUSTRqSTZlZk83andvRUZVaXZ3c2pPNm84dw?oc=5",
-          "published": "Sat, 26 Dec 2026 21:35:44 GMT"
+          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQZWg0OUpsZ0lEazJ5MF9wb2gycFBNdEJxOG03ZGthTFdoaUFiellzYVRHSDFCblc5dVlqUXJzSjU0d085RmhkY0dmbTVPdnRJQnFhbHJienBtRWpOdzRFV1RwbkRPU0xTSzZRWDB3VS1BV0tQaHJvUE5rUHN3WEN4eXlLMHVkWnVoZE9kQnZQRnZfQndzTjNrRmZtR0xnWmxIVGl2RFhrRUkwXzlkU3BnT1BtbDMxNC1XY3Z2ZTNTZ2xuODdGdTZOSlFaUTRrSUVfNjEwd0NRNUZ3QnhZZGJWRzhYZEh1dVZLd2ZXUNIBgAJBVV95cUxQT2h5ZkdnOTVLTWJhTWNxWEFiTEdCTkx4Z0xuR3E1ZHB3amptLWZKMTd2TWlqUEtvVmhFTnNXTXZCaDFCaEszYV9kOFVZd1NxM1JqQnE1aWllOV9pQ1FJcnRMRHdjM28yQnF5c3E1YWU0U2hwNnV3c0ZJemc4dnN0WHQ1ckMxZjJfV3BkVTd0NUIwU2toR0J3ZmVZNmU5T0lyOThkbnlMN0MyTTF3eFRaZkJQMXFzTmtDMVl4MTZac3JLNkFiclFZU2MwUmRmOXFuM1pKdGFfb0wyeFJ6aFFpTlRJbFRMd1hXV0VnYW5WWFpMcVBxUDZQcUI2RWxUS2kz?oc=5",
+          "published": "Tue, 29 Dec 2026 17:02:04 GMT"
+        },
+        {
+          "title": "Más chico que Duster: el nuevo SUV de Renault que llegaría en 2027 con motor turbo y base de Kardian - Auto Test",
+          "publisher": "Auto Test",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNWERoT190QXN2YjZ0SjNYTHhOSGw0U2VrU2hLX0xCTzVPVFJqUEk4QkFUdHpfcEJtUERtdmZDR0gtOG1ZcWJ6WUpRVGNOeFVCWDBGNFM0ZzEtMi1EY29Hd0JfUFYxYjdVdWlTME5icnRRYUxUOUZpLWhjdmFLRnE1ZnlDa2xkc1hjQ3lTLVlpWThkRkVTajA2eTJnbUJnTldybEhlUXJaUWlfRnhOdVlQcU1YcnJ0c3lnTGMzZ1AtcnFTV204RXc1d1d1aDZPUQ?oc=5",
+          "published": "Tue, 29 Dec 2026 15:30:53 GMT"
         }
       ]
     },
@@ -135,16 +135,16 @@
           "published": "Wed, 30 Dec 2026 13:55:35 GMT"
         },
         {
-          "title": "Donnarumma al banco en el City: Gerónimo Rulli fue titular y mantuvo su arco invicto en la Premier League - Rosario3",
-          "publisher": "Rosario3",
-          "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPTUh0VHQydUF4RnlBS1VEbDJ6NjNuYjlqdlJLUjdPR2FDbFhOZWsweVUtSEZiTnNYbXhCSHlzbHNnWDBsa0M0QTBqMG54UEdKUW84UTQwM2MzNHZ1Y1o2bkhtYUxjNWZIWFRvLXlrMUtmQ29kTXN2UjlvMDFTbFE0OHNMN0ZqQ2pubTJyTDJ2MFFvUk5FQU1ycEZWY1YyQjNZSDJHdlBtWkNfTjZPbmlkMUJfS25Ja3hWMnVRV2dqbFFYeHpFM2RhZkR3SjZOcXdfVGU3M0hSODA3dlg0elJQbzdDT2JKOHJiaFA2N09uYlVVdEFxdnlKUkZyY0NTT0daNlh3TDNUU0tyUGfSAYsCQVVfeXFMT01IdFR0MnVBeEZ5QUtVRGwyejYzbmI5anZSS1I3T0dhQ2xYTmVrMHlVLUhGYk5zWG14Qkh5c2xzZ1gwbGtDNEEwajBueFBHSlFvOFE0MDNjMzR2dWNaNm5IbWFMYzVmSFhUby15azFLZkNvZE1zdlI5bzAxU2xRNDhzTDdGakNqbm0yckwydjBRb1JORUFNcnBGVmNWMkIzWUgyR3ZQbVpDX042T25pZDFCX0tuSWt4VjJ1UVdnamxRWHh6RTNkYWZEd0o2TnF3X1RlNzNIUjgwN3ZYNHpSUG83Q09iSjhyYmhQNjdPbmJVVXRBcXZ5SlJGcmNDU09HWjZYd0wzVFNLclBn?oc=5",
-          "published": "Tue, 29 Dec 2026 19:22:33 GMT"
+          "title": "Las fotos de las vacaciones de Leonardo Ponzio en Punta del Este junto a su pareja, la hija de un campeón del mundo - Infobae",
+          "publisher": "Infobae",
+          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQaUdiR0JxcUVWY2llMG5tLUlBbjdFbFoxN1NFNGZGNzRTSjRubEZoQXIyZmlaSlRhQ0RrdlBkNkZFcnlicGQtRHpPb0U4UDlRdXNZcUktMkx0cHJSMlZGV0Q3T0Y4X3pjYXRzcnkwYlgySldIaENOajdjNXU3N3hFUTZSdUJGc0plTXp3Z0NrMlgxamlFS2czY0VwRmw2ZzZzcEN3MW9jcUJfU1YxSGNCOGprNEtpXzRSaGg1OHIta0x6REVpZmlEdzNnQ2FobTZ2R3hiZkNZTjNrVG80WmZ4ckFmbUcyNmNGV3hFODZRZ1DSAYsCQVVfeXFMUEpCQVdqamJpd2xEREEyN1BBaWUxa08yX05xZlZQbzEwQnZmY2JwTUFxcjNZYTJpRzByQkdUam9zTUlxREYwTUh5dmdwZUVkQ0dYYjRnM2pxTEhSR1RCTENXZ0hJMDRCcHlSdVkwbXBQNFQ1YXBiM014a2sxTDlFVlJrdUhiaHJNTmRlNE5nZFhZb0hHR1U5TG9FSkxPOHhQZUhJSFZ0WnFBcTVHVjhpdDNzRlJQTnBkVUZrLWFkVGZDWGpyR2htdkdpLVA2bzdzdkZ3QlpUMmxDaUltaHNBSzhvclU4ZFVFV3ppaDlrbmQtTGNGWlB2OHVCMWhxSTdic2VqNzduMklwY3B3?oc=5",
+          "published": "Tue, 29 Dec 2026 19:46:00 GMT"
         },
         {
-          "title": "Las fotos de las vacaciones de Ponzio en Uruguay junto a la hija de una gloria de la Selección - TN",
-          "publisher": "TN",
-          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQbDM2Q2pwNV9ZVGZrR2J2MzNZcnFQd0NPZkdmSVpqb05wbkJVMmJCbjZCVV9VYmNxWU14TExWUjE0QkNyRnhSSXR1c1lqWWVERW15X2JxbEdORU5WNi1rMDV3SGM4Q0pRQ0JtcERSTWxFcENmX2UzX0lRYXY3NkFuR0NvV1RqZzlXdHctd1RHc3ZQUy1EcVpKY0Zvd0dDV0hrU3d0ckV1MVJwZjFCSTNNcUdRSy1hQzNDT3ljUEtYelBRYVVtQ1ptT1FfbnhaWHVIcm5j0gHnAUFVX3lxTE1Ud1EwLXd4S0JfQzhXY1BkdWwtZERXUDY2cjB6bEF3ZzI3bHVOOExSb1lYUF9sWXFlTWR6aE9HU2tHc09YTHA4S2o0ZlVPdTE2eFpuYkFLR0hBNUx2RXRyenVnQXpNSzJhc09ZdFA2b3QyNWhsb1FLdEM5S3N1TjN1NGVleEVzVUNBODRtWXByMkVXb3NVeUxkRjhfSllBa0ppdEEyaUhNd3JVZnBJQWNfXzd2b0Iwa2c5NGNoNC1HaEVac1pZT29yVXJyTzhfSGxhcVZhQ1o3b2ZKY0VVNGtwMlVTTVVOaw?oc=5",
-          "published": "Tue, 29 Dec 2026 13:29:27 GMT"
+          "title": "Ander Herrera recomendó a un refuerzo para Boca: \"Me sorprendió\" - Planeta Boca Juniors",
+          "publisher": "Planeta Boca Juniors",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRUxIQjRsVTR3WWpoTU50b0NEd2RWdDVrVXJlSU03WHpQVDgwRmdsQ0VWMFNBTzhMVWYwYUpuWm5QMDNGdmJ0b3J0YzVOOS10eDJSck5MbU93WmNxS2kzMVRIMDJRUlJDM0ZjX21TMmF0Qm5NM2tubVc3M011S2M4UDI5MHZpODhiT2RIOTZLQThNT2J2VGtXeEM1UnNiejJXYW8xeXBiaHMtdw?oc=5",
+          "published": "Tue, 29 Dec 2026 18:42:06 GMT"
         }
       ]
     },
@@ -153,16 +153,16 @@
       "label": "Science & Technology",
       "items": [
         {
-          "title": "Qué inversión rindió mejor en 2026: dólar, plazo fijo, acciones, bonos o criptomonedas - Infobae",
-          "publisher": "Infobae",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOS1VkN3JFLUZicWw2YlNsSnFTRVdQYlJmM29fbXdLVWR5dVVPd3lMZDd0ZDRMbXRiS0pJWFJxZ3NKR3hqellYOUx4RGd1VXlnUVBub3RiMDdxYlAtS3VCSmhiVXM4bno3bVFLY09kQk9pQTFYWWFDMVItdmJRbzlpY2Y1R3liV1NHaVV5OTFHUkJrckw0ZGtXX1RhRVlMMUx1MVR3c1pWejh3Wmh0bGlGcWJkMUNEME1tOWZ2NTNiN0ZEUld5Q1HSAeABQVVfeXFMUDBEZGhVYWZZLXBuUkJERlJoMWE3WVliRUtTaHpPNlJ4UjEyUEN3dzVQZ3N1dzN1cnpyVl9hRlFGUTNuM2FsZVNpdk1jTGxqRFkzWV9ieFFTcWFPaWNONUUzbGdpSFNpMWxXbmJnYVZJUzVmbzNjQjZQNEVIR0EyZmd0VHc3dlF1a05nVmxZSzI0ZE9zb3JVRUZ3ODNCQjh3NmY4T2ZfYWluNl84M29LUFdUMUh4MVY4R3M1VWk0RGNvN1Y1aDMxZVBCd0w4VEthZlNqTFJjQjFBME1kMXlSWEw?oc=5",
-          "published": "Thu, 31 Dec 2026 11:12:00 GMT"
+          "title": "Después del hackeo imprimirán casi un millón de plásticos nuevos para reemplazar las tarjetas de crédito bloqueadas - Clarin.com",
+          "publisher": "Clarin.com",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRU1WZ3VicVNvbnEzeVdSMjA5aFlGYUdXWWtRUm15VGF1dGJ1ZmI1T0Vub19XZ3J0ZE9LSFRXNEVJUGc5NTJaamVDMF9lSUJlQUlGYmR4aVhFMGtlUUJtVjd2NkF1SWkxcVIzU1UxSy0zSUFXbVV4ZzFVTGVsTjFnczNwU1d5RDNXRVIyRnItTURWZG9OckNab19GQWpyeHNCMzU2SUdYdG5HNl9aMFBPUmU5NjgyM0tC?oc=5",
+          "published": "Thu, 31 Dec 2026 21:23:00 GMT"
         },
         {
-          "title": "Hackean a Prisma, principal procesador de tarjetas del país - iProUP",
-          "publisher": "iProUP",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNbFhpdGdHY053T0trbGxadTlkSTdIMjl3VjItSXo3YXJDWnJSdGhGM3F1QzlZMlVCQWkwNFU4UHR4SVc3VFRUYUN6ejJKYnJ0dnphNHVHVzRvSmRtMVBUWlRKck1aUEwwZDE0cVNWWGg5NC1saTA5TGswZ3NrSTcxUEdFeFcxLW5fVmZidGYxR09mM2Uzd3NjZ1V4S2rSAaIBQVVfeXFMTmZSV0FWaERBcHVVOVRjdTc5czg0WDJFMEJxeGJqRHhfQ0pHOEtDaGsySm5UV3ZEMEVhd1prTlY3S0QzeWhUbEF4cEhYaEs5ZTNjb3hoTkdnd1VzczNxYTN2NGtaS0JBTE10bWNObERnNXV0d3JELWZaVzF4NGZHSjZSSm0yS2t1UWNUd05RZ1lWLTBrTWo5UDdiVDRiQmNURGp3?oc=5",
-          "published": "Thu, 31 Dec 2026 14:10:00 GMT"
+          "title": "El régimen de Cuba admitió que fabricaba drones aéreos y navales en el complejo alcanzado por Estados Unidos - Infobae",
+          "publisher": "Infobae",
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOOUNBRE5Kd2ZZNzV1QjRLOG9nQlUzYUFORFlMYm1Wb01kVExzMENCdnJlZjFDendmaXdMbG9MVmJYTmdlUGk1TkZJY0t5OGxPR0gzRzU5MlZkN2tFSGI3WXAyaWJLakRKQ2RUZGhUN014QVNFRjNYX0hGOXNES25SRTcyV2xqVzVWU2x1ZGlKSmViUHBSeFgxejlrdE5zVERjNXJXLVcxajBwLW9tcFpET0pyb0Z5WkZYd01XYmxwdl9PSkwtNHBWN0U0UE5Pck1vUER3YzBLa0I0cDY1Tmh2UDRqZ9IB_gFBVV95cUxQbVBfRE94TUhWWXRUWFdycGJIbFdTN2NpSUZjY19pR2lfUXEwbGlnTno0T0pSOFZXR2ZEbGRBS3NYa0FNX3FhWU9Cc3dZbmhMcDNTSFJjcEVWV2ZQUW9MSXRwZ201Z293Q0J6bE5vZkExNEhzeTVCRHc1X2FxNVlpMzVRODFtMzVDVnMycHZsejhZUEpHM2lFc2lBTW1rZzJWbU1YUlBVc3g1NnVHTmJ3VmY0ekQwbno0dWplOVpaNGdReGdGbVFBVVE3VW5ieVI0cFN3aThxWEQxUk5DeWNublRiQ3ZFQUI2ZXVhRjlEeXR5SVhtQXA0Z003YUszdw?oc=5",
+          "published": "Fri, 01 Jan 2027 16:21:00 GMT"
         },
         {
           "title": "Qué hacer si tu tarjeta de crédito quedó bloqueada por el ciberataque a Prisma - La Nación",
@@ -177,10 +177,10 @@
           "published": "Thu, 31 Dec 2026 19:21:16 GMT"
         },
         {
-          "title": "Hackeo a Prisma: un millón de tarjetas están en riesgo y el Banco Entre Ríos figura entre los mencionados - Elonce.com",
-          "publisher": "Elonce.com",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZ3QxUnRKU1ZKdXh0V3dKQk9wZ3Rydnphc1V0OWVyZG9TU2d3XzdhalFDRGNoZTl1X1FlSFRWaWhadHdYc2hlNXUzWnlnWVBIZnM1TmExa2VVdGJudUR1Y0k3TE9fZGN3Rl9KX09lS3ZZTXdIbjExUHhpVU1WSTRhcHdxU0JLRlFBa05PQXhWU2hqVElVVF9oUU5SQ1hsNFA1SE0wTWNYWkdsdUlkRnA4Z2pnZHIxUVFpaXZfbXduclk4bknSAboBQVVfeXFMTVlfV254WC01LTd3ZWVUMFczNlRvR21jOEc5RWxEakJEOTljR2p3WjZEcFYzODNaQkxsUk1KZDJubXY1YXR5d3dMSHhPTVdZeVhDbW1LNGtPRXJVcHo2ZFJyYllvY3I5aW5ESVpqaVpGcEtMd2JBY0U3X1ZvRHdUX0VZdzM2eXNtYXREZ3BCb0ozU0ZUVm54N09sdUREaUZJaWhjUjhvMUZzUzdPTTZRVGxxdDlvWjZlaFFn?oc=5",
-          "published": "Thu, 31 Dec 2026 20:06:01 GMT"
+          "title": "Elon Musk lidera la construcción del edificio más grande del mundo: dónde estará y para qué se usará - Infobae",
+          "publisher": "Infobae",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQTHFxRlZ5a3o1ajJmekszRm5UZ1hyZEJCRjZ5dVByMHA0TDRKMVN5X1ZWajJsN193eTJCM3RuYmFuMjNpMWQwcWFPMjhxamhHRGFMMXd5ZDZaN0RPSEtjMjhndllOMmJGX084eFhqbW1xV2ZZanpvQURpVkdKb2tLYkJVYk1VZmpYT2c4NnFjNDVCSzNIelFWdWJWLWl1czJETHBLZ01BamVweWthbjdhYXhVNU9fZlVrQkNtVjIzVmtvUGptNVRaOWtFb1JON1Btb2dGWXhzclDSAfMBQVVfeXFMUDRfYS1nT0ljbWVGekozSnlHbnlFeDBXLV9OLXVUS0tZaUNMczktdjJOLWZ4YWw1NTNWSjJOeVNuUW5DSkhnd2t6YkNOTG5sX2hySnZEUEVtMDRLZFJ0MDJpOVlHQ3BTOXZKNlE4dFNNNnhLTnZJTmZ6ZnA5LVFlN2FEV0ozREYwTmZZMjkycGJ3VlpLd3p0bklRRkxRbjZiNHdQZ0JZeUg5UE9HZVVSc1VBSmRUclVBSmlfT3FGTU1nNkJldVVPckJTU0ZuSmlNYXlKQ1duT1NLRGdMaWdtSmtkaC1LQzNEM3dNS28zWXZTMmhR?oc=5",
+          "published": "Thu, 31 Dec 2026 23:39:00 GMT"
         }
       ]
     },
@@ -189,10 +189,16 @@
       "label": "Football (Global)",
       "items": [
         {
-          "title": "A year to forget for Italian soccer: Leadership turmoil, World Cup heartbreak, new hopes - CBS Sports",
-          "publisher": "CBS Sports",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxORTE0ZzRLNFhWX1NPNUxFelFkcGV0bDRnX2VOYzhlYUNrMWplU0lJSGhXMk9SdUppRGRYZG5nUkJLSXZ3U3d3SzJsRDRzVG1XbHI1Tl9reTRyMjBoUkFwdUNNOHN0M2x0aHRPcWJlVERRUTB2aUpBM0FScFFBcU9JUWJTYzNqNVhLWnZ5NGlWaUdla3VFMFlGTmp4M1NFaERsaHlaM3dyZzdOcjZKSlF2OGJoOXVPMmF6a0pVUE43ZzFEdw?oc=5",
-          "published": "Thu, 31 Dec 2026 17:46:38 GMT"
+          "title": "Biggest sporting events of 2027: AFCON, Cricket World Cup and more - Al Jazeera",
+          "publisher": "Al Jazeera",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbkJERXBXYUhWbHhSUFhBUWpMMU1aNUhOa1BtcUVIRDQ1R1ZLYnJ1TUtTSlE3dGpfNGdPZlpjYzRkNHJDQlhabU5vV3ZmUjRiQTZrc0NfUEJrU0NkZ0J1OUIwYTV3WkxlVHBPbmVsZzI3VmU0dVRxeFZWS28taGc1Ti15OFRRNmhMeVVjTWNNeHd6WXdjQmxwTzJ2UWtoOU5MVG9JeFRBZWpYQdIBrwFBVV95cUxQXzNpVFlTV2sxSmo5SGhCZlJPNU4xLXczdVNQblpMb1BDX3JELXhMMGtzRUFRSzc3dURGeHYwdzN3TFZ4QkRrNHIxbDA1NU1uMlV6bDd1ZFZzbWIxOXZLc0dEZE9FUk9HNFVPa1p4SnBKNUhoMjNDWDZNSXhuTDVpZHROajFVZGlob3A5OHFVeVFkc0ZsT3doaVR2aHQ0bU1EeWdVVThhc0FWeUNEMVhv?oc=5",
+          "published": "Fri, 01 Jan 2027 15:53:05 GMT"
+        },
+        {
+          "title": "What football thinks of Max Dowman, the boy born to glide: ‘It’s freakish’ - The Athletic - The New York Times",
+          "publisher": "The New York Times",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbFdqLU56SElma0plZGN2MUFsejQ0ampjOE9vaHoxZzVWQmJ6UnRVQjd1RnBkMHBJQnktZUtnUVJVM0sySmdIOTJsQnREcHJIaDF3NGRRT2RYNzVMUURPajJSRGJ6dVJrb3JkRm55eXpsLUdPZU16V09GY0VFNV9IREtQbjQzQkFINnZhY0ozZW1XZ2FROTFV?oc=5",
+          "published": "Fri, 01 Jan 2027 12:24:00 GMT"
         },
         {
           "title": "ESPN's 12 wishes for African football in 2027 (A drama-free AFCON, perhaps?!) - ESPN",
@@ -201,22 +207,16 @@
           "published": "Thu, 31 Dec 2026 07:59:00 GMT"
         },
         {
-          "title": "What football thinks of Max Dowman, the boy born to glide: ‘It’s freakish’ - The Athletic - The New York Times",
-          "publisher": "The New York Times",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbFdqLU56SElma0plZGN2MUFsejQ0ampjOE9vaHoxZzVWQmJ6UnRVQjd1RnBkMHBJQnktZUtnUVJVM0sySmdIOTJsQnREcHJIaDF3NGRRT2RYNzVMUURPajJSRGJ6dVJrb3JkRm55eXpsLUdPZU16V09GY0VFNV9IREtQbjQzQkFINnZhY0ozZW1XZ2FROTFV?oc=5",
-          "published": "Thu, 31 Dec 2026 12:15:53 GMT"
+          "title": "Premier League news: Maresca to make late keeper call, Arteta says Rice is ‘thermostat’ - The Guardian",
+          "publisher": "The Guardian",
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNdVRka1VDcVNLN0hUN3pFbzhTeTBfYXlGaHVHM09LVmphV0VESkFrcmpqN3J1bnZOZDZUVUZDR2ZsQ3F1RFJrODZBTVZSZ0Fzczlrc25RcEZLYnR0ZEVIVEszZklNRWtVUVNFME5vanFWNURkZnZSZEhsQTVRT0w4YlhkWl8td0dwMm9BZTV5Y29lbjQ1TTJFNEstZHp0dTF0S3NZRUJCWmJYYmJZVjJkTmdsX0VVQTVfdE9ydFp3R3RjeTJqaGcycjZPbFpCc2JoalFsdmEyaE5qQ1dLVTc4MHd1cw?oc=5",
+          "published": "Fri, 01 Jan 2027 13:00:00 GMT"
         },
         {
-          "title": "Top 5 sports moments from 2026: Indiana football to FIFA World Cup - Wisconsin State Journal",
-          "publisher": "Wisconsin State Journal",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPbTdNaFItYl95UEl1U3pNalVpbF9jQVNNVENfdHBqZmJHVG9EUE9FWE9JbHRZeURuUV9SeFlFcVVpLWNCUWQyNXUwX0hrQndEZ29sb0hWYk9adU5RWkNtQk5PTEQ5Q3RLcDE0ZVJMSjBfNVdBQWl2QThPSFlMdnBYY3BB?oc=5",
-          "published": "Thu, 31 Dec 2026 19:30:00 GMT"
-        },
-        {
-          "title": "Premier League 2026/27 Matchday 19 predictions: Man United face a stern test at Brighton - Yahoo Sports",
-          "publisher": "Yahoo Sports",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxObU9iQ1dUZFR4WDZMWTRCcElkTVR6M3BtYTdIYkxjcXZoaEFYdGdWOU9xaGluT1BMOUZObkZpeFpLbHJpRG9tNEJrTTVBdVRka1VIb0pqYU1tREZCX3p4Nm56Wmp4cGcxdkM3SmVmYU0yd1otZ1JzY3hDclQtamRteWFWVUZkcWx5Y19EUWF0WkE?oc=5",
-          "published": "Thu, 31 Dec 2026 11:19:00 GMT"
+          "title": "What's happening in soccer in 2027? World Cup dates, Gold Cup, what else to watch in new year - USA Today",
+          "publisher": "USA Today",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWmRKVmpyZms3VGRtLVVkdDdTSHdPNjhlYlBFUjZwamhSc0dVX1lkaUVyZzRKTzNUSVdZazdVTGlhemxmcW51WWotUndFSDkwcUJUOVFDUldWS2o1Q3hUR0dYcnhxem1IdnNKS2tFcjdJQ0pWaVQxTDk1eTBYZDJDT3ZzNGE1NTZVY1pJb3dodGtPem5IdTZ2Mm9oVnh4UExyUkFfNXVhcndYUkloUmdNQWc3aWJYN00?oc=5",
+          "published": "Fri, 01 Jan 2027 00:50:00 GMT"
         }
       ]
     },
@@ -225,34 +225,34 @@
       "label": "Entertainment (Global)",
       "items": [
         {
-          "title": "Where to Watch ‘Dick Clark’s New Year’s Rockin’ Eve’ 2027 With Ryan Seacrest Online - The Hollywood Reporter",
-          "publisher": "The Hollywood Reporter",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdnVYQTJYUWh4bFB2VXBjaVNYNDBIOUFsdENLRktWWkdJVzk2S0RWbzFTRFJpNEM2SndGb3V3VjhWeGVWbndzdFZzVEh0SEs1RWY1cWlkb0FhUjNYNHlmaEEwUTF4QmhBbHhrX3VkTnJ4VzU0NWN0cm5xWkhDdlhpMXZGYzJyMlhfaTd4OFZldnB1SjlPaDFYZ2laZ3NRcDRkd3hneHBCa2FsaVoybmEwOS1CVTdYUQ?oc=5",
-          "published": "Thu, 31 Dec 2026 22:15:08 GMT"
-        },
-        {
-          "title": "Sandra Bullock shares rare photos of son Louis on his 17th birthday - USA Today",
-          "publisher": "USA Today",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPT3pyYWlnNm94S1l1WlFQSG16ZnhHNnlHU3JGTVdRNnR4c0trRlhhbkozcTdXbGFCbXlBVFRXY2tqQU11ejR4MTR5YXo3WXp1LU56UXBIbW54eHpBTmZwTjFnU2NwVGpaSUtObVRiUnpvT2owaVp3dFB1eGNHc1VaOWZyek9tdXBGa2dSalZHLS16WDR0dnZTeUVaOGQxcWY4X1FTS3c3VVl6YUVvWFBQSmMxV1pKckRzYmdyREF3?oc=5",
-          "published": "Thu, 31 Dec 2026 22:59:00 GMT"
-        },
-        {
-          "title": "Andy Cohen announces engagement to Kevin Sobieski - ABC News - Breaking News, Latest News and Videos",
-          "publisher": "ABC News - Breaking News, Latest News and Videos",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNemZNMDR2VFhFc3p1MUt5bDU2RXBzbksyLWRjS3I3MjJqRXV4eFlPc0x1d0tlVElLRHFaTURDajdZOHlYdGRlUVBYdHd4cXR2d2hSNDFqZEd6d1paUFBnMkFraG0yWGoxWERyc29fVFRSd0w2R1puYjFkYkpiRVRyTFZfMEtaQzRPUktNSFJhZVlCbi1wSGkyX1VJczdvd9IBowFBVV95cUxPYTNWZEROeVBaTTJhM2hSZXhVSkhseDBCVTVHTmkxZWhnd080OFJIQlptUVBtbGRGOThmZy1lb2dGSUZWcFpjT0ExcTE1d25vZ2VyaG04Z2k3ZTJBaklGZEFIbTJjQjhIUFJuNkZuLTctRzI2cXh5ZHBXWGh4eUdSRmdOWE1vcjBNRkFnOU5ucExkMGtjd0dSVFZsd29wOGdJMGZz?oc=5",
-          "published": "Thu, 31 Dec 2026 21:48:29 GMT"
-        },
-        {
-          "title": "Lana Del Rey Announces Two Albums, ‘Stove’ and ‘You’ve Got a Friend,’ Both Due This Spring - Variety",
+          "title": "The Most Anticipated Films of 2027 - Variety",
           "publisher": "Variety",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcEl3R21DYWQwaVYzMmJVZWhEbnhOTXpRNkhycThJVVZuU0tQOWp6ajZXUjZYWjZvaXhPOXdtZUw4dmRGWk12anNGcmR3clRwVmdGRWpvalNQbzg3aTBRWjA2TFJuLWd2UlVoVy00MnpmeUJNNE9fYkFxR3ZwV0RjTGZnQTRnSWRRbThCVENJWWQ3UXJDbGZqbTlTUG9FM3dFSURBS0NWc0NJQQ?oc=5",
-          "published": "Thu, 31 Dec 2026 18:11:00 GMT"
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1tSU93RnlTUnQ5aGNHbnFid1BscEJLc1ZtSUxScWNCZ2t0UUhyaTdPT1Izc1d5ZVVWbTBpTC1EeExDc3U0MHEzdExPLUliNzRSRTM0VHBiMHAxRkVIcnFlQnluTnJGYTZ6aUpUOFpQc3o?oc=5",
+          "published": "Fri, 01 Jan 2027 16:15:00 GMT"
         },
         {
-          "title": "Kiefer Sutherland Charged With Battery & More Over Alleged Uber Driver Assault - Deadline",
-          "publisher": "Deadline",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPd1YwM2Z0ay1CZ214UmdpdkEtb2NEUWd2TkI0eDRVcjlvSDI3RjI0X1d2UFVaNEFwSkw4ZlNQMlJZLUloWnd3TldLaEpjandIQk8tYkxzZGhUSy0xY2RxTWtVbUZHT3ktR2pnTjlESWNjbVg3YXoyanJ1QldBZEdLX2JjcU9tZw?oc=5",
-          "published": "Thu, 31 Dec 2026 21:47:00 GMT"
+          "title": "All The Horror Heading To Hulu, Netflix, & Other Streaming Services in January 2027 - Bloody Disgusting",
+          "publisher": "Bloody Disgusting",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNGJCNDJ2WFAwVGx4Nno2Q19xalpsWEVKdnlGNTQ2bW4tM2VFTDBKSmdEUkNDc3VtOV9MRmJoUnYxWFRpQXQydy1tU2V4Z1hpZ0RsN3ZGbGRjR09vNEwxN1RVUjBkNmVsVmlZVFdlSWNEd3hVazFOZm42dUZHQ3dfeGNSMG5lcC1OMzl5TzRRV3BkOFI2MlZSN3VkTjdtNTg5Q0tJRzF4VTJwVEVSRDNJUW1DZE4wRWNwSWd5UTdNbU5jUlV0N3k3Rg?oc=5",
+          "published": "Fri, 01 Jan 2027 14:00:19 GMT"
+        },
+        {
+          "title": "Astrologer Aliza Kelly Reveals Her 2027 Predictions for Each Zodiac Sign - E! News",
+          "publisher": "E! News",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVk5zUVlwWHdISk1Ldjk0Rll0WURMV2JmODJrQ1owdTFKa3FGOTJpcklzWHpRU3NkbC1lYWZiNXJOeE4wWXV1OFJQejMwT3ZqM0pPTk1xZVpGYXdJcmxkbUp2elhBU3BKR3lySUtCY1IxUDZGNDZHT0YtVTY4bEo2WFFYdw?oc=5",
+          "published": "Fri, 01 Jan 2027 11:00:00 GMT"
+        },
+        {
+          "title": "Anne Hathaway on ‘The Odyssey’ Awards Buzz, What She Knows About ‘Devil Wears Prada 3’ and Adding Taylor Swift to Her Wish List of Directors - Variety",
+          "publisher": "Variety",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVmcyWWZaWUdGOXdGR2xmcVBPWms1T0xCNlJWTm9PaTNVZTNmQkowMDg3VXFIeDdKeEZWMk83ZzZ6MEk2WWhDVkRhVWVJWWxzSzJlSzF4UjcweTZfTk1wYmlfMGxYdUFWa24yYTZMclMyQ2NsTm55aVpWQ2hyU1dmZHJwakU4d2FiZDQzcmZFdFRtUVg0U3hEZE5FTlZEdDQ3R2hlT2FRMkNXekdfQWc?oc=5",
+          "published": "Fri, 01 Jan 2027 17:00:00 GMT"
+        },
+        {
+          "title": "Shocking moment ‘DWTS’ pro Val Chmerkovskiy chases down home intruders while totally naked - Page Six",
+          "publisher": "Page Six",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPYVN3RDVKdk0xVVRIREwtdHp1RGVRSUpoMHVhaUtRekRDWWRFTHRMTVFKNk1BUEFXdWt2N2FlT0FERjM0czc5RzJLck5rTVRkeE5rSENfMndsbmpYVzBqQ0lURVVsYWlXVnM2cFJLaWc3WWJzUTEzOWVOZlNVWkwtd2pRWDE1Q1hoWlBjR0JFams4NzFtLTl6aFpsd0VfRHlDUUc3LUJ0bEJIRGJhWjViLVFYYUJNVm00Tnp3aUNpZHNOdnJQeUdV?oc=5",
+          "published": "Fri, 01 Jan 2027 15:34:00 GMT"
         }
       ]
     }
